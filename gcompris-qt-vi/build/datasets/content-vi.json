@@ -1,0 +1,6544 @@
+{
+  "10.ogg": "số mười",
+  "11.ogg": "số mười một",
+  "12.ogg": "số mười hai",
+  "16.ogg": "số mười sáu",
+  "U0030.ogg": "số không",
+  "U0031.ogg": "số một",
+  "U0032.ogg": "số hai",
+  "U0033.ogg": "số ba",
+  "U0034.ogg": "số bốn",
+  "U0035.ogg": "số năm",
+  "U0036.ogg": "số sáu",
+  "U0037.ogg": "số bảy",
+  "U0038.ogg": "số tám",
+  "U0039.ogg": "số chín",
+  "accountant.ogg": "kế toán",
+  "ache.ogg": "cơn đau",
+  "acorn.ogg": "hạt sồi",
+  "actor.ogg": "diễn viên",
+  "air_horn.ogg": "còi hơi",
+  "alarmclock.ogg": "đồng hồ báo thức",
+  "alligator.ogg": "cá sấu",
+  "alphabet.ogg": "bảng chữ cái",
+  "anchor.ogg": "mỏ neo",
+  "angel.ogg": "thiên thần",
+  "angry.ogg": "tức giận",
+  "animal.ogg": "con vật",
+  "ankle.ogg": "cổ chân",
+  "ant.ogg": "con kiến",
+  "anteater.ogg": "thú ăn kiến",
+  "antelope.ogg": "linh dương",
+  "apple.ogg": "trái táo",
+  "apple_tree.ogg": "cây táo",
+  "appliance.ogg": "thiết bị gia dụng",
+  "apricot.ogg": "trái mơ",
+  "arm.ogg": "cánh tay",
+  "armchair.ogg": "ghế bành",
+  "artichoke.ogg": "hoa a-ti-sô",
+  "artist.ogg": "họa sĩ",
+  "asparagus.ogg": "măng tây",
+  "astronaut.ogg": "phi hành gia",
+  "athlete.ogg": "vận động viên",
+  "avocado.ogg": "trái bơ",
+  "ax.ogg": "cái rìu",
+  "baby_bottle.ogg": "bình sữa",
+  "back.ogg": "cái lưng",
+  "badge.ogg": "huy hiệu",
+  "bag.ogg": "cái túi",
+  "bait.ogg": "mồi câu",
+  "balance.ogg": "cái cân",
+  "bald.ogg": "hói đầu",
+  "ball.ogg": "trái banh",
+  "ball_of_yarn.ogg": "cuộn len",
+  "ball_soccer.ogg": "bóng đá",
+  "ballet.ogg": "múa ba lê",
+  "bank.ogg": "ngân hàng",
+  "banker_female.ogg": "nhân viên ngân hàng",
+  "bark.ogg": "sủa",
+  "barn.ogg": "kho thóc",
+  "bat.ogg": "con dơi",
+  "bath.ogg": "bồn tắm",
+  "bathing_suit.ogg": "đồ bơi",
+  "bay.ogg": "vịnh biển",
+  "beach.ogg": "bãi biển",
+  "bean.ogg": "hạt đậu",
+  "bear.ogg": "con gấu",
+  "beard.ogg": "bộ râu",
+  "beat.ogg": "đánh nhịp",
+  "beaver.ogg": "hải ly",
+  "bed.ogg": "cái giường",
+  "bedroom.ogg": "phòng ngủ",
+  "bee.ogg": "con ong",
+  "beetle.ogg": "bọ cánh cứng",
+  "beg.ogg": "xin",
+  "behind.ogg": "phía sau",
+  "bell.ogg": "cái chuông",
+  "belly.ogg": "cái bụng",
+  "bench.ogg": "ghế dài",
+  "bib.ogg": "yếm ăn",
+  "big.ogg": "to lớn",
+  "big_top.ogg": "rạp xiếc",
+  "bike.ogg": "xe đạp",
+  "bird.ogg": "con chim",
+  "bit.ogg": "miếng nhỏ",
+  "bite.ogg": "cắn",
+  "black.ogg": "màu đen",
+  "blackberry.ogg": "trái mâm xôi đen",
+  "blackbird.ogg": "chim sáo",
+  "blade.ogg": "lưỡi dao",
+  "blind.ogg": "khiếm thị",
+  "blink.ogg": "chớp mắt",
+  "block.ogg": "khối gỗ",
+  "blond.ogg": "tóc vàng",
+  "blue.ogg": "màu xanh dương",
+  "blueberry.ogg": "trái việt quất",
+  "blush.ogg": "đỏ mặt",
+  "board.ogg": "tấm bảng",
+  "boat.ogg": "con thuyền",
+  "boil.ogg": "đun sôi",
+  "bolt.ogg": "bu lông",
+  "bomb.ogg": "quả bom",
+  "bone.ogg": "khúc xương",
+  "book.ogg": "quyển sách",
+  "bookcase.ogg": "kệ sách",
+  "bottom.ogg": "đáy",
+  "box.ogg": "cái hộp",
+  "boxer.ogg": "võ sĩ quyền anh",
+  "boy.ogg": "bé trai",
+  "braid.ogg": "bím tóc",
+  "brain.ogg": "bộ não",
+  "branch.ogg": "cành cây",
+  "bread.ogg": "bánh mì",
+  "break.ogg": "làm vỡ",
+  "breast.ogg": "ngực",
+  "brick.ogg": "viên gạch",
+  "bricklayer.ogg": "thợ xây",
+  "bride.ogg": "cô dâu",
+  "bridge.ogg": "cây cầu",
+  "bright.ogg": "sáng sủa",
+  "broccoli.ogg": "súp lơ xanh",
+  "brother.ogg": "anh trai",
+  "brown.ogg": "màu nâu",
+  "brush.ogg": "bàn chải",
+  "bubble.ogg": "bong bóng",
+  "bucket.ogg": "cái xô",
+  "bud.ogg": "nụ hoa",
+  "buffalo.ogg": "con trâu",
+  "bug.ogg": "con bọ",
+  "bulb.ogg": "bóng đèn",
+  "bull.ogg": "bò tót",
+  "bump.ogg": "vết sưng",
+  "bun.ogg": "bánh bao",
+  "bus.ogg": "xe buýt",
+  "bush.ogg": "bụi cây",
+  "butcher.ogg": "người bán thịt",
+  "butter.ogg": "bơ",
+  "butterfly.ogg": "con bướm",
+  "button.ogg": "chiếc cúc",
+  "cabbage.ogg": "bắp cải",
+  "cabin.ogg": "nhà gỗ nhỏ",
+  "cacao.ogg": "ca cao",
+  "cactus.ogg": "cây xương rồng",
+  "cage.ogg": "cái lồng",
+  "cake.ogg": "bánh ngọt",
+  "call.ogg": "gọi điện",
+  "camel.ogg": "con lạc đà",
+  "camera.ogg": "máy ảnh",
+  "camp.ogg": "cắm trại",
+  "can.ogg": "lon nước",
+  "canary.ogg": "chim hoàng yến",
+  "candle.ogg": "cây nến",
+  "candy.ogg": "kẹo",
+  "cane.ogg": "cây gậy",
+  "canoe.ogg": "thuyền ca-nô",
+  "canon.ogg": "khẩu đại bác",
+  "canyon.ogg": "hẻm núi",
+  "cap.ogg": "nón lưỡi trai",
+  "cape.ogg": "áo choàng",
+  "car.ogg": "xe hơi",
+  "carafe.ogg": "bình nước thủy tinh",
+  "card.ogg": "thẻ bài",
+  "carnival.ogg": "lễ hội",
+  "carpenter.ogg": "thợ mộc",
+  "carpet.ogg": "thảm trải sàn",
+  "carrot.ogg": "củ cà rốt",
+  "cart.ogg": "xe kéo",
+  "cash.ogg": "tiền mặt",
+  "castle.ogg": "lâu đài",
+  "cat.ogg": "con mèo",
+  "cat_female.ogg": "mèo cái",
+  "catch.ogg": "bắt lấy",
+  "caterpillar.ogg": "con sâu",
+  "cauldron.ogg": "nồi lớn",
+  "cauliflower.ogg": "súp lơ trắng",
+  "cave.ogg": "hang đá",
+  "cavern.ogg": "hang động",
+  "celery.ogg": "cần tây",
+  "centipede.ogg": "con rết",
+  "cereal.ogg": "ngũ cốc",
+  "chain.ogg": "dây xích",
+  "chair.ogg": "cái ghế",
+  "chalk.ogg": "viên phấn",
+  "chameleon.ogg": "tắc kè hoa",
+  "chandelier.ogg": "đèn chùm",
+  "chat.ogg": "trò chuyện",
+  "cheek.ogg": "gò má",
+  "cheer.ogg": "cổ vũ",
+  "cheese.ogg": "phô mai",
+  "chef.ogg": "đầu bếp",
+  "cherry.ogg": "trái anh đào",
+  "chest.ogg": "rương kho báu",
+  "chick.ogg": "gà con",
+  "chicken.ogg": "con gà",
+  "child.ogg": "em bé",
+  "chimney.ogg": "ống khói",
+  "chimp.ogg": "tinh tinh",
+  "chin.ogg": "cái cằm",
+  "chocolate.ogg": "sô-cô-la",
+  "chop.ogg": "chặt nhỏ",
+  "chores.ogg": "việc nhà",
+  "christmas.ogg": "giáng sinh",
+  "cigar.ogg": "xì gà",
+  "circus.ogg": "rạp xiếc",
+  "city.ogg": "thành phố",
+  "clam.ogg": "con ngao",
+  "clap.ogg": "vỗ tay",
+  "class.ogg": "lớp học",
+  "claw.ogg": "móng vuốt",
+  "clay.ogg": "đất nặn",
+  "clean.ogg": "lau dọn",
+  "cleaning_lady.ogg": "cô lao công",
+  "cliff.ogg": "vách đá",
+  "climb.ogg": "leo trèo",
+  "clock.ogg": "đồng hồ",
+  "cloth.ogg": "vải",
+  "clothes_hanger.ogg": "móc treo quần áo",
+  "cloud.ogg": "đám mây",
+  "cloudy.ogg": "nhiều mây",
+  "clover.ogg": "cỏ ba lá",
+  "clown.ogg": "chú hề",
+  "coach.ogg": "huấn luyện viên",
+  "coast.ogg": "bờ biển",
+  "coat.ogg": "áo khoác",
+  "cobra.ogg": "rắn hổ mang",
+  "coconut.ogg": "trái dừa",
+  "cod.ogg": "cá tuyết",
+  "coffee.ogg": "cà phê",
+  "coin.ogg": "đồng xu",
+  "cold.ogg": "lạnh buốt",
+  "color.ogg": "màu sắc",
+  "colt.ogg": "ngựa con",
+  "comb.ogg": "cái lược",
+  "cone.ogg": "hình nón",
+  "cook.ogg": "nấu ăn",
+  "cookie.ogg": "bánh quy",
+  "cork.ogg": "nút bần",
+  "corn.ogg": "trái bắp",
+  "couch.ogg": "ghế sô-pha",
+  "cough.ogg": "ho",
+  "couple.ogg": "cặp đôi",
+  "cow.ogg": "con bò",
+  "cowboy.ogg": "chàng cao bồi",
+  "crab.ogg": "con cua",
+  "cradle.ogg": "cái nôi",
+  "craft.ogg": "thủ công",
+  "crawl.ogg": "bò trườn",
+  "crazy.ogg": "ngộ nghĩnh",
+  "creek.ogg": "con suối nhỏ",
+  "crepe.ogg": "bánh kếp",
+  "crib.ogg": "cũi trẻ em",
+  "croak.ogg": "tiếng ếch kêu",
+  "crocodile.ogg": "cá sấu",
+  "cross.ogg": "dấu chữ thập",
+  "crow.ogg": "con quạ",
+  "crown.ogg": "vương miện",
+  "crumb.ogg": "vụn bánh",
+  "crust.ogg": "vỏ bánh",
+  "cry.ogg": "khóc",
+  "crystal.ogg": "pha lê",
+  "cube.ogg": "hình lập phương",
+  "cucumber.ogg": "dưa leo",
+  "curtain.ogg": "rèm cửa",
+  "cut.ogg": "cắt",
+  "cute.ogg": "dễ thương",
+  "dad.ogg": "ba",
+  "daffodil.ogg": "hoa thủy tiên",
+  "daisy.ogg": "hoa cúc",
+  "dam.ogg": "đập nước",
+  "dance.ogg": "nhảy múa",
+  "dandelion.ogg": "hoa bồ công anh",
+  "dart_board.ogg": "bảng phóng phi tiêu",
+  "date_fruit.ogg": "trái chà là",
+  "deer.ogg": "con hươu",
+  "den.ogg": "hang thú",
+  "desert.ogg": "sa mạc",
+  "desk.ogg": "bàn học",
+  "dessert.ogg": "món tráng miệng",
+  "diamond.ogg": "kim cương",
+  "dig.ogg": "đào đất",
+  "dirt.ogg": "bụi bẩn",
+  "dirty.ogg": "bẩn thỉu",
+  "dish.ogg": "cái đĩa",
+  "dishcloth.ogg": "khăn lau chén dĩa",
+  "dive.ogg": "lặn xuống nước",
+  "doctor.ogg": "bác sĩ",
+  "doe.ogg": "hươu cái",
+  "dog.ogg": "con chó",
+  "doll.ogg": "búp bê",
+  "dolphin.ogg": "cá heo",
+  "domino.ogg": "quân cờ đô-mi-nô",
+  "door.ogg": "cửa ra vào",
+  "doormat.ogg": "thảm chùi chân",
+  "dot.ogg": "dấu chấm",
+  "doughnut.ogg": "bánh rán vòng",
+  "dove.ogg": "chim bồ câu",
+  "dragon.ogg": "con rồng",
+  "dragonfly.ogg": "chuồn chuồn",
+  "draw.ogg": "vẽ tranh",
+  "drawer.ogg": "ngăn kéo",
+  "dream.ogg": "giấc mơ",
+  "dress.ogg": "váy đầm",
+  "drink.ogg": "uống nước",
+  "drip.ogg": "chảy nhỏ giọt",
+  "drive.ogg": "lái xe",
+  "drool.ogg": "chảy nước miếng",
+  "drum.ogg": "cái trống",
+  "dry.ogg": "khô ráo",
+  "duck.ogg": "con vịt",
+  "duck_mother.ogg": "vịt mẹ",
+  "dune.ogg": "cồn cát",
+  "dwarf.ogg": "chú lùn",
+  "eagle.ogg": "chim đại bàng",
+  "ear.ogg": "cái tai",
+  "earth.ogg": "trái đất",
+  "eat.ogg": "ăn",
+  "egg.ogg": "quả trứng",
+  "eggplant.ogg": "cà tím",
+  "elbow.ogg": "khuỷu tay",
+  "electrician.ogg": "thợ điện",
+  "elk.ogg": "nai sừng tấm",
+  "empty.ogg": "trống rỗng",
+  "engine.ogg": "động cơ",
+  "engineer.ogg": "kỹ sư",
+  "eraser.ogg": "cục tẩy",
+  "explore.ogg": "khám phá",
+  "eyelash.ogg": "lông mi",
+  "eyes.ogg": "đôi mắt",
+  "face.ogg": "khuôn mặt",
+  "fair.ogg": "hội chợ",
+  "fairy.ogg": "nàng tiên",
+  "fall.ogg": "mùa thu",
+  "fall_season.ogg": "mùa thu",
+  "family.ogg": "gia đình",
+  "fan.ogg": "cái quạt",
+  "farm.ogg": "nông trại",
+  "farmer.ogg": "nông dân",
+  "fat.ogg": "béo",
+  "faucet.ogg": "vòi nước",
+  "fawn.ogg": "hươu con",
+  "fear.ogg": "nỗi sợ",
+  "feast.ogg": "bữa tiệc lớn",
+  "feather.ogg": "lông vũ",
+  "feed.ogg": "cho ăn",
+  "femur.ogg": "xương đùi",
+  "fetch.ogg": "đi lấy về",
+  "fig.ogg": "trái sung",
+  "fin.ogg": "vây cá",
+  "find.ogg": "tìm kiếm",
+  "finger.ogg": "ngón tay",
+  "fire.ogg": "ngọn lửa",
+  "fire_extinguisher.ogg": "bình chữa cháy",
+  "fireman.ogg": "chú cứu hỏa",
+  "fish.ogg": "con cá",
+  "fisherman.ogg": "người đánh cá",
+  "fist.ogg": "nắm tay",
+  "flacon.ogg": "lọ nước hoa",
+  "flag.ogg": "lá cờ",
+  "flame.ogg": "ngọn lửa",
+  "flamingo.ogg": "chim hồng hạc",
+  "flash.ogg": "đèn pin",
+  "flat.ogg": "bằng phẳng",
+  "flies.ogg": "đàn ruồi",
+  "float.ogg": "nổi",
+  "flour.ogg": "bột mì",
+  "flower.ogg": "bông hoa",
+  "fluff.ogg": "lông tơ",
+  "flute.ogg": "cây sáo",
+  "fly.ogg": "bay",
+  "foam.ogg": "bọt biển",
+  "foot.ogg": "bàn chân",
+  "forest.ogg": "khu rừng",
+  "fork.ogg": "cái nĩa",
+  "fountain.ogg": "đài phun nước",
+  "fox.ogg": "con cáo",
+  "freeze.ogg": "đóng băng",
+  "friend.ogg": "bạn bè",
+  "fries.ogg": "khoai tây chiên",
+  "frog.ogg": "con ếch",
+  "front.ogg": "phía trước",
+  "fruit.ogg": "trái cây",
+  "fudge.ogg": "kẹo mềm",
+  "full.ogg": "đầy đủ",
+  "fur.ogg": "lông thú",
+  "game.ogg": "trò chơi",
+  "garage.ogg": "nhà để xe",
+  "garden.ogg": "khu vườn",
+  "garlic.ogg": "củ tỏi",
+  "gem.ogg": "viên ngọc quý",
+  "giant.ogg": "người khổng lồ",
+  "gift.ogg": "món quà",
+  "giraffe.ogg": "hươu cao cổ",
+  "girl.ogg": "bé gái",
+  "glass.ogg": "cái ly",
+  "glasses.ogg": "kính mắt",
+  "glove.ogg": "găng tay",
+  "glue.ogg": "keo dán",
+  "gnome.ogg": "thần lùn",
+  "goat.ogg": "con dê",
+  "golden.ogg": "màu vàng kim",
+  "golf.ogg": "chơi gôn",
+  "goose.ogg": "con ngỗng",
+  "gorilla.ogg": "khỉ đột",
+  "grain.ogg": "hạt ngũ cốc",
+  "grandmother.ogg": "bà ngoại",
+  "grape.ogg": "chùm nho",
+  "grapefruit.ogg": "trái bưởi",
+  "grass.ogg": "bãi cỏ",
+  "grave.ogg": "ngôi mộ",
+  "gray.ogg": "màu xám",
+  "green.ogg": "màu xanh lá",
+  "grill.ogg": "vỉ nướng",
+  "grin.ogg": "cười toe toét",
+  "ground.ogg": "mặt đất",
+  "growl.ogg": "gầm gừ",
+  "guignol.ogg": "con rối",
+  "guinea_pig.ogg": "chuột lang",
+  "gum.ogg": "kẹo cao su",
+  "hair.ogg": "mái tóc",
+  "hair_dryer.ogg": "máy sấy tóc",
+  "half.ogg": "một nửa",
+  "ham.ogg": "thịt giăm bông",
+  "hamburger.ogg": "bánh hăm-bơ-gơ",
+  "hammer.ogg": "cái búa",
+  "hand.ogg": "bàn tay",
+  "handlebar.ogg": "ghi đông xe",
+  "happy.ogg": "vui vẻ",
+  "harp.ogg": "đàn hạc",
+  "hat.ogg": "cái nón",
+  "hatch.ogg": "nở trứng",
+  "hay.ogg": "cỏ khô",
+  "head.ogg": "cái đầu",
+  "hear.ogg": "nghe",
+  "heat.ogg": "sức nóng",
+  "hedge.ogg": "hàng rào cây",
+  "hedgehog.ogg": "con nhím",
+  "heel.ogg": "gót chân",
+  "helmet.ogg": "nón bảo hiểm",
+  "hen.ogg": "gà mái",
+  "herd.ogg": "đàn gia súc",
+  "high.ogg": "trên cao",
+  "hike.ogg": "đi bộ leo núi",
+  "hill.ogg": "ngọn đồi",
+  "hip.ogg": "hông",
+  "hippopotamus.ogg": "hà mã",
+  "hit.ogg": "đánh bóng",
+  "hive.ogg": "tổ ong",
+  "hockey.ogg": "khúc côn cầu",
+  "hole.ogg": "cái hố",
+  "home.ogg": "ngôi nhà",
+  "hook.ogg": "lưỡi câu",
+  "hop.ogg": "nhảy lò cò",
+  "horse.ogg": "con ngựa",
+  "hose.ogg": "ống nước",
+  "hospital.ogg": "bệnh viện",
+  "hot.ogg": "nóng bức",
+  "hot_dog.ogg": "bánh mì kẹp xúc xích",
+  "hound.ogg": "chó săn",
+  "house.ogg": "ngôi nhà",
+  "howl.ogg": "tiếng hú",
+  "hug.ogg": "ôm chặt",
+  "huge.ogg": "khổng lồ",
+  "hummingbird.ogg": "chim ruồi",
+  "hunchbacked.ogg": "gù lưng",
+  "hunter.ogg": "thợ săn",
+  "husband.ogg": "người chồng",
+  "hut.ogg": "túp lều",
+  "hyena.ogg": "linh cẩu",
+  "ice.ogg": "tảng băng",
+  "iceberg.ogg": "tảng băng trôi",
+  "iguana.ogg": "kỳ nhông",
+  "ill.ogg": "bị ốm",
+  "ink.ogg": "mực viết",
+  "island.ogg": "hòn đảo",
+  "jacket.ogg": "áo khoác nhẹ",
+  "jaguar.ogg": "báo đốm",
+  "jam.ogg": "mứt hoa quả",
+  "jay.ogg": "chim giẻ cùi",
+  "jelly.ogg": "thạch",
+  "jellyfish.ogg": "con sứa",
+  "jewel.ogg": "viên ngọc",
+  "job.ogg": "công việc",
+  "jockey.ogg": "người cưỡi ngựa",
+  "jog.ogg": "chạy bộ",
+  "joy.ogg": "niềm vui",
+  "judge.ogg": "thẩm phán",
+  "judo.ogg": "môn võ nhu đạo",
+  "juggler.ogg": "người tung hứng",
+  "juice.ogg": "nước ép",
+  "jump.ogg": "nhảy lên",
+  "kangaroo.ogg": "chuột túi",
+  "keel.ogg": "sống thuyền",
+  "kernel.ogg": "hạt ngô",
+  "keyboard.ogg": "bàn phím",
+  "kimono.ogg": "áo ki-mô-nô",
+  "king.ogg": "nhà vua",
+  "kiss.ogg": "hôn",
+  "kitchen.ogg": "nhà bếp",
+  "kite.ogg": "con diều",
+  "kitten.ogg": "mèo con",
+  "kiwi.ogg": "trái ki-uy",
+  "knee.ogg": "đầu gối",
+  "kneel.ogg": "quỳ xuống",
+  "knife.ogg": "con dao",
+  "knight.ogg": "hiệp sĩ",
+  "knit.ogg": "đan len",
+  "knot.ogg": "nút thắt",
+  "koala.ogg": "gấu túi",
+  "lad.ogg": "chàng trai trẻ",
+  "lady.ogg": "quý bà",
+  "ladybug.ogg": "bọ rùa",
+  "lake.ogg": "hồ nước",
+  "lama.ogg": "lạc đà không bướu",
+  "lamb.ogg": "cừu non",
+  "lamp.ogg": "đèn bàn",
+  "land.ogg": "đất liền",
+  "lane.ogg": "con ngõ nhỏ",
+  "lap.ogg": "vạt áo",
+  "lasso.ogg": "dây thòng lọng",
+  "laugh.ogg": "cười vui",
+  "lava.ogg": "nham thạch",
+  "lawn.ogg": "bãi cỏ xanh",
+  "lawyer.ogg": "luật sư",
+  "leaf.ogg": "chiếc lá",
+  "ledge.ogg": "gờ tường",
+  "leek.ogg": "tỏi tây",
+  "left.ogg": "bên trái",
+  "leg.ogg": "cái chân",
+  "lemon.ogg": "trái chanh vàng",
+  "lemonade.ogg": "nước chanh",
+  "lemur.ogg": "vượn cáo",
+  "leopard.ogg": "báo hoa mai",
+  "lettuce.ogg": "rau xà lách",
+  "librarian.ogg": "thủ thư",
+  "lick.ogg": "liếm",
+  "lid.ogg": "nắp đậy",
+  "lift.ogg": "nâng lên",
+  "light.ogg": "ánh sáng",
+  "lighthouse.ogg": "ngọn hải đăng",
+  "lightning.ogg": "sấm sét",
+  "lilac.ogg": "hoa cà",
+  "lime.ogg": "trái chanh xanh",
+  "line.ogg": "đường kẻ",
+  "link.ogg": "mắt xích",
+  "lion.ogg": "sư tử",
+  "lion_cub.ogg": "sư tử con",
+  "lip.ogg": "đôi môi",
+  "liquid.ogg": "chất lỏng",
+  "lizard.ogg": "con thằn lằn",
+  "lobster.ogg": "tôm hùm",
+  "log.ogg": "khúc gỗ",
+  "look.ogg": "nhìn xem",
+  "lunch.ogg": "bữa trưa",
+  "mad.ogg": "tức giận",
+  "magic.ogg": "ảo thuật",
+  "magnet.ogg": "nam châm",
+  "magnifying_glass.ogg": "kính lúp",
+  "magpie.ogg": "chim ác là",
+  "mail.ogg": "thư từ",
+  "man.ogg": "người đàn ông",
+  "mane.ogg": "bờm ngựa",
+  "mango.ogg": "trái xoài",
+  "map.ogg": "bản đồ",
+  "maple.ogg": "cây phong",
+  "marble.ogg": "viên bi",
+  "mashed_potatoes.ogg": "khoai tây nghiền",
+  "mask.ogg": "mặt nạ",
+  "mast.ogg": "cột buồm",
+  "mat.ogg": "tấm thảm chùi chân",
+  "match.ogg": "que diêm",
+  "mate.ogg": "bạn bè",
+  "mattress.ogg": "nệm ngủ",
+  "mauve.ogg": "màu tím nhạt",
+  "meal.ogg": "bữa ăn",
+  "meat.ogg": "thịt",
+  "mechanic.ogg": "thợ sửa xe",
+  "medal.ogg": "huy chương",
+  "meet.ogg": "gặp gỡ",
+  "melon.ogg": "dưa lưới",
+  "merry-go-round.ogg": "vòng quay ngựa gỗ",
+  "mice.ogg": "đàn chuột",
+  "microphone.ogg": "micro",
+  "milk.ogg": "sữa tươi",
+  "mill.ogg": "cối xay",
+  "mimosa.ogg": "hoa trinh nữ",
+  "mirror.ogg": "chiếc gương",
+  "mixer.ogg": "máy trộn",
+  "mole.ogg": "chuột chũi",
+  "mom.ogg": "mẹ yêu",
+  "moon.ogg": "mặt trăng",
+  "moose.ogg": "nai sừng tấm",
+  "mop.ogg": "cây lau nhà",
+  "mosque.ogg": "nhà thờ hồi giáo",
+  "mosquito.ogg": "con muỗi",
+  "mother.ogg": "mẹ",
+  "motorcycle.ogg": "xe máy",
+  "mountain.ogg": "ngọn núi",
+  "mouse.ogg": "con chuột",
+  "mouth.ogg": "cái miệng",
+  "movie.ogg": "bộ phim",
+  "mower.ogg": "máy cắt cỏ",
+  "mud.ogg": "bùn đất",
+  "mug.ogg": "ly có quai",
+  "mule.ogg": "con la",
+  "muscle.ogg": "cơ bắp",
+  "mushroom.ogg": "cây nấm",
+  "music.ogg": "âm nhạc",
+  "musician.ogg": "nhạc sĩ",
+  "naked.ogg": "trần trụi",
+  "nap.ogg": "ngủ trưa",
+  "navel.ogg": "rốn",
+  "neck.ogg": "cái cổ",
+  "necklace.ogg": "vòng cổ",
+  "needle.ogg": "cây kim",
+  "nest.ogg": "tổ chim",
+  "net.ogg": "cái lưới",
+  "newspaper.ogg": "tờ báo",
+  "night.ogg": "ban đêm",
+  "nightgown.ogg": "váy ngủ",
+  "nose.ogg": "chiếc mũi",
+  "nostril.ogg": "lỗ mũi",
+  "notebook.ogg": "vở ghi chép",
+  "number.ogg": "con số",
+  "nun.ogg": "nữ tu",
+  "nurse.ogg": "y tá",
+  "nurse_male.ogg": "nam y tá",
+  "nut.ogg": "hạt dẻ",
+  "oar.ogg": "mái chèo",
+  "ocean.ogg": "đại dương",
+  "office.ogg": "văn phòng",
+  "olive.ogg": "trái ô-liu",
+  "on.ogg": "ở trên",
+  "onion.ogg": "củ hành tây",
+  "open.ogg": "mở ra",
+  "opossum.ogg": "thú có túi",
+  "orange-color.ogg": "màu cam",
+  "orange.ogg": "trái cam",
+  "orchid.ogg": "hoa phong lan",
+  "ostrich.ogg": "đà điểu",
+  "otter.ogg": "rái cá",
+  "owl.ogg": "con cú",
+  "ox.ogg": "con bò đực",
+  "oyster.ogg": "con hàu",
+  "pacifier.ogg": "núm vú giả",
+  "page.ogg": "trang sách",
+  "pair.ogg": "đôi",
+  "pajamas.ogg": "quần áo ngủ",
+  "pal.ogg": "bạn thân",
+  "palm_tree.ogg": "cây cọ",
+  "pan.ogg": "cái chảo",
+  "panda.ogg": "gấu trúc",
+  "panther.ogg": "báo đen",
+  "panties.ogg": "quần lót bé gái",
+  "pants.ogg": "quần dài",
+  "papaya.ogg": "trái đu đủ",
+  "paper.ogg": "tờ giấy",
+  "parachute.ogg": "cái dù bay",
+  "parakeet.ogg": "vẹt yến phụng",
+  "parrot.ogg": "con vẹt",
+  "patch.ogg": "miếng vá",
+  "path.ogg": "con đường nhỏ",
+  "paw.ogg": "bàn chân thú",
+  "pea.ogg": "đậu Hà Lan",
+  "peach.ogg": "trái đào",
+  "peacock.ogg": "con công",
+  "peak.ogg": "đỉnh núi",
+  "pear.ogg": "trái lê",
+  "pearl.ogg": "ngọc trai",
+  "peck.ogg": "mổ thóc",
+  "pedal.ogg": "bàn đạp",
+  "pelican.ogg": "chim bồ nông",
+  "pen.ogg": "cây bút mực",
+  "pencil.ogg": "bút chì",
+  "peony.ogg": "hoa mẫu đơn",
+  "people.ogg": "mọi người",
+  "pepper.ogg": "ớt chuông",
+  "peppers.ogg": "ớt cay",
+  "pet.ogg": "thú cưng",
+  "petal.ogg": "cánh hoa",
+  "phone.ogg": "điện thoại",
+  "piano.ogg": "đàn dương cầm",
+  "picture.ogg": "bức tranh",
+  "pie.ogg": "bánh nướng",
+  "pig.ogg": "con heo",
+  "pigeon.ogg": "chim bồ câu",
+  "pill.ogg": "viên thuốc",
+  "pillow.ogg": "cái gối",
+  "pilot.ogg": "phi công",
+  "pine.ogg": "cây thông",
+  "pine_cone.ogg": "quả thông",
+  "pink.ogg": "màu hồng",
+  "pip.ogg": "hạt táo",
+  "pipe.ogg": "ống điếu",
+  "piranha.ogg": "cá piranha",
+  "pirate.ogg": "hải tặc",
+  "pizza.ogg": "bánh pizza",
+  "plane.ogg": "máy bay",
+  "planet.ogg": "hành tinh",
+  "plant.ogg": "thực vật",
+  "plate.ogg": "cái đĩa",
+  "play.ogg": "vui chơi",
+  "pliers.ogg": "cái kìm",
+  "plow.ogg": "cày ruộng",
+  "plum.ogg": "trái mận",
+  "plumber.ogg": "thợ sửa ống nước",
+  "pocket.ogg": "túi áo",
+  "pod.ogg": "vỏ đậu",
+  "pole.ogg": "cột cờ",
+  "police.ogg": "cảnh sát",
+  "pompon.ogg": "cục bông len",
+  "pond.ogg": "cái ao",
+  "pony.ogg": "ngựa lùn",
+  "pool.ogg": "hồ bơi",
+  "popcorn.ogg": "bắp rang bơ",
+  "pope.ogg": "giáo hoàng",
+  "porthole.ogg": "cửa sổ tàu thủy",
+  "post.ogg": "cột gỗ",
+  "pot.ogg": "cái nồi",
+  "potato.ogg": "khoai tây",
+  "pounce.ogg": "vồ lấy",
+  "president.ogg": "tổng thống",
+  "pretty.ogg": "xinh đẹp",
+  "price.ogg": "giá tiền",
+  "priest.ogg": "linh mục",
+  "prince.ogg": "hoàng tử",
+  "princess.ogg": "công chúa",
+  "prison.ogg": "nhà tù",
+  "prisoner.ogg": "tù nhân",
+  "prize.ogg": "giải thưởng",
+  "pug.ogg": "chó pug",
+  "pull.ogg": "kéo",
+  "pullover.ogg": "áo len chui đầu",
+  "pumpkin.ogg": "trái bí ngô",
+  "puppy.ogg": "chó con",
+  "pyramid.ogg": "kim tự tháp",
+  "quarrel.ogg": "cãi nhau",
+  "queen.ogg": "nữ hoàng",
+  "question.ogg": "câu hỏi",
+  "quilt.ogg": "chăn bông",
+  "quiz.ogg": "câu đố vui",
+  "rabbit.ogg": "con thỏ",
+  "rabbit_baby.ogg": "thỏ con",
+  "race.ogg": "cuộc đua",
+  "radio.ogg": "đài phát thanh",
+  "radish.ogg": "củ cải đỏ",
+  "raft.ogg": "cái bè",
+  "rag.ogg": "giẻ lau",
+  "rage.ogg": "cơn giận dữ",
+  "rain.ogg": "cơn mưa",
+  "raincoat.ogg": "áo mưa",
+  "rake.ogg": "cái cào lá",
+  "ramp.ogg": "đoạn dốc",
+  "ran.ogg": "đã chạy",
+  "raspberry.ogg": "trái mâm xôi",
+  "rat.ogg": "con chuột cống",
+  "razor.ogg": "dao cạo",
+  "read.ogg": "đọc sách",
+  "red.ogg": "màu đỏ",
+  "reptile.ogg": "loài bò sát",
+  "rhinoceros.ogg": "tê giác",
+  "rice.ogg": "cơm gạo",
+  "ride.ogg": "cưỡi ngựa",
+  "rifle.ogg": "khẩu súng trường",
+  "right.ogg": "bên phải",
+  "rip.ogg": "xé rách",
+  "rise.ogg": "mặt trời mọc",
+  "river.ogg": "dòng sông",
+  "road.ogg": "con đường",
+  "roast.ogg": "thịt quay",
+  "robe.ogg": "áo choàng tắm",
+  "robot.ogg": "người máy",
+  "rock.ogg": "tảng đá",
+  "rocket.ogg": "tên lửa",
+  "rolling_pin.ogg": "cây cán bột",
+  "roof.ogg": "mái nhà",
+  "room.ogg": "căn phòng",
+  "root.ogg": "rễ cây",
+  "rope.ogg": "dây thừng",
+  "rose.ogg": "hoa hồng",
+  "round.ogg": "tròn xoe",
+  "rowing.ogg": "chèo thuyền",
+  "royal.ogg": "hoàng gia",
+  "rug.ogg": "tấm thảm",
+  "run.ogg": "chạy bộ",
+  "sad.ogg": "buồn bã",
+  "saddle.ogg": "yên ngựa",
+  "sail.ogg": "cánh buồm",
+  "sailor.ogg": "thủy thủ",
+  "salamander.ogg": "kỳ giông",
+  "salmon.ogg": "cá hồi",
+  "sand.ogg": "cát",
+  "sandals.ogg": "dép quai hậu",
+  "sandwich.ogg": "bánh mì kẹp",
+  "sash.ogg": "dải băng đeo chéo",
+  "sauce.ogg": "nước sốt",
+  "sausage.ogg": "xúc xích",
+  "scale.ogg": "cái cân",
+  "scar.ogg": "vết sẹo",
+  "scare.ogg": "dọa sợ",
+  "scarf.ogg": "khăn quàng cổ",
+  "school.ogg": "trường học",
+  "school_bag.ogg": "cặp đi học",
+  "science.ogg": "khoa học",
+  "scissors.ogg": "cái kéo",
+  "scorpion.ogg": "bọ cạp",
+  "scratch.ogg": "cào xước",
+  "scream.ogg": "hét lớn",
+  "screw.ogg": "đinh ốc",
+  "screwdriver.ogg": "tua-vít",
+  "scribble.ogg": "vẽ nguệch ngoạc",
+  "sea.ogg": "biển",
+  "seat.ogg": "chỗ ngồi",
+  "see.ogg": "nhìn thấy",
+  "seed.ogg": "hạt giống",
+  "shadow.ogg": "cái bóng",
+  "shake.ogg": "lắc",
+  "shark.ogg": "cá mập",
+  "shave.ogg": "cạo râu",
+  "shed.ogg": "nhà kho nhỏ",
+  "sheep.ogg": "con cừu",
+  "shelf.ogg": "giá đỡ",
+  "shell.ogg": "vỏ sò",
+  "ship.ogg": "tàu thủy",
+  "shirt.ogg": "áo sơ mi",
+  "shoe.ogg": "chiếc giày",
+  "shoelace.ogg": "dây giày",
+  "shop.ogg": "cửa hàng",
+  "shore.ogg": "bờ biển",
+  "short.ogg": "thấp bé",
+  "shovel.ogg": "cái xẻng",
+  "shower.ogg": "vòi hoa sen",
+  "shrimp.ogg": "con tôm",
+  "shrub.ogg": "cây bụi",
+  "shut.ogg": "đóng lại",
+  "shutter.ogg": "cửa chớp",
+  "sick.ogg": "bị ốm",
+  "sidewalk.ogg": "vỉa hè",
+  "sign.ogg": "biển báo",
+  "sing.ogg": "ca hát",
+  "sink.ogg": "bồn rửa",
+  "sip.ogg": "nhấp một ngụm",
+  "sister.ogg": "chị gái",
+  "sit.ogg": "ngồi xuống",
+  "skate.ogg": "trượt pa-tanh",
+  "skeleton.ogg": "bộ xương",
+  "ski.ogg": "trượt tuyết",
+  "skimmer.ogg": "vá vớt bọt",
+  "skin.ogg": "làn da",
+  "skirt.ogg": "chân váy",
+  "skunk.ogg": "chồn hôi",
+  "sky.ogg": "bầu trời",
+  "slam.ogg": "đóng sầm cửa",
+  "sled.ogg": "xe trượt tuyết",
+  "sleep.ogg": "ngủ say",
+  "sleeve.ogg": "tay áo",
+  "sleigh.ogg": "xe kéo tuyết",
+  "slide.ogg": "cầu trượt",
+  "slim.ogg": "thanh mảnh",
+  "slime.ogg": "chất nhờn",
+  "slippers.ogg": "dép đi trong nhà",
+  "slope.ogg": "sườn dốc",
+  "sloppy.ogg": "luộm thuộm",
+  "slot.ogg": "khe cắm",
+  "sloth.ogg": "con lười",
+  "slug.ogg": "con sên trần",
+  "small.ogg": "nhỏ bé",
+  "smell.ogg": "ngửi mùi",
+  "smile.ogg": "nụ cười",
+  "smock.ogg": "áo choàng bảo hộ",
+  "smoke.ogg": "khói",
+  "smooch.ogg": "hôn âu yếm",
+  "snack.ogg": "bữa ăn nhẹ",
+  "snail.ogg": "con ốc sên",
+  "snake.ogg": "con rắn",
+  "sneaker.ogg": "giày thể thao",
+  "sniff.ogg": "hít hà",
+  "snow.ogg": "tuyết rơi",
+  "soap.ogg": "xà phòng",
+  "sob.ogg": "khóc nức nở",
+  "sock.ogg": "chiếc vớ",
+  "soldier.ogg": "chú bộ đội",
+  "sole.ogg": "cá bơn",
+  "sole_shoe.ogg": "đế giày",
+  "son.ogg": "con trai",
+  "soup.ogg": "món súp",
+  "spade.ogg": "cái xẻng nhỏ",
+  "spaghetti.ogg": "mì ý",
+  "spark.ogg": "tia lửa",
+  "sparrow.ogg": "chim sẻ",
+  "spatula.ogg": "cái xẻng lật thức ăn",
+  "speak.ogg": "nói chuyện",
+  "spear.ogg": "ngọn giáo",
+  "spice.ogg": "gia vị",
+  "spider.ogg": "con nhện",
+  "spider_web.ogg": "mạng nhện",
+  "spike.ogg": "gai nhọn",
+  "spill.ogg": "làm đổ",
+  "spinach.ogg": "rau chân vịt",
+  "spine.ogg": "xương sống",
+  "spinning_top.ogg": "con quay",
+  "splash.ogg": "bắn nước tung tóe",
+  "splatter.ogg": "văng tung tóe",
+  "sponge.ogg": "miếng bọt biển",
+  "spool.ogg": "ống chỉ",
+  "spoon.ogg": "cái muỗng",
+  "sport.ogg": "thể thao",
+  "spot.ogg": "đốm tròn",
+  "spray.ogg": "xịt nước",
+  "spread.ogg": "phết bơ",
+  "spring.ogg": "mùa xuân",
+  "spring_season.ogg": "mùa xuân",
+  "sprinkle.ogg": "rắc hạt",
+  "square.ogg": "hình vuông",
+  "squash.ogg": "trái bí đỏ",
+  "squat.ogg": "ngồi xổm",
+  "squid.ogg": "con mực",
+  "squirrel.ogg": "con sóc",
+  "squirt.ogg": "phun nước",
+  "stack.ogg": "chồng sách",
+  "stage.ogg": "sân khấu",
+  "staircase.ogg": "cầu thang",
+  "stamp.ogg": "con tem",
+  "stand.ogg": "đứng lên",
+  "star.ogg": "ngôi sao",
+  "stare.ogg": "nhìn chằm chằm",
+  "starfish.ogg": "sao biển",
+  "steam.ogg": "hơi nước",
+  "steep.ogg": "dốc đứng",
+  "steeple.ogg": "tháp chuông",
+  "stem.ogg": "thân cây",
+  "step.ogg": "bậc thang",
+  "stew.ogg": "món hầm",
+  "stick.ogg": "que củi",
+  "sting.ogg": "chích nọc",
+  "stinky.ogg": "bốc mùi hôi",
+  "stitch.ogg": "mũi khâu",
+  "stomach.ogg": "dạ dày",
+  "stone.ogg": "hòn đá",
+  "stop.ogg": "dừng lại",
+  "store.ogg": "cửa hàng",
+  "stove.ogg": "bếp lửa",
+  "straight.ogg": "thẳng tắp",
+  "strainer.ogg": "rây lọc",
+  "straw.ogg": "ống hút",
+  "strawberry.ogg": "trái dâu tây",
+  "stream.ogg": "dòng suối",
+  "street.ogg": "đường phố",
+  "stretch.ogg": "vươn vai",
+  "string.ogg": "sợi dây",
+  "stripe.ogg": "sọc kẻ",
+  "strong.ogg": "khỏe mạnh",
+  "student.ogg": "học sinh",
+  "study.ogg": "học bài",
+  "stump.ogg": "gốc cây",
+  "sugar.ogg": "đường ăn",
+  "suit.ogg": "bộ com-lê",
+  "suitcase.ogg": "va li",
+  "summer.ogg": "mùa hè",
+  "summit.ogg": "đỉnh núi",
+  "sun.ogg": "mặt trời",
+  "swan.ogg": "thiên nga",
+  "sweat.ogg": "mồ hôi",
+  "sweatshirt.ogg": "áo nỉ chui đầu",
+  "swim.ogg": "bơi lội",
+  "table.ogg": "cái bàn",
+  "tablecloth.ogg": "khăn trải bàn",
+  "tadpole.ogg": "nòng nọc",
+  "tag.ogg": "thẻ nhãn",
+  "tail.ogg": "cái đuôi",
+  "tall.ogg": "cao lớn",
+  "tape_measure.ogg": "thước dây",
+  "taxi.ogg": "xe tắc-xi",
+  "teach.ogg": "dạy học",
+  "teacher.ogg": "cô giáo",
+  "tear.ogg": "xé rách",
+  "teddy.ogg": "gấu bông",
+  "teeth.ogg": "hàm răng",
+  "television.ogg": "ti vi",
+  "temple.ogg": "ngôi đền",
+  "tennis.ogg": "quần vợt",
+  "tent.ogg": "lều cắm trại",
+  "text.ogg": "đoạn văn",
+  "thick.ogg": "dày dặn",
+  "thief.ogg": "kẻ trộm",
+  "thigh.ogg": "bắp đùi",
+  "think.ogg": "suy nghĩ",
+  "thread.ogg": "cuộn chỉ",
+  "throat.ogg": "cổ họng",
+  "throw.ogg": "ném bóng",
+  "thumb.ogg": "ngón tay cái",
+  "tick.ogg": "con bọ ve",
+  "ticket.ogg": "vé vào cổng",
+  "tiger.ogg": "con hổ",
+  "time.ogg": "thời gian",
+  "tin.ogg": "hộp thiếc",
+  "tire.ogg": "lốp xe",
+  "tired.ogg": "mệt mỏi",
+  "tissue.ogg": "khăn giấy",
+  "to_drink.ogg": "uống nước",
+  "toad.ogg": "con cóc",
+  "toaster.ogg": "máy nướng bánh mì",
+  "toe.ogg": "ngón chân",
+  "toilet.ogg": "nhà vệ sinh",
+  "tomatoe.ogg": "trái cà chua",
+  "tongs.ogg": "cái kẹp thức ăn",
+  "tongue.ogg": "cái lưỡi",
+  "tool.ogg": "dụng cụ",
+  "top.ogg": "đỉnh chóp",
+  "torch.ogg": "ngọn đuốc",
+  "touch.ogg": "chạm vào",
+  "towel.ogg": "khăn tắm",
+  "toy.ogg": "đồ chơi",
+  "trail.ogg": "đường mòn",
+  "train.ogg": "tàu hỏa",
+  "train_station.ogg": "nhà ga tàu hỏa",
+  "trap.ogg": "cái bẫy",
+  "trash.ogg": "thùng rác",
+  "tray.ogg": "cái khay",
+  "treat.ogg": "đãi tiệc",
+  "tree.ogg": "cây xanh",
+  "triangle.ogg": "hình tam giác",
+  "tribe.ogg": "bộ lạc",
+  "trip.ogg": "chuyến đi chơi",
+  "truck.ogg": "xe tải",
+  "tube.ogg": "cái ống",
+  "tulip.ogg": "hoa uất kim hương",
+  "tune.ogg": "giai điệu",
+  "turkey.ogg": "gà tây",
+  "turnip.ogg": "củ cải tròn",
+  "turtle.ogg": "con rùa",
+  "tusk.ogg": "ngà voi",
+  "twin_boys.ogg": "hai bé trai sinh đôi",
+  "twin_girls.ogg": "hai bé gái sinh đôi",
+  "umbrella.ogg": "cây dù",
+  "under.ogg": "ở dưới",
+  "uniform.ogg": "đồng phục",
+  "van.ogg": "xe tải nhỏ",
+  "vapor.ogg": "hơi nước",
+  "vase.ogg": "bình hoa",
+  "vegetable.ogg": "rau củ",
+  "vein.ogg": "tĩnh mạch",
+  "verdure.ogg": "cây cỏ xanh tươi",
+  "vest.ogg": "áo ghi-lê",
+  "vet.ogg": "bác sĩ thú y",
+  "viper.ogg": "rắn lục",
+  "vowel.ogg": "nguyên âm",
+  "vulture.ogg": "kền kền",
+  "wag.ogg": "vẫy đuôi",
+  "walk.ogg": "đi bộ",
+  "wall.ogg": "bức tường",
+  "walnut.ogg": "trái óc chó",
+  "wart.ogg": "mụn cóc",
+  "wash.ogg": "rửa tay",
+  "wasp.ogg": "ong bắp cày",
+  "watch.ogg": "đồng hồ đeo tay",
+  "water.ogg": "nước uống",
+  "wave.ogg": "sóng biển",
+  "wedding.ogg": "đám cưới",
+  "wedge.ogg": "cái nêm",
+  "weight.ogg": "quả cân",
+  "wet.ogg": "ướt sũng",
+  "whale.ogg": "cá voi",
+  "wheat.ogg": "lúa mì",
+  "wheel.ogg": "bánh xe",
+  "whisk.ogg": "cây đánh trứng",
+  "whisper.ogg": "thì thầm",
+  "white.ogg": "màu trắng",
+  "wide.ogg": "rộng lớn",
+  "wife.ogg": "người vợ",
+  "wig.ogg": "tóc giả",
+  "win.ogg": "chiến thắng",
+  "wind.ogg": "gió thổi",
+  "window.ogg": "cửa sổ",
+  "window_glass.ogg": "kính cửa sổ",
+  "wing.ogg": "cánh chim",
+  "winter.ogg": "mùa đông",
+  "wolf.ogg": "chó sói",
+  "woman.ogg": "người phụ nữ",
+  "wood.ogg": "khúc gỗ",
+  "word.ogg": "từ ngữ",
+  "worker.ogg": "công nhân",
+  "world.ogg": "thế giới",
+  "wreath.ogg": "vòng hoa",
+  "wrench.ogg": "cờ-lê",
+  "wrist.ogg": "cổ tay",
+  "write.ogg": "viết chữ",
+  "yellow.ogg": "màu vàng",
+  "yogurt.ogg": "sữa chua",
+  "yum.ogg": "ngon tuyệt",
+  "zebra.ogg": "ngựa vằn",
+  "zipper.ogg": "khóa kéo",
+  "zoo.ogg": "vườn bách thú",
+  "items": [
+    {
+      "key": "10.ogg",
+      "word": "số mười",
+      "text": "số mười"
+    },
+    {
+      "key": "11.ogg",
+      "word": "số mười một",
+      "text": "số mười một"
+    },
+    {
+      "key": "12.ogg",
+      "word": "số mười hai",
+      "text": "số mười hai"
+    },
+    {
+      "key": "16.ogg",
+      "word": "số mười sáu",
+      "text": "số mười sáu"
+    },
+    {
+      "key": "U0030.ogg",
+      "word": "số không",
+      "text": "số không"
+    },
+    {
+      "key": "U0031.ogg",
+      "word": "số một",
+      "text": "số một"
+    },
+    {
+      "key": "U0032.ogg",
+      "word": "số hai",
+      "text": "số hai"
+    },
+    {
+      "key": "U0033.ogg",
+      "word": "số ba",
+      "text": "số ba"
+    },
+    {
+      "key": "U0034.ogg",
+      "word": "số bốn",
+      "text": "số bốn"
+    },
+    {
+      "key": "U0035.ogg",
+      "word": "số năm",
+      "text": "số năm"
+    },
+    {
+      "key": "U0036.ogg",
+      "word": "số sáu",
+      "text": "số sáu"
+    },
+    {
+      "key": "U0037.ogg",
+      "word": "số bảy",
+      "text": "số bảy"
+    },
+    {
+      "key": "U0038.ogg",
+      "word": "số tám",
+      "text": "số tám"
+    },
+    {
+      "key": "U0039.ogg",
+      "word": "số chín",
+      "text": "số chín"
+    },
+    {
+      "key": "accountant.ogg",
+      "word": "kế toán",
+      "text": "kế toán"
+    },
+    {
+      "key": "ache.ogg",
+      "word": "cơn đau",
+      "text": "cơn đau"
+    },
+    {
+      "key": "acorn.ogg",
+      "word": "hạt sồi",
+      "text": "hạt sồi"
+    },
+    {
+      "key": "actor.ogg",
+      "word": "diễn viên",
+      "text": "diễn viên"
+    },
+    {
+      "key": "air_horn.ogg",
+      "word": "còi hơi",
+      "text": "còi hơi"
+    },
+    {
+      "key": "alarmclock.ogg",
+      "word": "đồng hồ báo thức",
+      "text": "đồng hồ báo thức"
+    },
+    {
+      "key": "alligator.ogg",
+      "word": "cá sấu",
+      "text": "cá sấu"
+    },
+    {
+      "key": "alphabet.ogg",
+      "word": "bảng chữ cái",
+      "text": "bảng chữ cái"
+    },
+    {
+      "key": "anchor.ogg",
+      "word": "mỏ neo",
+      "text": "mỏ neo"
+    },
+    {
+      "key": "angel.ogg",
+      "word": "thiên thần",
+      "text": "thiên thần"
+    },
+    {
+      "key": "angry.ogg",
+      "word": "tức giận",
+      "text": "tức giận"
+    },
+    {
+      "key": "animal.ogg",
+      "word": "con vật",
+      "text": "con vật"
+    },
+    {
+      "key": "ankle.ogg",
+      "word": "cổ chân",
+      "text": "cổ chân"
+    },
+    {
+      "key": "ant.ogg",
+      "word": "con kiến",
+      "text": "con kiến"
+    },
+    {
+      "key": "anteater.ogg",
+      "word": "thú ăn kiến",
+      "text": "thú ăn kiến"
+    },
+    {
+      "key": "antelope.ogg",
+      "word": "linh dương",
+      "text": "linh dương"
+    },
+    {
+      "key": "apple.ogg",
+      "word": "trái táo",
+      "text": "trái táo"
+    },
+    {
+      "key": "apple_tree.ogg",
+      "word": "cây táo",
+      "text": "cây táo"
+    },
+    {
+      "key": "appliance.ogg",
+      "word": "thiết bị gia dụng",
+      "text": "thiết bị gia dụng"
+    },
+    {
+      "key": "apricot.ogg",
+      "word": "trái mơ",
+      "text": "trái mơ"
+    },
+    {
+      "key": "arm.ogg",
+      "word": "cánh tay",
+      "text": "cánh tay"
+    },
+    {
+      "key": "armchair.ogg",
+      "word": "ghế bành",
+      "text": "ghế bành"
+    },
+    {
+      "key": "artichoke.ogg",
+      "word": "hoa a-ti-sô",
+      "text": "hoa a-ti-sô"
+    },
+    {
+      "key": "artist.ogg",
+      "word": "họa sĩ",
+      "text": "họa sĩ"
+    },
+    {
+      "key": "asparagus.ogg",
+      "word": "măng tây",
+      "text": "măng tây"
+    },
+    {
+      "key": "astronaut.ogg",
+      "word": "phi hành gia",
+      "text": "phi hành gia"
+    },
+    {
+      "key": "athlete.ogg",
+      "word": "vận động viên",
+      "text": "vận động viên"
+    },
+    {
+      "key": "avocado.ogg",
+      "word": "trái bơ",
+      "text": "trái bơ"
+    },
+    {
+      "key": "ax.ogg",
+      "word": "cái rìu",
+      "text": "cái rìu"
+    },
+    {
+      "key": "baby_bottle.ogg",
+      "word": "bình sữa",
+      "text": "bình sữa"
+    },
+    {
+      "key": "back.ogg",
+      "word": "cái lưng",
+      "text": "cái lưng"
+    },
+    {
+      "key": "badge.ogg",
+      "word": "huy hiệu",
+      "text": "huy hiệu"
+    },
+    {
+      "key": "bag.ogg",
+      "word": "cái túi",
+      "text": "cái túi"
+    },
+    {
+      "key": "bait.ogg",
+      "word": "mồi câu",
+      "text": "mồi câu"
+    },
+    {
+      "key": "balance.ogg",
+      "word": "cái cân",
+      "text": "cái cân"
+    },
+    {
+      "key": "bald.ogg",
+      "word": "hói đầu",
+      "text": "hói đầu"
+    },
+    {
+      "key": "ball.ogg",
+      "word": "trái banh",
+      "text": "trái banh"
+    },
+    {
+      "key": "ball_of_yarn.ogg",
+      "word": "cuộn len",
+      "text": "cuộn len"
+    },
+    {
+      "key": "ball_soccer.ogg",
+      "word": "bóng đá",
+      "text": "bóng đá"
+    },
+    {
+      "key": "ballet.ogg",
+      "word": "múa ba lê",
+      "text": "múa ba lê"
+    },
+    {
+      "key": "bank.ogg",
+      "word": "ngân hàng",
+      "text": "ngân hàng"
+    },
+    {
+      "key": "banker_female.ogg",
+      "word": "nhân viên ngân hàng",
+      "text": "nhân viên ngân hàng"
+    },
+    {
+      "key": "bark.ogg",
+      "word": "sủa",
+      "text": "sủa"
+    },
+    {
+      "key": "barn.ogg",
+      "word": "kho thóc",
+      "text": "kho thóc"
+    },
+    {
+      "key": "bat.ogg",
+      "word": "con dơi",
+      "text": "con dơi"
+    },
+    {
+      "key": "bath.ogg",
+      "word": "bồn tắm",
+      "text": "bồn tắm"
+    },
+    {
+      "key": "bathing_suit.ogg",
+      "word": "đồ bơi",
+      "text": "đồ bơi"
+    },
+    {
+      "key": "bay.ogg",
+      "word": "vịnh biển",
+      "text": "vịnh biển"
+    },
+    {
+      "key": "beach.ogg",
+      "word": "bãi biển",
+      "text": "bãi biển"
+    },
+    {
+      "key": "bean.ogg",
+      "word": "hạt đậu",
+      "text": "hạt đậu"
+    },
+    {
+      "key": "bear.ogg",
+      "word": "con gấu",
+      "text": "con gấu"
+    },
+    {
+      "key": "beard.ogg",
+      "word": "bộ râu",
+      "text": "bộ râu"
+    },
+    {
+      "key": "beat.ogg",
+      "word": "đánh nhịp",
+      "text": "đánh nhịp"
+    },
+    {
+      "key": "beaver.ogg",
+      "word": "hải ly",
+      "text": "hải ly"
+    },
+    {
+      "key": "bed.ogg",
+      "word": "cái giường",
+      "text": "cái giường"
+    },
+    {
+      "key": "bedroom.ogg",
+      "word": "phòng ngủ",
+      "text": "phòng ngủ"
+    },
+    {
+      "key": "bee.ogg",
+      "word": "con ong",
+      "text": "con ong"
+    },
+    {
+      "key": "beetle.ogg",
+      "word": "bọ cánh cứng",
+      "text": "bọ cánh cứng"
+    },
+    {
+      "key": "beg.ogg",
+      "word": "xin",
+      "text": "xin"
+    },
+    {
+      "key": "behind.ogg",
+      "word": "phía sau",
+      "text": "phía sau"
+    },
+    {
+      "key": "bell.ogg",
+      "word": "cái chuông",
+      "text": "cái chuông"
+    },
+    {
+      "key": "belly.ogg",
+      "word": "cái bụng",
+      "text": "cái bụng"
+    },
+    {
+      "key": "bench.ogg",
+      "word": "ghế dài",
+      "text": "ghế dài"
+    },
+    {
+      "key": "bib.ogg",
+      "word": "yếm ăn",
+      "text": "yếm ăn"
+    },
+    {
+      "key": "big.ogg",
+      "word": "to lớn",
+      "text": "to lớn"
+    },
+    {
+      "key": "big_top.ogg",
+      "word": "rạp xiếc",
+      "text": "rạp xiếc"
+    },
+    {
+      "key": "bike.ogg",
+      "word": "xe đạp",
+      "text": "xe đạp"
+    },
+    {
+      "key": "bird.ogg",
+      "word": "con chim",
+      "text": "con chim"
+    },
+    {
+      "key": "bit.ogg",
+      "word": "miếng nhỏ",
+      "text": "miếng nhỏ"
+    },
+    {
+      "key": "bite.ogg",
+      "word": "cắn",
+      "text": "cắn"
+    },
+    {
+      "key": "black.ogg",
+      "word": "màu đen",
+      "text": "màu đen"
+    },
+    {
+      "key": "blackberry.ogg",
+      "word": "trái mâm xôi đen",
+      "text": "trái mâm xôi đen"
+    },
+    {
+      "key": "blackbird.ogg",
+      "word": "chim sáo",
+      "text": "chim sáo"
+    },
+    {
+      "key": "blade.ogg",
+      "word": "lưỡi dao",
+      "text": "lưỡi dao"
+    },
+    {
+      "key": "blind.ogg",
+      "word": "khiếm thị",
+      "text": "khiếm thị"
+    },
+    {
+      "key": "blink.ogg",
+      "word": "chớp mắt",
+      "text": "chớp mắt"
+    },
+    {
+      "key": "block.ogg",
+      "word": "khối gỗ",
+      "text": "khối gỗ"
+    },
+    {
+      "key": "blond.ogg",
+      "word": "tóc vàng",
+      "text": "tóc vàng"
+    },
+    {
+      "key": "blue.ogg",
+      "word": "màu xanh dương",
+      "text": "màu xanh dương"
+    },
+    {
+      "key": "blueberry.ogg",
+      "word": "trái việt quất",
+      "text": "trái việt quất"
+    },
+    {
+      "key": "blush.ogg",
+      "word": "đỏ mặt",
+      "text": "đỏ mặt"
+    },
+    {
+      "key": "board.ogg",
+      "word": "tấm bảng",
+      "text": "tấm bảng"
+    },
+    {
+      "key": "boat.ogg",
+      "word": "con thuyền",
+      "text": "con thuyền"
+    },
+    {
+      "key": "boil.ogg",
+      "word": "đun sôi",
+      "text": "đun sôi"
+    },
+    {
+      "key": "bolt.ogg",
+      "word": "bu lông",
+      "text": "bu lông"
+    },
+    {
+      "key": "bomb.ogg",
+      "word": "quả bom",
+      "text": "quả bom"
+    },
+    {
+      "key": "bone.ogg",
+      "word": "khúc xương",
+      "text": "khúc xương"
+    },
+    {
+      "key": "book.ogg",
+      "word": "quyển sách",
+      "text": "quyển sách"
+    },
+    {
+      "key": "bookcase.ogg",
+      "word": "kệ sách",
+      "text": "kệ sách"
+    },
+    {
+      "key": "bottom.ogg",
+      "word": "đáy",
+      "text": "đáy"
+    },
+    {
+      "key": "box.ogg",
+      "word": "cái hộp",
+      "text": "cái hộp"
+    },
+    {
+      "key": "boxer.ogg",
+      "word": "võ sĩ quyền anh",
+      "text": "võ sĩ quyền anh"
+    },
+    {
+      "key": "boy.ogg",
+      "word": "bé trai",
+      "text": "bé trai"
+    },
+    {
+      "key": "braid.ogg",
+      "word": "bím tóc",
+      "text": "bím tóc"
+    },
+    {
+      "key": "brain.ogg",
+      "word": "bộ não",
+      "text": "bộ não"
+    },
+    {
+      "key": "branch.ogg",
+      "word": "cành cây",
+      "text": "cành cây"
+    },
+    {
+      "key": "bread.ogg",
+      "word": "bánh mì",
+      "text": "bánh mì"
+    },
+    {
+      "key": "break.ogg",
+      "word": "làm vỡ",
+      "text": "làm vỡ"
+    },
+    {
+      "key": "breast.ogg",
+      "word": "ngực",
+      "text": "ngực"
+    },
+    {
+      "key": "brick.ogg",
+      "word": "viên gạch",
+      "text": "viên gạch"
+    },
+    {
+      "key": "bricklayer.ogg",
+      "word": "thợ xây",
+      "text": "thợ xây"
+    },
+    {
+      "key": "bride.ogg",
+      "word": "cô dâu",
+      "text": "cô dâu"
+    },
+    {
+      "key": "bridge.ogg",
+      "word": "cây cầu",
+      "text": "cây cầu"
+    },
+    {
+      "key": "bright.ogg",
+      "word": "sáng sủa",
+      "text": "sáng sủa"
+    },
+    {
+      "key": "broccoli.ogg",
+      "word": "súp lơ xanh",
+      "text": "súp lơ xanh"
+    },
+    {
+      "key": "brother.ogg",
+      "word": "anh trai",
+      "text": "anh trai"
+    },
+    {
+      "key": "brown.ogg",
+      "word": "màu nâu",
+      "text": "màu nâu"
+    },
+    {
+      "key": "brush.ogg",
+      "word": "bàn chải",
+      "text": "bàn chải"
+    },
+    {
+      "key": "bubble.ogg",
+      "word": "bong bóng",
+      "text": "bong bóng"
+    },
+    {
+      "key": "bucket.ogg",
+      "word": "cái xô",
+      "text": "cái xô"
+    },
+    {
+      "key": "bud.ogg",
+      "word": "nụ hoa",
+      "text": "nụ hoa"
+    },
+    {
+      "key": "buffalo.ogg",
+      "word": "con trâu",
+      "text": "con trâu"
+    },
+    {
+      "key": "bug.ogg",
+      "word": "con bọ",
+      "text": "con bọ"
+    },
+    {
+      "key": "bulb.ogg",
+      "word": "bóng đèn",
+      "text": "bóng đèn"
+    },
+    {
+      "key": "bull.ogg",
+      "word": "bò tót",
+      "text": "bò tót"
+    },
+    {
+      "key": "bump.ogg",
+      "word": "vết sưng",
+      "text": "vết sưng"
+    },
+    {
+      "key": "bun.ogg",
+      "word": "bánh bao",
+      "text": "bánh bao"
+    },
+    {
+      "key": "bus.ogg",
+      "word": "xe buýt",
+      "text": "xe buýt"
+    },
+    {
+      "key": "bush.ogg",
+      "word": "bụi cây",
+      "text": "bụi cây"
+    },
+    {
+      "key": "butcher.ogg",
+      "word": "người bán thịt",
+      "text": "người bán thịt"
+    },
+    {
+      "key": "butter.ogg",
+      "word": "bơ",
+      "text": "bơ"
+    },
+    {
+      "key": "butterfly.ogg",
+      "word": "con bướm",
+      "text": "con bướm"
+    },
+    {
+      "key": "button.ogg",
+      "word": "chiếc cúc",
+      "text": "chiếc cúc"
+    },
+    {
+      "key": "cabbage.ogg",
+      "word": "bắp cải",
+      "text": "bắp cải"
+    },
+    {
+      "key": "cabin.ogg",
+      "word": "nhà gỗ nhỏ",
+      "text": "nhà gỗ nhỏ"
+    },
+    {
+      "key": "cacao.ogg",
+      "word": "ca cao",
+      "text": "ca cao"
+    },
+    {
+      "key": "cactus.ogg",
+      "word": "cây xương rồng",
+      "text": "cây xương rồng"
+    },
+    {
+      "key": "cage.ogg",
+      "word": "cái lồng",
+      "text": "cái lồng"
+    },
+    {
+      "key": "cake.ogg",
+      "word": "bánh ngọt",
+      "text": "bánh ngọt"
+    },
+    {
+      "key": "call.ogg",
+      "word": "gọi điện",
+      "text": "gọi điện"
+    },
+    {
+      "key": "camel.ogg",
+      "word": "con lạc đà",
+      "text": "con lạc đà"
+    },
+    {
+      "key": "camera.ogg",
+      "word": "máy ảnh",
+      "text": "máy ảnh"
+    },
+    {
+      "key": "camp.ogg",
+      "word": "cắm trại",
+      "text": "cắm trại"
+    },
+    {
+      "key": "can.ogg",
+      "word": "lon nước",
+      "text": "lon nước"
+    },
+    {
+      "key": "canary.ogg",
+      "word": "chim hoàng yến",
+      "text": "chim hoàng yến"
+    },
+    {
+      "key": "candle.ogg",
+      "word": "cây nến",
+      "text": "cây nến"
+    },
+    {
+      "key": "candy.ogg",
+      "word": "kẹo",
+      "text": "kẹo"
+    },
+    {
+      "key": "cane.ogg",
+      "word": "cây gậy",
+      "text": "cây gậy"
+    },
+    {
+      "key": "canoe.ogg",
+      "word": "thuyền ca-nô",
+      "text": "thuyền ca-nô"
+    },
+    {
+      "key": "canon.ogg",
+      "word": "khẩu đại bác",
+      "text": "khẩu đại bác"
+    },
+    {
+      "key": "canyon.ogg",
+      "word": "hẻm núi",
+      "text": "hẻm núi"
+    },
+    {
+      "key": "cap.ogg",
+      "word": "nón lưỡi trai",
+      "text": "nón lưỡi trai"
+    },
+    {
+      "key": "cape.ogg",
+      "word": "áo choàng",
+      "text": "áo choàng"
+    },
+    {
+      "key": "car.ogg",
+      "word": "xe hơi",
+      "text": "xe hơi"
+    },
+    {
+      "key": "carafe.ogg",
+      "word": "bình nước thủy tinh",
+      "text": "bình nước thủy tinh"
+    },
+    {
+      "key": "card.ogg",
+      "word": "thẻ bài",
+      "text": "thẻ bài"
+    },
+    {
+      "key": "carnival.ogg",
+      "word": "lễ hội",
+      "text": "lễ hội"
+    },
+    {
+      "key": "carpenter.ogg",
+      "word": "thợ mộc",
+      "text": "thợ mộc"
+    },
+    {
+      "key": "carpet.ogg",
+      "word": "thảm trải sàn",
+      "text": "thảm trải sàn"
+    },
+    {
+      "key": "carrot.ogg",
+      "word": "củ cà rốt",
+      "text": "củ cà rốt"
+    },
+    {
+      "key": "cart.ogg",
+      "word": "xe kéo",
+      "text": "xe kéo"
+    },
+    {
+      "key": "cash.ogg",
+      "word": "tiền mặt",
+      "text": "tiền mặt"
+    },
+    {
+      "key": "castle.ogg",
+      "word": "lâu đài",
+      "text": "lâu đài"
+    },
+    {
+      "key": "cat.ogg",
+      "word": "con mèo",
+      "text": "con mèo"
+    },
+    {
+      "key": "cat_female.ogg",
+      "word": "mèo cái",
+      "text": "mèo cái"
+    },
+    {
+      "key": "catch.ogg",
+      "word": "bắt lấy",
+      "text": "bắt lấy"
+    },
+    {
+      "key": "caterpillar.ogg",
+      "word": "con sâu",
+      "text": "con sâu"
+    },
+    {
+      "key": "cauldron.ogg",
+      "word": "nồi lớn",
+      "text": "nồi lớn"
+    },
+    {
+      "key": "cauliflower.ogg",
+      "word": "súp lơ trắng",
+      "text": "súp lơ trắng"
+    },
+    {
+      "key": "cave.ogg",
+      "word": "hang đá",
+      "text": "hang đá"
+    },
+    {
+      "key": "cavern.ogg",
+      "word": "hang động",
+      "text": "hang động"
+    },
+    {
+      "key": "celery.ogg",
+      "word": "cần tây",
+      "text": "cần tây"
+    },
+    {
+      "key": "centipede.ogg",
+      "word": "con rết",
+      "text": "con rết"
+    },
+    {
+      "key": "cereal.ogg",
+      "word": "ngũ cốc",
+      "text": "ngũ cốc"
+    },
+    {
+      "key": "chain.ogg",
+      "word": "dây xích",
+      "text": "dây xích"
+    },
+    {
+      "key": "chair.ogg",
+      "word": "cái ghế",
+      "text": "cái ghế"
+    },
+    {
+      "key": "chalk.ogg",
+      "word": "viên phấn",
+      "text": "viên phấn"
+    },
+    {
+      "key": "chameleon.ogg",
+      "word": "tắc kè hoa",
+      "text": "tắc kè hoa"
+    },
+    {
+      "key": "chandelier.ogg",
+      "word": "đèn chùm",
+      "text": "đèn chùm"
+    },
+    {
+      "key": "chat.ogg",
+      "word": "trò chuyện",
+      "text": "trò chuyện"
+    },
+    {
+      "key": "cheek.ogg",
+      "word": "gò má",
+      "text": "gò má"
+    },
+    {
+      "key": "cheer.ogg",
+      "word": "cổ vũ",
+      "text": "cổ vũ"
+    },
+    {
+      "key": "cheese.ogg",
+      "word": "phô mai",
+      "text": "phô mai"
+    },
+    {
+      "key": "chef.ogg",
+      "word": "đầu bếp",
+      "text": "đầu bếp"
+    },
+    {
+      "key": "cherry.ogg",
+      "word": "trái anh đào",
+      "text": "trái anh đào"
+    },
+    {
+      "key": "chest.ogg",
+      "word": "rương kho báu",
+      "text": "rương kho báu"
+    },
+    {
+      "key": "chick.ogg",
+      "word": "gà con",
+      "text": "gà con"
+    },
+    {
+      "key": "chicken.ogg",
+      "word": "con gà",
+      "text": "con gà"
+    },
+    {
+      "key": "child.ogg",
+      "word": "em bé",
+      "text": "em bé"
+    },
+    {
+      "key": "chimney.ogg",
+      "word": "ống khói",
+      "text": "ống khói"
+    },
+    {
+      "key": "chimp.ogg",
+      "word": "tinh tinh",
+      "text": "tinh tinh"
+    },
+    {
+      "key": "chin.ogg",
+      "word": "cái cằm",
+      "text": "cái cằm"
+    },
+    {
+      "key": "chocolate.ogg",
+      "word": "sô-cô-la",
+      "text": "sô-cô-la"
+    },
+    {
+      "key": "chop.ogg",
+      "word": "chặt nhỏ",
+      "text": "chặt nhỏ"
+    },
+    {
+      "key": "chores.ogg",
+      "word": "việc nhà",
+      "text": "việc nhà"
+    },
+    {
+      "key": "christmas.ogg",
+      "word": "giáng sinh",
+      "text": "giáng sinh"
+    },
+    {
+      "key": "cigar.ogg",
+      "word": "xì gà",
+      "text": "xì gà"
+    },
+    {
+      "key": "circus.ogg",
+      "word": "rạp xiếc",
+      "text": "rạp xiếc"
+    },
+    {
+      "key": "city.ogg",
+      "word": "thành phố",
+      "text": "thành phố"
+    },
+    {
+      "key": "clam.ogg",
+      "word": "con ngao",
+      "text": "con ngao"
+    },
+    {
+      "key": "clap.ogg",
+      "word": "vỗ tay",
+      "text": "vỗ tay"
+    },
+    {
+      "key": "class.ogg",
+      "word": "lớp học",
+      "text": "lớp học"
+    },
+    {
+      "key": "claw.ogg",
+      "word": "móng vuốt",
+      "text": "móng vuốt"
+    },
+    {
+      "key": "clay.ogg",
+      "word": "đất nặn",
+      "text": "đất nặn"
+    },
+    {
+      "key": "clean.ogg",
+      "word": "lau dọn",
+      "text": "lau dọn"
+    },
+    {
+      "key": "cleaning_lady.ogg",
+      "word": "cô lao công",
+      "text": "cô lao công"
+    },
+    {
+      "key": "cliff.ogg",
+      "word": "vách đá",
+      "text": "vách đá"
+    },
+    {
+      "key": "climb.ogg",
+      "word": "leo trèo",
+      "text": "leo trèo"
+    },
+    {
+      "key": "clock.ogg",
+      "word": "đồng hồ",
+      "text": "đồng hồ"
+    },
+    {
+      "key": "cloth.ogg",
+      "word": "vải",
+      "text": "vải"
+    },
+    {
+      "key": "clothes_hanger.ogg",
+      "word": "móc treo quần áo",
+      "text": "móc treo quần áo"
+    },
+    {
+      "key": "cloud.ogg",
+      "word": "đám mây",
+      "text": "đám mây"
+    },
+    {
+      "key": "cloudy.ogg",
+      "word": "nhiều mây",
+      "text": "nhiều mây"
+    },
+    {
+      "key": "clover.ogg",
+      "word": "cỏ ba lá",
+      "text": "cỏ ba lá"
+    },
+    {
+      "key": "clown.ogg",
+      "word": "chú hề",
+      "text": "chú hề"
+    },
+    {
+      "key": "coach.ogg",
+      "word": "huấn luyện viên",
+      "text": "huấn luyện viên"
+    },
+    {
+      "key": "coast.ogg",
+      "word": "bờ biển",
+      "text": "bờ biển"
+    },
+    {
+      "key": "coat.ogg",
+      "word": "áo khoác",
+      "text": "áo khoác"
+    },
+    {
+      "key": "cobra.ogg",
+      "word": "rắn hổ mang",
+      "text": "rắn hổ mang"
+    },
+    {
+      "key": "coconut.ogg",
+      "word": "trái dừa",
+      "text": "trái dừa"
+    },
+    {
+      "key": "cod.ogg",
+      "word": "cá tuyết",
+      "text": "cá tuyết"
+    },
+    {
+      "key": "coffee.ogg",
+      "word": "cà phê",
+      "text": "cà phê"
+    },
+    {
+      "key": "coin.ogg",
+      "word": "đồng xu",
+      "text": "đồng xu"
+    },
+    {
+      "key": "cold.ogg",
+      "word": "lạnh buốt",
+      "text": "lạnh buốt"
+    },
+    {
+      "key": "color.ogg",
+      "word": "màu sắc",
+      "text": "màu sắc"
+    },
+    {
+      "key": "colt.ogg",
+      "word": "ngựa con",
+      "text": "ngựa con"
+    },
+    {
+      "key": "comb.ogg",
+      "word": "cái lược",
+      "text": "cái lược"
+    },
+    {
+      "key": "cone.ogg",
+      "word": "hình nón",
+      "text": "hình nón"
+    },
+    {
+      "key": "cook.ogg",
+      "word": "nấu ăn",
+      "text": "nấu ăn"
+    },
+    {
+      "key": "cookie.ogg",
+      "word": "bánh quy",
+      "text": "bánh quy"
+    },
+    {
+      "key": "cork.ogg",
+      "word": "nút bần",
+      "text": "nút bần"
+    },
+    {
+      "key": "corn.ogg",
+      "word": "trái bắp",
+      "text": "trái bắp"
+    },
+    {
+      "key": "couch.ogg",
+      "word": "ghế sô-pha",
+      "text": "ghế sô-pha"
+    },
+    {
+      "key": "cough.ogg",
+      "word": "ho",
+      "text": "ho"
+    },
+    {
+      "key": "couple.ogg",
+      "word": "cặp đôi",
+      "text": "cặp đôi"
+    },
+    {
+      "key": "cow.ogg",
+      "word": "con bò",
+      "text": "con bò"
+    },
+    {
+      "key": "cowboy.ogg",
+      "word": "chàng cao bồi",
+      "text": "chàng cao bồi"
+    },
+    {
+      "key": "crab.ogg",
+      "word": "con cua",
+      "text": "con cua"
+    },
+    {
+      "key": "cradle.ogg",
+      "word": "cái nôi",
+      "text": "cái nôi"
+    },
+    {
+      "key": "craft.ogg",
+      "word": "thủ công",
+      "text": "thủ công"
+    },
+    {
+      "key": "crawl.ogg",
+      "word": "bò trườn",
+      "text": "bò trườn"
+    },
+    {
+      "key": "crazy.ogg",
+      "word": "ngộ nghĩnh",
+      "text": "ngộ nghĩnh"
+    },
+    {
+      "key": "creek.ogg",
+      "word": "con suối nhỏ",
+      "text": "con suối nhỏ"
+    },
+    {
+      "key": "crepe.ogg",
+      "word": "bánh kếp",
+      "text": "bánh kếp"
+    },
+    {
+      "key": "crib.ogg",
+      "word": "cũi trẻ em",
+      "text": "cũi trẻ em"
+    },
+    {
+      "key": "croak.ogg",
+      "word": "tiếng ếch kêu",
+      "text": "tiếng ếch kêu"
+    },
+    {
+      "key": "crocodile.ogg",
+      "word": "cá sấu",
+      "text": "cá sấu"
+    },
+    {
+      "key": "cross.ogg",
+      "word": "dấu chữ thập",
+      "text": "dấu chữ thập"
+    },
+    {
+      "key": "crow.ogg",
+      "word": "con quạ",
+      "text": "con quạ"
+    },
+    {
+      "key": "crown.ogg",
+      "word": "vương miện",
+      "text": "vương miện"
+    },
+    {
+      "key": "crumb.ogg",
+      "word": "vụn bánh",
+      "text": "vụn bánh"
+    },
+    {
+      "key": "crust.ogg",
+      "word": "vỏ bánh",
+      "text": "vỏ bánh"
+    },
+    {
+      "key": "cry.ogg",
+      "word": "khóc",
+      "text": "khóc"
+    },
+    {
+      "key": "crystal.ogg",
+      "word": "pha lê",
+      "text": "pha lê"
+    },
+    {
+      "key": "cube.ogg",
+      "word": "hình lập phương",
+      "text": "hình lập phương"
+    },
+    {
+      "key": "cucumber.ogg",
+      "word": "dưa leo",
+      "text": "dưa leo"
+    },
+    {
+      "key": "curtain.ogg",
+      "word": "rèm cửa",
+      "text": "rèm cửa"
+    },
+    {
+      "key": "cut.ogg",
+      "word": "cắt",
+      "text": "cắt"
+    },
+    {
+      "key": "cute.ogg",
+      "word": "dễ thương",
+      "text": "dễ thương"
+    },
+    {
+      "key": "dad.ogg",
+      "word": "ba",
+      "text": "ba"
+    },
+    {
+      "key": "daffodil.ogg",
+      "word": "hoa thủy tiên",
+      "text": "hoa thủy tiên"
+    },
+    {
+      "key": "daisy.ogg",
+      "word": "hoa cúc",
+      "text": "hoa cúc"
+    },
+    {
+      "key": "dam.ogg",
+      "word": "đập nước",
+      "text": "đập nước"
+    },
+    {
+      "key": "dance.ogg",
+      "word": "nhảy múa",
+      "text": "nhảy múa"
+    },
+    {
+      "key": "dandelion.ogg",
+      "word": "hoa bồ công anh",
+      "text": "hoa bồ công anh"
+    },
+    {
+      "key": "dart_board.ogg",
+      "word": "bảng phóng phi tiêu",
+      "text": "bảng phóng phi tiêu"
+    },
+    {
+      "key": "date_fruit.ogg",
+      "word": "trái chà là",
+      "text": "trái chà là"
+    },
+    {
+      "key": "deer.ogg",
+      "word": "con hươu",
+      "text": "con hươu"
+    },
+    {
+      "key": "den.ogg",
+      "word": "hang thú",
+      "text": "hang thú"
+    },
+    {
+      "key": "desert.ogg",
+      "word": "sa mạc",
+      "text": "sa mạc"
+    },
+    {
+      "key": "desk.ogg",
+      "word": "bàn học",
+      "text": "bàn học"
+    },
+    {
+      "key": "dessert.ogg",
+      "word": "món tráng miệng",
+      "text": "món tráng miệng"
+    },
+    {
+      "key": "diamond.ogg",
+      "word": "kim cương",
+      "text": "kim cương"
+    },
+    {
+      "key": "dig.ogg",
+      "word": "đào đất",
+      "text": "đào đất"
+    },
+    {
+      "key": "dirt.ogg",
+      "word": "bụi bẩn",
+      "text": "bụi bẩn"
+    },
+    {
+      "key": "dirty.ogg",
+      "word": "bẩn thỉu",
+      "text": "bẩn thỉu"
+    },
+    {
+      "key": "dish.ogg",
+      "word": "cái đĩa",
+      "text": "cái đĩa"
+    },
+    {
+      "key": "dishcloth.ogg",
+      "word": "khăn lau chén dĩa",
+      "text": "khăn lau chén dĩa"
+    },
+    {
+      "key": "dive.ogg",
+      "word": "lặn xuống nước",
+      "text": "lặn xuống nước"
+    },
+    {
+      "key": "doctor.ogg",
+      "word": "bác sĩ",
+      "text": "bác sĩ"
+    },
+    {
+      "key": "doe.ogg",
+      "word": "hươu cái",
+      "text": "hươu cái"
+    },
+    {
+      "key": "dog.ogg",
+      "word": "con chó",
+      "text": "con chó"
+    },
+    {
+      "key": "doll.ogg",
+      "word": "búp bê",
+      "text": "búp bê"
+    },
+    {
+      "key": "dolphin.ogg",
+      "word": "cá heo",
+      "text": "cá heo"
+    },
+    {
+      "key": "domino.ogg",
+      "word": "quân cờ đô-mi-nô",
+      "text": "quân cờ đô-mi-nô"
+    },
+    {
+      "key": "door.ogg",
+      "word": "cửa ra vào",
+      "text": "cửa ra vào"
+    },
+    {
+      "key": "doormat.ogg",
+      "word": "thảm chùi chân",
+      "text": "thảm chùi chân"
+    },
+    {
+      "key": "dot.ogg",
+      "word": "dấu chấm",
+      "text": "dấu chấm"
+    },
+    {
+      "key": "doughnut.ogg",
+      "word": "bánh rán vòng",
+      "text": "bánh rán vòng"
+    },
+    {
+      "key": "dove.ogg",
+      "word": "chim bồ câu",
+      "text": "chim bồ câu"
+    },
+    {
+      "key": "dragon.ogg",
+      "word": "con rồng",
+      "text": "con rồng"
+    },
+    {
+      "key": "dragonfly.ogg",
+      "word": "chuồn chuồn",
+      "text": "chuồn chuồn"
+    },
+    {
+      "key": "draw.ogg",
+      "word": "vẽ tranh",
+      "text": "vẽ tranh"
+    },
+    {
+      "key": "drawer.ogg",
+      "word": "ngăn kéo",
+      "text": "ngăn kéo"
+    },
+    {
+      "key": "dream.ogg",
+      "word": "giấc mơ",
+      "text": "giấc mơ"
+    },
+    {
+      "key": "dress.ogg",
+      "word": "váy đầm",
+      "text": "váy đầm"
+    },
+    {
+      "key": "drink.ogg",
+      "word": "uống nước",
+      "text": "uống nước"
+    },
+    {
+      "key": "drip.ogg",
+      "word": "chảy nhỏ giọt",
+      "text": "chảy nhỏ giọt"
+    },
+    {
+      "key": "drive.ogg",
+      "word": "lái xe",
+      "text": "lái xe"
+    },
+    {
+      "key": "drool.ogg",
+      "word": "chảy nước miếng",
+      "text": "chảy nước miếng"
+    },
+    {
+      "key": "drum.ogg",
+      "word": "cái trống",
+      "text": "cái trống"
+    },
+    {
+      "key": "dry.ogg",
+      "word": "khô ráo",
+      "text": "khô ráo"
+    },
+    {
+      "key": "duck.ogg",
+      "word": "con vịt",
+      "text": "con vịt"
+    },
+    {
+      "key": "duck_mother.ogg",
+      "word": "vịt mẹ",
+      "text": "vịt mẹ"
+    },
+    {
+      "key": "dune.ogg",
+      "word": "cồn cát",
+      "text": "cồn cát"
+    },
+    {
+      "key": "dwarf.ogg",
+      "word": "chú lùn",
+      "text": "chú lùn"
+    },
+    {
+      "key": "eagle.ogg",
+      "word": "chim đại bàng",
+      "text": "chim đại bàng"
+    },
+    {
+      "key": "ear.ogg",
+      "word": "cái tai",
+      "text": "cái tai"
+    },
+    {
+      "key": "earth.ogg",
+      "word": "trái đất",
+      "text": "trái đất"
+    },
+    {
+      "key": "eat.ogg",
+      "word": "ăn",
+      "text": "ăn"
+    },
+    {
+      "key": "egg.ogg",
+      "word": "quả trứng",
+      "text": "quả trứng"
+    },
+    {
+      "key": "eggplant.ogg",
+      "word": "cà tím",
+      "text": "cà tím"
+    },
+    {
+      "key": "elbow.ogg",
+      "word": "khuỷu tay",
+      "text": "khuỷu tay"
+    },
+    {
+      "key": "electrician.ogg",
+      "word": "thợ điện",
+      "text": "thợ điện"
+    },
+    {
+      "key": "elk.ogg",
+      "word": "nai sừng tấm",
+      "text": "nai sừng tấm"
+    },
+    {
+      "key": "empty.ogg",
+      "word": "trống rỗng",
+      "text": "trống rỗng"
+    },
+    {
+      "key": "engine.ogg",
+      "word": "động cơ",
+      "text": "động cơ"
+    },
+    {
+      "key": "engineer.ogg",
+      "word": "kỹ sư",
+      "text": "kỹ sư"
+    },
+    {
+      "key": "eraser.ogg",
+      "word": "cục tẩy",
+      "text": "cục tẩy"
+    },
+    {
+      "key": "explore.ogg",
+      "word": "khám phá",
+      "text": "khám phá"
+    },
+    {
+      "key": "eyelash.ogg",
+      "word": "lông mi",
+      "text": "lông mi"
+    },
+    {
+      "key": "eyes.ogg",
+      "word": "đôi mắt",
+      "text": "đôi mắt"
+    },
+    {
+      "key": "face.ogg",
+      "word": "khuôn mặt",
+      "text": "khuôn mặt"
+    },
+    {
+      "key": "fair.ogg",
+      "word": "hội chợ",
+      "text": "hội chợ"
+    },
+    {
+      "key": "fairy.ogg",
+      "word": "nàng tiên",
+      "text": "nàng tiên"
+    },
+    {
+      "key": "fall.ogg",
+      "word": "mùa thu",
+      "text": "mùa thu"
+    },
+    {
+      "key": "fall_season.ogg",
+      "word": "mùa thu",
+      "text": "mùa thu"
+    },
+    {
+      "key": "family.ogg",
+      "word": "gia đình",
+      "text": "gia đình"
+    },
+    {
+      "key": "fan.ogg",
+      "word": "cái quạt",
+      "text": "cái quạt"
+    },
+    {
+      "key": "farm.ogg",
+      "word": "nông trại",
+      "text": "nông trại"
+    },
+    {
+      "key": "farmer.ogg",
+      "word": "nông dân",
+      "text": "nông dân"
+    },
+    {
+      "key": "fat.ogg",
+      "word": "béo",
+      "text": "béo"
+    },
+    {
+      "key": "faucet.ogg",
+      "word": "vòi nước",
+      "text": "vòi nước"
+    },
+    {
+      "key": "fawn.ogg",
+      "word": "hươu con",
+      "text": "hươu con"
+    },
+    {
+      "key": "fear.ogg",
+      "word": "nỗi sợ",
+      "text": "nỗi sợ"
+    },
+    {
+      "key": "feast.ogg",
+      "word": "bữa tiệc lớn",
+      "text": "bữa tiệc lớn"
+    },
+    {
+      "key": "feather.ogg",
+      "word": "lông vũ",
+      "text": "lông vũ"
+    },
+    {
+      "key": "feed.ogg",
+      "word": "cho ăn",
+      "text": "cho ăn"
+    },
+    {
+      "key": "femur.ogg",
+      "word": "xương đùi",
+      "text": "xương đùi"
+    },
+    {
+      "key": "fetch.ogg",
+      "word": "đi lấy về",
+      "text": "đi lấy về"
+    },
+    {
+      "key": "fig.ogg",
+      "word": "trái sung",
+      "text": "trái sung"
+    },
+    {
+      "key": "fin.ogg",
+      "word": "vây cá",
+      "text": "vây cá"
+    },
+    {
+      "key": "find.ogg",
+      "word": "tìm kiếm",
+      "text": "tìm kiếm"
+    },
+    {
+      "key": "finger.ogg",
+      "word": "ngón tay",
+      "text": "ngón tay"
+    },
+    {
+      "key": "fire.ogg",
+      "word": "ngọn lửa",
+      "text": "ngọn lửa"
+    },
+    {
+      "key": "fire_extinguisher.ogg",
+      "word": "bình chữa cháy",
+      "text": "bình chữa cháy"
+    },
+    {
+      "key": "fireman.ogg",
+      "word": "chú cứu hỏa",
+      "text": "chú cứu hỏa"
+    },
+    {
+      "key": "fish.ogg",
+      "word": "con cá",
+      "text": "con cá"
+    },
+    {
+      "key": "fisherman.ogg",
+      "word": "người đánh cá",
+      "text": "người đánh cá"
+    },
+    {
+      "key": "fist.ogg",
+      "word": "nắm tay",
+      "text": "nắm tay"
+    },
+    {
+      "key": "flacon.ogg",
+      "word": "lọ nước hoa",
+      "text": "lọ nước hoa"
+    },
+    {
+      "key": "flag.ogg",
+      "word": "lá cờ",
+      "text": "lá cờ"
+    },
+    {
+      "key": "flame.ogg",
+      "word": "ngọn lửa",
+      "text": "ngọn lửa"
+    },
+    {
+      "key": "flamingo.ogg",
+      "word": "chim hồng hạc",
+      "text": "chim hồng hạc"
+    },
+    {
+      "key": "flash.ogg",
+      "word": "đèn pin",
+      "text": "đèn pin"
+    },
+    {
+      "key": "flat.ogg",
+      "word": "bằng phẳng",
+      "text": "bằng phẳng"
+    },
+    {
+      "key": "flies.ogg",
+      "word": "đàn ruồi",
+      "text": "đàn ruồi"
+    },
+    {
+      "key": "float.ogg",
+      "word": "nổi",
+      "text": "nổi"
+    },
+    {
+      "key": "flour.ogg",
+      "word": "bột mì",
+      "text": "bột mì"
+    },
+    {
+      "key": "flower.ogg",
+      "word": "bông hoa",
+      "text": "bông hoa"
+    },
+    {
+      "key": "fluff.ogg",
+      "word": "lông tơ",
+      "text": "lông tơ"
+    },
+    {
+      "key": "flute.ogg",
+      "word": "cây sáo",
+      "text": "cây sáo"
+    },
+    {
+      "key": "fly.ogg",
+      "word": "bay",
+      "text": "bay"
+    },
+    {
+      "key": "foam.ogg",
+      "word": "bọt biển",
+      "text": "bọt biển"
+    },
+    {
+      "key": "foot.ogg",
+      "word": "bàn chân",
+      "text": "bàn chân"
+    },
+    {
+      "key": "forest.ogg",
+      "word": "khu rừng",
+      "text": "khu rừng"
+    },
+    {
+      "key": "fork.ogg",
+      "word": "cái nĩa",
+      "text": "cái nĩa"
+    },
+    {
+      "key": "fountain.ogg",
+      "word": "đài phun nước",
+      "text": "đài phun nước"
+    },
+    {
+      "key": "fox.ogg",
+      "word": "con cáo",
+      "text": "con cáo"
+    },
+    {
+      "key": "freeze.ogg",
+      "word": "đóng băng",
+      "text": "đóng băng"
+    },
+    {
+      "key": "friend.ogg",
+      "word": "bạn bè",
+      "text": "bạn bè"
+    },
+    {
+      "key": "fries.ogg",
+      "word": "khoai tây chiên",
+      "text": "khoai tây chiên"
+    },
+    {
+      "key": "frog.ogg",
+      "word": "con ếch",
+      "text": "con ếch"
+    },
+    {
+      "key": "front.ogg",
+      "word": "phía trước",
+      "text": "phía trước"
+    },
+    {
+      "key": "fruit.ogg",
+      "word": "trái cây",
+      "text": "trái cây"
+    },
+    {
+      "key": "fudge.ogg",
+      "word": "kẹo mềm",
+      "text": "kẹo mềm"
+    },
+    {
+      "key": "full.ogg",
+      "word": "đầy đủ",
+      "text": "đầy đủ"
+    },
+    {
+      "key": "fur.ogg",
+      "word": "lông thú",
+      "text": "lông thú"
+    },
+    {
+      "key": "game.ogg",
+      "word": "trò chơi",
+      "text": "trò chơi"
+    },
+    {
+      "key": "garage.ogg",
+      "word": "nhà để xe",
+      "text": "nhà để xe"
+    },
+    {
+      "key": "garden.ogg",
+      "word": "khu vườn",
+      "text": "khu vườn"
+    },
+    {
+      "key": "garlic.ogg",
+      "word": "củ tỏi",
+      "text": "củ tỏi"
+    },
+    {
+      "key": "gem.ogg",
+      "word": "viên ngọc quý",
+      "text": "viên ngọc quý"
+    },
+    {
+      "key": "giant.ogg",
+      "word": "người khổng lồ",
+      "text": "người khổng lồ"
+    },
+    {
+      "key": "gift.ogg",
+      "word": "món quà",
+      "text": "món quà"
+    },
+    {
+      "key": "giraffe.ogg",
+      "word": "hươu cao cổ",
+      "text": "hươu cao cổ"
+    },
+    {
+      "key": "girl.ogg",
+      "word": "bé gái",
+      "text": "bé gái"
+    },
+    {
+      "key": "glass.ogg",
+      "word": "cái ly",
+      "text": "cái ly"
+    },
+    {
+      "key": "glasses.ogg",
+      "word": "kính mắt",
+      "text": "kính mắt"
+    },
+    {
+      "key": "glove.ogg",
+      "word": "găng tay",
+      "text": "găng tay"
+    },
+    {
+      "key": "glue.ogg",
+      "word": "keo dán",
+      "text": "keo dán"
+    },
+    {
+      "key": "gnome.ogg",
+      "word": "thần lùn",
+      "text": "thần lùn"
+    },
+    {
+      "key": "goat.ogg",
+      "word": "con dê",
+      "text": "con dê"
+    },
+    {
+      "key": "golden.ogg",
+      "word": "màu vàng kim",
+      "text": "màu vàng kim"
+    },
+    {
+      "key": "golf.ogg",
+      "word": "chơi gôn",
+      "text": "chơi gôn"
+    },
+    {
+      "key": "goose.ogg",
+      "word": "con ngỗng",
+      "text": "con ngỗng"
+    },
+    {
+      "key": "gorilla.ogg",
+      "word": "khỉ đột",
+      "text": "khỉ đột"
+    },
+    {
+      "key": "grain.ogg",
+      "word": "hạt ngũ cốc",
+      "text": "hạt ngũ cốc"
+    },
+    {
+      "key": "grandmother.ogg",
+      "word": "bà ngoại",
+      "text": "bà ngoại"
+    },
+    {
+      "key": "grape.ogg",
+      "word": "chùm nho",
+      "text": "chùm nho"
+    },
+    {
+      "key": "grapefruit.ogg",
+      "word": "trái bưởi",
+      "text": "trái bưởi"
+    },
+    {
+      "key": "grass.ogg",
+      "word": "bãi cỏ",
+      "text": "bãi cỏ"
+    },
+    {
+      "key": "grave.ogg",
+      "word": "ngôi mộ",
+      "text": "ngôi mộ"
+    },
+    {
+      "key": "gray.ogg",
+      "word": "màu xám",
+      "text": "màu xám"
+    },
+    {
+      "key": "green.ogg",
+      "word": "màu xanh lá",
+      "text": "màu xanh lá"
+    },
+    {
+      "key": "grill.ogg",
+      "word": "vỉ nướng",
+      "text": "vỉ nướng"
+    },
+    {
+      "key": "grin.ogg",
+      "word": "cười toe toét",
+      "text": "cười toe toét"
+    },
+    {
+      "key": "ground.ogg",
+      "word": "mặt đất",
+      "text": "mặt đất"
+    },
+    {
+      "key": "growl.ogg",
+      "word": "gầm gừ",
+      "text": "gầm gừ"
+    },
+    {
+      "key": "guignol.ogg",
+      "word": "con rối",
+      "text": "con rối"
+    },
+    {
+      "key": "guinea_pig.ogg",
+      "word": "chuột lang",
+      "text": "chuột lang"
+    },
+    {
+      "key": "gum.ogg",
+      "word": "kẹo cao su",
+      "text": "kẹo cao su"
+    },
+    {
+      "key": "hair.ogg",
+      "word": "mái tóc",
+      "text": "mái tóc"
+    },
+    {
+      "key": "hair_dryer.ogg",
+      "word": "máy sấy tóc",
+      "text": "máy sấy tóc"
+    },
+    {
+      "key": "half.ogg",
+      "word": "một nửa",
+      "text": "một nửa"
+    },
+    {
+      "key": "ham.ogg",
+      "word": "thịt giăm bông",
+      "text": "thịt giăm bông"
+    },
+    {
+      "key": "hamburger.ogg",
+      "word": "bánh hăm-bơ-gơ",
+      "text": "bánh hăm-bơ-gơ"
+    },
+    {
+      "key": "hammer.ogg",
+      "word": "cái búa",
+      "text": "cái búa"
+    },
+    {
+      "key": "hand.ogg",
+      "word": "bàn tay",
+      "text": "bàn tay"
+    },
+    {
+      "key": "handlebar.ogg",
+      "word": "ghi đông xe",
+      "text": "ghi đông xe"
+    },
+    {
+      "key": "happy.ogg",
+      "word": "vui vẻ",
+      "text": "vui vẻ"
+    },
+    {
+      "key": "harp.ogg",
+      "word": "đàn hạc",
+      "text": "đàn hạc"
+    },
+    {
+      "key": "hat.ogg",
+      "word": "cái nón",
+      "text": "cái nón"
+    },
+    {
+      "key": "hatch.ogg",
+      "word": "nở trứng",
+      "text": "nở trứng"
+    },
+    {
+      "key": "hay.ogg",
+      "word": "cỏ khô",
+      "text": "cỏ khô"
+    },
+    {
+      "key": "head.ogg",
+      "word": "cái đầu",
+      "text": "cái đầu"
+    },
+    {
+      "key": "hear.ogg",
+      "word": "nghe",
+      "text": "nghe"
+    },
+    {
+      "key": "heat.ogg",
+      "word": "sức nóng",
+      "text": "sức nóng"
+    },
+    {
+      "key": "hedge.ogg",
+      "word": "hàng rào cây",
+      "text": "hàng rào cây"
+    },
+    {
+      "key": "hedgehog.ogg",
+      "word": "con nhím",
+      "text": "con nhím"
+    },
+    {
+      "key": "heel.ogg",
+      "word": "gót chân",
+      "text": "gót chân"
+    },
+    {
+      "key": "helmet.ogg",
+      "word": "nón bảo hiểm",
+      "text": "nón bảo hiểm"
+    },
+    {
+      "key": "hen.ogg",
+      "word": "gà mái",
+      "text": "gà mái"
+    },
+    {
+      "key": "herd.ogg",
+      "word": "đàn gia súc",
+      "text": "đàn gia súc"
+    },
+    {
+      "key": "high.ogg",
+      "word": "trên cao",
+      "text": "trên cao"
+    },
+    {
+      "key": "hike.ogg",
+      "word": "đi bộ leo núi",
+      "text": "đi bộ leo núi"
+    },
+    {
+      "key": "hill.ogg",
+      "word": "ngọn đồi",
+      "text": "ngọn đồi"
+    },
+    {
+      "key": "hip.ogg",
+      "word": "hông",
+      "text": "hông"
+    },
+    {
+      "key": "hippopotamus.ogg",
+      "word": "hà mã",
+      "text": "hà mã"
+    },
+    {
+      "key": "hit.ogg",
+      "word": "đánh bóng",
+      "text": "đánh bóng"
+    },
+    {
+      "key": "hive.ogg",
+      "word": "tổ ong",
+      "text": "tổ ong"
+    },
+    {
+      "key": "hockey.ogg",
+      "word": "khúc côn cầu",
+      "text": "khúc côn cầu"
+    },
+    {
+      "key": "hole.ogg",
+      "word": "cái hố",
+      "text": "cái hố"
+    },
+    {
+      "key": "home.ogg",
+      "word": "ngôi nhà",
+      "text": "ngôi nhà"
+    },
+    {
+      "key": "hook.ogg",
+      "word": "lưỡi câu",
+      "text": "lưỡi câu"
+    },
+    {
+      "key": "hop.ogg",
+      "word": "nhảy lò cò",
+      "text": "nhảy lò cò"
+    },
+    {
+      "key": "horse.ogg",
+      "word": "con ngựa",
+      "text": "con ngựa"
+    },
+    {
+      "key": "hose.ogg",
+      "word": "ống nước",
+      "text": "ống nước"
+    },
+    {
+      "key": "hospital.ogg",
+      "word": "bệnh viện",
+      "text": "bệnh viện"
+    },
+    {
+      "key": "hot.ogg",
+      "word": "nóng bức",
+      "text": "nóng bức"
+    },
+    {
+      "key": "hot_dog.ogg",
+      "word": "bánh mì kẹp xúc xích",
+      "text": "bánh mì kẹp xúc xích"
+    },
+    {
+      "key": "hound.ogg",
+      "word": "chó săn",
+      "text": "chó săn"
+    },
+    {
+      "key": "house.ogg",
+      "word": "ngôi nhà",
+      "text": "ngôi nhà"
+    },
+    {
+      "key": "howl.ogg",
+      "word": "tiếng hú",
+      "text": "tiếng hú"
+    },
+    {
+      "key": "hug.ogg",
+      "word": "ôm chặt",
+      "text": "ôm chặt"
+    },
+    {
+      "key": "huge.ogg",
+      "word": "khổng lồ",
+      "text": "khổng lồ"
+    },
+    {
+      "key": "hummingbird.ogg",
+      "word": "chim ruồi",
+      "text": "chim ruồi"
+    },
+    {
+      "key": "hunchbacked.ogg",
+      "word": "gù lưng",
+      "text": "gù lưng"
+    },
+    {
+      "key": "hunter.ogg",
+      "word": "thợ săn",
+      "text": "thợ săn"
+    },
+    {
+      "key": "husband.ogg",
+      "word": "người chồng",
+      "text": "người chồng"
+    },
+    {
+      "key": "hut.ogg",
+      "word": "túp lều",
+      "text": "túp lều"
+    },
+    {
+      "key": "hyena.ogg",
+      "word": "linh cẩu",
+      "text": "linh cẩu"
+    },
+    {
+      "key": "ice.ogg",
+      "word": "tảng băng",
+      "text": "tảng băng"
+    },
+    {
+      "key": "iceberg.ogg",
+      "word": "tảng băng trôi",
+      "text": "tảng băng trôi"
+    },
+    {
+      "key": "iguana.ogg",
+      "word": "kỳ nhông",
+      "text": "kỳ nhông"
+    },
+    {
+      "key": "ill.ogg",
+      "word": "bị ốm",
+      "text": "bị ốm"
+    },
+    {
+      "key": "ink.ogg",
+      "word": "mực viết",
+      "text": "mực viết"
+    },
+    {
+      "key": "island.ogg",
+      "word": "hòn đảo",
+      "text": "hòn đảo"
+    },
+    {
+      "key": "jacket.ogg",
+      "word": "áo khoác nhẹ",
+      "text": "áo khoác nhẹ"
+    },
+    {
+      "key": "jaguar.ogg",
+      "word": "báo đốm",
+      "text": "báo đốm"
+    },
+    {
+      "key": "jam.ogg",
+      "word": "mứt hoa quả",
+      "text": "mứt hoa quả"
+    },
+    {
+      "key": "jay.ogg",
+      "word": "chim giẻ cùi",
+      "text": "chim giẻ cùi"
+    },
+    {
+      "key": "jelly.ogg",
+      "word": "thạch",
+      "text": "thạch"
+    },
+    {
+      "key": "jellyfish.ogg",
+      "word": "con sứa",
+      "text": "con sứa"
+    },
+    {
+      "key": "jewel.ogg",
+      "word": "viên ngọc",
+      "text": "viên ngọc"
+    },
+    {
+      "key": "job.ogg",
+      "word": "công việc",
+      "text": "công việc"
+    },
+    {
+      "key": "jockey.ogg",
+      "word": "người cưỡi ngựa",
+      "text": "người cưỡi ngựa"
+    },
+    {
+      "key": "jog.ogg",
+      "word": "chạy bộ",
+      "text": "chạy bộ"
+    },
+    {
+      "key": "joy.ogg",
+      "word": "niềm vui",
+      "text": "niềm vui"
+    },
+    {
+      "key": "judge.ogg",
+      "word": "thẩm phán",
+      "text": "thẩm phán"
+    },
+    {
+      "key": "judo.ogg",
+      "word": "môn võ nhu đạo",
+      "text": "môn võ nhu đạo"
+    },
+    {
+      "key": "juggler.ogg",
+      "word": "người tung hứng",
+      "text": "người tung hứng"
+    },
+    {
+      "key": "juice.ogg",
+      "word": "nước ép",
+      "text": "nước ép"
+    },
+    {
+      "key": "jump.ogg",
+      "word": "nhảy lên",
+      "text": "nhảy lên"
+    },
+    {
+      "key": "kangaroo.ogg",
+      "word": "chuột túi",
+      "text": "chuột túi"
+    },
+    {
+      "key": "keel.ogg",
+      "word": "sống thuyền",
+      "text": "sống thuyền"
+    },
+    {
+      "key": "kernel.ogg",
+      "word": "hạt ngô",
+      "text": "hạt ngô"
+    },
+    {
+      "key": "keyboard.ogg",
+      "word": "bàn phím",
+      "text": "bàn phím"
+    },
+    {
+      "key": "kimono.ogg",
+      "word": "áo ki-mô-nô",
+      "text": "áo ki-mô-nô"
+    },
+    {
+      "key": "king.ogg",
+      "word": "nhà vua",
+      "text": "nhà vua"
+    },
+    {
+      "key": "kiss.ogg",
+      "word": "hôn",
+      "text": "hôn"
+    },
+    {
+      "key": "kitchen.ogg",
+      "word": "nhà bếp",
+      "text": "nhà bếp"
+    },
+    {
+      "key": "kite.ogg",
+      "word": "con diều",
+      "text": "con diều"
+    },
+    {
+      "key": "kitten.ogg",
+      "word": "mèo con",
+      "text": "mèo con"
+    },
+    {
+      "key": "kiwi.ogg",
+      "word": "trái ki-uy",
+      "text": "trái ki-uy"
+    },
+    {
+      "key": "knee.ogg",
+      "word": "đầu gối",
+      "text": "đầu gối"
+    },
+    {
+      "key": "kneel.ogg",
+      "word": "quỳ xuống",
+      "text": "quỳ xuống"
+    },
+    {
+      "key": "knife.ogg",
+      "word": "con dao",
+      "text": "con dao"
+    },
+    {
+      "key": "knight.ogg",
+      "word": "hiệp sĩ",
+      "text": "hiệp sĩ"
+    },
+    {
+      "key": "knit.ogg",
+      "word": "đan len",
+      "text": "đan len"
+    },
+    {
+      "key": "knot.ogg",
+      "word": "nút thắt",
+      "text": "nút thắt"
+    },
+    {
+      "key": "koala.ogg",
+      "word": "gấu túi",
+      "text": "gấu túi"
+    },
+    {
+      "key": "lad.ogg",
+      "word": "chàng trai trẻ",
+      "text": "chàng trai trẻ"
+    },
+    {
+      "key": "lady.ogg",
+      "word": "quý bà",
+      "text": "quý bà"
+    },
+    {
+      "key": "ladybug.ogg",
+      "word": "bọ rùa",
+      "text": "bọ rùa"
+    },
+    {
+      "key": "lake.ogg",
+      "word": "hồ nước",
+      "text": "hồ nước"
+    },
+    {
+      "key": "lama.ogg",
+      "word": "lạc đà không bướu",
+      "text": "lạc đà không bướu"
+    },
+    {
+      "key": "lamb.ogg",
+      "word": "cừu non",
+      "text": "cừu non"
+    },
+    {
+      "key": "lamp.ogg",
+      "word": "đèn bàn",
+      "text": "đèn bàn"
+    },
+    {
+      "key": "land.ogg",
+      "word": "đất liền",
+      "text": "đất liền"
+    },
+    {
+      "key": "lane.ogg",
+      "word": "con ngõ nhỏ",
+      "text": "con ngõ nhỏ"
+    },
+    {
+      "key": "lap.ogg",
+      "word": "vạt áo",
+      "text": "vạt áo"
+    },
+    {
+      "key": "lasso.ogg",
+      "word": "dây thòng lọng",
+      "text": "dây thòng lọng"
+    },
+    {
+      "key": "laugh.ogg",
+      "word": "cười vui",
+      "text": "cười vui"
+    },
+    {
+      "key": "lava.ogg",
+      "word": "nham thạch",
+      "text": "nham thạch"
+    },
+    {
+      "key": "lawn.ogg",
+      "word": "bãi cỏ xanh",
+      "text": "bãi cỏ xanh"
+    },
+    {
+      "key": "lawyer.ogg",
+      "word": "luật sư",
+      "text": "luật sư"
+    },
+    {
+      "key": "leaf.ogg",
+      "word": "chiếc lá",
+      "text": "chiếc lá"
+    },
+    {
+      "key": "ledge.ogg",
+      "word": "gờ tường",
+      "text": "gờ tường"
+    },
+    {
+      "key": "leek.ogg",
+      "word": "tỏi tây",
+      "text": "tỏi tây"
+    },
+    {
+      "key": "left.ogg",
+      "word": "bên trái",
+      "text": "bên trái"
+    },
+    {
+      "key": "leg.ogg",
+      "word": "cái chân",
+      "text": "cái chân"
+    },
+    {
+      "key": "lemon.ogg",
+      "word": "trái chanh vàng",
+      "text": "trái chanh vàng"
+    },
+    {
+      "key": "lemonade.ogg",
+      "word": "nước chanh",
+      "text": "nước chanh"
+    },
+    {
+      "key": "lemur.ogg",
+      "word": "vượn cáo",
+      "text": "vượn cáo"
+    },
+    {
+      "key": "leopard.ogg",
+      "word": "báo hoa mai",
+      "text": "báo hoa mai"
+    },
+    {
+      "key": "lettuce.ogg",
+      "word": "rau xà lách",
+      "text": "rau xà lách"
+    },
+    {
+      "key": "librarian.ogg",
+      "word": "thủ thư",
+      "text": "thủ thư"
+    },
+    {
+      "key": "lick.ogg",
+      "word": "liếm",
+      "text": "liếm"
+    },
+    {
+      "key": "lid.ogg",
+      "word": "nắp đậy",
+      "text": "nắp đậy"
+    },
+    {
+      "key": "lift.ogg",
+      "word": "nâng lên",
+      "text": "nâng lên"
+    },
+    {
+      "key": "light.ogg",
+      "word": "ánh sáng",
+      "text": "ánh sáng"
+    },
+    {
+      "key": "lighthouse.ogg",
+      "word": "ngọn hải đăng",
+      "text": "ngọn hải đăng"
+    },
+    {
+      "key": "lightning.ogg",
+      "word": "sấm sét",
+      "text": "sấm sét"
+    },
+    {
+      "key": "lilac.ogg",
+      "word": "hoa cà",
+      "text": "hoa cà"
+    },
+    {
+      "key": "lime.ogg",
+      "word": "trái chanh xanh",
+      "text": "trái chanh xanh"
+    },
+    {
+      "key": "line.ogg",
+      "word": "đường kẻ",
+      "text": "đường kẻ"
+    },
+    {
+      "key": "link.ogg",
+      "word": "mắt xích",
+      "text": "mắt xích"
+    },
+    {
+      "key": "lion.ogg",
+      "word": "sư tử",
+      "text": "sư tử"
+    },
+    {
+      "key": "lion_cub.ogg",
+      "word": "sư tử con",
+      "text": "sư tử con"
+    },
+    {
+      "key": "lip.ogg",
+      "word": "đôi môi",
+      "text": "đôi môi"
+    },
+    {
+      "key": "liquid.ogg",
+      "word": "chất lỏng",
+      "text": "chất lỏng"
+    },
+    {
+      "key": "lizard.ogg",
+      "word": "con thằn lằn",
+      "text": "con thằn lằn"
+    },
+    {
+      "key": "lobster.ogg",
+      "word": "tôm hùm",
+      "text": "tôm hùm"
+    },
+    {
+      "key": "log.ogg",
+      "word": "khúc gỗ",
+      "text": "khúc gỗ"
+    },
+    {
+      "key": "look.ogg",
+      "word": "nhìn xem",
+      "text": "nhìn xem"
+    },
+    {
+      "key": "lunch.ogg",
+      "word": "bữa trưa",
+      "text": "bữa trưa"
+    },
+    {
+      "key": "mad.ogg",
+      "word": "tức giận",
+      "text": "tức giận"
+    },
+    {
+      "key": "magic.ogg",
+      "word": "ảo thuật",
+      "text": "ảo thuật"
+    },
+    {
+      "key": "magnet.ogg",
+      "word": "nam châm",
+      "text": "nam châm"
+    },
+    {
+      "key": "magnifying_glass.ogg",
+      "word": "kính lúp",
+      "text": "kính lúp"
+    },
+    {
+      "key": "magpie.ogg",
+      "word": "chim ác là",
+      "text": "chim ác là"
+    },
+    {
+      "key": "mail.ogg",
+      "word": "thư từ",
+      "text": "thư từ"
+    },
+    {
+      "key": "man.ogg",
+      "word": "người đàn ông",
+      "text": "người đàn ông"
+    },
+    {
+      "key": "mane.ogg",
+      "word": "bờm ngựa",
+      "text": "bờm ngựa"
+    },
+    {
+      "key": "mango.ogg",
+      "word": "trái xoài",
+      "text": "trái xoài"
+    },
+    {
+      "key": "map.ogg",
+      "word": "bản đồ",
+      "text": "bản đồ"
+    },
+    {
+      "key": "maple.ogg",
+      "word": "cây phong",
+      "text": "cây phong"
+    },
+    {
+      "key": "marble.ogg",
+      "word": "viên bi",
+      "text": "viên bi"
+    },
+    {
+      "key": "mashed_potatoes.ogg",
+      "word": "khoai tây nghiền",
+      "text": "khoai tây nghiền"
+    },
+    {
+      "key": "mask.ogg",
+      "word": "mặt nạ",
+      "text": "mặt nạ"
+    },
+    {
+      "key": "mast.ogg",
+      "word": "cột buồm",
+      "text": "cột buồm"
+    },
+    {
+      "key": "mat.ogg",
+      "word": "tấm thảm chùi chân",
+      "text": "tấm thảm chùi chân"
+    },
+    {
+      "key": "match.ogg",
+      "word": "que diêm",
+      "text": "que diêm"
+    },
+    {
+      "key": "mate.ogg",
+      "word": "bạn bè",
+      "text": "bạn bè"
+    },
+    {
+      "key": "mattress.ogg",
+      "word": "nệm ngủ",
+      "text": "nệm ngủ"
+    },
+    {
+      "key": "mauve.ogg",
+      "word": "màu tím nhạt",
+      "text": "màu tím nhạt"
+    },
+    {
+      "key": "meal.ogg",
+      "word": "bữa ăn",
+      "text": "bữa ăn"
+    },
+    {
+      "key": "meat.ogg",
+      "word": "thịt",
+      "text": "thịt"
+    },
+    {
+      "key": "mechanic.ogg",
+      "word": "thợ sửa xe",
+      "text": "thợ sửa xe"
+    },
+    {
+      "key": "medal.ogg",
+      "word": "huy chương",
+      "text": "huy chương"
+    },
+    {
+      "key": "meet.ogg",
+      "word": "gặp gỡ",
+      "text": "gặp gỡ"
+    },
+    {
+      "key": "melon.ogg",
+      "word": "dưa lưới",
+      "text": "dưa lưới"
+    },
+    {
+      "key": "merry-go-round.ogg",
+      "word": "vòng quay ngựa gỗ",
+      "text": "vòng quay ngựa gỗ"
+    },
+    {
+      "key": "mice.ogg",
+      "word": "đàn chuột",
+      "text": "đàn chuột"
+    },
+    {
+      "key": "microphone.ogg",
+      "word": "micro",
+      "text": "micro"
+    },
+    {
+      "key": "milk.ogg",
+      "word": "sữa tươi",
+      "text": "sữa tươi"
+    },
+    {
+      "key": "mill.ogg",
+      "word": "cối xay",
+      "text": "cối xay"
+    },
+    {
+      "key": "mimosa.ogg",
+      "word": "hoa trinh nữ",
+      "text": "hoa trinh nữ"
+    },
+    {
+      "key": "mirror.ogg",
+      "word": "chiếc gương",
+      "text": "chiếc gương"
+    },
+    {
+      "key": "mixer.ogg",
+      "word": "máy trộn",
+      "text": "máy trộn"
+    },
+    {
+      "key": "mole.ogg",
+      "word": "chuột chũi",
+      "text": "chuột chũi"
+    },
+    {
+      "key": "mom.ogg",
+      "word": "mẹ yêu",
+      "text": "mẹ yêu"
+    },
+    {
+      "key": "moon.ogg",
+      "word": "mặt trăng",
+      "text": "mặt trăng"
+    },
+    {
+      "key": "moose.ogg",
+      "word": "nai sừng tấm",
+      "text": "nai sừng tấm"
+    },
+    {
+      "key": "mop.ogg",
+      "word": "cây lau nhà",
+      "text": "cây lau nhà"
+    },
+    {
+      "key": "mosque.ogg",
+      "word": "nhà thờ hồi giáo",
+      "text": "nhà thờ hồi giáo"
+    },
+    {
+      "key": "mosquito.ogg",
+      "word": "con muỗi",
+      "text": "con muỗi"
+    },
+    {
+      "key": "mother.ogg",
+      "word": "mẹ",
+      "text": "mẹ"
+    },
+    {
+      "key": "motorcycle.ogg",
+      "word": "xe máy",
+      "text": "xe máy"
+    },
+    {
+      "key": "mountain.ogg",
+      "word": "ngọn núi",
+      "text": "ngọn núi"
+    },
+    {
+      "key": "mouse.ogg",
+      "word": "con chuột",
+      "text": "con chuột"
+    },
+    {
+      "key": "mouth.ogg",
+      "word": "cái miệng",
+      "text": "cái miệng"
+    },
+    {
+      "key": "movie.ogg",
+      "word": "bộ phim",
+      "text": "bộ phim"
+    },
+    {
+      "key": "mower.ogg",
+      "word": "máy cắt cỏ",
+      "text": "máy cắt cỏ"
+    },
+    {
+      "key": "mud.ogg",
+      "word": "bùn đất",
+      "text": "bùn đất"
+    },
+    {
+      "key": "mug.ogg",
+      "word": "ly có quai",
+      "text": "ly có quai"
+    },
+    {
+      "key": "mule.ogg",
+      "word": "con la",
+      "text": "con la"
+    },
+    {
+      "key": "muscle.ogg",
+      "word": "cơ bắp",
+      "text": "cơ bắp"
+    },
+    {
+      "key": "mushroom.ogg",
+      "word": "cây nấm",
+      "text": "cây nấm"
+    },
+    {
+      "key": "music.ogg",
+      "word": "âm nhạc",
+      "text": "âm nhạc"
+    },
+    {
+      "key": "musician.ogg",
+      "word": "nhạc sĩ",
+      "text": "nhạc sĩ"
+    },
+    {
+      "key": "naked.ogg",
+      "word": "trần trụi",
+      "text": "trần trụi"
+    },
+    {
+      "key": "nap.ogg",
+      "word": "ngủ trưa",
+      "text": "ngủ trưa"
+    },
+    {
+      "key": "navel.ogg",
+      "word": "rốn",
+      "text": "rốn"
+    },
+    {
+      "key": "neck.ogg",
+      "word": "cái cổ",
+      "text": "cái cổ"
+    },
+    {
+      "key": "necklace.ogg",
+      "word": "vòng cổ",
+      "text": "vòng cổ"
+    },
+    {
+      "key": "needle.ogg",
+      "word": "cây kim",
+      "text": "cây kim"
+    },
+    {
+      "key": "nest.ogg",
+      "word": "tổ chim",
+      "text": "tổ chim"
+    },
+    {
+      "key": "net.ogg",
+      "word": "cái lưới",
+      "text": "cái lưới"
+    },
+    {
+      "key": "newspaper.ogg",
+      "word": "tờ báo",
+      "text": "tờ báo"
+    },
+    {
+      "key": "night.ogg",
+      "word": "ban đêm",
+      "text": "ban đêm"
+    },
+    {
+      "key": "nightgown.ogg",
+      "word": "váy ngủ",
+      "text": "váy ngủ"
+    },
+    {
+      "key": "nose.ogg",
+      "word": "chiếc mũi",
+      "text": "chiếc mũi"
+    },
+    {
+      "key": "nostril.ogg",
+      "word": "lỗ mũi",
+      "text": "lỗ mũi"
+    },
+    {
+      "key": "notebook.ogg",
+      "word": "vở ghi chép",
+      "text": "vở ghi chép"
+    },
+    {
+      "key": "number.ogg",
+      "word": "con số",
+      "text": "con số"
+    },
+    {
+      "key": "nun.ogg",
+      "word": "nữ tu",
+      "text": "nữ tu"
+    },
+    {
+      "key": "nurse.ogg",
+      "word": "y tá",
+      "text": "y tá"
+    },
+    {
+      "key": "nurse_male.ogg",
+      "word": "nam y tá",
+      "text": "nam y tá"
+    },
+    {
+      "key": "nut.ogg",
+      "word": "hạt dẻ",
+      "text": "hạt dẻ"
+    },
+    {
+      "key": "oar.ogg",
+      "word": "mái chèo",
+      "text": "mái chèo"
+    },
+    {
+      "key": "ocean.ogg",
+      "word": "đại dương",
+      "text": "đại dương"
+    },
+    {
+      "key": "office.ogg",
+      "word": "văn phòng",
+      "text": "văn phòng"
+    },
+    {
+      "key": "olive.ogg",
+      "word": "trái ô-liu",
+      "text": "trái ô-liu"
+    },
+    {
+      "key": "on.ogg",
+      "word": "ở trên",
+      "text": "ở trên"
+    },
+    {
+      "key": "onion.ogg",
+      "word": "củ hành tây",
+      "text": "củ hành tây"
+    },
+    {
+      "key": "open.ogg",
+      "word": "mở ra",
+      "text": "mở ra"
+    },
+    {
+      "key": "opossum.ogg",
+      "word": "thú có túi",
+      "text": "thú có túi"
+    },
+    {
+      "key": "orange-color.ogg",
+      "word": "màu cam",
+      "text": "màu cam"
+    },
+    {
+      "key": "orange.ogg",
+      "word": "trái cam",
+      "text": "trái cam"
+    },
+    {
+      "key": "orchid.ogg",
+      "word": "hoa phong lan",
+      "text": "hoa phong lan"
+    },
+    {
+      "key": "ostrich.ogg",
+      "word": "đà điểu",
+      "text": "đà điểu"
+    },
+    {
+      "key": "otter.ogg",
+      "word": "rái cá",
+      "text": "rái cá"
+    },
+    {
+      "key": "owl.ogg",
+      "word": "con cú",
+      "text": "con cú"
+    },
+    {
+      "key": "ox.ogg",
+      "word": "con bò đực",
+      "text": "con bò đực"
+    },
+    {
+      "key": "oyster.ogg",
+      "word": "con hàu",
+      "text": "con hàu"
+    },
+    {
+      "key": "pacifier.ogg",
+      "word": "núm vú giả",
+      "text": "núm vú giả"
+    },
+    {
+      "key": "page.ogg",
+      "word": "trang sách",
+      "text": "trang sách"
+    },
+    {
+      "key": "pair.ogg",
+      "word": "đôi",
+      "text": "đôi"
+    },
+    {
+      "key": "pajamas.ogg",
+      "word": "quần áo ngủ",
+      "text": "quần áo ngủ"
+    },
+    {
+      "key": "pal.ogg",
+      "word": "bạn thân",
+      "text": "bạn thân"
+    },
+    {
+      "key": "palm_tree.ogg",
+      "word": "cây cọ",
+      "text": "cây cọ"
+    },
+    {
+      "key": "pan.ogg",
+      "word": "cái chảo",
+      "text": "cái chảo"
+    },
+    {
+      "key": "panda.ogg",
+      "word": "gấu trúc",
+      "text": "gấu trúc"
+    },
+    {
+      "key": "panther.ogg",
+      "word": "báo đen",
+      "text": "báo đen"
+    },
+    {
+      "key": "panties.ogg",
+      "word": "quần lót bé gái",
+      "text": "quần lót bé gái"
+    },
+    {
+      "key": "pants.ogg",
+      "word": "quần dài",
+      "text": "quần dài"
+    },
+    {
+      "key": "papaya.ogg",
+      "word": "trái đu đủ",
+      "text": "trái đu đủ"
+    },
+    {
+      "key": "paper.ogg",
+      "word": "tờ giấy",
+      "text": "tờ giấy"
+    },
+    {
+      "key": "parachute.ogg",
+      "word": "cái dù bay",
+      "text": "cái dù bay"
+    },
+    {
+      "key": "parakeet.ogg",
+      "word": "vẹt yến phụng",
+      "text": "vẹt yến phụng"
+    },
+    {
+      "key": "parrot.ogg",
+      "word": "con vẹt",
+      "text": "con vẹt"
+    },
+    {
+      "key": "patch.ogg",
+      "word": "miếng vá",
+      "text": "miếng vá"
+    },
+    {
+      "key": "path.ogg",
+      "word": "con đường nhỏ",
+      "text": "con đường nhỏ"
+    },
+    {
+      "key": "paw.ogg",
+      "word": "bàn chân thú",
+      "text": "bàn chân thú"
+    },
+    {
+      "key": "pea.ogg",
+      "word": "đậu Hà Lan",
+      "text": "đậu Hà Lan"
+    },
+    {
+      "key": "peach.ogg",
+      "word": "trái đào",
+      "text": "trái đào"
+    },
+    {
+      "key": "peacock.ogg",
+      "word": "con công",
+      "text": "con công"
+    },
+    {
+      "key": "peak.ogg",
+      "word": "đỉnh núi",
+      "text": "đỉnh núi"
+    },
+    {
+      "key": "pear.ogg",
+      "word": "trái lê",
+      "text": "trái lê"
+    },
+    {
+      "key": "pearl.ogg",
+      "word": "ngọc trai",
+      "text": "ngọc trai"
+    },
+    {
+      "key": "peck.ogg",
+      "word": "mổ thóc",
+      "text": "mổ thóc"
+    },
+    {
+      "key": "pedal.ogg",
+      "word": "bàn đạp",
+      "text": "bàn đạp"
+    },
+    {
+      "key": "pelican.ogg",
+      "word": "chim bồ nông",
+      "text": "chim bồ nông"
+    },
+    {
+      "key": "pen.ogg",
+      "word": "cây bút mực",
+      "text": "cây bút mực"
+    },
+    {
+      "key": "pencil.ogg",
+      "word": "bút chì",
+      "text": "bút chì"
+    },
+    {
+      "key": "peony.ogg",
+      "word": "hoa mẫu đơn",
+      "text": "hoa mẫu đơn"
+    },
+    {
+      "key": "people.ogg",
+      "word": "mọi người",
+      "text": "mọi người"
+    },
+    {
+      "key": "pepper.ogg",
+      "word": "ớt chuông",
+      "text": "ớt chuông"
+    },
+    {
+      "key": "peppers.ogg",
+      "word": "ớt cay",
+      "text": "ớt cay"
+    },
+    {
+      "key": "pet.ogg",
+      "word": "thú cưng",
+      "text": "thú cưng"
+    },
+    {
+      "key": "petal.ogg",
+      "word": "cánh hoa",
+      "text": "cánh hoa"
+    },
+    {
+      "key": "phone.ogg",
+      "word": "điện thoại",
+      "text": "điện thoại"
+    },
+    {
+      "key": "piano.ogg",
+      "word": "đàn dương cầm",
+      "text": "đàn dương cầm"
+    },
+    {
+      "key": "picture.ogg",
+      "word": "bức tranh",
+      "text": "bức tranh"
+    },
+    {
+      "key": "pie.ogg",
+      "word": "bánh nướng",
+      "text": "bánh nướng"
+    },
+    {
+      "key": "pig.ogg",
+      "word": "con heo",
+      "text": "con heo"
+    },
+    {
+      "key": "pigeon.ogg",
+      "word": "chim bồ câu",
+      "text": "chim bồ câu"
+    },
+    {
+      "key": "pill.ogg",
+      "word": "viên thuốc",
+      "text": "viên thuốc"
+    },
+    {
+      "key": "pillow.ogg",
+      "word": "cái gối",
+      "text": "cái gối"
+    },
+    {
+      "key": "pilot.ogg",
+      "word": "phi công",
+      "text": "phi công"
+    },
+    {
+      "key": "pine.ogg",
+      "word": "cây thông",
+      "text": "cây thông"
+    },
+    {
+      "key": "pine_cone.ogg",
+      "word": "quả thông",
+      "text": "quả thông"
+    },
+    {
+      "key": "pink.ogg",
+      "word": "màu hồng",
+      "text": "màu hồng"
+    },
+    {
+      "key": "pip.ogg",
+      "word": "hạt táo",
+      "text": "hạt táo"
+    },
+    {
+      "key": "pipe.ogg",
+      "word": "ống điếu",
+      "text": "ống điếu"
+    },
+    {
+      "key": "piranha.ogg",
+      "word": "cá piranha",
+      "text": "cá piranha"
+    },
+    {
+      "key": "pirate.ogg",
+      "word": "hải tặc",
+      "text": "hải tặc"
+    },
+    {
+      "key": "pizza.ogg",
+      "word": "bánh pizza",
+      "text": "bánh pizza"
+    },
+    {
+      "key": "plane.ogg",
+      "word": "máy bay",
+      "text": "máy bay"
+    },
+    {
+      "key": "planet.ogg",
+      "word": "hành tinh",
+      "text": "hành tinh"
+    },
+    {
+      "key": "plant.ogg",
+      "word": "thực vật",
+      "text": "thực vật"
+    },
+    {
+      "key": "plate.ogg",
+      "word": "cái đĩa",
+      "text": "cái đĩa"
+    },
+    {
+      "key": "play.ogg",
+      "word": "vui chơi",
+      "text": "vui chơi"
+    },
+    {
+      "key": "pliers.ogg",
+      "word": "cái kìm",
+      "text": "cái kìm"
+    },
+    {
+      "key": "plow.ogg",
+      "word": "cày ruộng",
+      "text": "cày ruộng"
+    },
+    {
+      "key": "plum.ogg",
+      "word": "trái mận",
+      "text": "trái mận"
+    },
+    {
+      "key": "plumber.ogg",
+      "word": "thợ sửa ống nước",
+      "text": "thợ sửa ống nước"
+    },
+    {
+      "key": "pocket.ogg",
+      "word": "túi áo",
+      "text": "túi áo"
+    },
+    {
+      "key": "pod.ogg",
+      "word": "vỏ đậu",
+      "text": "vỏ đậu"
+    },
+    {
+      "key": "pole.ogg",
+      "word": "cột cờ",
+      "text": "cột cờ"
+    },
+    {
+      "key": "police.ogg",
+      "word": "cảnh sát",
+      "text": "cảnh sát"
+    },
+    {
+      "key": "pompon.ogg",
+      "word": "cục bông len",
+      "text": "cục bông len"
+    },
+    {
+      "key": "pond.ogg",
+      "word": "cái ao",
+      "text": "cái ao"
+    },
+    {
+      "key": "pony.ogg",
+      "word": "ngựa lùn",
+      "text": "ngựa lùn"
+    },
+    {
+      "key": "pool.ogg",
+      "word": "hồ bơi",
+      "text": "hồ bơi"
+    },
+    {
+      "key": "popcorn.ogg",
+      "word": "bắp rang bơ",
+      "text": "bắp rang bơ"
+    },
+    {
+      "key": "pope.ogg",
+      "word": "giáo hoàng",
+      "text": "giáo hoàng"
+    },
+    {
+      "key": "porthole.ogg",
+      "word": "cửa sổ tàu thủy",
+      "text": "cửa sổ tàu thủy"
+    },
+    {
+      "key": "post.ogg",
+      "word": "cột gỗ",
+      "text": "cột gỗ"
+    },
+    {
+      "key": "pot.ogg",
+      "word": "cái nồi",
+      "text": "cái nồi"
+    },
+    {
+      "key": "potato.ogg",
+      "word": "khoai tây",
+      "text": "khoai tây"
+    },
+    {
+      "key": "pounce.ogg",
+      "word": "vồ lấy",
+      "text": "vồ lấy"
+    },
+    {
+      "key": "president.ogg",
+      "word": "tổng thống",
+      "text": "tổng thống"
+    },
+    {
+      "key": "pretty.ogg",
+      "word": "xinh đẹp",
+      "text": "xinh đẹp"
+    },
+    {
+      "key": "price.ogg",
+      "word": "giá tiền",
+      "text": "giá tiền"
+    },
+    {
+      "key": "priest.ogg",
+      "word": "linh mục",
+      "text": "linh mục"
+    },
+    {
+      "key": "prince.ogg",
+      "word": "hoàng tử",
+      "text": "hoàng tử"
+    },
+    {
+      "key": "princess.ogg",
+      "word": "công chúa",
+      "text": "công chúa"
+    },
+    {
+      "key": "prison.ogg",
+      "word": "nhà tù",
+      "text": "nhà tù"
+    },
+    {
+      "key": "prisoner.ogg",
+      "word": "tù nhân",
+      "text": "tù nhân"
+    },
+    {
+      "key": "prize.ogg",
+      "word": "giải thưởng",
+      "text": "giải thưởng"
+    },
+    {
+      "key": "pug.ogg",
+      "word": "chó pug",
+      "text": "chó pug"
+    },
+    {
+      "key": "pull.ogg",
+      "word": "kéo",
+      "text": "kéo"
+    },
+    {
+      "key": "pullover.ogg",
+      "word": "áo len chui đầu",
+      "text": "áo len chui đầu"
+    },
+    {
+      "key": "pumpkin.ogg",
+      "word": "trái bí ngô",
+      "text": "trái bí ngô"
+    },
+    {
+      "key": "puppy.ogg",
+      "word": "chó con",
+      "text": "chó con"
+    },
+    {
+      "key": "pyramid.ogg",
+      "word": "kim tự tháp",
+      "text": "kim tự tháp"
+    },
+    {
+      "key": "quarrel.ogg",
+      "word": "cãi nhau",
+      "text": "cãi nhau"
+    },
+    {
+      "key": "queen.ogg",
+      "word": "nữ hoàng",
+      "text": "nữ hoàng"
+    },
+    {
+      "key": "question.ogg",
+      "word": "câu hỏi",
+      "text": "câu hỏi"
+    },
+    {
+      "key": "quilt.ogg",
+      "word": "chăn bông",
+      "text": "chăn bông"
+    },
+    {
+      "key": "quiz.ogg",
+      "word": "câu đố vui",
+      "text": "câu đố vui"
+    },
+    {
+      "key": "rabbit.ogg",
+      "word": "con thỏ",
+      "text": "con thỏ"
+    },
+    {
+      "key": "rabbit_baby.ogg",
+      "word": "thỏ con",
+      "text": "thỏ con"
+    },
+    {
+      "key": "race.ogg",
+      "word": "cuộc đua",
+      "text": "cuộc đua"
+    },
+    {
+      "key": "radio.ogg",
+      "word": "đài phát thanh",
+      "text": "đài phát thanh"
+    },
+    {
+      "key": "radish.ogg",
+      "word": "củ cải đỏ",
+      "text": "củ cải đỏ"
+    },
+    {
+      "key": "raft.ogg",
+      "word": "cái bè",
+      "text": "cái bè"
+    },
+    {
+      "key": "rag.ogg",
+      "word": "giẻ lau",
+      "text": "giẻ lau"
+    },
+    {
+      "key": "rage.ogg",
+      "word": "cơn giận dữ",
+      "text": "cơn giận dữ"
+    },
+    {
+      "key": "rain.ogg",
+      "word": "cơn mưa",
+      "text": "cơn mưa"
+    },
+    {
+      "key": "raincoat.ogg",
+      "word": "áo mưa",
+      "text": "áo mưa"
+    },
+    {
+      "key": "rake.ogg",
+      "word": "cái cào lá",
+      "text": "cái cào lá"
+    },
+    {
+      "key": "ramp.ogg",
+      "word": "đoạn dốc",
+      "text": "đoạn dốc"
+    },
+    {
+      "key": "ran.ogg",
+      "word": "đã chạy",
+      "text": "đã chạy"
+    },
+    {
+      "key": "raspberry.ogg",
+      "word": "trái mâm xôi",
+      "text": "trái mâm xôi"
+    },
+    {
+      "key": "rat.ogg",
+      "word": "con chuột cống",
+      "text": "con chuột cống"
+    },
+    {
+      "key": "razor.ogg",
+      "word": "dao cạo",
+      "text": "dao cạo"
+    },
+    {
+      "key": "read.ogg",
+      "word": "đọc sách",
+      "text": "đọc sách"
+    },
+    {
+      "key": "red.ogg",
+      "word": "màu đỏ",
+      "text": "màu đỏ"
+    },
+    {
+      "key": "reptile.ogg",
+      "word": "loài bò sát",
+      "text": "loài bò sát"
+    },
+    {
+      "key": "rhinoceros.ogg",
+      "word": "tê giác",
+      "text": "tê giác"
+    },
+    {
+      "key": "rice.ogg",
+      "word": "cơm gạo",
+      "text": "cơm gạo"
+    },
+    {
+      "key": "ride.ogg",
+      "word": "cưỡi ngựa",
+      "text": "cưỡi ngựa"
+    },
+    {
+      "key": "rifle.ogg",
+      "word": "khẩu súng trường",
+      "text": "khẩu súng trường"
+    },
+    {
+      "key": "right.ogg",
+      "word": "bên phải",
+      "text": "bên phải"
+    },
+    {
+      "key": "rip.ogg",
+      "word": "xé rách",
+      "text": "xé rách"
+    },
+    {
+      "key": "rise.ogg",
+      "word": "mặt trời mọc",
+      "text": "mặt trời mọc"
+    },
+    {
+      "key": "river.ogg",
+      "word": "dòng sông",
+      "text": "dòng sông"
+    },
+    {
+      "key": "road.ogg",
+      "word": "con đường",
+      "text": "con đường"
+    },
+    {
+      "key": "roast.ogg",
+      "word": "thịt quay",
+      "text": "thịt quay"
+    },
+    {
+      "key": "robe.ogg",
+      "word": "áo choàng tắm",
+      "text": "áo choàng tắm"
+    },
+    {
+      "key": "robot.ogg",
+      "word": "người máy",
+      "text": "người máy"
+    },
+    {
+      "key": "rock.ogg",
+      "word": "tảng đá",
+      "text": "tảng đá"
+    },
+    {
+      "key": "rocket.ogg",
+      "word": "tên lửa",
+      "text": "tên lửa"
+    },
+    {
+      "key": "rolling_pin.ogg",
+      "word": "cây cán bột",
+      "text": "cây cán bột"
+    },
+    {
+      "key": "roof.ogg",
+      "word": "mái nhà",
+      "text": "mái nhà"
+    },
+    {
+      "key": "room.ogg",
+      "word": "căn phòng",
+      "text": "căn phòng"
+    },
+    {
+      "key": "root.ogg",
+      "word": "rễ cây",
+      "text": "rễ cây"
+    },
+    {
+      "key": "rope.ogg",
+      "word": "dây thừng",
+      "text": "dây thừng"
+    },
+    {
+      "key": "rose.ogg",
+      "word": "hoa hồng",
+      "text": "hoa hồng"
+    },
+    {
+      "key": "round.ogg",
+      "word": "tròn xoe",
+      "text": "tròn xoe"
+    },
+    {
+      "key": "rowing.ogg",
+      "word": "chèo thuyền",
+      "text": "chèo thuyền"
+    },
+    {
+      "key": "royal.ogg",
+      "word": "hoàng gia",
+      "text": "hoàng gia"
+    },
+    {
+      "key": "rug.ogg",
+      "word": "tấm thảm",
+      "text": "tấm thảm"
+    },
+    {
+      "key": "run.ogg",
+      "word": "chạy bộ",
+      "text": "chạy bộ"
+    },
+    {
+      "key": "sad.ogg",
+      "word": "buồn bã",
+      "text": "buồn bã"
+    },
+    {
+      "key": "saddle.ogg",
+      "word": "yên ngựa",
+      "text": "yên ngựa"
+    },
+    {
+      "key": "sail.ogg",
+      "word": "cánh buồm",
+      "text": "cánh buồm"
+    },
+    {
+      "key": "sailor.ogg",
+      "word": "thủy thủ",
+      "text": "thủy thủ"
+    },
+    {
+      "key": "salamander.ogg",
+      "word": "kỳ giông",
+      "text": "kỳ giông"
+    },
+    {
+      "key": "salmon.ogg",
+      "word": "cá hồi",
+      "text": "cá hồi"
+    },
+    {
+      "key": "sand.ogg",
+      "word": "cát",
+      "text": "cát"
+    },
+    {
+      "key": "sandals.ogg",
+      "word": "dép quai hậu",
+      "text": "dép quai hậu"
+    },
+    {
+      "key": "sandwich.ogg",
+      "word": "bánh mì kẹp",
+      "text": "bánh mì kẹp"
+    },
+    {
+      "key": "sash.ogg",
+      "word": "dải băng đeo chéo",
+      "text": "dải băng đeo chéo"
+    },
+    {
+      "key": "sauce.ogg",
+      "word": "nước sốt",
+      "text": "nước sốt"
+    },
+    {
+      "key": "sausage.ogg",
+      "word": "xúc xích",
+      "text": "xúc xích"
+    },
+    {
+      "key": "scale.ogg",
+      "word": "cái cân",
+      "text": "cái cân"
+    },
+    {
+      "key": "scar.ogg",
+      "word": "vết sẹo",
+      "text": "vết sẹo"
+    },
+    {
+      "key": "scare.ogg",
+      "word": "dọa sợ",
+      "text": "dọa sợ"
+    },
+    {
+      "key": "scarf.ogg",
+      "word": "khăn quàng cổ",
+      "text": "khăn quàng cổ"
+    },
+    {
+      "key": "school.ogg",
+      "word": "trường học",
+      "text": "trường học"
+    },
+    {
+      "key": "school_bag.ogg",
+      "word": "cặp đi học",
+      "text": "cặp đi học"
+    },
+    {
+      "key": "science.ogg",
+      "word": "khoa học",
+      "text": "khoa học"
+    },
+    {
+      "key": "scissors.ogg",
+      "word": "cái kéo",
+      "text": "cái kéo"
+    },
+    {
+      "key": "scorpion.ogg",
+      "word": "bọ cạp",
+      "text": "bọ cạp"
+    },
+    {
+      "key": "scratch.ogg",
+      "word": "cào xước",
+      "text": "cào xước"
+    },
+    {
+      "key": "scream.ogg",
+      "word": "hét lớn",
+      "text": "hét lớn"
+    },
+    {
+      "key": "screw.ogg",
+      "word": "đinh ốc",
+      "text": "đinh ốc"
+    },
+    {
+      "key": "screwdriver.ogg",
+      "word": "tua-vít",
+      "text": "tua-vít"
+    },
+    {
+      "key": "scribble.ogg",
+      "word": "vẽ nguệch ngoạc",
+      "text": "vẽ nguệch ngoạc"
+    },
+    {
+      "key": "sea.ogg",
+      "word": "biển",
+      "text": "biển"
+    },
+    {
+      "key": "seat.ogg",
+      "word": "chỗ ngồi",
+      "text": "chỗ ngồi"
+    },
+    {
+      "key": "see.ogg",
+      "word": "nhìn thấy",
+      "text": "nhìn thấy"
+    },
+    {
+      "key": "seed.ogg",
+      "word": "hạt giống",
+      "text": "hạt giống"
+    },
+    {
+      "key": "shadow.ogg",
+      "word": "cái bóng",
+      "text": "cái bóng"
+    },
+    {
+      "key": "shake.ogg",
+      "word": "lắc",
+      "text": "lắc"
+    },
+    {
+      "key": "shark.ogg",
+      "word": "cá mập",
+      "text": "cá mập"
+    },
+    {
+      "key": "shave.ogg",
+      "word": "cạo râu",
+      "text": "cạo râu"
+    },
+    {
+      "key": "shed.ogg",
+      "word": "nhà kho nhỏ",
+      "text": "nhà kho nhỏ"
+    },
+    {
+      "key": "sheep.ogg",
+      "word": "con cừu",
+      "text": "con cừu"
+    },
+    {
+      "key": "shelf.ogg",
+      "word": "giá đỡ",
+      "text": "giá đỡ"
+    },
+    {
+      "key": "shell.ogg",
+      "word": "vỏ sò",
+      "text": "vỏ sò"
+    },
+    {
+      "key": "ship.ogg",
+      "word": "tàu thủy",
+      "text": "tàu thủy"
+    },
+    {
+      "key": "shirt.ogg",
+      "word": "áo sơ mi",
+      "text": "áo sơ mi"
+    },
+    {
+      "key": "shoe.ogg",
+      "word": "chiếc giày",
+      "text": "chiếc giày"
+    },
+    {
+      "key": "shoelace.ogg",
+      "word": "dây giày",
+      "text": "dây giày"
+    },
+    {
+      "key": "shop.ogg",
+      "word": "cửa hàng",
+      "text": "cửa hàng"
+    },
+    {
+      "key": "shore.ogg",
+      "word": "bờ biển",
+      "text": "bờ biển"
+    },
+    {
+      "key": "short.ogg",
+      "word": "thấp bé",
+      "text": "thấp bé"
+    },
+    {
+      "key": "shovel.ogg",
+      "word": "cái xẻng",
+      "text": "cái xẻng"
+    },
+    {
+      "key": "shower.ogg",
+      "word": "vòi hoa sen",
+      "text": "vòi hoa sen"
+    },
+    {
+      "key": "shrimp.ogg",
+      "word": "con tôm",
+      "text": "con tôm"
+    },
+    {
+      "key": "shrub.ogg",
+      "word": "cây bụi",
+      "text": "cây bụi"
+    },
+    {
+      "key": "shut.ogg",
+      "word": "đóng lại",
+      "text": "đóng lại"
+    },
+    {
+      "key": "shutter.ogg",
+      "word": "cửa chớp",
+      "text": "cửa chớp"
+    },
+    {
+      "key": "sick.ogg",
+      "word": "bị ốm",
+      "text": "bị ốm"
+    },
+    {
+      "key": "sidewalk.ogg",
+      "word": "vỉa hè",
+      "text": "vỉa hè"
+    },
+    {
+      "key": "sign.ogg",
+      "word": "biển báo",
+      "text": "biển báo"
+    },
+    {
+      "key": "sing.ogg",
+      "word": "ca hát",
+      "text": "ca hát"
+    },
+    {
+      "key": "sink.ogg",
+      "word": "bồn rửa",
+      "text": "bồn rửa"
+    },
+    {
+      "key": "sip.ogg",
+      "word": "nhấp một ngụm",
+      "text": "nhấp một ngụm"
+    },
+    {
+      "key": "sister.ogg",
+      "word": "chị gái",
+      "text": "chị gái"
+    },
+    {
+      "key": "sit.ogg",
+      "word": "ngồi xuống",
+      "text": "ngồi xuống"
+    },
+    {
+      "key": "skate.ogg",
+      "word": "trượt pa-tanh",
+      "text": "trượt pa-tanh"
+    },
+    {
+      "key": "skeleton.ogg",
+      "word": "bộ xương",
+      "text": "bộ xương"
+    },
+    {
+      "key": "ski.ogg",
+      "word": "trượt tuyết",
+      "text": "trượt tuyết"
+    },
+    {
+      "key": "skimmer.ogg",
+      "word": "vá vớt bọt",
+      "text": "vá vớt bọt"
+    },
+    {
+      "key": "skin.ogg",
+      "word": "làn da",
+      "text": "làn da"
+    },
+    {
+      "key": "skirt.ogg",
+      "word": "chân váy",
+      "text": "chân váy"
+    },
+    {
+      "key": "skunk.ogg",
+      "word": "chồn hôi",
+      "text": "chồn hôi"
+    },
+    {
+      "key": "sky.ogg",
+      "word": "bầu trời",
+      "text": "bầu trời"
+    },
+    {
+      "key": "slam.ogg",
+      "word": "đóng sầm cửa",
+      "text": "đóng sầm cửa"
+    },
+    {
+      "key": "sled.ogg",
+      "word": "xe trượt tuyết",
+      "text": "xe trượt tuyết"
+    },
+    {
+      "key": "sleep.ogg",
+      "word": "ngủ say",
+      "text": "ngủ say"
+    },
+    {
+      "key": "sleeve.ogg",
+      "word": "tay áo",
+      "text": "tay áo"
+    },
+    {
+      "key": "sleigh.ogg",
+      "word": "xe kéo tuyết",
+      "text": "xe kéo tuyết"
+    },
+    {
+      "key": "slide.ogg",
+      "word": "cầu trượt",
+      "text": "cầu trượt"
+    },
+    {
+      "key": "slim.ogg",
+      "word": "thanh mảnh",
+      "text": "thanh mảnh"
+    },
+    {
+      "key": "slime.ogg",
+      "word": "chất nhờn",
+      "text": "chất nhờn"
+    },
+    {
+      "key": "slippers.ogg",
+      "word": "dép đi trong nhà",
+      "text": "dép đi trong nhà"
+    },
+    {
+      "key": "slope.ogg",
+      "word": "sườn dốc",
+      "text": "sườn dốc"
+    },
+    {
+      "key": "sloppy.ogg",
+      "word": "luộm thuộm",
+      "text": "luộm thuộm"
+    },
+    {
+      "key": "slot.ogg",
+      "word": "khe cắm",
+      "text": "khe cắm"
+    },
+    {
+      "key": "sloth.ogg",
+      "word": "con lười",
+      "text": "con lười"
+    },
+    {
+      "key": "slug.ogg",
+      "word": "con sên trần",
+      "text": "con sên trần"
+    },
+    {
+      "key": "small.ogg",
+      "word": "nhỏ bé",
+      "text": "nhỏ bé"
+    },
+    {
+      "key": "smell.ogg",
+      "word": "ngửi mùi",
+      "text": "ngửi mùi"
+    },
+    {
+      "key": "smile.ogg",
+      "word": "nụ cười",
+      "text": "nụ cười"
+    },
+    {
+      "key": "smock.ogg",
+      "word": "áo choàng bảo hộ",
+      "text": "áo choàng bảo hộ"
+    },
+    {
+      "key": "smoke.ogg",
+      "word": "khói",
+      "text": "khói"
+    },
+    {
+      "key": "smooch.ogg",
+      "word": "hôn âu yếm",
+      "text": "hôn âu yếm"
+    },
+    {
+      "key": "snack.ogg",
+      "word": "bữa ăn nhẹ",
+      "text": "bữa ăn nhẹ"
+    },
+    {
+      "key": "snail.ogg",
+      "word": "con ốc sên",
+      "text": "con ốc sên"
+    },
+    {
+      "key": "snake.ogg",
+      "word": "con rắn",
+      "text": "con rắn"
+    },
+    {
+      "key": "sneaker.ogg",
+      "word": "giày thể thao",
+      "text": "giày thể thao"
+    },
+    {
+      "key": "sniff.ogg",
+      "word": "hít hà",
+      "text": "hít hà"
+    },
+    {
+      "key": "snow.ogg",
+      "word": "tuyết rơi",
+      "text": "tuyết rơi"
+    },
+    {
+      "key": "soap.ogg",
+      "word": "xà phòng",
+      "text": "xà phòng"
+    },
+    {
+      "key": "sob.ogg",
+      "word": "khóc nức nở",
+      "text": "khóc nức nở"
+    },
+    {
+      "key": "sock.ogg",
+      "word": "chiếc vớ",
+      "text": "chiếc vớ"
+    },
+    {
+      "key": "soldier.ogg",
+      "word": "chú bộ đội",
+      "text": "chú bộ đội"
+    },
+    {
+      "key": "sole.ogg",
+      "word": "cá bơn",
+      "text": "cá bơn"
+    },
+    {
+      "key": "sole_shoe.ogg",
+      "word": "đế giày",
+      "text": "đế giày"
+    },
+    {
+      "key": "son.ogg",
+      "word": "con trai",
+      "text": "con trai"
+    },
+    {
+      "key": "soup.ogg",
+      "word": "món súp",
+      "text": "món súp"
+    },
+    {
+      "key": "spade.ogg",
+      "word": "cái xẻng nhỏ",
+      "text": "cái xẻng nhỏ"
+    },
+    {
+      "key": "spaghetti.ogg",
+      "word": "mì ý",
+      "text": "mì ý"
+    },
+    {
+      "key": "spark.ogg",
+      "word": "tia lửa",
+      "text": "tia lửa"
+    },
+    {
+      "key": "sparrow.ogg",
+      "word": "chim sẻ",
+      "text": "chim sẻ"
+    },
+    {
+      "key": "spatula.ogg",
+      "word": "cái xẻng lật thức ăn",
+      "text": "cái xẻng lật thức ăn"
+    },
+    {
+      "key": "speak.ogg",
+      "word": "nói chuyện",
+      "text": "nói chuyện"
+    },
+    {
+      "key": "spear.ogg",
+      "word": "ngọn giáo",
+      "text": "ngọn giáo"
+    },
+    {
+      "key": "spice.ogg",
+      "word": "gia vị",
+      "text": "gia vị"
+    },
+    {
+      "key": "spider.ogg",
+      "word": "con nhện",
+      "text": "con nhện"
+    },
+    {
+      "key": "spider_web.ogg",
+      "word": "mạng nhện",
+      "text": "mạng nhện"
+    },
+    {
+      "key": "spike.ogg",
+      "word": "gai nhọn",
+      "text": "gai nhọn"
+    },
+    {
+      "key": "spill.ogg",
+      "word": "làm đổ",
+      "text": "làm đổ"
+    },
+    {
+      "key": "spinach.ogg",
+      "word": "rau chân vịt",
+      "text": "rau chân vịt"
+    },
+    {
+      "key": "spine.ogg",
+      "word": "xương sống",
+      "text": "xương sống"
+    },
+    {
+      "key": "spinning_top.ogg",
+      "word": "con quay",
+      "text": "con quay"
+    },
+    {
+      "key": "splash.ogg",
+      "word": "bắn nước tung tóe",
+      "text": "bắn nước tung tóe"
+    },
+    {
+      "key": "splatter.ogg",
+      "word": "văng tung tóe",
+      "text": "văng tung tóe"
+    },
+    {
+      "key": "sponge.ogg",
+      "word": "miếng bọt biển",
+      "text": "miếng bọt biển"
+    },
+    {
+      "key": "spool.ogg",
+      "word": "ống chỉ",
+      "text": "ống chỉ"
+    },
+    {
+      "key": "spoon.ogg",
+      "word": "cái muỗng",
+      "text": "cái muỗng"
+    },
+    {
+      "key": "sport.ogg",
+      "word": "thể thao",
+      "text": "thể thao"
+    },
+    {
+      "key": "spot.ogg",
+      "word": "đốm tròn",
+      "text": "đốm tròn"
+    },
+    {
+      "key": "spray.ogg",
+      "word": "xịt nước",
+      "text": "xịt nước"
+    },
+    {
+      "key": "spread.ogg",
+      "word": "phết bơ",
+      "text": "phết bơ"
+    },
+    {
+      "key": "spring.ogg",
+      "word": "mùa xuân",
+      "text": "mùa xuân"
+    },
+    {
+      "key": "spring_season.ogg",
+      "word": "mùa xuân",
+      "text": "mùa xuân"
+    },
+    {
+      "key": "sprinkle.ogg",
+      "word": "rắc hạt",
+      "text": "rắc hạt"
+    },
+    {
+      "key": "square.ogg",
+      "word": "hình vuông",
+      "text": "hình vuông"
+    },
+    {
+      "key": "squash.ogg",
+      "word": "trái bí đỏ",
+      "text": "trái bí đỏ"
+    },
+    {
+      "key": "squat.ogg",
+      "word": "ngồi xổm",
+      "text": "ngồi xổm"
+    },
+    {
+      "key": "squid.ogg",
+      "word": "con mực",
+      "text": "con mực"
+    },
+    {
+      "key": "squirrel.ogg",
+      "word": "con sóc",
+      "text": "con sóc"
+    },
+    {
+      "key": "squirt.ogg",
+      "word": "phun nước",
+      "text": "phun nước"
+    },
+    {
+      "key": "stack.ogg",
+      "word": "chồng sách",
+      "text": "chồng sách"
+    },
+    {
+      "key": "stage.ogg",
+      "word": "sân khấu",
+      "text": "sân khấu"
+    },
+    {
+      "key": "staircase.ogg",
+      "word": "cầu thang",
+      "text": "cầu thang"
+    },
+    {
+      "key": "stamp.ogg",
+      "word": "con tem",
+      "text": "con tem"
+    },
+    {
+      "key": "stand.ogg",
+      "word": "đứng lên",
+      "text": "đứng lên"
+    },
+    {
+      "key": "star.ogg",
+      "word": "ngôi sao",
+      "text": "ngôi sao"
+    },
+    {
+      "key": "stare.ogg",
+      "word": "nhìn chằm chằm",
+      "text": "nhìn chằm chằm"
+    },
+    {
+      "key": "starfish.ogg",
+      "word": "sao biển",
+      "text": "sao biển"
+    },
+    {
+      "key": "steam.ogg",
+      "word": "hơi nước",
+      "text": "hơi nước"
+    },
+    {
+      "key": "steep.ogg",
+      "word": "dốc đứng",
+      "text": "dốc đứng"
+    },
+    {
+      "key": "steeple.ogg",
+      "word": "tháp chuông",
+      "text": "tháp chuông"
+    },
+    {
+      "key": "stem.ogg",
+      "word": "thân cây",
+      "text": "thân cây"
+    },
+    {
+      "key": "step.ogg",
+      "word": "bậc thang",
+      "text": "bậc thang"
+    },
+    {
+      "key": "stew.ogg",
+      "word": "món hầm",
+      "text": "món hầm"
+    },
+    {
+      "key": "stick.ogg",
+      "word": "que củi",
+      "text": "que củi"
+    },
+    {
+      "key": "sting.ogg",
+      "word": "chích nọc",
+      "text": "chích nọc"
+    },
+    {
+      "key": "stinky.ogg",
+      "word": "bốc mùi hôi",
+      "text": "bốc mùi hôi"
+    },
+    {
+      "key": "stitch.ogg",
+      "word": "mũi khâu",
+      "text": "mũi khâu"
+    },
+    {
+      "key": "stomach.ogg",
+      "word": "dạ dày",
+      "text": "dạ dày"
+    },
+    {
+      "key": "stone.ogg",
+      "word": "hòn đá",
+      "text": "hòn đá"
+    },
+    {
+      "key": "stop.ogg",
+      "word": "dừng lại",
+      "text": "dừng lại"
+    },
+    {
+      "key": "store.ogg",
+      "word": "cửa hàng",
+      "text": "cửa hàng"
+    },
+    {
+      "key": "stove.ogg",
+      "word": "bếp lửa",
+      "text": "bếp lửa"
+    },
+    {
+      "key": "straight.ogg",
+      "word": "thẳng tắp",
+      "text": "thẳng tắp"
+    },
+    {
+      "key": "strainer.ogg",
+      "word": "rây lọc",
+      "text": "rây lọc"
+    },
+    {
+      "key": "straw.ogg",
+      "word": "ống hút",
+      "text": "ống hút"
+    },
+    {
+      "key": "strawberry.ogg",
+      "word": "trái dâu tây",
+      "text": "trái dâu tây"
+    },
+    {
+      "key": "stream.ogg",
+      "word": "dòng suối",
+      "text": "dòng suối"
+    },
+    {
+      "key": "street.ogg",
+      "word": "đường phố",
+      "text": "đường phố"
+    },
+    {
+      "key": "stretch.ogg",
+      "word": "vươn vai",
+      "text": "vươn vai"
+    },
+    {
+      "key": "string.ogg",
+      "word": "sợi dây",
+      "text": "sợi dây"
+    },
+    {
+      "key": "stripe.ogg",
+      "word": "sọc kẻ",
+      "text": "sọc kẻ"
+    },
+    {
+      "key": "strong.ogg",
+      "word": "khỏe mạnh",
+      "text": "khỏe mạnh"
+    },
+    {
+      "key": "student.ogg",
+      "word": "học sinh",
+      "text": "học sinh"
+    },
+    {
+      "key": "study.ogg",
+      "word": "học bài",
+      "text": "học bài"
+    },
+    {
+      "key": "stump.ogg",
+      "word": "gốc cây",
+      "text": "gốc cây"
+    },
+    {
+      "key": "sugar.ogg",
+      "word": "đường ăn",
+      "text": "đường ăn"
+    },
+    {
+      "key": "suit.ogg",
+      "word": "bộ com-lê",
+      "text": "bộ com-lê"
+    },
+    {
+      "key": "suitcase.ogg",
+      "word": "va li",
+      "text": "va li"
+    },
+    {
+      "key": "summer.ogg",
+      "word": "mùa hè",
+      "text": "mùa hè"
+    },
+    {
+      "key": "summit.ogg",
+      "word": "đỉnh núi",
+      "text": "đỉnh núi"
+    },
+    {
+      "key": "sun.ogg",
+      "word": "mặt trời",
+      "text": "mặt trời"
+    },
+    {
+      "key": "swan.ogg",
+      "word": "thiên nga",
+      "text": "thiên nga"
+    },
+    {
+      "key": "sweat.ogg",
+      "word": "mồ hôi",
+      "text": "mồ hôi"
+    },
+    {
+      "key": "sweatshirt.ogg",
+      "word": "áo nỉ chui đầu",
+      "text": "áo nỉ chui đầu"
+    },
+    {
+      "key": "swim.ogg",
+      "word": "bơi lội",
+      "text": "bơi lội"
+    },
+    {
+      "key": "table.ogg",
+      "word": "cái bàn",
+      "text": "cái bàn"
+    },
+    {
+      "key": "tablecloth.ogg",
+      "word": "khăn trải bàn",
+      "text": "khăn trải bàn"
+    },
+    {
+      "key": "tadpole.ogg",
+      "word": "nòng nọc",
+      "text": "nòng nọc"
+    },
+    {
+      "key": "tag.ogg",
+      "word": "thẻ nhãn",
+      "text": "thẻ nhãn"
+    },
+    {
+      "key": "tail.ogg",
+      "word": "cái đuôi",
+      "text": "cái đuôi"
+    },
+    {
+      "key": "tall.ogg",
+      "word": "cao lớn",
+      "text": "cao lớn"
+    },
+    {
+      "key": "tape_measure.ogg",
+      "word": "thước dây",
+      "text": "thước dây"
+    },
+    {
+      "key": "taxi.ogg",
+      "word": "xe tắc-xi",
+      "text": "xe tắc-xi"
+    },
+    {
+      "key": "teach.ogg",
+      "word": "dạy học",
+      "text": "dạy học"
+    },
+    {
+      "key": "teacher.ogg",
+      "word": "cô giáo",
+      "text": "cô giáo"
+    },
+    {
+      "key": "tear.ogg",
+      "word": "xé rách",
+      "text": "xé rách"
+    },
+    {
+      "key": "teddy.ogg",
+      "word": "gấu bông",
+      "text": "gấu bông"
+    },
+    {
+      "key": "teeth.ogg",
+      "word": "hàm răng",
+      "text": "hàm răng"
+    },
+    {
+      "key": "television.ogg",
+      "word": "ti vi",
+      "text": "ti vi"
+    },
+    {
+      "key": "temple.ogg",
+      "word": "ngôi đền",
+      "text": "ngôi đền"
+    },
+    {
+      "key": "tennis.ogg",
+      "word": "quần vợt",
+      "text": "quần vợt"
+    },
+    {
+      "key": "tent.ogg",
+      "word": "lều cắm trại",
+      "text": "lều cắm trại"
+    },
+    {
+      "key": "text.ogg",
+      "word": "đoạn văn",
+      "text": "đoạn văn"
+    },
+    {
+      "key": "thick.ogg",
+      "word": "dày dặn",
+      "text": "dày dặn"
+    },
+    {
+      "key": "thief.ogg",
+      "word": "kẻ trộm",
+      "text": "kẻ trộm"
+    },
+    {
+      "key": "thigh.ogg",
+      "word": "bắp đùi",
+      "text": "bắp đùi"
+    },
+    {
+      "key": "think.ogg",
+      "word": "suy nghĩ",
+      "text": "suy nghĩ"
+    },
+    {
+      "key": "thread.ogg",
+      "word": "cuộn chỉ",
+      "text": "cuộn chỉ"
+    },
+    {
+      "key": "throat.ogg",
+      "word": "cổ họng",
+      "text": "cổ họng"
+    },
+    {
+      "key": "throw.ogg",
+      "word": "ném bóng",
+      "text": "ném bóng"
+    },
+    {
+      "key": "thumb.ogg",
+      "word": "ngón tay cái",
+      "text": "ngón tay cái"
+    },
+    {
+      "key": "tick.ogg",
+      "word": "con bọ ve",
+      "text": "con bọ ve"
+    },
+    {
+      "key": "ticket.ogg",
+      "word": "vé vào cổng",
+      "text": "vé vào cổng"
+    },
+    {
+      "key": "tiger.ogg",
+      "word": "con hổ",
+      "text": "con hổ"
+    },
+    {
+      "key": "time.ogg",
+      "word": "thời gian",
+      "text": "thời gian"
+    },
+    {
+      "key": "tin.ogg",
+      "word": "hộp thiếc",
+      "text": "hộp thiếc"
+    },
+    {
+      "key": "tire.ogg",
+      "word": "lốp xe",
+      "text": "lốp xe"
+    },
+    {
+      "key": "tired.ogg",
+      "word": "mệt mỏi",
+      "text": "mệt mỏi"
+    },
+    {
+      "key": "tissue.ogg",
+      "word": "khăn giấy",
+      "text": "khăn giấy"
+    },
+    {
+      "key": "to_drink.ogg",
+      "word": "uống nước",
+      "text": "uống nước"
+    },
+    {
+      "key": "toad.ogg",
+      "word": "con cóc",
+      "text": "con cóc"
+    },
+    {
+      "key": "toaster.ogg",
+      "word": "máy nướng bánh mì",
+      "text": "máy nướng bánh mì"
+    },
+    {
+      "key": "toe.ogg",
+      "word": "ngón chân",
+      "text": "ngón chân"
+    },
+    {
+      "key": "toilet.ogg",
+      "word": "nhà vệ sinh",
+      "text": "nhà vệ sinh"
+    },
+    {
+      "key": "tomatoe.ogg",
+      "word": "trái cà chua",
+      "text": "trái cà chua"
+    },
+    {
+      "key": "tongs.ogg",
+      "word": "cái kẹp thức ăn",
+      "text": "cái kẹp thức ăn"
+    },
+    {
+      "key": "tongue.ogg",
+      "word": "cái lưỡi",
+      "text": "cái lưỡi"
+    },
+    {
+      "key": "tool.ogg",
+      "word": "dụng cụ",
+      "text": "dụng cụ"
+    },
+    {
+      "key": "top.ogg",
+      "word": "đỉnh chóp",
+      "text": "đỉnh chóp"
+    },
+    {
+      "key": "torch.ogg",
+      "word": "ngọn đuốc",
+      "text": "ngọn đuốc"
+    },
+    {
+      "key": "touch.ogg",
+      "word": "chạm vào",
+      "text": "chạm vào"
+    },
+    {
+      "key": "towel.ogg",
+      "word": "khăn tắm",
+      "text": "khăn tắm"
+    },
+    {
+      "key": "toy.ogg",
+      "word": "đồ chơi",
+      "text": "đồ chơi"
+    },
+    {
+      "key": "trail.ogg",
+      "word": "đường mòn",
+      "text": "đường mòn"
+    },
+    {
+      "key": "train.ogg",
+      "word": "tàu hỏa",
+      "text": "tàu hỏa"
+    },
+    {
+      "key": "train_station.ogg",
+      "word": "nhà ga tàu hỏa",
+      "text": "nhà ga tàu hỏa"
+    },
+    {
+      "key": "trap.ogg",
+      "word": "cái bẫy",
+      "text": "cái bẫy"
+    },
+    {
+      "key": "trash.ogg",
+      "word": "thùng rác",
+      "text": "thùng rác"
+    },
+    {
+      "key": "tray.ogg",
+      "word": "cái khay",
+      "text": "cái khay"
+    },
+    {
+      "key": "treat.ogg",
+      "word": "đãi tiệc",
+      "text": "đãi tiệc"
+    },
+    {
+      "key": "tree.ogg",
+      "word": "cây xanh",
+      "text": "cây xanh"
+    },
+    {
+      "key": "triangle.ogg",
+      "word": "hình tam giác",
+      "text": "hình tam giác"
+    },
+    {
+      "key": "tribe.ogg",
+      "word": "bộ lạc",
+      "text": "bộ lạc"
+    },
+    {
+      "key": "trip.ogg",
+      "word": "chuyến đi chơi",
+      "text": "chuyến đi chơi"
+    },
+    {
+      "key": "truck.ogg",
+      "word": "xe tải",
+      "text": "xe tải"
+    },
+    {
+      "key": "tube.ogg",
+      "word": "cái ống",
+      "text": "cái ống"
+    },
+    {
+      "key": "tulip.ogg",
+      "word": "hoa uất kim hương",
+      "text": "hoa uất kim hương"
+    },
+    {
+      "key": "tune.ogg",
+      "word": "giai điệu",
+      "text": "giai điệu"
+    },
+    {
+      "key": "turkey.ogg",
+      "word": "gà tây",
+      "text": "gà tây"
+    },
+    {
+      "key": "turnip.ogg",
+      "word": "củ cải tròn",
+      "text": "củ cải tròn"
+    },
+    {
+      "key": "turtle.ogg",
+      "word": "con rùa",
+      "text": "con rùa"
+    },
+    {
+      "key": "tusk.ogg",
+      "word": "ngà voi",
+      "text": "ngà voi"
+    },
+    {
+      "key": "twin_boys.ogg",
+      "word": "hai bé trai sinh đôi",
+      "text": "hai bé trai sinh đôi"
+    },
+    {
+      "key": "twin_girls.ogg",
+      "word": "hai bé gái sinh đôi",
+      "text": "hai bé gái sinh đôi"
+    },
+    {
+      "key": "umbrella.ogg",
+      "word": "cây dù",
+      "text": "cây dù"
+    },
+    {
+      "key": "under.ogg",
+      "word": "ở dưới",
+      "text": "ở dưới"
+    },
+    {
+      "key": "uniform.ogg",
+      "word": "đồng phục",
+      "text": "đồng phục"
+    },
+    {
+      "key": "van.ogg",
+      "word": "xe tải nhỏ",
+      "text": "xe tải nhỏ"
+    },
+    {
+      "key": "vapor.ogg",
+      "word": "hơi nước",
+      "text": "hơi nước"
+    },
+    {
+      "key": "vase.ogg",
+      "word": "bình hoa",
+      "text": "bình hoa"
+    },
+    {
+      "key": "vegetable.ogg",
+      "word": "rau củ",
+      "text": "rau củ"
+    },
+    {
+      "key": "vein.ogg",
+      "word": "tĩnh mạch",
+      "text": "tĩnh mạch"
+    },
+    {
+      "key": "verdure.ogg",
+      "word": "cây cỏ xanh tươi",
+      "text": "cây cỏ xanh tươi"
+    },
+    {
+      "key": "vest.ogg",
+      "word": "áo ghi-lê",
+      "text": "áo ghi-lê"
+    },
+    {
+      "key": "vet.ogg",
+      "word": "bác sĩ thú y",
+      "text": "bác sĩ thú y"
+    },
+    {
+      "key": "viper.ogg",
+      "word": "rắn lục",
+      "text": "rắn lục"
+    },
+    {
+      "key": "vowel.ogg",
+      "word": "nguyên âm",
+      "text": "nguyên âm"
+    },
+    {
+      "key": "vulture.ogg",
+      "word": "kền kền",
+      "text": "kền kền"
+    },
+    {
+      "key": "wag.ogg",
+      "word": "vẫy đuôi",
+      "text": "vẫy đuôi"
+    },
+    {
+      "key": "walk.ogg",
+      "word": "đi bộ",
+      "text": "đi bộ"
+    },
+    {
+      "key": "wall.ogg",
+      "word": "bức tường",
+      "text": "bức tường"
+    },
+    {
+      "key": "walnut.ogg",
+      "word": "trái óc chó",
+      "text": "trái óc chó"
+    },
+    {
+      "key": "wart.ogg",
+      "word": "mụn cóc",
+      "text": "mụn cóc"
+    },
+    {
+      "key": "wash.ogg",
+      "word": "rửa tay",
+      "text": "rửa tay"
+    },
+    {
+      "key": "wasp.ogg",
+      "word": "ong bắp cày",
+      "text": "ong bắp cày"
+    },
+    {
+      "key": "watch.ogg",
+      "word": "đồng hồ đeo tay",
+      "text": "đồng hồ đeo tay"
+    },
+    {
+      "key": "water.ogg",
+      "word": "nước uống",
+      "text": "nước uống"
+    },
+    {
+      "key": "wave.ogg",
+      "word": "sóng biển",
+      "text": "sóng biển"
+    },
+    {
+      "key": "wedding.ogg",
+      "word": "đám cưới",
+      "text": "đám cưới"
+    },
+    {
+      "key": "wedge.ogg",
+      "word": "cái nêm",
+      "text": "cái nêm"
+    },
+    {
+      "key": "weight.ogg",
+      "word": "quả cân",
+      "text": "quả cân"
+    },
+    {
+      "key": "wet.ogg",
+      "word": "ướt sũng",
+      "text": "ướt sũng"
+    },
+    {
+      "key": "whale.ogg",
+      "word": "cá voi",
+      "text": "cá voi"
+    },
+    {
+      "key": "wheat.ogg",
+      "word": "lúa mì",
+      "text": "lúa mì"
+    },
+    {
+      "key": "wheel.ogg",
+      "word": "bánh xe",
+      "text": "bánh xe"
+    },
+    {
+      "key": "whisk.ogg",
+      "word": "cây đánh trứng",
+      "text": "cây đánh trứng"
+    },
+    {
+      "key": "whisper.ogg",
+      "word": "thì thầm",
+      "text": "thì thầm"
+    },
+    {
+      "key": "white.ogg",
+      "word": "màu trắng",
+      "text": "màu trắng"
+    },
+    {
+      "key": "wide.ogg",
+      "word": "rộng lớn",
+      "text": "rộng lớn"
+    },
+    {
+      "key": "wife.ogg",
+      "word": "người vợ",
+      "text": "người vợ"
+    },
+    {
+      "key": "wig.ogg",
+      "word": "tóc giả",
+      "text": "tóc giả"
+    },
+    {
+      "key": "win.ogg",
+      "word": "chiến thắng",
+      "text": "chiến thắng"
+    },
+    {
+      "key": "wind.ogg",
+      "word": "gió thổi",
+      "text": "gió thổi"
+    },
+    {
+      "key": "window.ogg",
+      "word": "cửa sổ",
+      "text": "cửa sổ"
+    },
+    {
+      "key": "window_glass.ogg",
+      "word": "kính cửa sổ",
+      "text": "kính cửa sổ"
+    },
+    {
+      "key": "wing.ogg",
+      "word": "cánh chim",
+      "text": "cánh chim"
+    },
+    {
+      "key": "winter.ogg",
+      "word": "mùa đông",
+      "text": "mùa đông"
+    },
+    {
+      "key": "wolf.ogg",
+      "word": "chó sói",
+      "text": "chó sói"
+    },
+    {
+      "key": "woman.ogg",
+      "word": "người phụ nữ",
+      "text": "người phụ nữ"
+    },
+    {
+      "key": "wood.ogg",
+      "word": "khúc gỗ",
+      "text": "khúc gỗ"
+    },
+    {
+      "key": "word.ogg",
+      "word": "từ ngữ",
+      "text": "từ ngữ"
+    },
+    {
+      "key": "worker.ogg",
+      "word": "công nhân",
+      "text": "công nhân"
+    },
+    {
+      "key": "world.ogg",
+      "word": "thế giới",
+      "text": "thế giới"
+    },
+    {
+      "key": "wreath.ogg",
+      "word": "vòng hoa",
+      "text": "vòng hoa"
+    },
+    {
+      "key": "wrench.ogg",
+      "word": "cờ-lê",
+      "text": "cờ-lê"
+    },
+    {
+      "key": "wrist.ogg",
+      "word": "cổ tay",
+      "text": "cổ tay"
+    },
+    {
+      "key": "write.ogg",
+      "word": "viết chữ",
+      "text": "viết chữ"
+    },
+    {
+      "key": "yellow.ogg",
+      "word": "màu vàng",
+      "text": "màu vàng"
+    },
+    {
+      "key": "yogurt.ogg",
+      "word": "sữa chua",
+      "text": "sữa chua"
+    },
+    {
+      "key": "yum.ogg",
+      "word": "ngon tuyệt",
+      "text": "ngon tuyệt"
+    },
+    {
+      "key": "zebra.ogg",
+      "word": "ngựa vằn",
+      "text": "ngựa vằn"
+    },
+    {
+      "key": "zipper.ogg",
+      "word": "khóa kéo",
+      "text": "khóa kéo"
+    },
+    {
+      "key": "zoo.ogg",
+      "word": "vườn bách thú",
+      "text": "vườn bách thú"
+    }
+  ]
+}

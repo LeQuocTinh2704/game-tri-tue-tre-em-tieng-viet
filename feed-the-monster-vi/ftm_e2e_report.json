@@ -1,0 +1,144 @@
+{
+  "total": 16,
+  "passed": 15,
+  "failed": 0,
+  "skipped": 1,
+  "per_apk": {
+    "shared": {
+      "PASS": 1,
+      "FAIL": 0,
+      "SKIP": 0
+    },
+    "ftm": {
+      "PASS": 14,
+      "FAIL": 0,
+      "SKIP": 1
+    }
+  },
+  "results": [
+    {
+      "check_id": "T1.PKG.05",
+      "apk_key": "shared",
+      "tier": 1,
+      "status": "PASS",
+      "message": "Zero excluded games or stray .idsig files in C:\\Users\\ADMIN\\.gemini\\antigravity\\scratch\\kids_games_vi"
+    },
+    {
+      "check_id": "T1.FTM.EXISTS",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "FeedTheMonster_v1.8.0_vi.apk (24,977,169 B)"
+    },
+    {
+      "check_id": "T1.FTM.PKG.01",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "zipalign OK (281 entries, 245 stored)"
+    },
+    {
+      "check_id": "T1.FTM.PKG.02",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "v1+v2+v3 verified, 1 signer (5d008cf7aec5...)",
+      "details": {
+        "rc": 0,
+        "verifies": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "num_signers": 1,
+        "cert_sha256": "5d008cf7aec583d7d477023b7ac4ddb41b4719fd05b4d6feb9313c031a145ec9"
+      }
+    },
+    {
+      "check_id": "T1.FTM.PKG.03",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "package=vn.kids.feedthemonster, targetSdk=33, activity=vn.kids.feedthemonster.MainActivity"
+    },
+    {
+      "check_id": "T1.FTM.01",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "web_root='assets/www/', json=assets/www/lang/vietnamese/ftm_vietnamese.json, 1 JS file(s), lang=['vietnamese']"
+    },
+    {
+      "check_id": "T2.FTM.01",
+      "apk_key": "ftm",
+      "tier": 2,
+      "status": "PASS",
+      "message": "0 remote URLs, 96 unique local MP3s (391 refs) resolved under 'assets/www/'"
+    },
+    {
+      "check_id": "T2.FTM.02",
+      "apk_key": "ftm",
+      "tier": 2,
+      "status": "PASS",
+      "message": "96 MP3s decoded cleanly (44100Hz mono) with 96 unique hashes"
+    },
+    {
+      "check_id": "T2.FTM.03",
+      "apk_key": "ftm",
+      "tier": 2,
+      "status": "PASS",
+      "message": "FeedbackTexts capitalized, 77 levels valid, L0 segments disjoint/unique, 100% NFC"
+    },
+    {
+      "check_id": "T2.FTM.04",
+      "apk_key": "ftm",
+      "tier": 2,
+      "status": "PASS",
+      "message": "NotoSans-Regular.ttf covers all 146 VN chars"
+    },
+    {
+      "check_id": "FTM-T3-01",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "Resolved web_root='assets/www/' with index.html and single locale ['vietnamese']"
+    },
+    {
+      "check_id": "FTM-T3-02",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "96 local audio refs resolved; 0 remote URLs; 3 OtherAudios decoded"
+    },
+    {
+      "check_id": "FTM-T3-03",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "FeedbackTexts capitalized, L0 segments disjoint/unique, 100% NFC"
+    },
+    {
+      "check_id": "FTM-T3-04",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "0 telemetry/Workbox CDN/remote URLs across HTML, JS, and classes.dex"
+    },
+    {
+      "check_id": "FTM-T3-05",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "Vietnamese default literal present, Atma-SemiBold removed, NotoSans-Regular covers VN"
+    },
+    {
+      "check_id": "T4.FTM.SMOKE",
+      "apk_key": "ftm",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    }
+  ],
+  "kids_dir": "C:\\Users\\ADMIN\\.gemini\\antigravity\\scratch\\kids_games_vi",
+  "apk": "ftm",
+  "tier": "all"
+}

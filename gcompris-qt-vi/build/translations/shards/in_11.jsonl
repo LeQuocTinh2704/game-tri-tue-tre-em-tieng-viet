@@ -1,0 +1,240 @@
+{"i": 2162, "c": "GCCreationHandler", "s": "No", "fr": "Non"}
+{"i": 2163, "c": "GCCreationHandler", "s": "Open folder", "fr": "Ouvrir le dossier"}
+{"i": 2164, "c": "GCCreationHandler", "s": "Save", "fr": "Enregistrer"}
+{"i": 2165, "c": "GCCreationHandler", "s": "Saved successfully!", "fr": "Enregistrement effectué avec succès"}
+{"i": 2166, "c": "GCCreationHandler", "s": "Search", "fr": "Rechercher"}
+{"i": 2167, "c": "GCCreationHandler", "s": "Unable to delete the file!", "fr": "Impossible de supprimer le fichier !"}
+{"i": 2168, "c": "GCCreationHandler", "s": "Yes", "fr": "Oui"}
+{"i": 2169, "c": "GeometryTool", "s": "Rounded Corners", "fr": "Bords arrondis"}
+{"i": 2170, "c": "GeometryToolPanel", "s": "Geometry Tools", "fr": "Outils de géométrie"}
+{"i": 2171, "c": "GradientTool", "s": "Inner Circle Size", "fr": "Taille du cercle intérieur"}
+{"i": 2172, "c": "GradientToolPanel", "s": "Gradient Tools", "fr": "Outils de dégradé"}
+{"i": 2173, "c": "GraduatedLineRead", "s": "Find the requested number.", "fr": "Trouve le nombre demandé."}
+{"i": 2174, "c": "GraduatedLineUse", "s": "Place the given number on the graduated line.", "fr": "Place le nombre donné sur la ligne graduée."}
+{"i": 2175, "c": "GrammarAnalysis", "s": "Find all the words corresponding to the requested grammatical classes.", "fr": "Trouve tous les mots correspondants aux classes grammaticales demandées."}
+{"i": 2176, "c": "GrammarAnalysis", "s": "Grammatical analysis", "fr": "Analyse grammaticale"}
+{"i": 2177, "c": "GrammarAnalysis", "s": "Learn to identify grammatical classes.", "fr": "Apprends à identifier les classes grammaticales."}
+{"i": 2178, "c": "GrammarAnalysis", "s": "Leave the box blank if no class matches.", "fr": "Laisse la case vide si aucune classe ne correspond."}
+{"i": 2179, "c": "GrammarAnalysis", "s": "Select a grammatical class from the list, then select the box under a word and assign it the class.", "fr": "Sélectionne une classe grammaticale dans la liste, puis sélectionne la case sous un mot pour lui attribuer cette classe."}
+{"i": 2180, "c": "GrammarClasses", "s": "Find all the words corresponding to the requested grammatical class.", "fr": "Trouve tous les mots correspondants à la classe grammaticale demandée."}
+{"i": 2181, "c": "GrammarClasses", "s": "Grammatical classes", "fr": "Classes grammaticales"}
+{"i": 2182, "c": "GrammarClasses", "s": "Learn to identify grammatical classes.", "fr": "Apprends à identifier les classes grammaticales."}
+{"i": 2183, "c": "GrammarClasses", "s": "Leave the box blank if the class doesn't match.", "fr": "Laisse la case vide si la classe ne correspond pas."}
+{"i": 2184, "c": "GrammarClasses", "s": "Select the grammatical class from the list, then select the box under a word and assign it the class.", "fr": "Choisis la classe grammaticale dans la liste, puis choisis une case sous un mot et attribue lui la classe."}
+{"i": 2185, "c": "Gravity", "s": "But as this force is inversely proportional to the square of the distance between the two interacting objects, more distance will result in weaker gravitational force.", "fr": "Mais cette force est inversement proportionnelle à la distance qui sépare les deux objets, elle diminue rapidement avec l'augmentation de cette distance."}
+{"i": 2186, "c": "Gravity", "s": "Gravity is universal and Newton's law of universal gravitation extends gravity beyond earth. This force of gravitational attraction is directly dependent upon the mass of both objects and inversely proportional to the square of the distance between their centers.", "fr": "La gravité est universelle et la loi de Newton de la gravitation universelle s'étend au-delà de la terre. Cette force d'attraction gravitationnelle entre deux objets dépend directement de leurs masses et est inversement proportionnelle au carré de la distance qui sépare leurs centres."}
+{"i": 2187, "c": "Gravity", "s": "Since the gravitational force is directly proportional to the mass of both interacting objects, more massive objects will attract each other with a greater gravitational force.", "fr": "Comme la force gravitationnelle est directement proportionnelle à la masse des deux objets qui interagissent, des objets plus massifs s'attirent mutuellement avec une force gravitationnelle plus forte. Donc, plus la masse des objets devient importante, plus la force gravitationnelle d'attraction entre eux augmente."}
+{"i": 2188, "c": "Gravity", "s": "Try to stay near the center of the screen, and anticipate by looking at the size and direction of the arrow.", "fr": "Essaie de rester au centre de l'écran et d'anticiper en prenant compte de la taille et de la direction de la flèche."}
+{"i": 2189, "c": "Gravity", "s": "Your goal is to move the spaceship and avoid hitting the planets until you reach the space station. The arrow indicates the direction and the intensity of the gravity on your ship.", "fr": "Ton but est de faire déplacer le vaisseau spatial de Tux en évitant de t'écraser sur les planètes qui défilent. La flèche indique la direction de la force agissant sur le vaisseau."}
+{"i": 2190, "c": "GridPath", "s": "Errors: %1", "fr": "Erreurs : %1"}
+{"i": 2191, "c": "Guess24", "s": "Use the four numbers with given operators to find 24.", "fr": "Utilise les 4 nombres avec les opérateurs pour trouver 24."}
+{"i": 2192, "c": "Guesscount", "s": "Guesscount: %1", "fr": "Devine le nombre : %1"}
+{"i": 2193, "c": "Hangman", "s": "GCompris is developed by the KDE community, you can translate GCompris by joining a translation team on <a href=\"%2\">%2</a>", "fr": "GCompris est développé par la communauté KDE. Vous pouvez traduire GCompris en rejoignant l'équipe de traduction à <a href=\"%2\">%2</a>"}
+{"i": 2194, "c": "Hangman", "s": "We are sorry, we don't have yet a translation for your language.", "fr": "Nous sommes désolés, la traduction dans votre langue n'est pas encore disponible."}
+{"i": 2195, "c": "Hangman", "s": "We switched to English for this activity but you can select another language in the configuration dialog.", "fr": "Nous avons basculé en anglais pour cette activité, mais tu peux choisir une autre langue dans la boite de dialogue de configuration."}
+{"i": 2196, "c": "HanoiReal", "s": "Build the same tower in the empty area as the one you see on the right-hand side", "fr": "Reproduis dans la zone vide la tour de droite."}
+{"i": 2197, "c": "HanoiReal", "s": "Move the entire stack to the right peg, one disc at a time.", "fr": "Déménage la pile sur la tige de droite, disque par disque."}
+{"i": 2198, "c": "InstructionArea", "s": "Choose the instructions", "fr": "Choisis les instructions"}
+{"i": 2199, "c": "IntroMessage", "s": "Next", "fr": "Suivant"}
+{"i": 2200, "c": "IntroMessage", "s": "Previous", "fr": "Précédent"}
+{"i": 2201, "c": "IntroMessage", "s": "Skip", "fr": "Ignorer"}
+{"i": 2202, "c": "IntroMessage", "s": "Start", "fr": "Démarrer"}
+{"i": 2203, "c": "KeyOption", "s": "Bass clef", "fr": "Clé de fa"}
+{"i": 2204, "c": "KeyOption", "s": "Bass clef added", "fr": "Clé de fa ajoutée"}
+{"i": 2205, "c": "KeyOption", "s": "Treble clef", "fr": "Clé de sol"}
+{"i": 2206, "c": "KeyOption", "s": "Treble clef added", "fr": "Clé de sol ajoutée"}
+{"i": 2207, "c": "LandSafe", "s": "Acceleration: %1", "fr": "Accélération : %1"}
+{"i": 2208, "c": "LandSafe", "s": "Altitude: %1", "fr": "Altitude : %1"}
+{"i": 2209, "c": "LandSafe", "s": "Fuel: %1", "fr": "Essence : %1"}
+{"i": 2210, "c": "LandSafe", "s": "Gravity: %1", "fr": "Gravité : %1"}
+{"i": 2211, "c": "LandSafe", "s": "Velocity: %1", "fr": "Vitesse : %1"}
+{"i": 2212, "c": "Lang", "s": "GCompris is developed by the KDE community, you can translate GCompris by joining a translation team on <a href=\"%2\">%2</a>", "fr": "GCompris est développé par la communauté KDE. Vous pouvez traduire GCompris en rejoignant l'équipe de traduction à <a href=\"%2\">%2</a>"}
+{"i": 2213, "c": "Lang", "s": "We are sorry, we don't have yet a translation for your language.", "fr": "Nous sommes désolés, la traduction dans votre langue n'est pas encore disponible."}
+{"i": 2214, "c": "Lang", "s": "We switched to English for this activity but you can select another language in the configuration dialog.", "fr": "Nous avons basculé en anglais pour cette activité, mais tu peux choisir une autre langue dans la boite de dialogue de configuration."}
+{"i": 2215, "c": "Lang", "s": "action", "fr": "les actions"}
+{"i": 2216, "c": "Lang", "s": "adjective", "fr": "les adjectifs"}
+{"i": 2217, "c": "Lang", "s": "animal", "fr": "les animaux"}
+{"i": 2218, "c": "Lang", "s": "bodyparts", "fr": "les parties du corps"}
+{"i": 2219, "c": "Lang", "s": "clothes", "fr": "les vêtements"}
+{"i": 2220, "c": "Lang", "s": "color", "fr": "les couleurs"}
+{"i": 2221, "c": "Lang", "s": "construction", "fr": "la construction"}
+{"i": 2222, "c": "Lang", "s": "emotion", "fr": "les émotions"}
+{"i": 2223, "c": "Lang", "s": "food", "fr": "la nourriture"}
+{"i": 2224, "c": "Lang", "s": "fruit", "fr": "les fruits"}
+{"i": 2225, "c": "Lang", "s": "furniture", "fr": "les meubles"}
+{"i": 2226, "c": "Lang", "s": "houseware", "fr": "les produits ménagers"}
+{"i": 2227, "c": "Lang", "s": "job", "fr": "les professions"}
+{"i": 2228, "c": "Lang", "s": "nature", "fr": "la nature"}
+{"i": 2229, "c": "Lang", "s": "number", "fr": "les nombres"}
+{"i": 2230, "c": "Lang", "s": "object", "fr": "les objets"}
+{"i": 2231, "c": "Lang", "s": "other", "fr": "autre"}
+{"i": 2232, "c": "Lang", "s": "people", "fr": "les personnes"}
+{"i": 2233, "c": "Lang", "s": "plant", "fr": "les plantes"}
+{"i": 2234, "c": "Lang", "s": "sport", "fr": "les sports"}
+{"i": 2235, "c": "Lang", "s": "tool", "fr": "les outils"}
+{"i": 2236, "c": "Lang", "s": "transport", "fr": "les véhicules"}
+{"i": 2237, "c": "Lang", "s": "vegetables", "fr": "les légumes"}
+{"i": 2238, "c": "LanguageList", "s": "GCompris' language", "fr": "Langue de GCompris"}
+{"i": 2239, "c": "LanguageList", "s": "Your system default", "fr": "Langue par défaut du système"}
+{"i": 2240, "c": "Learn_decimals", "s": "A decimal number is displayed. The bar with the arrow represents a full unit, and each square in it represents one tenth of this unit.", "fr": "Un nombre décimal est affiché. La barre avec la flèche représente une unité complète et chaque carré la composant représente un dixième de cette unité."}
+{"i": 2241, "c": "Learn_decimals", "s": "Display the number: %1", "fr": "Affiche le nombre : %1"}
+{"i": 2242, "c": "Learn_decimals", "s": "Display the result of: %1 + %2", "fr": "Affiche le résultat de : %1 + %2"}
+{"i": 2243, "c": "Learn_decimals", "s": "Display the result of: %1 - %2", "fr": "Affiche le résultat de : %1 - %2"}
+{"i": 2244, "c": "Learn_decimals", "s": "Drag the arrow to select a part of the bar, and drag the selected part of the bar to the empty area. Repeat these steps until the number of dropped bars corresponds to the displayed decimal number. Then click on the OK button to validate your answer.", "fr": "Fais glisser la flèche pour sélectionner une partie de la barre, puis fais glisser la partie sélectionnée de la barre vers la zone vide. Répète ces étapes jusqu'à ce que le nombre de barres déposées corresponde au nombre décimal affiché. Clique ensuite sur le bouton OK pour valider ta réponse."}
+{"i": 2245, "c": "Learn_decimals", "s": "Enter the result: %1", "fr": "Saisis le résultat : %1"}
+{"i": 2246, "c": "Learn_decimals", "s": "Represent the quantity: %1", "fr": "Représente la quantité : %1"}
+{"i": 2247, "c": "Learn_decimals_additions", "s": "An addition with two decimal numbers is displayed. The bar with the arrow represents a full unit, and each square in it represents one tenth of this unit.", "fr": "Une addition avec deux nombres décimaux est affichée. La barre avec la flèche représente une unité complète et chaque carré la composant représente un dixième de cette unité."}
+{"i": 2248, "c": "Learn_decimals_additions", "s": "Drag the arrow to select a part of the bar, and drag the selected part of the bar to the empty area. Repeat these steps until the number of dropped bars corresponds to the result of the addition, and click on the OK button to validate your answer.", "fr": "Fais glisser la flèche pour sélectionner une partie de la barre, puis fais glisser la partie sélectionnée de la barre vers la zone vide. Répète ces étapes jusqu'à ce que le nombre de barres déposées corresponde au résultat de l'addition. Clique sur le bouton OK pour valider ta réponse."}
+{"i": 2249, "c": "Learn_decimals_additions", "s": "If the answer is correct, type the corresponding result, and click on the OK button to validate your answer.", "fr": "Si la réponse est correcte, saisis le résultat correspondant et clique sur le bouton OK pour valider ta réponse."}
+{"i": 2250, "c": "Learn_decimals_subtractions", "s": "A subtraction with two decimal numbers is displayed. Below it, the first number from the subtraction is represented with bars. One bar represents a full unit, and each square in it represents one tenth of this unit.", "fr": "Une soustraction avec deux nombres décimaux est affichée. En dessous, le premier nombre de la soustraction est représenté par des barres. Une barre représente une unité complète et chaque carré la composant représente un dixième de cette unité."}
+{"i": 2251, "c": "Learn_decimals_subtractions", "s": "Click on the squares to subtract them and display the result of the operation, and click on the OK button to validate your answer.", "fr": "Clique sur les carrés pour les soustraire et afficher le résultat de l'opération. Ensuite, clique sur le bouton OK pour valider ta réponse."}
+{"i": 2252, "c": "Learn_decimals_subtractions", "s": "If the answer is correct, type the corresponding result, and click on the OK button to validate your answer.", "fr": "Si la réponse est correcte, saisis le résultat correspondant et clique sur le bouton OK pour valider ta réponse."}
+{"i": 2253, "c": "Learn_quantities", "s": "A quantity is requested. The arrow allows to select up to 10 oranges.", "fr": "Une quantité est attendue. La flèche permet de sélectionner jusqu'à 10 oranges."}
+{"i": 2254, "c": "Learn_quantities", "s": "Drag the arrow to select a number of oranges, and drag the selected oranges to the empty area. Repeat these steps until the number of oranges corresponds to the requested quantity. Then click on the OK button to validate your answer.", "fr": "Fais glisser la flèche pour sélectionner un nombre d'oranges, puis fais glisser les oranges sélectionnées vers la zone vide. Répète ces étapes jusqu'à ce que le nombre d'oranges corresponde à la quantité demandée. Clique sur le bouton OK pour valider ta réponse."}
+{"i": 2255, "c": "Leftright", "s": "Left hand", "fr": "Main gauche"}
+{"i": 2256, "c": "Leftright", "s": "Right hand", "fr": "Main droite"}
+{"i": 2257, "c": "LetterInWord", "s": "GCompris is developed by the KDE community, you can translate GCompris by joining a translation team on <a href=\"%2\">%2</a>", "fr": "GCompris est développé par la communauté KDE. Vous pouvez traduire GCompris en rejoignant l'équipe de traduction à <a href=\"%2\">%2</a>"}
+{"i": 2258, "c": "LetterInWord", "s": "We are sorry, we don't have yet a translation for your language.", "fr": "Nous sommes désolés, la traduction dans votre langue n'est pas encore disponible."}
+{"i": 2259, "c": "LetterInWord", "s": "We switched to English for this activity but you can select another language in the configuration dialog.", "fr": "Nous avons basculé en anglais pour cette activité, mais tu peux choisir une autre langue dans la boite de dialogue de configuration."}
+{"i": 2260, "c": "LyricsArea", "s": "Origin: %1", "fr": "Origine : %1"}
+{"i": 2261, "c": "LyricsArea", "s": "Title: %1", "fr": "Titre : %1"}
+{"i": 2262, "c": "MagicHat", "s": "Click on the hat to begin the game", "fr": "Appuie sur le chapeau pour commencer le jeu"}
+{"i": 2263, "c": "Maze", "s": "Look at your position, then switch back to invisible mode to continue your moves", "fr": "Repère bien ta position puis retourne à la vue invisible pour continuer à te déplacer"}
+{"i": 2264, "c": "Melody", "s": "Continue", "fr": "Continuer"}
+{"i": 2265, "c": "Melody", "s": "Quit", "fr": "Quitter"}
+{"i": 2266, "c": "Melody", "s": "This activity requires sound, so it will play some sounds even if the audio voices or effects are disabled in the main configuration.", "fr": "Cette activité nécessite la présence de son, par conséquent elle produira du son même si les voix et les effets sont désactivés dans la configuration principale."}
+{"i": 2267, "c": "MelodyList", "s": "Melodies", "fr": "Mélodies"}
+{"i": 2268, "c": "MemoryCommon", "s": "Continue", "fr": "Continuer"}
+{"i": 2269, "c": "MemoryCommon", "s": "Quit", "fr": "Quitter"}
+{"i": 2270, "c": "MemoryCommon", "s": "This activity requires sound, so it will play some sounds even if the audio voices or effects are disabled in the main configuration.", "fr": "Cette activité nécessite la présence de son, par conséquent elle produira du son même si les voix et les effets sont désactivés dans la configuration principale."}
+{"i": 2271, "c": "Menu", "s": "Activity Settings", "fr": "Configuration des activités"}
+{"i": 2272, "c": "Menu", "s": "Arithmetic", "fr": "Arithmétique"}
+{"i": 2273, "c": "Menu", "s": "Experiment", "fr": "Expérimentation"}
+{"i": 2274, "c": "Menu", "s": "Fine Arts", "fr": "Beaux-arts"}
+{"i": 2275, "c": "Menu", "s": "GCompris has been disconnected from teacher's server.", "fr": "GCompris a été déconnecté du serveur de l'enseignant."}
+{"i": 2276, "c": "Menu", "s": "GCompris has lost the connection to teacher's server.", "fr": "GCompris a perdu la connexion au serveur de l'enseignant."}
+{"i": 2277, "c": "Menu", "s": "GCompris is connected to teacher's server, and the user is authenticated.", "fr": "GCompris est connecté au serveur de l'enseignant et le compte est authentifié."}
+{"i": 2278, "c": "Menu", "s": "GCompris is connected to teacher's server, but the password entered for selected user is wrong.", "fr": "GCompris est connecté au serveur de l'enseignant, mais le mot de passe saisi pour le compte sélectionné est incorrect."}
+{"i": 2279, "c": "Menu", "s": "GCompris is connected to teacher's server, but the user is not yet authenticated.", "fr": "GCompris est connecté au serveur de l'enseignant, mais le compte n'est pas encore authentifié."}
+{"i": 2280, "c": "Menu", "s": "GCompris is not connected to teacher's server.", "fr": "GCompris n'est pas connecté au serveur de l'enseignant."}
+{"i": 2281, "c": "Menu", "s": "Geography", "fr": "Géographie"}
+{"i": 2282, "c": "Menu", "s": "History", "fr": "Histoire"}
+{"i": 2283, "c": "Menu", "s": "Letters", "fr": "Lettres"}
+{"i": 2284, "c": "Menu", "s": "Logic", "fr": "Logique"}
+{"i": 2285, "c": "Menu", "s": "Measures", "fr": "Mesures"}
+{"i": 2286, "c": "Menu", "s": "Music", "fr": "Musique"}
+{"i": 2287, "c": "Menu", "s": "No", "fr": "Non"}
+{"i": 2288, "c": "Menu", "s": "Numeration", "fr": "Numération"}
+{"i": 2289, "c": "Menu", "s": "Put your favorite activities here by clicking on the sun at the top right of that activity.", "fr": "Place ici tes activités favorites en cliquant sur le Soleil en haut à droite de chaque activité."}
+{"i": 2290, "c": "Menu", "s": "Search specific activities", "fr": "Chercher des activités spécifiques"}
+{"i": 2291, "c": "Menu", "s": "Vocabulary", "fr": "Vocabulaire"}
+{"i": 2292, "c": "Menu", "s": "Words", "fr": "Mots"}
+{"i": 2293, "c": "Menu", "s": "Yes", "fr": "Oui"}
+{"i": 2294, "c": "Menu", "s": "You selected a new locale, do you want to download the corresponding sound files now?", "fr": "Une nouvelle langue a été choisie. Voulez-vous télécharger les fichiers sons correspondant à la langue maintenant ?"}
+{"i": 2295, "c": "Mining", "s": "Continue to unzoom until you see the sparkle.", "fr": "Continue de réduire jusqu'à ce que tu voies l'étincelle."}
+{"i": 2296, "c": "Mining", "s": "Find the sparkle and zoom in around it. If you have a mouse, point the cursor on the sparkle then use the scroll wheel. If you have a trackpad, point the cursor on the sparkle then drag one finger on the right area or two fingers on the center. On a touch area, drag two fingers away from the sparkle, one in each direction.", "fr": "Trouve l'étincelle et agrandis autour d'elle. Si tu as une souris, place le pointeur sur l'étincelle et utilise la molette. Si tu as un pavé tactile, place le pointeur sur l'étincelle puis glisse un doigt dans la partie droite ou deux doigts au centre. Sur une tablette, glisse deux doigts en les éloignant de l'étincelle, chacun dans une direction."}
+{"i": 2297, "c": "Mining", "s": "Hum, take care, you are zooming too far from the sparkle.", "fr": "Attention, tu agrandis trop loin de l'étincelle."}
+{"i": 2298, "c": "Mining", "s": "Hum, you are too far from the nugget to see it. Unzoom then zoom again as close as you can from the sparkle.", "fr": "Tu es trop loin de la pépite pour la voir. Réduis puis agrandis encore le plus près possible de l'étincelle."}
+{"i": 2299, "c": "Mining", "s": "Now unzoom and try to find another sparkle.", "fr": "Maintenant, réduis et essaie de trouver une autre étincelle."}
+{"i": 2300, "c": "Mining", "s": "Now you see the nugget, click on it to catch it.", "fr": "Maintenant, tu vois la pépite. Clique dessus pour l'attraper."}
+{"i": 2301, "c": "Mining", "s": "Now you see the sparkle, go ahead, you can zoom on it.", "fr": "Maintenant, tu vois l'étincelle, vas-y, tu peux agrandir dessus."}
+{"i": 2302, "c": "Mining", "s": "Perfect you are zooming. Continue until you see the nugget.", "fr": "Parfait, tu agrandis. Continue jusqu'à ce que tu voies la pépite."}
+{"i": 2303, "c": "MissingLetter", "s": "GCompris is developed by the KDE community, you can translate GCompris by joining a translation team on <a href=\"%2\">%2</a>", "fr": "GCompris est développé par la communauté KDE. Vous pouvez traduire GCompris en rejoignant l'équipe de traduction à <a href=\"%2\">%2</a>"}
+{"i": 2304, "c": "MissingLetter", "s": "We are sorry, we don't have yet a translation for your language.", "fr": "Nous sommes désolés, la traduction dans votre langue n'est pas encore disponible."}
+{"i": 2305, "c": "MissingLetter", "s": "We switched to English for this activity but you can select another language in the configuration dialog.", "fr": "Nous avons basculé en anglais pour cette activité, mais tu peux choisir une autre langue dans la boite de dialogue de configuration."}
+{"i": 2306, "c": "MorseCode", "s": "Alphabet/Numeric value: %1", "fr": "Chiffre/lettre : %1"}
+{"i": 2307, "c": "MorseCode", "s": "Morse value: %1", "fr": "Valeur en Morse : %1"}
+{"i": 2308, "c": "NandGate", "s": "A NAND gate outputs the opposite of an AND gate. If all the inputs are 1, the output is equal to 0 and as soon as one input is equal to 0 it gives a 1:", "fr": "La porte NON-ET délivre un signal inverse de celui de la porte ET. Si toutes les entrées sont à 1, la sortie est à 0 et dès qu'une entrée est à 0 la sortie est à 1."}
+{"i": 2309, "c": "NandGate", "s": "NOT (A AND B)", "fr": "NON (A ET B)"}
+{"i": 2310, "c": "NineMenMorris", "s": "After all the pieces are placed, you and Tux will take turns to move them. Click on one of your pieces, and then on an adjacent empty spot to move it there. Green color spots indicates where you can move.", "fr": "Une fois que tous les pions sont placés, Tux et toi déplacerez les pions chacun votre tour. Appuie sur un de tes pions et déplace le sur un emplacement vide. Les emplacements où tu peux déplacer tes pions sont surlignés en vert."}
+{"i": 2311, "c": "NineMenMorris", "s": "If you are left with 3 pieces, they gain the ability to 'fly' and can be moved to any vacant spot on the board.", "fr": "S'il te reste 3 pions, tes pions peuvent « voler » et être déplacés sur n'importe quel emplacement du plateau."}
+{"i": 2312, "c": "NineMenMorris", "s": "If you form a mill (line of 3 pieces), then select one of Tux's pieces to remove it. Pieces of formed mill can not be removed unless no other pieces are left on the board.", "fr": "Quand tu formes un moulin (ligne de 3 pions), choisis un pion de Tux et retire-le de la partie. Les pions appartenant à un moulin ne peuvent pas être retirés sauf s'ils n'y a d'autres pions sur le plateau."}
+{"i": 2313, "c": "NineMenMorris", "s": "If you immobilize the computer or leave it with less than 3 pieces, then you win the game.", "fr": "Si Tux n'a plus de mouvement possible ou a moins de 3 pions, tu gagnes la partie."}
+{"i": 2314, "c": "NineMenMorris", "s": "You and Tux start with 9 pieces each, and take turns to place your pieces on the empty spots of the board (by clicking on the spots).", "fr": "Tux et toi commencez avec 9 pions chacun. Placez vos pions à tour de rôle sur les emplacements vides du plateau."}
+{"i": 2315, "c": "NorGate", "s": "A NOR gate outputs the opposite of an OR gate. As soon as there is a 1 in an input the output is equal to 0. To obtain a 1 all the inputs must be equal to 0:", "fr": "La porte NON-OU délivre un signal inverse de celui de la porte OU. Aussitôt qu'un signal d'entrée est à 1 la sortie est égale à 0. Pour obtenir un 1 en sortie toutes les entrées doivent être égales à 0."}
+{"i": 2316, "c": "NorGate", "s": "NOT (A OR B)", "fr": "NON (A OU B)"}
+{"i": 2317, "c": "NotGate", "s": "A Not gate (also known as inverter) outputs the opposite of the input. An input 0 gives an output 1. An Input 1 gives an output 0:", "fr": "La porte logique NON (également appelée inverseur) délivre en sortie l'inverse de l'entrée. Une entrée à 1 provoque une sortie égale à 0. Une entrée à 0 provoque une sortie égale à 1."}
+{"i": 2318, "c": "NotGate", "s": "NOT A", "fr": "NON A"}
+{"i": 2319, "c": "NoteNames", "s": "%1%", "fr": "%1 %"}
+{"i": 2320, "c": "NoteNames", "s": "Continue", "fr": "Continuer"}
+{"i": 2321, "c": "NoteNames", "s": "New note: %1", "fr": "Nouvelle note : %1"}
+{"i": 2322, "c": "NoteNames", "s": "Quit", "fr": "Quitter"}
+{"i": 2323, "c": "NoteNames", "s": "This activity requires sound, so it will play some sounds even if the audio voices or effects are disabled in the main configuration.", "fr": "Cette activité nécessite la présence de son, par conséquent elle produira du son même si les voix et les effets sont désactivés dans la configuration principale."}
+{"i": 2324, "c": "NumbersOddEven", "s": "Catch the even numbers.", "fr": "Choisis le nombre pair :"}
+{"i": 2325, "c": "NumbersOddEven", "s": "Catch the odd numbers.", "fr": "Choisis le nombre impair :"}
+{"i": 2326, "c": "NumbersOddEven", "s": "Even numbers are numbers which leave a remainder of 0 when divided by 2.", "fr": "Les nombres pairs sont des nombres qui ont un reste égal à 0 quand ils sont divisés par 2."}
+{"i": 2327, "c": "NumbersOddEven", "s": "Exercise to test your understanding.", "fr": "Exercice pour tester ta compréhension."}
+{"i": 2328, "c": "NumbersOddEven", "s": "Odd numbers are numbers which do not leave a remainder of 0 when divided by 2.", "fr": "Les nombres impairs sont les nombres qui ne laissent pas un reste égal à 0 quand ils sont divisés par 2."}
+{"i": 2329, "c": "NumbersOddEven", "s": "This activity teaches about even and odd numbers.", "fr": "Cette activité t'apprend à reconnaître les nombres pairs et impairs."}
+{"i": 2330, "c": "NumbersOddEven", "s": "What is meant by remainder?", "fr": "Que signifie le reste d'un nombre ?"}
+{"i": 2331, "c": "One", "s": "Digital circuits work with only two states: 0 and 1. It is the basics of computer technics. In reality, 0 is often the representation of a voltage nearly equal to ground voltage and 1 is the representation of the supply voltage of a circuit.", "fr": "L'électronique numérique n'a besoin que de deux états pour fonctionner. L'état 0 et l'état 1. Elle permet de manipuler ces états pour obtenir le résultat d'opérations telles que les additions, les soustractions, etc. Elle est à la base des techniques de l'informatique. En réalité, 0 est souvent la représentation d'un voltage presque égal à 0 volt, et 1 la représentation d'un voltage presque égal au voltage d'entrée du circuit."}
+{"i": 2332, "c": "OperandRow", "s": "Numbers", "fr": "Nombres"}
+{"i": 2333, "c": "OperatorRow", "s": "Operators", "fr": "Opérateurs"}
+{"i": 2334, "c": "OptionsRow", "s": "Eighth note", "fr": "Croche"}
+{"i": 2335, "c": "OptionsRow", "s": "Eighth rest", "fr": "Demi-soupir"}
+{"i": 2336, "c": "OptionsRow", "s": "Eighth rest added", "fr": "Demi-soupir ajouté"}
+{"i": 2337, "c": "OptionsRow", "s": "Flat notes", "fr": "Bémols"}
+{"i": 2338, "c": "OptionsRow", "s": "Half note", "fr": "Blanche"}
+{"i": 2339, "c": "OptionsRow", "s": "Half rest", "fr": "Demi-pause"}
+{"i": 2340, "c": "OptionsRow", "s": "Half rest added", "fr": "Demi-pause ajoutée"}
+{"i": 2341, "c": "OptionsRow", "s": "Lyrics", "fr": "Paroles"}
+{"i": 2342, "c": "OptionsRow", "s": "Play melody", "fr": "Jouer la musique"}
+{"i": 2343, "c": "OptionsRow", "s": "Quarter note", "fr": "Noire"}
+{"i": 2344, "c": "OptionsRow", "s": "Quarter rest", "fr": "Soupir"}
+{"i": 2345, "c": "OptionsRow", "s": "Quarter rest added", "fr": "Soupir ajouté"}
+{"i": 2346, "c": "OptionsRow", "s": "Sharp notes", "fr": "Dièses"}
+{"i": 2347, "c": "OptionsRow", "s": "Undo", "fr": "Annuler"}
+{"i": 2348, "c": "OptionsRow", "s": "Whole note", "fr": "Ronde"}
+{"i": 2349, "c": "OptionsRow", "s": "Whole rest", "fr": "Pause"}
+{"i": 2350, "c": "OptionsRow", "s": "Whole rest added", "fr": "Pause ajoutée"}
+{"i": 2351, "c": "OrGate", "s": "A OR B", "fr": "A OU B"}
+{"i": 2352, "c": "OrGate", "s": "An OR gate outputs 1 if any of the inputs is 1, otherwise its output is 0:", "fr": "La porte OU délivre un signal égal à 1 dès qu'une des entrées est égale à 1. Sinon la sortie est égale à 0."}
+{"i": 2353, "c": "Penalty", "s": "Click or tap on the ball to bring it back to its initial position.", "fr": "Clique ou tape sur le ballon pour le ramener à sa position initiale."}
+{"i": 2354, "c": "Penalty", "s": "Double click or double tap on the side of the goal you want to put the ball in.", "fr": "Double-clique ou double tape sur le côté du but de foot pour marquer un but."}
+{"i": 2355, "c": "PhotoHunter", "s": "Click on the differences between the two images.", "fr": "Clique sur les différences entre les deux images."}
+{"i": 2356, "c": "PhotoHunter", "s": "Drag the slider to show the differences.", "fr": "Fais glisser le curseur pour faire apparaitre les différences."}
+{"i": 2357, "c": "PianoOctaveKeyboard", "s": "A%1", "fr": "La%1"}
+{"i": 2358, "c": "PianoOctaveKeyboard", "s": "A♭%1", "fr": "La♭%1"}
+{"i": 2359, "c": "PianoOctaveKeyboard", "s": "A♯%1", "fr": "La♯%1"}
+{"i": 2360, "c": "PianoOctaveKeyboard", "s": "B%1", "fr": "Si%1"}
+{"i": 2361, "c": "PianoOctaveKeyboard", "s": "B♭%1", "fr": "Si♭%1"}
+{"i": 2362, "c": "PianoOctaveKeyboard", "s": "C%1", "fr": "Do%1"}
+{"i": 2363, "c": "PianoOctaveKeyboard", "s": "C♯%1", "fr": "Do♯%1"}
+{"i": 2364, "c": "PianoOctaveKeyboard", "s": "D%1", "fr": "Ré%1"}
+{"i": 2365, "c": "PianoOctaveKeyboard", "s": "D♭%1", "fr": "Ré♭%1"}
+{"i": 2366, "c": "PianoOctaveKeyboard", "s": "D♯%1", "fr": "Ré♯%1"}
+{"i": 2367, "c": "PianoOctaveKeyboard", "s": "E%1", "fr": "Mi%1"}
+{"i": 2368, "c": "PianoOctaveKeyboard", "s": "E♭%1", "fr": "Mi♭%1"}
+{"i": 2369, "c": "PianoOctaveKeyboard", "s": "F%1", "fr": "Fa%1"}
+{"i": 2370, "c": "PianoOctaveKeyboard", "s": "F♯%1", "fr": "Fa♯%1"}
+{"i": 2371, "c": "PianoOctaveKeyboard", "s": "G%1", "fr": "Sol%1"}
+{"i": 2372, "c": "PianoOctaveKeyboard", "s": "G♭%1", "fr": "Sol♭%1"}
+{"i": 2373, "c": "PianoOctaveKeyboard", "s": "G♯%1", "fr": "Sol♯%1"}
+{"i": 2374, "c": "Piano_composition", "s": "Continue", "fr": "Continuer"}
+{"i": 2375, "c": "Piano_composition", "s": "No", "fr": "Non"}
+{"i": 2376, "c": "Piano_composition", "s": "Pre-defined melodies", "fr": "Mélodies préenregistrées"}
+{"i": 2377, "c": "Piano_composition", "s": "Quit", "fr": "Quitter"}
+{"i": 2378, "c": "Piano_composition", "s": "Select the type of melody to load.", "fr": "Sélectionne le type de musique à charger."}
+{"i": 2379, "c": "Piano_composition", "s": "This activity requires sound, so it will play some sounds even if the audio voices or effects are disabled in the main configuration.", "fr": "Cette activité nécessite la présence de son, par conséquent elle produira du son même si les voix et les effets sont désactivés dans la configuration principale."}
+{"i": 2380, "c": "Piano_composition", "s": "Yes", "fr": "Oui"}
+{"i": 2381, "c": "Piano_composition", "s": "You have not selected any note. Do you want to erase all the notes?", "fr": "Tu n'as pas sélectionné de notes. Veux-tu effacer toutes les notes ?"}
+{"i": 2382, "c": "Piano_composition", "s": "Your saved melodies", "fr": "Tes mélodies enregistrées"}
+{"i": 2383, "c": "PlayPiano", "s": "Click on the piano keys that match the given notes.", "fr": "Appuie sur les touches du piano qui correspondent aux notes demandées."}
+{"i": 2384, "c": "PlayPiano", "s": "Continue", "fr": "Continuer"}
+{"i": 2385, "c": "PlayPiano", "s": "Quit", "fr": "Quitter"}
+{"i": 2386, "c": "PlayPiano", "s": "This activity requires sound, so it will play some sounds even if the audio voices or effects are disabled in the main configuration.", "fr": "Cette activité nécessite la présence de son, par conséquent elle produira du son même si les voix et les effets sont désactivés dans la configuration principale."}
+{"i": 2387, "c": "PlayRhythm", "s": "Continue", "fr": "Continuer"}
+{"i": 2388, "c": "PlayRhythm", "s": "Follow the vertical line and click on the drum or press space key to play the rhythm correctly.", "fr": "Suis la ligne verticale et clique sur le rythme ou appuie sur la barre d'espace pour battre la mesure en rythme."}
+{"i": 2389, "c": "PlayRhythm", "s": "Quit", "fr": "Quitter"}
+{"i": 2390, "c": "PlayRhythm", "s": "This activity requires sound, so it will play some sounds even if the audio voices or effects are disabled in the main configuration.", "fr": "Cette activité nécessite la présence de son, par conséquent elle produira du son même si les voix et les effets sont désactivés dans la configuration principale."}
+{"i": 2391, "c": "PlayRhythm", "s": "Use the metronome to estimate the time intervals and play the rhythm correctly.", "fr": "Utilise le métronome pour estimer les intervalles de temps et respecter précisément les rythmes."}
+{"i": 2392, "c": "ProgrammingMaze", "s": "-Click on any instruction in the <b>instruction area</b> to add it to the <b>Main Function</b>.", "fr": "– Clique sur l'instruction de ton choix dans la <b>zone instruction</b> pour l'ajouter au <b>code principal</b>."}
+{"i": 2393, "c": "ProgrammingMaze", "s": "-The instructions will execute in order until there's none left, or until a dead-end, or when Tux reaches the fish.", "fr": "– Les instructions sont exécutées dans l'ordre jusqu'à ce qu'il n'y en ait plus ; ou jusqu'à une impasse, ou lorsque Tux atteint un poisson."}
+{"i": 2394, "c": "ProgrammingMaze", "s": "-To <b>switch</b> between the <b>Loop area</b> and the <b>Main Function area</b> to add your code, click on the <b>Loop</b> or <b>Main Function</b> label.", "fr": "– Pour <b>basculer</b> entre la <b>zone de boucle</b> et la <b>zone de code principale</b> pour ajouter votre code, clique sur l'étiquette <b>Boucle</b> ou <b>Code principal</b>."}
+{"i": 2395, "c": "ProgrammingMaze", "s": "-To <b>switch</b> between the <b>Procedure area</b> and the <b>Main Function area</b> to add your code, click on the <b>Procedure</b> or <b>Main Function</b> label.", "fr": "– Pour <b>basculer</b> entre la <b>zone de fonction</b> et la <b>zone de code principale</b> pour ajouter ton code, clique sur le texte <b>Fonction</b> ou sur le texte <b>Code principal</b>."}
+{"i": 2396, "c": "ProgrammingMaze", "s": "<b>1. Move forward:</b> Moves Tux one step forward in the direction it is facing.", "fr": "<b>1. Mouvement avant :</b> Fais avancer Tux d'un pas dans la direction en face de lui."}
+{"i": 2397, "c": "ProgrammingMaze", "s": "<b>2. Turn left:</b> Turns Tux to the left.", "fr": "<b>2. Tourne à gauche :</b> Tourne Tux vers la gauche."}
+{"i": 2398, "c": "ProgrammingMaze", "s": "<b>3. Turn right:</b> Turns Tux to the right.", "fr": "<b>3. Tourne à droite :</b> Tourne Tux vers la droite."}
+{"i": 2399, "c": "ProgrammingMaze", "s": "<b>Loop</b> is a sequence of instructions that is <b>continually repeated the number of times defined by the number inside it</b>.", "fr": "<b>Boucle</b> est une séquence d'instructions <b>, elle est répétée de façon continue le nombre de fois que tu précises en utilisant le compteur.</b>."}
+{"i": 2400, "c": "ProgrammingMaze", "s": "<b>Procedure</b> is a reusable set of instructions which can be <b>used in the code by calling it where needed</b>.", "fr": "<b>Une fonction</b> est un groupe d'instructions réutilisables qui peut être <b>utilisée dans le code en rappelant ce groupe lorsqu'on en a besoin</b>."}
+{"i": 2401, "c": "ProgrammingMaze", "s": "Instruction Area:", "fr": "Zone d'instruction :"}

@@ -1,0 +1,22 @@
+# Never commit signing keystores, secrets, or built APKs
+*.keystore
+*.jks
+*.apk
+*.idsig
+*.aab
+
+# Dependencies & build caches
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/modified_rcc/
+build/rcc/
+build/rcc_base/
+build/rcc_unpacked/
+build/tts_cache/
+ftm-apk/build/
+ftm-apk/assets/
+FeedTheMonsterJS/build/
+candy_memory/build/
+candy_memory/deps/

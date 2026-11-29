@@ -1,0 +1,8 @@
+Venus—the second planet in the solar system—and the most inhospitable! One day on Venus takes 117 Earth days!
+ca.utf8=Venus, el segon planeta més proper al Sol i el menys hospitalari. Un dia de Venus dura 117 dies de la Terra
+fr.utf8=Vénus--la deuxième planète du système solaire--et la plus inhospitalière ! Un jour sur Vénus dure autant que 117 jours terrestres !
+ja.utf8=「きんせい」 たいようけいの ２ばんめの わくせい いちばん すみにくい ほしです！ きんせいの いちにちは ちきゅうの 117にちです。
+pt.utf8=Vénus, o segundo planeta do sistema solar e o mais inóspito! Um dia em Vénus demora 117 dias terrestres!
+sq.utf8=Afërdita - planeti i dytë në sistemin diellor - dhe më i pabanueshëm! Një ditë në Afërditë zgjat 117 ditë tokësore!
+sv.utf8=Venus - den andra planeten i solsystemet - och den mest ogästvänliga! En dag på Venus tar 117 jorddagar!
+vi.utf8=Sao Kim, hành tinh thứ hai trong hệ Mặt Trời.

@@ -1,0 +1,8 @@
+Jupiter—the largest planet in our solar system! It's a gas giant.
+ca.utf8=Júpiter, el planeta més gran del sistema solar. És un gegant gasós.
+fr.utf8=Jupiter, la plus grande planète de notre système solaire ! C'est une géante gazeuse.
+ja.utf8=「もくせい」 たいようけいで いちばん おおきな わくせい！ ガスで できています。
+pt.utf8=Júpiter, o maior planeta do nosso sistema solar! É um gigante gasoso.
+sq.utf8=Jupiteri -planeti më i madh në sistemin tonë diellor! Është gjigant i gaztë.
+sv.utf8=Jupiter - den största planeten i vårt solsystem. Det är en gasjätte.
+vi.utf8=Sao Mộc, hành tinh lớn nhất trong hệ Mặt Trời.

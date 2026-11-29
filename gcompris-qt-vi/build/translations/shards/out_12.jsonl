@@ -1,0 +1,174 @@
+{"i": 2402, "t": "Vòng lặp"}
+{"i": 2403, "t": "Vòng lặp:"}
+{"i": 2404, "t": "Hàm chính:"}
+{"i": 2405, "t": "Hàm chính"}
+{"i": 2406, "t": "Chương trình con"}
+{"i": 2407, "t": "Chương trình con:"}
+{"i": 2408, "t": "Bé hãy đến chỗ chú cá với ít hơn %1 câu lệnh nhé."}
+{"i": 2409, "t": "Chương trình bắt đầu chạy từ đây."}
+{"i": 2410, "t": "Có 3 câu lệnh mà bé có thể dùng để lập trình và dẫn bạn Tux đến chỗ chú cá:"}
+{"i": 2411, "t": "Mã kiểm tra của tập tin tải về không khớp: %1"}
+{"i": 2412, "t": "Không thể tạo đường dẫn tài nguyên"}
+{"i": 2413, "t": "Không thể mở tập tin đích %1"}
+{"i": 2414, "t": "Tắt chế độ ki-ốt (mặc định)."}
+{"i": 2415, "t": "Người dùng đã hủy tải xuống"}
+{"i": 2416, "t": "Bật chế độ ki-ốt."}
+{"i": 2417, "t": "Ẩn nút Trang chủ trên thanh điều khiển."}
+{"i": 2418, "t": "Định dạng tập tin Contents không hợp lệ"}
+{"i": 2419, "t": "Không tìm thấy dữ liệu cho %1."}
+{"i": 2420, "t": "Không tìm thấy giọng đọc cho %1."}
+{"i": 2421, "t": "Xuất danh sách tất cả các hoạt động hiện có ra đầu ra tiêu chuẩn."}
+{"i": 2422, "t": "Chạy GCompris ở chế độ toàn màn hình."}
+{"i": 2423, "t": "Chạy GCompris ở chế độ cửa sổ."}
+{"i": 2424, "t": "Chạy GCompris có bật âm thanh."}
+{"i": 2425, "t": "Chạy GCompris với con trỏ mặc định của hệ thống."}
+{"i": 2426, "t": "Chạy GCompris không có con trỏ (chế độ màn hình cảm ứng)."}
+{"i": 2427, "t": "Chạy GCompris không có âm thanh."}
+{"i": 2428, "t": "Chọn bộ dựng hình (opengl, software, Direct3D11, Direct3D12, Metal)."}
+{"i": 2429, "t": "Hiện nút Trang chủ trên thanh điều khiển (mặc định)."}
+{"i": 2430, "t": "Chỉ định cấp độ bắt đầu của hoạt động. Chỉ được dùng kèm với tùy chọn --launch."}
+{"i": 2431, "t": "Chỉ định hoạt động sẽ mở ngay khi khởi động GCompris."}
+{"i": 2432, "t": "Chỉ định ngôn ngữ vùng miền khi khởi động GCompris."}
+{"i": 2433, "t": "Chỉ định khoảng độ khó của các hoạt động hiển thị trong phiên làm việc. Có thể nhập một giá trị đơn (2) hoặc một khoảng (3-6). Giá trị phải nằm trong khoảng từ 1 đến 6."}
+{"i": 2434, "t": "Địa chỉ URL %1 không tồn tại."}
+{"i": 2435, "t": "Sử dụng bộ dựng hình openGL thay cho phần mềm (nhanh hơn nhưng có thể gặp sự cố tùy thuộc vào card đồ họa). Tùy chọn này đã lỗi thời, hãy dùng --renderer=opengl để thay thế."}
+{"i": 2436, "t": "Sử dụng bộ dựng hình bằng phần mềm thay cho openGL (chậm hơn nhưng chạy ổn định trên mọi card đồ họa). Tùy chọn này đã lỗi thời, hãy dùng --renderer=software để thay thế."}
+{"i": 2437, "t": "%1%"}
+{"i": 2438, "t": "Độ chính xác: %1%"}
+{"i": 2439, "t": "Giỏi quá! Bé có thể chơi lại phần kiểm tra để thử sức với nhiều câu hỏi khác nhé."}
+{"i": 2440, "t": "Bé cần đạt trên 90% để trở thành chuyên gia Hệ Mặt Trời đó!<br>Bé hãy thử lại để rèn kỹ năng hoặc luyện tập ở chế độ bình thường để tìm hiểu thêm về Hệ Mặt Trời nha."}
+{"i": 2441, "t": "Điểm số cuối cùng của bé là: <font color=\"#3bb0de\">%1%</font>.<br><br>%2"}
+{"i": 2442, "t": "Nếu quên mẫu đoàn tàu, bé có thể bấm vào nút Gợi ý để xem lại nhé."}
+{"i": 2443, "t": "Bé hãy quan sát và ghi nhớ đoàn tàu trước khi hết giờ, rồi kéo các toa tàu để xếp lại một đoàn tàu giống hệt nhé."}
+{"i": 2444, "t": "<font color=\"#373737\">Bé hãy xem từ<br/></font><b><font color=\"#315AAA\">%1</font></b><br/><font color=\"#373737\">có xuất hiện không nhé</font>"}
+{"i": 2445, "t": "Không, từ đó không có!"}
+{"i": 2446, "t": "Có, bé đã thấy từ đó!"}
+{"i": 2447, "t": "Bé đã sẵn sàng"}
+{"i": 2448, "t": "Đèn LED đỏ biến đổi điện năng thành ánh sáng màu đỏ. Đèn chỉ phát sáng khi dòng điện chạy theo đúng chiều mũi tên. Nếu năng lượng điện vượt quá giới hạn cho phép, đèn sẽ bị hỏng."}
+{"i": 2449, "t": "Bé hãy bấm vào các thành phần hoạt động khác nhau: mặt trời, đám mây, đập nước, dàn pin mặt trời, cánh đồng điện gió và các trạm biến áp để khởi động lại toàn bộ hệ thống điện nhé."}
+{"i": 2450, "t": "Chúng ta không thể tiêu thụ nhiều điện hơn lượng điện sản xuất ra. Một hạn chế lớn trong việc phân phối điện là ngoài một vài ngoại lệ nhỏ, điện năng không thể tích trữ được nên cần đến đâu phải sản xuất ngay đến đó. Vì vậy, cần có một hệ thống điều khiển tinh vi để đảm bảo lượng điện sản xuất luôn khớp sát với nhu cầu sử dụng. Nếu cung và cầu mất cân bằng, các nhà máy phát điện và thiết bị truyền tải có thể tự ngắt, tệ nhất là dẫn đến mất điện trên diện rộng."}
+{"i": 2451, "t": "Cùng tìm hiểu về hệ thống điện sử dụng năng lượng tái tạo nào. Chúc bé chơi vui nhé!"}
+{"i": 2452, "t": "Bạn Tux vừa đi câu cá bằng thuyền về. Bé hãy khôi phục lại hệ thống điện để nhà bạn ấy có đèn sáng nhé."}
+{"i": 2453, "t": "Khi hệ thống điện hoạt động trở lại và bạn Tux đã vào nhà, bé hãy bấm công tắc bật đèn giúp bạn ấy nhé. Để chiến thắng, bé cần bật tất cả các thiết bị tiêu thụ điện trong khi mọi nguồn phát điện đều đang hoạt động."}
+{"i": 2454, "t": "Bé hãy sắp xếp các sự kiện theo đúng thứ tự diễn ra nhé. Chọn dòng cần di chuyển, sau đó chọn vị trí muốn đặt."}
+{"i": 2455, "t": "Điện trở được dùng để làm giảm dòng điện chạy trong mạch điện."}
+{"i": 2456, "t": "V = %1V"}
+{"i": 2457, "t": "Biến trở được dùng để thay đổi điện trở trong mạch điện."}
+{"i": 2458, "t": "V = %1V"}
+{"i": 2459, "t": "Tất cả các chữ số hàng trăm ngoại trừ 400 và 900 đều được tạo bằng phép cộng từ C và D:\nC, CC, CCC, D, DC, DCC, DCCC.\nHai số 400 và 900 được tạo bằng phép trừ:\nCD (lấy 500 bớt đi 100) và CM (lấy 1000 bớt đi 100)."}
+{"i": 2460, "t": "Tất cả các chữ số hàng chục ngoại trừ 40 và 90 đều được tạo bằng phép cộng từ X và L:\nX, XX, XXX, L, LX, LXX, LXXX.\nHai số 40 và 90 được tạo bằng phép trừ:\nXL (lấy 50 bớt đi 10) và XC (lấy 100 bớt đi 10)."}
+{"i": 2461, "t": "Tất cả các chữ số hàng đơn vị ngoại trừ 4 và 9 đều được tạo bằng phép cộng từ I và V:\nI, II, III, V, VI, VII, VIII.\n Hai số 4 và 9 được tạo bằng phép trừ:\nIV (5 – 1) và IX (10 – 1)."}
+{"i": 2462, "t": "Số Ả Rập: %1"}
+{"i": 2463, "t": "Bé hãy đổi số Ả Rập %1 sang số La Mã nhé."}
+{"i": 2464, "t": "Bé hãy đổi số La Mã %1 sang số Ả Rập nhé."}
+{"i": 2465, "t": "Bây giờ bé đã nắm vững quy tắc, bé có thể đọc và viết các số bằng chữ số La Mã rồi đó."}
+{"i": 2466, "t": "Số La Mã: %1"}
+{"i": 2467, "t": "Phép cộng các chữ M được dùng để tạo hàng nghìn: M, MM, MMM.\nBé lưu ý là không được viết quá ba ký hiệu giống hệt nhau đứng liền kề nhé. Hệ quả đầu tiên của quy tắc này là bé không thể chỉ dùng phép cộng để tạo ra mọi chữ số hàng đơn vị, hàng chục hay hàng trăm mà phải dùng cả phép trừ nữa. Mặt khác, quy tắc này giới hạn số La Mã lớn nhất là 3999 (MMMCMXCIX)."}
+{"i": 2468, "t": "Các số La Mã đều được ghép từ 7 ký hiệu số sau đây:\nI và V (hàng đơn vị, 1 và 5)\nX và L (hàng chục, 10 và 50)\nC và D (hàng trăm, 100 và 500)\n và M (1000).\n Một điều thú vị là hệ thống chữ số La Mã không có số 0."}
+{"i": 2469, "t": "Bé hãy bắt các con số theo thứ tự bắt đầu từ 0 nhé."}
+{"i": 2470, "t": "Bé hãy bắt các con số theo thứ tự bắt đầu từ 10 nhé."}
+{"i": 2471, "t": "Cổng máy chủ"}
+{"i": 2472, "t": "Cổng máy chủ phải là một số từ 0 đến 65535."}
+{"i": 2473, "t": "Mã định danh giáo viên"}
+{"i": 2474, "t": "Cài đặt máy chủ của giáo viên"}
+{"i": 2475, "t": "Đèn hiển thị 7 đoạn nhận 7 tín hiệu nhị phân đầu vào. Màn hình gồm có 7 đoạn đèn và mỗi đoạn sẽ phát sáng tùy theo tín hiệu đầu vào. Bằng cách kết hợp các tín hiệu nhị phân khác nhau, đèn có thể hiển thị các chữ số từ 0 đến 9 cùng một vài chữ cái. Sơ đồ của đèn như sau:"}
+{"i": 2476, "t": "Bé không thể đặt nhiều hơn %1 viên kẹo vào cùng một ô chữ nhật đâu nhé"}
+{"i": 2477, "t": "Bộ phát tín hiệu được dùng để tạo ra các tín hiệu luân phiên giữa 0 và 1. Khoảng thời gian giữa hai lần đổi trạng thái có thể điều chỉnh bằng cách bấm vào các mũi tên trên bộ phát."}
+{"i": 2478, "t": "Bé có muốn xóa bức tranh này không?"}
+{"i": 2479, "t": "Không"}
+{"i": 2480, "t": "Có"}
+{"i": 2481, "t": "Bé chưa lưu bức tranh này. Bé có muốn đóng trò chơi không?"}
+{"i": 2482, "t": "1. Hành tinh càng ở <b>xa</b> Mặt Trời thì nhiệt độ của nó càng <b>thấp</b>.<br><font color=\"#3bb0de\">%1</font>"}
+{"i": 2483, "t": "2. Độ dài một năm trên hành tinh sẽ <b>tăng lên khi càng ở xa Mặt Trời</b>.<br><font color=\"#3bb0de\">%1</font>"}
+{"i": 2484, "t": "3. Bé hãy nhớ câu thần chú vui nhộn này để thuộc thứ tự các hành tinh tính từ Mặt Trời nhé: <b>Thủy Tinh</b> (Sao Thủy) <b>Kim</b> (Sao Kim) <b>Trái</b> (Trái Đất) <b>Hỏa</b> (Sao Hỏa), <b>Mộc</b> (Sao Mộc) <b>Thổ</b> (Sao Thổ) <b>Thiên</b> (Sao Thiên Vương) <b>Hải</b> (Sao Hải Vương).<br>"}
+{"i": 2485, "t": "Sau khi bé bấm chọn một hành tinh, thanh đo độ gần đúng ở góc dưới bên phải màn hình sẽ cho biết mức độ chính xác của câu trả lời. Câu trả lời xa nhất ứng với 1%. Bé hãy thử lại dựa theo thanh đo cho đến khi đạt 100% nhé. Nếu thấy nút Gợi ý hiện ra, bé có thể bấm vào đó để xem gợi ý tìm đáp án nha."}
+{"i": 2486, "t": "Kiểm tra"}
+{"i": 2487, "t": "Bé hãy bấm vào Mặt Trời hoặc bất kỳ hành tinh nào để mở câu hỏi nhé. Mỗi câu hỏi có 4 lựa chọn, trong đó chỉ có một đáp án đúng."}
+{"i": 2488, "t": "Gợi ý"}
+{"i": 2489, "t": "Nếu bé trả lời đúng, điểm số sẽ tăng lên.<br>Nếu trả lời sai, điểm số sẽ giảm xuống và cuối bài sẽ có thêm một câu hỏi phụ cùng với câu bé vừa trả lời chưa đúng.<br>Tối đa sẽ có 25 câu hỏi được đưa ra và sau đó không cộng thêm câu hỏi nào nữa."}
+{"i": 2490, "t": "Học tập"}
+{"i": 2491, "t": "Chế độ: <font color=\"#3bb0de\">%1</font><br><br>Hoạt động này có hai chế độ mà bé có thể chuyển đổi trong cửa sổ cài đặt:<br><b>1. Chế độ Học tập</b> - Ở chế độ này, bé có thể vừa chơi vừa tìm hiểu về Hệ Mặt Trời.<br><b>2. Chế độ Kiểm tra</b> - Ở chế độ này, bé có thể thử tài kiến thức của mình về Hệ Mặt Trời."}
+{"i": 2492, "t": "Ban đầu có 20 câu hỏi, mỗi câu gồm 4 lựa chọn. Thanh tiến trình ở góc dưới bên phải màn hình sẽ hiển thị phần trăm điểm số của bé."}
+{"i": 2493, "t": "Xem Hệ Mặt Trời"}
+{"i": 2494, "t": "Bé cần đạt trên 90% để vượt qua bài kiểm tra và trở thành chuyên gia Hệ Mặt Trời nhé!"}
+{"i": 2495, "t": "Công cụ đóng dấu"}
+{"i": 2496, "t": "%1x"}
+{"i": 2497, "t": "Bé hãy xem mục trợ giúp để biết cách điều khiển bằng bàn phím nhé."}
+{"i": 2498, "t": "Bé hãy lấy chiếc vương miện để mở cánh cổng nhé."}
+{"i": 2499, "t": "Nếu các khoang dằn trống rỗng, tàu ngầm sẽ nổi lên. Nếu các khoang dằn chứa đầy nước, tàu ngầm sẽ lặn xuống dưới nước."}
+{"i": 2500, "t": "Bé hãy tăng hoặc giảm tốc độ của tàu ngầm bằng động cơ nhé."}
+{"i": 2501, "t": "Bé hãy điều khiển tàu ngầm sang phía bên kia màn hình nhé."}
+{"i": 2502, "t": "Khi tàu ngầm đang di chuyển dưới nước, việc tăng hoặc giảm góc nghiêng của cánh lặn sẽ làm tăng hoặc giảm độ sâu của tàu ngầm."}
+{"i": 2503, "t": "Bé hãy bấm nút + để tăng tốc độ, hoặc bấm nút - để giảm tốc độ nhé."}
+{"i": 2504, "t": "Nút + sẽ làm tăng độ sâu của tàu ngầm, còn nút - sẽ làm giảm độ sâu của tàu ngầm."}
+{"i": 2505, "t": "Các khoang dằn được dùng để giúp tàu ngầm nổi lên mặt nước hoặc lặn xuống dưới nước."}
+{"i": 2506, "t": "Các cánh lặn trên tàu ngầm được dùng để điều chỉnh chính xác độ sâu của tàu khi đang ở dưới nước."}
+{"i": 2507, "t": "Bộ phận nằm cạnh động cơ chính là khoang dằn."}
+{"i": 2508, "t": "Bộ phận ngoài cùng bên trái trên bảng điều khiển là động cơ của tàu ngầm, cho biết tốc độ hiện tại của tàu."}
+{"i": 2509, "t": "Bộ phận ngoài cùng bên phải trên bảng điều khiển dùng để chỉnh các cánh lặn của tàu ngầm."}
+{"i": 2510, "t": "Bật hoặc tắt van dưới sẽ cho phép hoặc ngừng xả nước ra khỏi khoang dằn, nhờ đó giúp tàu ngầm nổi lên mặt nước."}
+{"i": 2511, "t": "Bật hoặc tắt van trên sẽ cho phép hoặc ngừng bơm nước vào đầy khoang dằn, nhờ đó giúp tàu ngầm lặn xuống dưới nước."}
+{"i": 2512, "t": "Vật này đặt chưa đúng chỗ rồi."}
+{"i": 2513, "t": "Vật này đặt đúng chỗ rồi đó."}
+{"i": 2514, "t": "Công tắc được dùng để nối hoặc ngắt hai đầu nối. Nếu bật công tắc, dòng điện có thể chạy qua công tắc. Nếu tắt công tắc, mối nối bên trong bị hở nên dòng điện không thể chạy qua được."}
+{"i": 2515, "t": "Công tắc có thể đóng hoặc ngắt đường dẫn điện trong mạch điện."}
+{"i": 2516, "t": "Công tắc ba cực có thể chuyển đổi mạch điện giữa hai điểm kết nối."}
+{"i": 2517, "t": "Công cụ chữ viết"}
+{"i": 2518, "t": "Bé hãy gõ chữ vào đây"}
+{"i": 2519, "t": "Mật độ"}
+{"i": 2520, "t": "Cỡ chấm"}
+{"i": 2521, "t": "Lật ảnh đối xứng"}
+{"i": 2522, "t": "Độ mờ đục"}
+{"i": 2523, "t": "Đặt lại cài đặt công cụ"}
+{"i": 2524, "t": "Kích thước"}
+{"i": 2525, "t": "Làm mượt"}
+{"i": 2526, "t": "Tốc độ"}
+{"i": 2527, "t": "Công cụ"}
+{"i": 2528, "t": "Bằng %1"}
+{"i": 2529, "t": "Ước của %1"}
+{"i": 2530, "t": "Bội của %1"}
+{"i": 2531, "t": "Khác %1"}
+{"i": 2532, "t": "Số nguyên tố nhỏ hơn %1"}
+{"i": 2533, "t": "Tiếp theo"}
+{"i": 2534, "t": "Quay lại"}
+{"i": 2535, "t": "Bỏ qua"}
+{"i": 2536, "t": "Bắt đầu"}
+{"i": 2537, "t": "Số dư là phần \"còn thừa lại\" sau khi lấy một số chia cho một số khác.\n Nếu lấy 6 chia cho 2 thì kết quả là 3 và số dư là 0.\n Nếu lấy 7 chia cho 2 thì kết quả là 3 và số dư là 1."}
+{"i": 2538, "t": "Ví dụ: 12, 38, 52, 68, 102, 118, 168, 188, 502, 532, 700, 798, 842, 892, 1000. Tất cả các số này đều là số chẵn vì khi chia cho 2 đều có số dư bằng 0."}
+{"i": 2539, "t": "Ví dụ: 15, 19, 51, 65, 103, 119, 169, 185, 505, 533, 701, 799, 845, 897, 1001. Tất cả các số này đều là số lẻ vì khi chia cho 2 đều có số dư khác 0."}
+{"i": 2540, "t": "Bé hãy chọn số chẵn:"}
+{"i": 2541, "t": "Bé hãy chọn số lẻ:"}
+{"i": 2542, "t": "Tuyệt vời"}
+{"i": 2543, "t": "Chưa đúng rồi: khi chia cho 2, số %1 có số dư là 0. Vì vậy đây là một số chẵn nhé."}
+{"i": 2544, "t": "Chưa đúng rồi: khi chia cho 2, số %1 có số dư là 1. Vì vậy đây là một số lẻ nhé."}
+{"i": 2545, "t": " Đèn LED đỏ biến đổi điện năng thành ánh sáng đỏ khi thỏa mãn những điều kiện nhất định."}
+{"i": 2546, "t": "Công tắc 3 cực"}
+{"i": 2547, "t": "Đèn hiển thị 7 đoạn"}
+{"i": 2548, "t": "Cổng NOR nhận 2 đầu vào nhị phân và cho đầu ra bằng 1 nếu cả hai đầu vào đều bằng 0, ngược lại sẽ cho đầu ra bằng 0."}
+{"i": 2549, "t": "Bóng đèn sẽ phát sáng khi có dòng điện chạy qua. Nếu đường truyền bị hở, dòng điện không thể đi qua và các thiết bị điện sẽ không hoạt động."}
+{"i": 2550, "t": "Bộ so sánh nhận hai số (A và B) làm đầu vào và tạo ra 3 giá trị ở đầu ra. Giá trị thứ nhất bằng 1 nếu A < B, giá trị thứ hai bằng 1 nếu A = B và giá trị thứ ba bằng 1 nếu A > B."}
+{"i": 2551, "t": "Điện trở làm hạn chế dòng điện chạy trong mạch điện. Sự cản trở dòng điện này được gọi là điện trở."}
+{"i": 2552, "t": "Biến trở có thể hoạt động như một điện trở thông thường nếu hai đầu nối ngoài cùng của nó được mắc vào mạch điện."}
+{"i": 2553, "t": "Biến trở được dùng để thay đổi trị số điện trở trong mạch điện."}
+{"i": 2554, "t": "Đầu nối đơn giản được dùng để nối nhiều dây dẫn lại với nhau trong mạch điện."}
+{"i": 2555, "t": "Công tắc có thể nối liền hoặc ngắt đường đi của dòng điện trong mạch."}
+{"i": 2556, "t": "Cổng AND"}
+{"i": 2557, "t": "Bộ đếm BCD"}
+{"i": 2558, "t": "Bộ giải mã BCD sang 7 đoạn"}
+{"i": 2559, "t": "Pin"}
+{"i": 2560, "t": "Bé hãy làm đứt bóng đèn bằng cách nối nó với cả hai viên pin nhé."}
+{"i": 2561, "t": "Bóng đèn"}
+{"i": 2562, "t": "Bộ so sánh"}
+{"i": 2563, "t": "Bé hãy nối bóng đèn vào các đầu nối thích hợp của biến trở và kéo con trượt sao cho độ sụt áp trên bóng đèn là 10V nhé. Lưu ý rằng độ sáng của bóng đèn phải thay đổi được khi kéo con trượt."}
+{"i": 2564, "t": "Bé hãy nối bóng đèn vào các đầu nối thích hợp của biến trở sao cho độ sáng của bóng đèn thay đổi được khi kéo con trượt nhé."}
+{"i": 2565, "t": "Bé hãy nối bóng đèn vào các đầu nối thích hợp của biến trở sao cho việc kéo con trượt không làm thay đổi độ sáng của bóng đèn nhé."}
+{"i": 2566, "t": "Bé hãy nối các linh kiện để các số đếm từ 0 đến 9 hiện lên trên đèn hiển thị 7 đoạn nhé."}
+{"i": 2567, "t": "Bé hãy nối đèn LED đỏ đã cho với pin theo chiều phân cực thuận nhé. Lúc này bé chưa cần bận tâm đến chiếc đèn LED bị hỏng đâu."}
+{"i": 2568, "t": "Bé hãy lắp một mạch điện sao cho một bóng đèn luôn sáng, còn bóng đèn kia chỉ sáng khi bật công tắc nhé."}
+{"i": 2569, "t": "Bé hãy lắp một mạch điện sao cho độ sụt áp trên cả hai bóng đèn đều bằng hiệu điện thế của nguồn điện (pin) nhé."}
+{"i": 2570, "t": "Bé hãy dùng các linh kiện đã cho để lắp mạch điện sao cho bóng đèn chỉ sáng khi cả hai công tắc đều tắt nhé."}
+{"i": 2571, "t": "Bé hãy dùng các linh kiện đã cho để lắp mạch điện sao cho bóng đèn chỉ sáng khi cả hai công tắc đều bật nhé."}
+{"i": 2572, "t": "Bé hãy dùng các linh kiện đã cho để lắp mạch điện sao cho bóng đèn chỉ sáng khi công tắc được bật nhé."}
+{"i": 2573, "t": "Bé hãy dùng các linh kiện đã cho để lắp mạch điện sao cho bóng đèn sáng lên khi có ít nhất một công tắc đang tắt nhé."}
+{"i": 2574, "t": "Bé hãy dùng các linh kiện đã cho để lắp mạch điện sao cho bóng đèn sáng lên khi một trong hai công tắc được bật nhé."}
+{"i": 2575, "t": "Bé hãy dùng các linh kiện đã cho để lắp mạch điện sao cho bóng đèn sáng lên khi bật bất kỳ công tắc nào trong hai công tắc nhé."}

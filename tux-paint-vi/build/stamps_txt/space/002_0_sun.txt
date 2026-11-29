@@ -1,0 +1,6 @@
+The Sun. The center of our solar system!
+fr.utf8=Le soleil. Le centre de notre système solaire !
+ja.utf8=たいよう
+pt.utf8=O Sol. O centro do nosso sistema solar!
+sv.utf8=Solen. Centrumet i vårt solsystem!
+vi.utf8=Ông Mặt Trời tỏa sáng ở giữa hệ Mặt Trời.

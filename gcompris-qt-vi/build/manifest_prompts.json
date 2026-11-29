@@ -1,0 +1,2170 @@
+[
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0061.ogg",
+    "char": "a",
+    "prompt": "a",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0103.ogg",
+    "char": "ă",
+    "prompt": "á",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U00E2.ogg",
+    "char": "â",
+    "prompt": "chữ ớ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0062.ogg",
+    "char": "b",
+    "prompt": "bờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0063.ogg",
+    "char": "c",
+    "prompt": "cờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0064.ogg",
+    "char": "d",
+    "prompt": "dờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0111.ogg",
+    "char": "đ",
+    "prompt": "đờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0065.ogg",
+    "char": "e",
+    "prompt": "e",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U00EA.ogg",
+    "char": "ê",
+    "prompt": "chữ ê",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0067.ogg",
+    "char": "g",
+    "prompt": "gờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0068.ogg",
+    "char": "h",
+    "prompt": "hát",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0069.ogg",
+    "char": "i",
+    "prompt": "i",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U006B.ogg",
+    "char": "k",
+    "prompt": "ca",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U006C.ogg",
+    "char": "l",
+    "prompt": "lờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U006D.ogg",
+    "char": "m",
+    "prompt": "mờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U006E.ogg",
+    "char": "n",
+    "prompt": "nờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U006F.ogg",
+    "char": "o",
+    "prompt": "chữ o",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U00F4.ogg",
+    "char": "ô",
+    "prompt": "ô",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U01A1.ogg",
+    "char": "ơ",
+    "prompt": "ơ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0070.ogg",
+    "char": "p",
+    "prompt": "pê",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0071.ogg",
+    "char": "q",
+    "prompt": "cu",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0072.ogg",
+    "char": "r",
+    "prompt": "rờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0073.ogg",
+    "char": "s",
+    "prompt": "ét sì",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0074.ogg",
+    "char": "t",
+    "prompt": "tờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0075.ogg",
+    "char": "u",
+    "prompt": "u",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U01B0.ogg",
+    "char": "ư",
+    "prompt": "ư",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0076.ogg",
+    "char": "v",
+    "prompt": "vờ",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0078.ogg",
+    "char": "x",
+    "prompt": "ích xì",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0079.ogg",
+    "char": "y",
+    "prompt": "i dài",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0066.ogg",
+    "char": "f",
+    "prompt": "ép",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U006A.ogg",
+    "char": "j",
+    "prompt": "ji",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0077.ogg",
+    "char": "w",
+    "prompt": "vê kép",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U007A.ogg",
+    "char": "z",
+    "prompt": "dét",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0030.ogg",
+    "char": "0",
+    "prompt": "không",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0031.ogg",
+    "char": "1",
+    "prompt": "một",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0032.ogg",
+    "char": "2",
+    "prompt": "hai",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0033.ogg",
+    "char": "3",
+    "prompt": "ba",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0034.ogg",
+    "char": "4",
+    "prompt": "bốn",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0035.ogg",
+    "char": "5",
+    "prompt": "năm",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0036.ogg",
+    "char": "6",
+    "prompt": "sáu",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0037.ogg",
+    "char": "7",
+    "prompt": "bảy",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0038.ogg",
+    "char": "8",
+    "prompt": "tám",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/U0039.ogg",
+    "char": "9",
+    "prompt": "chín",
+    "rate": "-8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/10.ogg",
+    "number": 10,
+    "prompt": "mười",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/11.ogg",
+    "number": 11,
+    "prompt": "mười một",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/12.ogg",
+    "number": 12,
+    "prompt": "mười hai",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/13.ogg",
+    "number": 13,
+    "prompt": "mười ba",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/14.ogg",
+    "number": 14,
+    "prompt": "mười bốn",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/15.ogg",
+    "number": 15,
+    "prompt": "mười lăm",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/16.ogg",
+    "number": 16,
+    "prompt": "mười sáu",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/17.ogg",
+    "number": 17,
+    "prompt": "mười bảy",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/18.ogg",
+    "number": 18,
+    "prompt": "mười tám",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/19.ogg",
+    "number": 19,
+    "prompt": "mười chín",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "alphabet",
+    "path": "alphabet/20.ogg",
+    "number": 20,
+    "prompt": "hai mươi",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/black.ogg",
+    "key": "black",
+    "prompt": "màu đen",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/blue.ogg",
+    "key": "blue",
+    "prompt": "màu xanh dương",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/brown.ogg",
+    "key": "brown",
+    "prompt": "màu nâu",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/green.ogg",
+    "key": "green",
+    "prompt": "màu xanh lá",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/grey.ogg",
+    "key": "grey",
+    "prompt": "màu xám",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/orange.ogg",
+    "key": "orange",
+    "prompt": "màu cam",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/pink.ogg",
+    "key": "pink",
+    "prompt": "màu hồng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/purple.ogg",
+    "key": "purple",
+    "prompt": "màu tím",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/red.ogg",
+    "key": "red",
+    "prompt": "màu đỏ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/white.ogg",
+    "key": "white",
+    "prompt": "màu trắng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "colors",
+    "path": "colors/yellow.ogg",
+    "key": "yellow",
+    "prompt": "màu vàng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/welcome.ogg",
+    "key": "welcome",
+    "prompt": "Chào mừng bé đến với Gờ-Com-Pờ-Ri!",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/click_on_letter.ogg",
+    "key": "click_on_letter",
+    "prompt": "Chạm vào chữ cái",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/check_answer.ogg",
+    "key": "check_answer",
+    "prompt": "Kiểm tra câu trả lời",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/try_again.ogg",
+    "key": "try_again",
+    "prompt": "Bé hãy thử lại nhé!",
+    "rate": "-5%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/good.ogg",
+    "key": "good",
+    "prompt": "Tốt lắm!",
+    "rate": "+0%",
+    "pitch": "+3Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/great.ogg",
+    "key": "great",
+    "prompt": "Rất tốt!",
+    "rate": "+0%",
+    "pitch": "+3Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/awesome.ogg",
+    "key": "awesome",
+    "prompt": "Tuyệt vời!",
+    "rate": "+0%",
+    "pitch": "+3Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/super.ogg",
+    "key": "super",
+    "prompt": "Siêu quá!",
+    "rate": "+0%",
+    "pitch": "+3Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/perfect.ogg",
+    "key": "perfect",
+    "prompt": "Hoàn hảo!",
+    "rate": "+0%",
+    "pitch": "+3Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/fantastic.ogg",
+    "key": "fantastic",
+    "prompt": "Thật xuất sắc!",
+    "rate": "+0%",
+    "pitch": "+3Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/congratulation.ogg",
+    "key": "congratulation",
+    "prompt": "Chúc mừng bé đã hoàn thành!",
+    "rate": "-3%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "misc",
+    "path": "misc/waytogo.ogg",
+    "key": "waytogo",
+    "prompt": "Bé giỏi lắm!",
+    "rate": "+0%",
+    "pitch": "+3Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/circle.ogg",
+    "key": "circle",
+    "prompt": "hình tròn",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/square.ogg",
+    "key": "square",
+    "prompt": "hình vuông",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/triangle.ogg",
+    "key": "triangle",
+    "prompt": "hình tam giác",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/rectangle.ogg",
+    "key": "rectangle",
+    "prompt": "hình chữ nhật",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/star.ogg",
+    "key": "star",
+    "prompt": "ngôi sao",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/diamond.ogg",
+    "key": "diamond",
+    "prompt": "kim cương",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/oval.ogg",
+    "key": "oval",
+    "prompt": "hình bầu dục",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/round.ogg",
+    "key": "round",
+    "prompt": "tròn xoe",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/sun.ogg",
+    "key": "sun",
+    "prompt": "mặt trời",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/moon.ogg",
+    "key": "moon",
+    "prompt": "mặt trăng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/duck.ogg",
+    "key": "duck",
+    "prompt": "con vịt",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/cat.ogg",
+    "key": "cat",
+    "prompt": "con mèo",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/dog.ogg",
+    "key": "dog",
+    "prompt": "con chó",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/fish.ogg",
+    "key": "fish",
+    "prompt": "con cá",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/apple.ogg",
+    "key": "apple",
+    "prompt": "trái táo",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/ball.ogg",
+    "key": "ball",
+    "prompt": "trái banh",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/car.ogg",
+    "key": "car",
+    "prompt": "xe hơi",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/flower.ogg",
+    "key": "flower",
+    "prompt": "bông hoa",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/bird.ogg",
+    "key": "bird",
+    "prompt": "con chim",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/cow.ogg",
+    "key": "cow",
+    "prompt": "con bò",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/chicken.ogg",
+    "key": "chicken",
+    "prompt": "con gà",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/pig.ogg",
+    "key": "pig",
+    "prompt": "con heo",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/horse.ogg",
+    "key": "horse",
+    "prompt": "con ngựa",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/bear.ogg",
+    "key": "bear",
+    "prompt": "con gấu",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/rabbit.ogg",
+    "key": "rabbit",
+    "prompt": "con thỏ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/frog.ogg",
+    "key": "frog",
+    "prompt": "con ếch",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/turtle.ogg",
+    "key": "turtle",
+    "prompt": "con rùa",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/bee.ogg",
+    "key": "bee",
+    "prompt": "con ong",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/butterfly.ogg",
+    "key": "butterfly",
+    "prompt": "con bướm",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/goat.ogg",
+    "key": "goat",
+    "prompt": "con dê",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/tree.ogg",
+    "key": "tree",
+    "prompt": "cây xanh",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/house.ogg",
+    "key": "house",
+    "prompt": "ngôi nhà",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/book.ogg",
+    "key": "book",
+    "prompt": "quyển sách",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/pen.ogg",
+    "key": "pen",
+    "prompt": "cây bút mực",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/table.ogg",
+    "key": "table",
+    "prompt": "cái bàn",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/chair.ogg",
+    "key": "chair",
+    "prompt": "cái ghế",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/bed.ogg",
+    "key": "bed",
+    "prompt": "cái giường",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/door.ogg",
+    "key": "door",
+    "prompt": "cửa ra vào",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/window.ogg",
+    "key": "window",
+    "prompt": "cửa sổ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/clock.ogg",
+    "key": "clock",
+    "prompt": "đồng hồ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/boat.ogg",
+    "key": "boat",
+    "prompt": "con thuyền",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/train.ogg",
+    "key": "train",
+    "prompt": "tàu hỏa",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/plane.ogg",
+    "key": "plane",
+    "prompt": "máy bay",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/bike.ogg",
+    "key": "bike",
+    "prompt": "xe đạp",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/bus.ogg",
+    "key": "bus",
+    "prompt": "xe buýt",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/milk.ogg",
+    "key": "milk",
+    "prompt": "sữa tươi",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/water.ogg",
+    "key": "water",
+    "prompt": "nước uống",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/bread.ogg",
+    "key": "bread",
+    "prompt": "bánh mì",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/animal.ogg",
+    "key": "animal",
+    "prompt": "con vật",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/apricot.ogg",
+    "key": "apricot",
+    "prompt": "trái mơ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/arm.ogg",
+    "key": "arm",
+    "prompt": "cánh tay",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/back.ogg",
+    "key": "back",
+    "prompt": "cái lưng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/beetle.ogg",
+    "key": "beetle",
+    "prompt": "bọ cánh cứng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/black.ogg",
+    "key": "black",
+    "prompt": "màu đen",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/blue.ogg",
+    "key": "blue",
+    "prompt": "màu xanh dương",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/boy.ogg",
+    "key": "boy",
+    "prompt": "bé trai",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/brain.ogg",
+    "key": "brain",
+    "prompt": "bộ não",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/brother.ogg",
+    "key": "brother",
+    "prompt": "anh trai",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/brown.ogg",
+    "key": "brown",
+    "prompt": "màu nâu",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/bug.ogg",
+    "key": "bug",
+    "prompt": "con bọ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/bull.ogg",
+    "key": "bull",
+    "prompt": "bò tót",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/camel.ogg",
+    "key": "camel",
+    "prompt": "con lạc đà",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/child.ogg",
+    "key": "child",
+    "prompt": "em bé",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/coconut.ogg",
+    "key": "coconut",
+    "prompt": "trái dừa",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/color.ogg",
+    "key": "color",
+    "prompt": "màu sắc",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/dad.ogg",
+    "key": "dad",
+    "prompt": "ba",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/dolphin.ogg",
+    "key": "dolphin",
+    "prompt": "cá heo",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/dragon.ogg",
+    "key": "dragon",
+    "prompt": "con rồng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/ear.ogg",
+    "key": "ear",
+    "prompt": "cái tai",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/eyes.ogg",
+    "key": "eyes",
+    "prompt": "đôi mắt",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/face.ogg",
+    "key": "face",
+    "prompt": "khuôn mặt",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/family.ogg",
+    "key": "family",
+    "prompt": "gia đình",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/finger.ogg",
+    "key": "finger",
+    "prompt": "ngón tay",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/flies.ogg",
+    "key": "flies",
+    "prompt": "đàn ruồi",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/foot.ogg",
+    "key": "foot",
+    "prompt": "bàn chân",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/fox.ogg",
+    "key": "fox",
+    "prompt": "con cáo",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/friend.ogg",
+    "key": "friend",
+    "prompt": "bạn bè",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/fruit.ogg",
+    "key": "fruit",
+    "prompt": "trái cây",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/giraffe.ogg",
+    "key": "giraffe",
+    "prompt": "hươu cao cổ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/girl.ogg",
+    "key": "girl",
+    "prompt": "bé gái",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/gorilla.ogg",
+    "key": "gorilla",
+    "prompt": "khỉ đột",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/grandmother.ogg",
+    "key": "grandmother",
+    "prompt": "bà ngoại",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/gray.ogg",
+    "key": "gray",
+    "prompt": "màu xám",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/green.ogg",
+    "key": "green",
+    "prompt": "màu xanh lá",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/hair.ogg",
+    "key": "hair",
+    "prompt": "mái tóc",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/hand.ogg",
+    "key": "hand",
+    "prompt": "bàn tay",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/head.ogg",
+    "key": "head",
+    "prompt": "cái đầu",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/hedgehog.ogg",
+    "key": "hedgehog",
+    "prompt": "con nhím",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/hippopotamus.ogg",
+    "key": "hippopotamus",
+    "prompt": "hà mã",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/kangaroo.ogg",
+    "key": "kangaroo",
+    "prompt": "chuột túi",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/kiwi.ogg",
+    "key": "kiwi",
+    "prompt": "trái ki-uy",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/knee.ogg",
+    "key": "knee",
+    "prompt": "đầu gối",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/leg.ogg",
+    "key": "leg",
+    "prompt": "cái chân",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/lemon.ogg",
+    "key": "lemon",
+    "prompt": "trái chanh vàng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/lizard.ogg",
+    "key": "lizard",
+    "prompt": "con thằn lằn",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/man.ogg",
+    "key": "man",
+    "prompt": "người đàn ông",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/mauve.ogg",
+    "key": "mauve",
+    "prompt": "màu tím nhạt",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/melon.ogg",
+    "key": "melon",
+    "prompt": "dưa lưới",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/mosquito.ogg",
+    "key": "mosquito",
+    "prompt": "con muỗi",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/mother.ogg",
+    "key": "mother",
+    "prompt": "mẹ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/mouse.ogg",
+    "key": "mouse",
+    "prompt": "con chuột",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/mouth.ogg",
+    "key": "mouth",
+    "prompt": "cái miệng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/neck.ogg",
+    "key": "neck",
+    "prompt": "cái cổ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/nose.ogg",
+    "key": "nose",
+    "prompt": "chiếc mũi",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/orange-color.ogg",
+    "key": "orange-color",
+    "prompt": "màu cam",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/orange.ogg",
+    "key": "orange",
+    "prompt": "trái cam",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/owl.ogg",
+    "key": "owl",
+    "prompt": "con cú",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/panda.ogg",
+    "key": "panda",
+    "prompt": "gấu trúc",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/peach.ogg",
+    "key": "peach",
+    "prompt": "trái đào",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/pear.ogg",
+    "key": "pear",
+    "prompt": "trái lê",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/pink.ogg",
+    "key": "pink",
+    "prompt": "màu hồng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/plum.ogg",
+    "key": "plum",
+    "prompt": "trái mận",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/raspberry.ogg",
+    "key": "raspberry",
+    "prompt": "trái mâm xôi",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/red.ogg",
+    "key": "red",
+    "prompt": "màu đỏ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/reptile.ogg",
+    "key": "reptile",
+    "prompt": "loài bò sát",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/rhinoceros.ogg",
+    "key": "rhinoceros",
+    "prompt": "tê giác",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/shark.ogg",
+    "key": "shark",
+    "prompt": "cá mập",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/sheep.ogg",
+    "key": "sheep",
+    "prompt": "con cừu",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/sister.ogg",
+    "key": "sister",
+    "prompt": "chị gái",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/skin.ogg",
+    "key": "skin",
+    "prompt": "làn da",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/snail.ogg",
+    "key": "snail",
+    "prompt": "con ốc sên",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/snake.ogg",
+    "key": "snake",
+    "prompt": "con rắn",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/son.ogg",
+    "key": "son",
+    "prompt": "con trai",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/spider.ogg",
+    "key": "spider",
+    "prompt": "con nhện",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/strawberry.ogg",
+    "key": "strawberry",
+    "prompt": "trái dâu tây",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/teeth.ogg",
+    "key": "teeth",
+    "prompt": "hàm răng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/thumb.ogg",
+    "key": "thumb",
+    "prompt": "ngón tay cái",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/tongue.ogg",
+    "key": "tongue",
+    "prompt": "cái lưỡi",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/turkey.ogg",
+    "key": "turkey",
+    "prompt": "gà tây",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/whale.ogg",
+    "key": "whale",
+    "prompt": "cá voi",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/white.ogg",
+    "key": "white",
+    "prompt": "màu trắng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/wolf.ogg",
+    "key": "wolf",
+    "prompt": "chó sói",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/woman.ogg",
+    "key": "woman",
+    "prompt": "người phụ nữ",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "words",
+    "path": "words/yellow.ogg",
+    "key": "yellow",
+    "prompt": "màu vàng",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/colors.ogg",
+    "key": "colors",
+    "prompt": "Bé hãy lắng nghe tên màu sắc rồi chạm vào chú vịt có màu đúng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/advanced_colors.ogg",
+    "key": "advanced_colors",
+    "prompt": "Bé hãy lắng nghe rồi chạm vào chú bướm có màu sắc đúng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/color_mix.ogg",
+    "key": "color_mix",
+    "prompt": "Bé hãy pha các màu sơn với nhau để tạo ra màu sắc giống hình mẫu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/color_mix_light.ogg",
+    "key": "color_mix_light",
+    "prompt": "Bé hãy điều chỉnh ánh sáng màu để tạo ra màu sắc giống hình mẫu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/babyshapes.ogg",
+    "key": "babyshapes",
+    "prompt": "Bé hãy kéo từng mảnh ghép đặt vào đúng bóng của nó nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/babymatch.ogg",
+    "key": "babymatch",
+    "prompt": "Bé hãy kéo các hình ảnh đặt vào đúng vị trí tương ứng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/baby_tangram.ogg",
+    "key": "baby_tangram",
+    "prompt": "Bé hãy xoay và ghép các mảnh hình để tạo thành bức tranh hoàn chỉnh nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/tangram.ogg",
+    "key": "tangram",
+    "prompt": "Bé hãy sắp xếp bảy mảnh ghép hình học để tạo thành hình mẫu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/baby_mouse.ogg",
+    "key": "baby_mouse",
+    "prompt": "Bé hãy chạm vào màn hình hoặc di chuyển để khám phá các điều thú vị nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/baby_keyboard.ogg",
+    "key": "baby_keyboard",
+    "prompt": "Bé hãy bấm một phím bất kỳ để nghe đọc chữ cái và xem hình vui nhộn nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/erase.ogg",
+    "key": "erase",
+    "prompt": "Bé hãy vuốt nhẹ lên màn hình để lau sạch các đám mây và xem bức tranh bên dưới nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/erase_clic.ogg",
+    "key": "erase_clic",
+    "prompt": "Bé hãy chạm vào từng ô để mở bức tranh bí mật bên dưới nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/erase_2clic.ogg",
+    "key": "erase_2clic",
+    "prompt": "Bé hãy chạm hai lần liên tiếp vào từng ô để khám phá bức tranh bên dưới nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/clickgame.ogg",
+    "key": "clickgame",
+    "prompt": "Bé hãy chạm nhanh vào những chú cá đang bơi trước khi chúng bơi đi mất nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/click_on_letter.ogg",
+    "key": "click_on_letter",
+    "prompt": "Bé hãy lắng nghe tên chữ cái rồi chạm vào toa tàu có chữ cái thường đúng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/click_on_letter_up.ogg",
+    "key": "click_on_letter_up",
+    "prompt": "Bé hãy lắng nghe tên chữ cái rồi chạm vào toa tàu có chữ cái in hoa đúng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/gletters.ogg",
+    "key": "gletters",
+    "prompt": "Bé hãy gõ các chữ cái đang rơi xuống trước khi chúng chạm đất nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/wordsgame.ogg",
+    "key": "wordsgame",
+    "prompt": "Bé hãy gõ đầy đủ các từ đang rơi xuống trước khi chúng chạm đất nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/alphabet-sequence.ogg",
+    "key": "alphabet-sequence",
+    "prompt": "Bé hãy chạm vào các chữ cái theo đúng thứ tự bảng chữ cái nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/missing-letter.ogg",
+    "key": "missing-letter",
+    "prompt": "Bé hãy nhìn hình rồi chọn chữ cái còn thiếu để hoàn thành từ nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/smallnumbers.ogg",
+    "key": "smallnumbers",
+    "prompt": "Bé hãy đếm số chấm trên xúc xắc rồi chạm vào số tương ứng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/smallnumbers2.ogg",
+    "key": "smallnumbers2",
+    "prompt": "Bé hãy đếm tổng số chấm trên các quân đô mi nô rồi chọn con số đúng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/enumerate.ogg",
+    "key": "enumerate",
+    "prompt": "Bé hãy đếm xem mỗi loại trái cây có bao nhiêu trái rồi chọn số đúng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/numbers-odd-even.ogg",
+    "key": "numbers-odd-even",
+    "prompt": "Bé hãy điều khiển máy bay chạm vào các đám mây mang số chẵn hoặc số lẻ đúng yêu cầu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/reversecount.ogg",
+    "key": "reversecount",
+    "prompt": "Bé hãy đếm số ô băng để giúp chú chim cánh cụt nhảy tới chỗ chú cá nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/learn_digits.ogg",
+    "key": "learn_digits",
+    "prompt": "Bé hãy lắng nghe con số rồi chạm vào đúng số chấm tròn tương ứng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/learn_quantities.ogg",
+    "key": "learn_quantities",
+    "prompt": "Bé hãy chọn đúng số lượng trái cam theo con số được yêu cầu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/learn_additions.ogg",
+    "key": "learn_additions",
+    "prompt": "Bé hãy tính nhẩm phép cộng rồi chạm vào số chấm tròn đúng kết quả nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/learn_subtractions.ogg",
+    "key": "learn_subtractions",
+    "prompt": "Bé hãy tính nhẩm phép trừ rồi chọn kết quả đúng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/magic-hat-plus.ogg",
+    "key": "magic-hat-plus",
+    "prompt": "Bé hãy quan sát xem có bao nhiêu ngôi sao bay vào dưới chiếc nón phép thuật nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/magic-hat-minus.ogg",
+    "key": "magic-hat-minus",
+    "prompt": "Bé hãy đếm xem còn lại bao nhiêu ngôi sao dưới chiếc nón phép thuật nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/memory.ogg",
+    "key": "memory",
+    "prompt": "Bé hãy lật các tấm thẻ để tìm hai hình giống hệt nhau nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/memory-enumerate.ogg",
+    "key": "memory-enumerate",
+    "prompt": "Bé hãy lật thẻ để ghép con số với tấm thẻ có đúng số con bướm nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/memory-sound.ogg",
+    "key": "memory-sound",
+    "prompt": "Bé hãy lắng nghe và ghép đôi hai chú chim cánh cụt phát ra âm thanh giống nhau nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/maze.ogg",
+    "key": "maze",
+    "prompt": "Bé hãy dẫn đường cho chú chim cánh cụt đi qua mê cung để về tới cửa nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/mazeinvisible.ogg",
+    "key": "mazeinvisible",
+    "prompt": "Bé hãy ghi nhớ bản đồ và dẫn đường cho chú chim cánh cụt vượt qua mê cung tàng hình nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/mazerelative.ogg",
+    "key": "mazerelative",
+    "prompt": "Bé hãy chỉ đường rẽ trái, rẽ phải cho chú chim cánh cụt thoát khỏi mê cung nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/programmingMaze.ogg",
+    "key": "programmingMaze",
+    "prompt": "Bé hãy xếp các lệnh di chuyển để lập trình giúp chú chim cánh cụt đi ăn cá nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/algorithm.ogg",
+    "key": "algorithm",
+    "prompt": "Bé hãy quan sát quy luật của dãy hình bên trên rồi chọn hình tiếp theo còn thiếu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/frieze.ogg",
+    "key": "frieze",
+    "prompt": "Bé hãy quan sát quy luật màu sắc và hình khối để xếp lại dãy hình cho đúng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/mosaic.ogg",
+    "key": "mosaic",
+    "prompt": "Bé hãy chọn các viên đá màu sắc để xếp lại bức tranh giống hệt khung mẫu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/redraw.ogg",
+    "key": "redraw",
+    "prompt": "Bé hãy vẽ lại bức tranh vào lưới bên cạnh sao cho giống hệt hình mẫu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/redraw_symmetrical.ogg",
+    "key": "redraw_symmetrical",
+    "prompt": "Bé hãy tô các ô bên phải đối xứng qua trục giữa với hình mẫu bên trái nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/sudoku.ogg",
+    "key": "sudoku",
+    "prompt": "Bé hãy đặt các hình vào ô trống sao cho mỗi hàng và mỗi cột không có hai hình trùng nhau nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/superbrain.ogg",
+    "key": "superbrain",
+    "prompt": "Bé hãy suy luận dựa trên gợi ý để tìm ra dãy màu bí mật nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/scalesboard.ogg",
+    "key": "scalesboard",
+    "prompt": "Bé hãy đặt các quả cân lên đĩa cân để hai bên thăng bằng nhau nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/positions.ogg",
+    "key": "positions",
+    "prompt": "Bé hãy quan sát vị trí của cậu bé so với chiếc hộp rồi chọn đáp án đúng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/photo_hunter.ogg",
+    "key": "photo_hunter",
+    "prompt": "Bé hãy tinh mắt tìm và chạm vào các điểm khác biệt giữa hai bức tranh nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/details.ogg",
+    "key": "details",
+    "prompt": "Bé hãy quan sát kỹ rồi ghép các chi tiết nhỏ vào đúng vị trí trên bức tranh lớn nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/categorization.ogg",
+    "key": "categorization",
+    "prompt": "Bé hãy xếp các hình ảnh vào nhóm đúng hoặc nhóm còn lại nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/chronos.ogg",
+    "key": "chronos",
+    "prompt": "Bé hãy sắp xếp các bức tranh theo đúng trình tự thời gian câu chuyện nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/hanoi_real.ogg",
+    "key": "hanoi_real",
+    "prompt": "Bé hãy di chuyển toàn bộ tháp đĩa sang cọc bên phải, nhớ không đặt đĩa lớn lên trên đĩa nhỏ nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/tic_tac_toe.ogg",
+    "key": "tic_tac_toe",
+    "prompt": "Bé hãy đánh dấu sao cho tạo thành một hàng ba ô liên tiếp trước nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/align4.ogg",
+    "key": "align4",
+    "prompt": "Bé hãy thả các quân cờ để xếp được bốn quân cùng màu thẳng hàng nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/graph-coloring.ogg",
+    "key": "graph-coloring",
+    "prompt": "Bé hãy tô màu các vùng sao cho hai vùng cạnh nhau không trùng màu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/lightsoff.ogg",
+    "key": "lightsoff",
+    "prompt": "Bé hãy chạm vào các ô cửa sổ để tắt hết toàn bộ ánh đèn trong ngôi nhà nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/followline.ogg",
+    "key": "followline",
+    "prompt": "Bé hãy di chuyển ngón tay khéo léo dọc theo ống nước để tưới hoa nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/railroad.ogg",
+    "key": "railroad",
+    "prompt": "Bé hãy ghi nhớ thứ tự các toa tàu vừa chạy qua rồi xếp lại đoàn tàu giống hệt nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/clockgame.ogg",
+    "key": "clockgame",
+    "prompt": "Bé hãy xoay kim giờ và kim phút trên mặt đồng hồ cho đúng giờ được yêu cầu nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "category": "intro",
+    "path": "intro/lang.ogg",
+    "key": "lang",
+    "prompt": "Bé hãy lắng nghe và cùng học các từ vựng tiếng Việt qua hình ảnh sinh động nhé!",
+    "rate": "-6%",
+    "pitch": "+2Hz"
+  }
+]

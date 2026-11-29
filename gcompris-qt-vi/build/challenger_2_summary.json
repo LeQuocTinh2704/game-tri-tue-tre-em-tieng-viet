@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-11-28T14:39:17Z",
+  "verdict": "APPROVE",
+  "benchmarks": {
+    "num_runs": 3,
+    "run_times": [
+      6.103569599999901,
+      3.9240393999989465,
+      3.9502009000007092
+    ],
+    "min_time": 3.9240393999989465,
+    "max_time": 6.103569599999901,
+    "avg_time": 4.6592699666665185,
+    "threshold": 30.0,
+    "passed_threshold": true,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ]
+  },
+  "json_validation": {
+    "file_created": true,
+    "stdout_pure": true,
+    "top_keys_valid": true,
+    "env_keys_valid": true,
+    "summary_keys_valid": true,
+    "total_tests": 93,
+    "passed_tests": 93,
+    "failed_tests": 0,
+    "pass_rate": 100.0,
+    "all_tests_valid": true,
+    "top_5_slowest": [
+      [
+        "T1.F6.02",
+        "apk_zip_structure_valid",
+        1.0249
+      ],
+      [
+        "T2.F8.03",
+        "apksigner_warnings_zero",
+        0.7013
+      ],
+      [
+        "T2.F8.01",
+        "keystore_validity_dates",
+        0.5656
+      ],
+      [
+        "T2.F8.02",
+        "rsa_key_length",
+        0.4756
+      ],
+      [
+        "T1.F8.05",
+        "device_push_target_path",
+        0.3219
+      ]
+    ]
+  },
+  "exit_codes": {
+    "cases": {
+      "normal_run": {
+        "code": 0,
+        "expected": 0,
+        "pass": true
+      },
+      "invalid_tier": {
+        "code": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "invalid_arg": {
+        "code": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "strict_missing_apk": {
+        "code": 1,
+        "expected_nonzero": true,
+        "pass": true
+      },
+      "strict_offline_device": {
+        "code": 1,
+        "expected": 1,
+        "pass": true
+      }
+    },
+    "all_passed": true
+  },
+  "memory_metrics": {
+    "peak_working_set_mb": 40.80078125,
+    "mem_pass": true,
+    "duration": 3.9397298000003502,
+    "returncode": 0
+  },
+  "cross_platform": {
+    "zip_no_backslashes": true,
+    "zip_aligned": true,
+    "has_v2_v3_signature": true,
+    "rcc_paths_posix": true,
+    "qm_nfc_normalized": true,
+    "cross_platform_ok": true
+  }
+}

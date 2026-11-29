@@ -1,0 +1,240 @@
+{"i": 1202, "c": "ChangeLog", "s": "Fix level reset when changing level manually in Logical associations", "fr": "Correction d'un bug dans la réinitialisation de niveau dans l'activité Associations logiques quand on change de niveau"}
+{"i": 1203, "c": "ChangeLog", "s": "Fix some transitions in renewable_energy/watercycle on some platforms", "fr": "Correction de certaines transitions dans les activités de Énergies renouvelables et Cycle de l'eau"}
+{"i": 1204, "c": "ChangeLog", "s": "Improve images quality in several activities", "fr": "Amélioration de la qualité des images dans plusieurs activités."}
+{"i": 1205, "c": "ChangeLog", "s": "Lang activity now available in Dutch.", "fr": "L'activité pour enrichir son vocabulaire est disponible en néerlandais."}
+{"i": 1206, "c": "ChangeLog", "s": "Lang activity now available in French.", "fr": "L'activité pour enrichir son vocabulaire est disponible en français."}
+{"i": 1207, "c": "ChangeLog", "s": "Lang activity now available in Polish, Swedish and Ukrainian.", "fr": " L'activité pour enrichir son vocabulaire est disponible en polonais, suédois et ukrainien."}
+{"i": 1208, "c": "ChangeLog", "s": "License page added in configuration.", "fr": "Contenu de la licence de GCompris ajoutée dans la configuration."}
+{"i": 1209, "c": "ChangeLog", "s": "Loading/saving of creations (Baby Wordprocessor, Balance Box and Piano Composition).", "fr": "Chargement/enregistrement des créations (activités du traitement de texte, de l'équilibre et de composition au piano)"}
+{"i": 1210, "c": "ChangeLog", "s": "Many bug fixes", "fr": "Plein de corrections"}
+{"i": 1211, "c": "ChangeLog", "s": "Many little fixes and improvements.", "fr": "Correction de bogues et améliorations."}
+{"i": 1212, "c": "ChangeLog", "s": "Many little fixes.", "fr": "Plein de petites corrections."}
+{"i": 1213, "c": "ChangeLog", "s": "Many new images", "fr": "Beaucoup de nouvelles images"}
+{"i": 1214, "c": "ChangeLog", "s": "Many translation updates", "fr": "Beaucoup de traductions mises à jour"}
+{"i": 1215, "c": "ChangeLog", "s": "Many usability improvements", "fr": "Beaucoup d'améliorations d'ergonomie."}
+{"i": 1216, "c": "ChangeLog", "s": "Map of Spain added for geography activity", "fr": "La carte de l'Espagne a été rajoutée dans l'activité de géographie"}
+{"i": 1217, "c": "ChangeLog", "s": "Merge Norwegian counties Nord-Trøndelag and Sør-Trøndelag into Trøndelag in geo-country activity.", "fr": "Fusionne les contés norvégiens Nord-Trøndelag et Sør-Trøndelag en Trøndelag dans l'activité de géographie."}
+{"i": 1218, "c": "ChangeLog", "s": "Multiple changes on layouts to improve the ergonomy.", "fr": "Changements pour améliorer l'ergonomie des activités."}
+{"i": 1219, "c": "ChangeLog", "s": "New Activity Settings menu, with dataset selection", "fr": "Nouveau menu de réglages des activités, avec sélection des contenus."}
+{"i": 1220, "c": "ChangeLog", "s": "New activities Programming Maze and Baby Tangram", "fr": "Deux nouvelles activités: « Code pour sortir du labyrinthe » et « Tangram basique »."}
+{"i": 1221, "c": "ChangeLog", "s": "New background music and volume settings.", "fr": "Nouvelles musiques de fond et paramétrage du volume."}
+{"i": 1222, "c": "ChangeLog", "s": "New command-line option (--difficulty {value|min-max}) to start GCompris at specific difficulty", "fr": "Une nouvelle option en ligne de commande (--difficulty {value|min-max}) pour démarrer GCompris à la difficulté entrée"}
+{"i": 1223, "c": "ChangeLog", "s": "New command-line option to directly start an activity at a specific level (--start-level level, to be used with --launch activity)", "fr": "Nouvelle option en ligne de commande pour démarrer une activité à un niveau donnée (--start-level niveau, doit être utilisé avec l'option --launch activité)"}
+{"i": 1224, "c": "ChangeLog", "s": "New command-line option to list all the activities and start on a specific one", "fr": "Une nouvelle option en ligne de commande pour lister toutes les activités et démarrer sur une activité en particulier ont été ajoutées"}
+{"i": 1225, "c": "ChangeLog", "s": "New command-line option to set the locale (--locale locale)", "fr": "Nouvelle option de ligne de commande pour démarrer avec la langue demandée (--locale locale)"}
+{"i": 1226, "c": "ChangeLog", "s": "New command-line option to show/hide the Home button (--hide-home-button/--show-home-button)", "fr": "Nouvelle option de ligne de commande pour afficher/masquer le bouton Accueil (--hide-home-button/--show-home-button)"}
+{"i": 1227, "c": "ChangeLog", "s": "New command-line option to switch the renderer (--renderer renderer)", "fr": "Une nouvelle option en ligne de commande pour choisir le moteur de rendu (--renderer renderer)"}
+{"i": 1228, "c": "ChangeLog", "s": "New dataset containing loops operations for programming maze, and make tutorial images translated", "fr": "Nouvel ensemble de données concernant les opérations en boucle pour la programmation d'un labyrinthe. Réalisation de traductions pour les images du tutoriel"}
+{"i": 1229, "c": "ChangeLog", "s": "New images in Colors, Advanced colors and Target game.", "fr": "Nouvelles images dans les activités « Couleurs simples », « Couleurs avancées » et « Exercices d'addition avec un jeu de fléchettes »."}
+{"i": 1230, "c": "ChangeLog", "s": "New maps and update of the maps for geography activities", "fr": "De nouvelles cartes et des mises à jour de cartes pour les activités relatives à la géographie."}
+{"i": 1231, "c": "ChangeLog", "s": "New option in chess to display captured pieces.", "fr": "Nouvelle option pour afficher les pièces capturées."}
+{"i": 1232, "c": "ChangeLog", "s": "New speed setting in several activities.", "fr": "Nouveau paramètre pour choisir la vitesse dans plusieurs activités."}
+{"i": 1233, "c": "ChangeLog", "s": "New sub-categories to organize activities", "fr": "Nouvelles sous-catégories pour organiser les activités."}
+{"i": 1234, "c": "ChangeLog", "s": "New voices for Norwegian Nynorsk", "fr": "De nouvelles voix pour le norvégien Nynorsk."}
+{"i": 1235, "c": "ChangeLog", "s": "New voices for US English.", "fr": "Nouvelles voix américaines."}
+{"i": 1236, "c": "ChangeLog", "s": "Reduce the size of the packages for all platforms and of the external word images set", "fr": "Réduction de la taille des paquets pour toutes les plate-formes et l'ensemble d'images complet externe"}
+{"i": 1237, "c": "ChangeLog", "s": "Search feature.", "fr": "Fonction de recherche."}
+{"i": 1238, "c": "ChangeLog", "s": "Several bug fixes", "fr": "Quelques corrections de bugs."}
+{"i": 1239, "c": "ChangeLog", "s": "Translation added for Azerbaijani", "fr": "Traductions ajoutées pour l'Azerbaïdjanais."}
+{"i": 1240, "c": "ChangeLog", "s": "Translation added for Basque, Hungarian and Malayalam.", "fr": "Traductions ajoutées pour le basque, le hongrois et le malayalam."}
+{"i": 1241, "c": "ChangeLog", "s": "Translation added for Kannada and Tamil", "fr": "Traduction ajoutée pour le Kannada et Tamoul"}
+{"i": 1242, "c": "ChangeLog", "s": "Translation added for Latvian", "fr": "Traduction ajoutée pour le letton."}
+{"i": 1243, "c": "ChangeLog", "s": "Translation added for Macedonian.", "fr": "Traductions ajoutées pour le macédonien."}
+{"i": 1244, "c": "ChangeLog", "s": "Translation added for Sanskrit", "fr": "Traduction ajoutée pour le sanskrit."}
+{"i": 1245, "c": "ChangeLog", "s": "Translation updated for Russian", "fr": "Traduction mise à jour pour le russe."}
+{"i": 1246, "c": "ChangeLog", "s": "Translation updated for multiple languages (Breton, Brazilian Portuguese, Finnish...).", "fr": "Mise à jour de la traduction pour plusieurs langues (breton, portugais brésilien, finnois…)."}
+{"i": 1247, "c": "ChangeLog", "s": "Translations added for Arabic and Esperanto", "fr": "Traductions ajoutées pour l'arabe et l'espéranto."}
+{"i": 1248, "c": "ChangeLog", "s": "Translations added for Breton, Czech and Macedonian", "fr": "Traductions ajoutées pour le breton, le tchèque et le macédonien."}
+{"i": 1249, "c": "ChangeLog", "s": "Translations added for Bulgarian, Galician and Swahili", "fr": "Traductions ajoutées pour le bulgare, le galicien et le swahili."}
+{"i": 1250, "c": "ChangeLog", "s": "Translations added for Scottish Gaelic.", "fr": "Traductions ajoutées pour le gaélique écossais."}
+{"i": 1251, "c": "ChangeLog", "s": "Translations added for: Catalan (Valencian), Chinese Traditional, Finnish (92% translated), Russian (98% translated), Slovak (92% translated), Turkish.", "fr": "Traductions ajoutées pour le catalan (de Valence), chinois traditionnel, finnois (traduit à 92%), russe (98%), slovaque (92%) et turc."}
+{"i": 1252, "c": "ChangeLog", "s": "Translations added for: Slovenian, German, Galician.", "fr": "Traductions ajoutées pour le slovène, l'allemand et le galicien."}
+{"i": 1253, "c": "ChangeLog", "s": "Version %1:", "fr": "Version %1 :"}
+{"i": 1254, "c": "ChangeLog", "s": "Voices added for Ukrainian", "fr": "Les voix en ukrainien ont été ajoutées"}
+{"i": 1255, "c": "Chess", "s": "Do you really want to undo all the moves?", "fr": "Veux-tu vraiment annuler tous les déplacements ?"}
+{"i": 1256, "c": "Chess", "s": "No", "fr": "Non"}
+{"i": 1257, "c": "Chess", "s": "Yes", "fr": "Oui"}
+{"i": 1258, "c": "Clockgame", "s": "%n hour(s)", "fr": "%n heure"}
+{"i": 1259, "c": "Clockgame", "s": "%n minute(s)", "fr": "%n minute"}
+{"i": 1260, "c": "Clockgame", "s": "%n second(s)", "fr": "%n seconde"}
+{"i": 1261, "c": "Clockgame", "s": "Set the watch to:", "fr": "Règle la montre sur :"}
+{"i": 1262, "c": "ColorMix", "s": "Match the color", "fr": "Fais correspondre la couleur"}
+{"i": 1263, "c": "ColorMix", "s": "Not enough blue", "fr": "Pas assez de bleu"}
+{"i": 1264, "c": "ColorMix", "s": "Not enough cyan", "fr": "Pas assez de cyan"}
+{"i": 1265, "c": "ColorMix", "s": "Not enough green", "fr": "Pas assez de vert"}
+{"i": 1266, "c": "ColorMix", "s": "Not enough magenta", "fr": "Pas assez de magenta"}
+{"i": 1267, "c": "ColorMix", "s": "Not enough red", "fr": "Pas assez de rouge"}
+{"i": 1268, "c": "ColorMix", "s": "Not enough yellow", "fr": "Pas assez de jaune"}
+{"i": 1269, "c": "ColorMix", "s": "Too much blue", "fr": "Trop de bleu"}
+{"i": 1270, "c": "ColorMix", "s": "Too much cyan", "fr": "Trop de cyan"}
+{"i": 1271, "c": "ColorMix", "s": "Too much green", "fr": "Trop de vert"}
+{"i": 1272, "c": "ColorMix", "s": "Too much magenta", "fr": "Trop de magenta"}
+{"i": 1273, "c": "ColorMix", "s": "Too much red", "fr": "Trop de rouge"}
+{"i": 1274, "c": "ColorMix", "s": "Too much yellow", "fr": "Trop de jaune"}
+{"i": 1275, "c": "Comparator", "s": "A comparator takes 2 numbers as input, A and B. It compares them and outputs 3 values. The first output is 1 if A < B, otherwise it's 0. The second output is 1 if A = B, otherwise it's 0. The third output is 1 if A > B, otherwise it's 0. ", "fr": "Un comparateur possède deux entrées (A et B) et possède trois sorties. La première sortie est 1 si A < B, les autres sorties sont à 0, la seconde sortie vaut 1 si A = B, les autres sorties sont à 0. La troisième sortie vaut 1 si A > B, les autres sorties sont à 0."}
+{"i": 1276, "c": "ConfigurationItem", "s": "All lowercase", "fr": "Tout en minuscule"}
+{"i": 1277, "c": "ConfigurationItem", "s": "All uppercase", "fr": "Tout en majuscule"}
+{"i": 1278, "c": "ConfigurationItem", "s": "Ask for confirmation to exit", "fr": "Demander confirmation pour quitter"}
+{"i": 1279, "c": "ConfigurationItem", "s": "Audio effects volume", "fr": "Volume des effets audio"}
+{"i": 1280, "c": "ConfigurationItem", "s": "Background Music", "fr": "Musique de fond"}
+{"i": 1281, "c": "ConfigurationItem", "s": "Background music volume", "fr": "Volume de la musique de fond"}
+{"i": 1282, "c": "ConfigurationItem", "s": "Check for updates", "fr": "Vérifier les mises à jour"}
+{"i": 1283, "c": "ConfigurationItem", "s": "Default", "fr": "Par défaut"}
+{"i": 1284, "c": "ConfigurationItem", "s": "Difficulty filter", "fr": "Filtre de difficulté"}
+{"i": 1285, "c": "ConfigurationItem", "s": "Download", "fr": "Télécharger"}
+{"i": 1286, "c": "ConfigurationItem", "s": "Download background music", "fr": "Télécharger les musiques de fond"}
+{"i": 1287, "c": "ConfigurationItem", "s": "Download full word image set", "fr": "Télécharger l'ensemble d'images complet externe"}
+{"i": 1288, "c": "ConfigurationItem", "s": "Enable audio effects", "fr": "Activer les effets audio"}
+{"i": 1289, "c": "ConfigurationItem", "s": "Enable audio voices", "fr": "Activer les voix"}
+{"i": 1290, "c": "ConfigurationItem", "s": "Enable automatic downloads/updates of external assets", "fr": "Télécharger automatiquement les fichiers de données externes"}
+{"i": 1291, "c": "ConfigurationItem", "s": "Enable background music", "fr": "Activer la musique de fond"}
+{"i": 1292, "c": "ConfigurationItem", "s": "Font Capitalization", "fr": "Casse de la police d'écriture"}
+{"i": 1293, "c": "ConfigurationItem", "s": "Font letter spacing", "fr": "Espacement des lettres de la police"}
+{"i": 1294, "c": "ConfigurationItem", "s": "Font selector", "fr": "Choisir la police"}
+{"i": 1295, "c": "ConfigurationItem", "s": "Font size", "fr": "Taille de la police"}
+{"i": 1296, "c": "ConfigurationItem", "s": "Full word image set is installed", "fr": "L'ensemble d'images complet est installé"}
+{"i": 1297, "c": "ConfigurationItem", "s": "Full word image set is not installed", "fr": "L'ensemble d'images complet n'est pas installé"}
+{"i": 1298, "c": "ConfigurationItem", "s": "Fullscreen", "fr": "Plein écran"}
+{"i": 1299, "c": "ConfigurationItem", "s": "Introduction music", "fr": "Musique d'introduction"}
+{"i": 1300, "c": "ConfigurationItem", "s": "Language selector", "fr": "Choisir la langue"}
+{"i": 1301, "c": "ConfigurationItem", "s": "Localized voices", "fr": "Voix localisées"}
+{"i": 1302, "c": "ConfigurationItem", "s": "Mixed case (default)", "fr": "Casse mixte"}
+{"i": 1303, "c": "ConfigurationItem", "s": "Not playing", "fr": "Pas de musique en cours"}
+{"i": 1304, "c": "ConfigurationItem", "s": "Teacher's server config", "fr": "Configuration du serveur de l'enseignant"}
+{"i": 1305, "c": "ConfigurationItem", "s": "The activity section menu is visible", "fr": "Le menu des sections d'activités est visible"}
+{"i": 1306, "c": "ConfigurationItem", "s": "Title: %1  Artist: %2", "fr": "Titre : %1 Artiste : %2"}
+{"i": 1307, "c": "ConfigurationItem", "s": "Virtual Keyboard", "fr": "Clavier virtuel"}
+{"i": 1308, "c": "Connection", "s": "A simple connection point to connect several wires in an electrical circuit.", "fr": "Un point unique de connexion permettant de connecter plusieurs fils au sein d'un circuit électrique."}
+{"i": 1309, "c": "Controls", "s": "Central Ballast Tank", "fr": "Citerne de ballast centrale"}
+{"i": 1310, "c": "Controls", "s": "Left Ballast Tank", "fr": "Citerne de ballast gauche"}
+{"i": 1311, "c": "Controls", "s": "Right Ballast Tank", "fr": "Citerne de ballast droite"}
+{"i": 1312, "c": "Data", "s": "%1x%2 grids.", "fr": "Grilles %1 x %2."}
+{"i": 1313, "c": "Data", "s": "1 decimal place between 0 and 9.9, same integer part.", "fr": "Un chiffre après la virgule, nombres entre 0 et 9,9 avec la même partie entière."}
+{"i": 1314, "c": "Data", "s": "1 decimal place between 0 and 9.9.", "fr": "Un chiffre après la virgule, nombres entre 0 et 9,9."}
+{"i": 1315, "c": "Data", "s": "1 pair to make from 3 numbers.", "fr": "1 paire à faire à partir de 3 nombres."}
+{"i": 1316, "c": "Data", "s": "2 decimal places between 0 and 99.99.", "fr": "2 chiffres après la virgule, nombres entre 0 et 99,99."}
+{"i": 1317, "c": "Data", "s": "2 pairs to make from 4 numbers.", "fr": "2 paires à faire à partir de 4 nombres."}
+{"i": 1318, "c": "Data", "s": "2 pairs to make from 5 numbers.", "fr": "2 paires à faire à partir de 5 nombres."}
+{"i": 1319, "c": "Data", "s": "3 decimal places between 0 and 999.999.", "fr": "3 chiffres après la virgule, nombres entre 0 et 999,999."}
+{"i": 1320, "c": "Data", "s": "3 pairs to make from 6 numbers.", "fr": "3 paires à faire à partir de 6 nombres."}
+{"i": 1321, "c": "Data", "s": "5×5 grids, Difficult.", "fr": "Grilles 5 × 5, difficiles."}
+{"i": 1322, "c": "Data", "s": "5×5 grids, Easy.", "fr": "Grilles 5 × 5, faciles."}
+{"i": 1323, "c": "Data", "s": "5×5 grids, Medium.", "fr": "Grilles 5 × 5, moyennes."}
+{"i": 1324, "c": "Data", "s": "5×5 grids, Very Difficult.", "fr": "Grilles 5 × 5, très difficiles."}
+{"i": 1325, "c": "Data", "s": "5×5 grids, Very easy.", "fr": "Grilles 5 × 5, très faciles."}
+{"i": 1326, "c": "Data", "s": "6×6 grids, Very Difficult.", "fr": "Grilles 6 × 6, très difficiles."}
+{"i": 1327, "c": "Data", "s": "7×7 grids, Very Difficult.", "fr": "Grilles 7 × 7, très difficiles."}
+{"i": 1328, "c": "Data", "s": "8×8 grids, Very Difficult.", "fr": "Grilles 8 × 8, très difficiles."}
+{"i": 1329, "c": "Data", "s": "9×9 grids, Very Difficult.", "fr": "Grilles 9 × 9, très difficiles."}
+{"i": 1330, "c": "Data", "s": "Add decimal numbers up to 1.", "fr": "Additionne des nombres décimaux jusqu'à 1."}
+{"i": 1331, "c": "Data", "s": "Add decimal numbers up to 3.", "fr": "Additionne des nombres décimaux jusqu'à 3."}
+{"i": 1332, "c": "Data", "s": "Add decimal numbers up to 5.", "fr": "Additionne des nombres décimaux jusqu'à 5."}
+{"i": 1333, "c": "Data", "s": "Add stars up to 10.", "fr": "Ajouter les étoiles jusqu'à 10."}
+{"i": 1334, "c": "Data", "s": "Add stars up to 100 with coefficients.", "fr": "Ajouter les étoiles jusqu'à 100 avec des coefficients."}
+{"i": 1335, "c": "Data", "s": "Add stars up to 1000 with coefficients.", "fr": "Ajouter les étoiles jusqu'à 1000 avec des coefficients."}
+{"i": 1336, "c": "Data", "s": "Add stars up to 10000 with coefficients.", "fr": "Ajouter les étoiles jusqu'à 10000 avec des coefficients."}
+{"i": 1337, "c": "Data", "s": "Add stars up to 3.", "fr": "Ajouter les étoiles jusqu'à 3."}
+{"i": 1338, "c": "Data", "s": "Add stars up to 30.", "fr": "Ajouter les étoiles jusqu'à 30."}
+{"i": 1339, "c": "Data", "s": "Add stars up to 4.", "fr": "Ajouter les étoiles jusqu'à 4."}
+{"i": 1340, "c": "Data", "s": "Add stars up to 5.", "fr": "Ajouter les étoiles jusqu'à 5."}
+{"i": 1341, "c": "Data", "s": "Addition table of 1.", "fr": "Table d'addition de 1."}
+{"i": 1342, "c": "Data", "s": "Addition table of 10.", "fr": "Table d'addition de 10."}
+{"i": 1343, "c": "Data", "s": "Addition table of 2.", "fr": "Table d'addition de 2."}
+{"i": 1344, "c": "Data", "s": "Addition table of 3.", "fr": "Table d'addition de 3."}
+{"i": 1345, "c": "Data", "s": "Addition table of 4.", "fr": "Table d'addition de 4."}
+{"i": 1346, "c": "Data", "s": "Addition table of 5.", "fr": "Table d'addition de 5."}
+{"i": 1347, "c": "Data", "s": "Addition table of 6.", "fr": "Table d'addition de 6."}
+{"i": 1348, "c": "Data", "s": "Addition table of 7.", "fr": "Table d'addition de 7."}
+{"i": 1349, "c": "Data", "s": "Addition table of 8.", "fr": "Table d'addition de 8."}
+{"i": 1350, "c": "Data", "s": "Addition table of 9.", "fr": "Table d'addition de 9."}
+{"i": 1351, "c": "Data", "s": "Additions with 1 and 2.", "fr": "Additions avec 1 et 2."}
+{"i": 1352, "c": "Data", "s": "Additions with 1, 2 and 3.", "fr": "Addition avec 1, 2 et 3."}
+{"i": 1353, "c": "Data", "s": "Additions with 1, 2, 3 and 4.", "fr": "Addition avec 1, 2, 3 et 4."}
+{"i": 1354, "c": "Data", "s": "Additions with numbers up to 10.", "fr": "Additionne des nombres jusqu'à 10."}
+{"i": 1355, "c": "Data", "s": "Additions with numbers up to 15.", "fr": "Additionne des nombres jusqu'à 15."}
+{"i": 1356, "c": "Data", "s": "Additions with result up to 100.", "fr": "Additionne avec des résultats jusqu'à 100."}
+{"i": 1357, "c": "Data", "s": "Alice has 14 pieces of candy left. She wants to share them equally among her friends. The boys already have some pieces of candy. Can you help her split the pieces of candy equally?", "fr": "Alice possède 14 confiseries. Elle veut les partager, de façon équitable entre ses amis. Les garçons ont déjà quelques confiseries. Peux-tu l'aider à les partager équitablement ?"}
+{"i": 1358, "c": "Data", "s": "Alice wants to give 10 pieces of candy to her friends, 1 girl and 3 boys, so that they all have the same amount. The girls already have some pieces of candy.", "fr": "Alice veut donner 10 confiseries à ses amis, 1 fille et 3 garçons, de façon que chacun en ait le même nombre. Les filles ont déjà quelques confiseries."}
+{"i": 1359, "c": "Data", "s": "Alice wants to give 16 pieces of candy to her friends.", "fr": "Alice veut maintenant donner 16 confiseries à ses amis."}
+{"i": 1360, "c": "Data", "s": "Alice wants to give pieces of candy to 4 friends. Some of them already have some pieces of candy. Can you help her split 14 pieces of candy so that all her friends have the same amount?", "fr": "Alice souhaite partager équitablement ses confiseries entre ses 4 amis. Certains en ont déjà quelques unes. Peux-tu l'aider à partager ses 14 confiseries, de sorte que chacun de ses amis en ait le même nombre ?"}
+{"i": 1361, "c": "Data", "s": "Alice wants to share 16 pieces of candy equally among her friends.", "fr": "Alice veut partager 16 confiseries entre ses amis, équitablement réparties."}
+{"i": 1362, "c": "Data", "s": "Alice wants to share 4 pieces of candy equally between 4 of her girl friends. Can you help her?", "fr": "Alice veut maintenant partager 4 confiseries de façon équitable entre 4 de ses amies. Peux-tu l'aider ?"}
+{"i": 1363, "c": "Data", "s": "All operators required.", "fr": "Tous les opérateurs requis."}
+{"i": 1364, "c": "Data", "s": "All positions (with left and right).", "fr": "Toutes les positions (avec la gauche et la droite)."}
+{"i": 1365, "c": "Data", "s": "Amount up to 10 units.", "fr": "Quantités jusqu'à 10 unités."}
+{"i": 1366, "c": "Data", "s": "Amount up to 100 units.", "fr": "Quantités jusqu'à 100 unités."}
+{"i": 1367, "c": "Data", "s": "Amount up to 1000 units.", "fr": "Quantités jusqu'à 1000 unités."}
+{"i": 1368, "c": "Data", "s": "Ascending order, 5 defined letters.", "fr": "Ordonne en ordre alphabétique croissant, 5 lettres définies."}
+{"i": 1369, "c": "Data", "s": "Ascending order, 5 defined numbers between 1 and 5.", "fr": "Ordonne en ordre croissant, 5 nombres prédéfinis entre 1 et 5."}
+{"i": 1370, "c": "Data", "s": "Ascending order, 5 random letters.", "fr": "Ordonne en ordre alphabétique croissant, 5 lettres aléatoires."}
+{"i": 1371, "c": "Data", "s": "Ascending order, 5 random numbers between 2 and 10.", "fr": "Ordonne en ordre croissant, 5 nombres aléatoires entre 2 et 10."}
+{"i": 1372, "c": "Data", "s": "Ascending order, 5 random numbers between 8 and 20.", "fr": "Ordonne en ordre croissant, 5 nombres aléatoires entre 8 et 20."}
+{"i": 1373, "c": "Data", "s": "Ascending order, 8 random letters.", "fr": "Ordonne en ordre alphabétique croissant, 8 lettres aléatoires."}
+{"i": 1374, "c": "Data", "s": "Ascending order, 8 random numbers between 2 and 30.", "fr": "Ordonne en ordre croissant, 8 nombres aléatoires entre 2 et 30."}
+{"i": 1375, "c": "Data", "s": "Balance up to %1.", "fr": "Équilibre jusqu'à %1."}
+{"i": 1376, "c": "Data", "s": "Balance up to 10 grams.", "fr": "Équilibre en utilisant des poids allant jusqu'à 10 grammes."}
+{"i": 1377, "c": "Data", "s": "Balance up to 10 kilograms including grams.", "fr": "Équilibre en utilisant des poids allant jusqu'à 10 kilogrammes et en utilisant des grammes."}
+{"i": 1378, "c": "Data", "s": "Balance up to 10 kilograms.", "fr": "Équilibre en utilisant des poids allant jusqu'à 10 kilogrammes."}
+{"i": 1379, "c": "Data", "s": "Balance up to 10 ounces.", "fr": "Équilibre en utilisant des poids allant jusqu'à 10 onces."}
+{"i": 1380, "c": "Data", "s": "Balance up to 10 pounds including ounces.", "fr": "Équilibre en utilisant des poids allant jusqu'à 10 livres incluant des onces."}
+{"i": 1381, "c": "Data", "s": "Balance up to 10 pounds.", "fr": "Équilibre en utilisant des poids allant jusqu'à 10 livres."}
+{"i": 1382, "c": "Data", "s": "Balance up to 100 grams.", "fr": "Équilibre en utilisant des poids allant jusqu'à 100 grammes."}
+{"i": 1383, "c": "Data", "s": "Balance up to 100 ounces.", "fr": "Équilibre en utilisant des poids allant jusqu'à 100 onces."}
+{"i": 1384, "c": "Data", "s": "Balance up to 100.", "fr": "Équilibre en utilisant des poids allant jusqu'à 100."}
+{"i": 1385, "c": "Data", "s": "Balance up to 20 grams.", "fr": "Équilibre en utilisant des poids allant jusqu'à 20 grammes."}
+{"i": 1386, "c": "Data", "s": "Balance up to 20 ounces.", "fr": "Équilibre en utilisant des poids allant jusqu'à 20 onces."}
+{"i": 1387, "c": "Data", "s": "Balance up to 20.", "fr": "Équilibre en utilisant des poids allant jusqu'à 20."}
+{"i": 1388, "c": "Data", "s": "Balance up to 5 grams.", "fr": "Équilibre en utilisant des poids allant jusqu'à 5 grammes."}
+{"i": 1389, "c": "Data", "s": "Balance up to 5 ounces.", "fr": "Équilibre en utilisant des poids allant jusqu'à 5 onces."}
+{"i": 1390, "c": "Data", "s": "Balance up to 50.", "fr": "Équilibre en utilisant des poids allant jusqu'à 50."}
+{"i": 1391, "c": "Data", "s": "Basic positions.", "fr": "Positions de base."}
+{"i": 1392, "c": "Data", "s": "Below 10 words.", "fr": "Moins de 10 mots."}
+{"i": 1393, "c": "Data", "s": "Below 5 words.", "fr": "Moins de 5 mots."}
+{"i": 1394, "c": "Data", "s": "Between 0.1 and 1.", "fr": "Entre 0,1 et 1."}
+{"i": 1395, "c": "Data", "s": "Between 1 and 10.", "fr": "Entre 1 et 10."}
+{"i": 1396, "c": "Data", "s": "Between 1 and 3.", "fr": "Entre 1 et 3."}
+{"i": 1397, "c": "Data", "s": "Between 1 and 4.", "fr": "Entre 1 et 4."}
+{"i": 1398, "c": "Data", "s": "Between 1 and 5.", "fr": "Entre 1 et 5."}
+{"i": 1399, "c": "Data", "s": "Between 1 and 6.", "fr": "Entre 1 et 6."}
+{"i": 1400, "c": "Data", "s": "Between 10 and 20.", "fr": "Entre 10 et 20."}
+{"i": 1401, "c": "Data", "s": "Between 20 and 50.", "fr": "Entre 20 et 50."}
+{"i": 1402, "c": "Data", "s": "Bob wants to share 3 pieces of candy equally between 3 of his girl friends. Can he split the pieces of candy equally?", "fr": "Bob veut partager ses 3 confiseries de façon équitable entre ses 3 amies. Peut-il vraiment les partager équitablement ?"}
+{"i": 1403, "c": "Data", "s": "Calculate remaining stars up to 10.", "fr": "Calculer le nombre d'étoiles jusqu'à 10."}
+{"i": 1404, "c": "Data", "s": "Calculate remaining stars up to 100 with coefficients.", "fr": "Calculer le nombre d'étoiles jusqu'à 100 en prenant en compte des coefficients."}
+{"i": 1405, "c": "Data", "s": "Calculate remaining stars up to 1000 with coefficients.", "fr": "Calculer le nombre d'étoiles jusqu'à 1000 en prenant en compte des coefficients."}
+{"i": 1406, "c": "Data", "s": "Calculate remaining stars up to 10000 with coefficients.", "fr": "Calculer le nombre d'étoiles jusqu'à 10000 en prenant en compte des coefficients."}
+{"i": 1407, "c": "Data", "s": "Calculate remaining stars up to 3.", "fr": "Calculer le nombre d'étoiles restantes jusqu'à 3."}
+{"i": 1408, "c": "Data", "s": "Calculate remaining stars up to 30.", "fr": "Calculer le nombre d'étoiles jusqu'à 30."}
+{"i": 1409, "c": "Data", "s": "Calculate remaining stars up to 4.", "fr": "Calculer le nombre d'étoiles restantes jusqu'à 4."}
+{"i": 1410, "c": "Data", "s": "Calculate remaining stars up to 5.", "fr": "Calculer le nombre d'étoiles jusqu'à 5."}
+{"i": 1411, "c": "Data", "s": "Can you help Alice share 10 pieces of candy equally among her friends: 1 girl and 3 boys? The girl already has some pieces of candy.", "fr": "Peux-tu aider Alice à partager ses 10 confiseries, de façon équitable, entre ses amis : 1 fille et 3 garçons ? La fille a déjà quelques confiseries."}
+{"i": 1412, "c": "Data", "s": "Can you now share 6 of Paul's pieces of candy equally among his friends?", "fr": "Peux-tu maintenant aider Paul à partager équitablement ses 6 confiseries entre ses amis ?"}
+{"i": 1413, "c": "Data", "s": "Can you now share 7 of Paul's pieces of candy among his friends?", "fr": "Peux-tu maintenant partager 7 des confiseries de Paul, de façon équitable entre ses amis ?"}
+{"i": 1414, "c": "Data", "s": "Can you now share 8 of Paul's pieces of candy among his friends?", "fr": "Peux-tu maintenant partager 8 des confiseries de Paul, de façon équitable entre ses amis ?"}
+{"i": 1415, "c": "Data", "s": "Ceres", "fr": "Cérès"}
+{"i": 1416, "c": "Data", "s": "Charles wants to share his 6 pieces of candy equally between 2 of his girl friends. Can he split the pieces of candy equally?", "fr": "Charles veut partager ses 6 confiseries de façon équitable entre 2 de ses amies. Peut-il vraiment les partager équitablement ?"}
+{"i": 1417, "c": "Data", "s": "Charles wants to share his 6 pieces of candy equally with 2 of his girl friends. Can he split the pieces of candy equally?", "fr": "Charles veut partager ses 6 confiseries de façon équitable entre ses 2 amies. Peut-il vraiment les partager équitablement ?"}
+{"i": 1418, "c": "Data", "s": "Convert the message %1 to digits.", "fr": "Convertis le message %1 en chiffres."}
+{"i": 1419, "c": "Data", "s": "Convert the message %1 to letters.", "fr": "Convertis le message %1 en lettres."}
+{"i": 1420, "c": "Data", "s": "Convert the message in a word.", "fr": "Convertis le message en un mot."}
+{"i": 1421, "c": "Data", "s": "Copy and complete this frieze.", "fr": "Copie et termine cette frise."}
+{"i": 1422, "c": "Data", "s": "Copy and complete this frieze: 2 shapes with different colors/signs.", "fr": "Copie et termine cette frise : 2 formes avec des couleurs/signes différents."}
+{"i": 1423, "c": "Data", "s": "Copy and complete this frieze: 3 or 4 shapes with 2 sizes and potentially same colors/signs.", "fr": "Copie et termine cette frise : 3 ou 4 formes avec 2 tailles et potentiellement les mêmes couleurs/signes."}
+{"i": 1424, "c": "Data", "s": "Copy and complete this frieze: patterns between 10 and 12, any combination of shapes, colors/signs and sizes.", "fr": "Copie et termine cette frise : motifs entre 10 et 12 valeurs, plusieurs combinaisons de formes, de couleurs/signes et de tailles différentes possibles."}
+{"i": 1425, "c": "Data", "s": "Copy and complete this frieze: patterns between 16 and 20, any combination of shapes, colors/signs and sizes.", "fr": "Copie et termine cette frise : motifs entre 16 et 20 valeurs, plusieurs combinaisons de formes, de couleurs/signes et de tailles différentes possibles."}
+{"i": 1426, "c": "Data", "s": "Copy and complete this frieze: patterns between 4 and 7, any combination of shapes, colors/signs and sizes.", "fr": "Copie et termine cette frise : motifs entre 4 et 7 valeurs, plusieurs combinaisons de formes, de couleurs/signes et de tailles différentes possibles."}
+{"i": 1427, "c": "Data", "s": "Copy and complete this frieze: patterns between 6 and 8, any combination of shapes, colors/signs and sizes.", "fr": "Copie et termine cette frise : motifs entre 6 et 8 valeurs, plusieurs combinaisons de formes, de couleurs/signes et de tailles différentes possibles."}
+{"i": 1428, "c": "Data", "s": "Copy this frieze.", "fr": "Copie cette frise."}
+{"i": 1429, "c": "Data", "s": "Copy this frieze: 2 shapes with different colors/signs.", "fr": "Copie cette frise : 2 formes avec des couleurs/signes différents."}
+{"i": 1430, "c": "Data", "s": "Copy this frieze: 3 or 4 shapes with 2 sizes and potentially same colors/signs.", "fr": "Copie cette frise : 3 ou 4 formes avec 2 tailles et potentiellement les mêmes couleurs/signes."}
+{"i": 1431, "c": "Data", "s": "Copy this frieze: 3 or 4 shapes with different colors/signs.", "fr": "Copie cette frise : 3 ou 4 formes avec des couleurs/signes différents."}
+{"i": 1432, "c": "Data", "s": "Copy this frieze: patterns between 12 and 15, any combination of shapes, colors/signs and sizes.", "fr": "Copie cette frise : motifs entre 12 et 15 valeurs, plusieurs combinaisons de formes, de couleurs/signes et de tailles différentes possibles."}
+{"i": 1433, "c": "Data", "s": "Count up to 15 (with counter and with values visible).", "fr": "Compter jusqu'à 15 (avec compteur et valeurs visibles)."}
+{"i": 1434, "c": "Data", "s": "Count up to 15 (without counter and with values visible).", "fr": "Compter jusqu'à 15 (sans compteur et avec les valeurs visibles)."}
+{"i": 1435, "c": "Data", "s": "Count up to 15 (without counter and without values visible).", "fr": "Compter jusqu'à 15 (sans compteur et sans valeurs visibles)."}
+{"i": 1436, "c": "Data", "s": "Count up to 255 (with counter and with values visible).", "fr": "Compter jusqu'à 255 (avec compteur et valeurs visibles)."}
+{"i": 1437, "c": "Data", "s": "Count up to 255 (without counter and with values visible).", "fr": "Compter jusqu'à 255 (sans compteur et avec les valeurs visibles)."}
+{"i": 1438, "c": "Data", "s": "Count up to 255 (without counter and without values visible).", "fr": "Compter jusqu'à 255 (sans compteur et sans valeurs visibles)."}
+{"i": 1439, "c": "Data", "s": "Count up to 3 (with counter and with values visible).", "fr": "Compter jusqu'à 3 (avec compteur et valeurs visibles)."}
+{"i": 1440, "c": "Data", "s": "Count up to 3 (without counter and with values visible).", "fr": "Compter jusqu'à 3 (sans compteur et avec les valeurs visibles)."}
+{"i": 1441, "c": "Data", "s": "Countries of America.", "fr": "Pays d'Amérique."}

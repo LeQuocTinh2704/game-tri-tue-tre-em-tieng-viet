@@ -1,0 +1,201 @@
+{"i": 2576, "t": "Bé hãy dùng các linh kiện đã cho để lắp mạch điện sao cho bóng đèn sáng lên khi đầu ra của công tắc thứ nhất nhỏ hơn hoặc bằng đầu ra của công tắc thứ hai nhé."}
+{"i": 2577, "t": "Bé hãy tạo một vòng lặp nguồn điện với các viên pin đã cho. Sau đó bấm vào hộp cảnh báo để đóng nó lại rồi bấm nút OK nhé."}
+{"i": 2578, "t": "Đèn số"}
+{"i": 2579, "t": "Bé hãy hiển thị số 6 trên đèn hiển thị 7 đoạn nhé."}
+{"i": 2580, "t": "Cường độ dòng điện, hay gọi ngắn gọn là dòng điện, là dòng dịch chuyển của các điện tích. Bé có thể hình dung nó giống như một dòng chảy của các hạt electron vậy."}
+{"i": 2581, "t": "Năng lượng điện vượt quá giới hạn có thể làm hỏng đèn LED. Trong hoạt động này, sau khi ngắt đèn LED đỏ bị hỏng ra khỏi mạch điện, bé có thể bấm vào nó để sửa lại nhé."}
+{"i": 2582, "t": "Để xem mô tả chi tiết về pin và bóng đèn, bé hãy bấm chọn chúng rồi bấm vào nút thông tin nhé."}
+{"i": 2583, "t": "Để xem mô tả chi tiết hơn về cổng NAND, bé hãy chọn cổng đó rồi bấm vào nút thông tin nhé."}
+{"i": 2584, "t": "Để xem mô tả chi tiết hơn về cổng NOR, bé hãy chọn cổng đó rồi bấm vào nút thông tin nhé."}
+{"i": 2585, "t": "Ví dụ, nếu hai cực của một viên pin được nối trực tiếp với nhau, nó sẽ tạo thành một vòng lặp nguồn điện."}
+{"i": 2586, "t": "Nếu hai cực của các viên pin được nối trực tiếp với nhau hoặc bị đoản mạch, chúng sẽ tạo ra vòng lặp nguồn điện và không thể cấp điện cho mạch được nữa."}
+{"i": 2587, "t": "Linh kiện này nhận đầu vào gồm 4 bit ở dạng số thập phân mã hóa nhị phân (BCD) và chuyển đổi số BCD đó thành mã hiển thị cho đèn 7 đoạn."}
+{"i": 2588, "t": "Bé hãy thắp sáng bóng đèn và quan sát các giá trị hiển thị nhé."}
+{"i": 2589, "t": "Bé hãy dùng các linh kiện đã cho để thắp sáng bóng đèn ở mức điện áp 5V nhé."}
+{"i": 2590, "t": "Bé hãy thắp sáng bóng đèn bằng cả hai công tắc sao cho đèn chỉ sáng khi công tắc thứ nhất bật và công tắc thứ hai tắt, hoặc khi công tắc thứ nhất tắt và công tắc thứ hai bật nhé."}
+{"i": 2591, "t": "Bé hãy thắp sáng bóng đèn bằng cổng NAND đã cho nhé."}
+{"i": 2592, "t": "Bé hãy thắp sáng bóng đèn bằng cổng NOR đã cho nhé."}
+{"i": 2593, "t": "Bé hãy thắp sáng bóng đèn bằng cổng XOR đã cho nhé."}
+{"i": 2594, "t": "Bé hãy dùng các linh kiện đã cho để thắp sáng bóng đèn sao cho đèn sáng lên nếu công tắc thứ nhất được BẬT, hoặc nếu cả công tắc thứ hai và thứ ba cùng được bật nhé."}
+{"i": 2595, "t": "Bé hãy thắp sáng bóng đèn bằng ba công tắc sao cho đèn sáng lên khi bất kỳ công tắc nào được bật nhé."}
+{"i": 2596, "t": "Bé hãy thắp sáng bóng đèn bằng ba công tắc sao cho đèn chỉ sáng khi cả ba công tắc cùng được bật nhé."}
+{"i": 2597, "t": "Bé hãy thắp sáng bóng đèn bằng ba công tắc sao cho đèn sáng lên khi số lượng công tắc được bật là một số lẻ nhé."}
+{"i": 2598, "t": "Bé hãy thắp sáng bóng đèn bằng hai công tắc sao cho đèn sáng lên khi một công tắc bật và công tắc kia tắt nhé."}
+{"i": 2599, "t": "Bé hãy dùng các linh kiện đã cho để thắp sáng đèn LED đỏ nhé."}
+{"i": 2600, "t": "Cổng NAND"}
+{"i": 2601, "t": "Cổng NOR"}
+{"i": 2602, "t": "Cổng NOT"}
+{"i": 2603, "t": "Cổng OR"}
+{"i": 2604, "t": "Chúng ta có thể giới hạn năng lượng điện bằng cách hạn chế dòng điện chạy trong mạch, tức là sử dụng một điện trở."}
+{"i": 2605, "t": "Đầu vào mức 1"}
+{"i": 2606, "t": "Hoặc nếu hai viên pin nối với nhau tạo thành một mạch kín, chúng cũng tạo ra một vòng lặp nguồn điện."}
+{"i": 2607, "t": "Đèn LED đỏ"}
+{"i": 2608, "t": "Điện trở"}
+{"i": 2609, "t": "Biến trở"}
+{"i": 2610, "t": "Bộ phát tín hiệu"}
+{"i": 2611, "t": "Đầu nối đơn giản"}
+{"i": 2612, "t": "Công tắc"}
+{"i": 2613, "t": "Cổng AND cho đầu ra bằng 1 khi cả hai đầu vào của nó đều mang giá trị 1."}
+{"i": 2614, "t": "Bộ đếm BCD đặt phía dưới là một bộ đếm đặc biệt có thể đếm từ 0 đến 9 rồi quay lại 0 khi nhận tín hiệu xung nhịp."}
+{"i": 2615, "t": "Cổng NAND nhận hai đầu vào nhị phân và tạo ra một đầu ra nhị phân."}
+{"i": 2616, "t": "Cổng NOT nhận một đầu vào nhị phân duy nhất và đảo ngược giá trị đó ở đầu ra."}
+{"i": 2617, "t": "Cổng OR cho đầu ra bằng 1 khi có ít nhất một đầu vào của nó mang giá trị 1."}
+{"i": 2618, "t": "Cổng XOR nhận hai đầu vào nhị phân và tạo ra một đầu ra nhị phân."}
+{"i": 2619, "t": "Viên pin đang cung cấp quá nhiều năng lượng cho đèn LED."}
+{"i": 2620, "t": "Linh kiện nằm ở giữa là bộ chuyển đổi từ mã BCD sang đèn 7 đoạn."}
+{"i": 2621, "t": "Ký hiệu quy ước của cường độ dòng điện là I. Đơn vị đo cường độ dòng điện trong Hệ đo lường quốc tế là ampe, viết tắt là A."}
+{"i": 2622, "t": "Ký hiệu quy ước của điện trở là R. Đơn vị đo điện trở trong Hệ đo lường quốc tế là ôm, viết tắt là Ω."}
+{"i": 2623, "t": "Ký hiệu quy ước của hiệu điện thế (điện áp) là V. Đơn vị đo hiệu điện thế trong Hệ đo lường quốc tế là vôn, viết tắt là V."}
+{"i": 2624, "t": "Đèn số sẽ phát sáng khi đầu nối của nó được nối với tín hiệu đầu vào mức 1."}
+{"i": 2625, "t": "Điều kiện đầu tiên là dòng điện chạy qua đèn phải đi theo đúng chiều mũi tên. Nghĩa là cực dương của pin nối với đầu ở đuôi mũi tên, còn cực âm nối với phía đầu mũi tên. Cách mắc này gọi là phân cực thuận."}
+{"i": 2626, "t": "Đầu ra của cổng NAND bằng 0 nếu cả hai đầu vào của nó đều bằng 1. Trong các trường hợp khác, đầu ra bằng 1."}
+{"i": 2627, "t": "Đầu ra của cổng XOR bằng 1 nếu số lượng giá trị 1 ở đầu vào là số lẻ. Ngược lại, đầu ra bằng 0."}
+{"i": 2628, "t": "Đầu ra của bộ chuyển đổi được nối với đèn hiển thị 7 đoạn để hiển thị giá trị của tín hiệu đầu vào."}
+{"i": 2629, "t": "Bộ phát tín hiệu ở bên trái dùng để tạo các tín hiệu luân phiên giữa 0 và 1 theo một chu kỳ thời gian nhất định. Mặc định chu kỳ này là 1 giây, nhưng bé có thể điều chỉnh từ 0.25 đến 2s."}
+{"i": 2630, "t": "Đường đi của dòng điện được gọi là mạch điện. Các thiết bị điện chỉ hoạt động được trong một mạch điện kín. Dây dẫn được dùng để nối các thiết bị lại và tạo thành mạch điện."}
+{"i": 2631, "t": "Để nối hai đầu cực, bé hãy bấm vào đầu cực thứ nhất, rồi bấm tiếp vào đầu cực thứ hai nhé."}
+{"i": 2632, "t": "Để sửa bóng đèn bị hỏng trong hoạt động này, bé hãy ngắt nó ra khỏi mạch rồi bấm vào bóng đèn nhé. Đừng quên tắt nút xóa sau khi đã gỡ các dây nối nha."}
+{"i": 2633, "t": "Dòng điện quá mạnh trong mạch điện có thể làm hỏng các thiết bị được kết nối."}
+{"i": 2634, "t": "Bé hãy dùng viên pin đã cho để bật sáng bóng đèn nhé. Để nối hai đầu cực, bé bấm vào một đầu cực rồi bấm tiếp vào đầu cực thứ hai."}
+{"i": 2635, "t": "Bé hãy bật sáng đèn số bằng một cổng AND và các đầu vào đã cho nhé."}
+{"i": 2636, "t": "Bé hãy bật sáng đèn số bằng một cổng OR và các đầu vào đã cho nhé."}
+{"i": 2637, "t": "Bé hãy bật sáng đèn số bằng các linh kiện đã cho nhé."}
+{"i": 2638, "t": "Bé hãy bật sáng đèn số bằng các đầu vào đã cho nhé."}
+{"i": 2639, "t": "Bé hãy sử dụng các cổng logic sao cho bóng đèn chỉ sáng khi công tắc được bật nhé."}
+{"i": 2640, "t": "Bé hãy sử dụng các cổng logic sao cho bóng đèn chỉ sáng khi công tắc tắt và không sáng khi công tắc bật nhé."}
+{"i": 2641, "t": "Bé hãy dùng các cổng logic sao cho bóng đèn sáng khi công tắc tắt và tắt khi công tắc bật nhé."}
+{"i": 2642, "t": "Điện áp hay hiệu điện thế chính là yếu tố tạo ra dòng điện trong mạch. Nó giống như một lực \"đẩy\" hoặc \"kéo\" các điện tích di chuyển vậy."}
+{"i": 2643, "t": "Khi nối trực tiếp hai đầu cực không được phép nối với nhau, hiện tượng đoản mạch (hay còn gọi là chập mạch) sẽ xảy ra trong mạch điện."}
+{"i": 2644, "t": "Cổng XOR"}
+{"i": 2645, "t": "Bé có thể thay đổi giá trị của biến trở bằng cách kéo con trượt của nó."}
+{"i": 2646, "t": "Bé có thể bấm vào công tắc để đóng hoặc ngắt mạch điện."}
+{"i": 2647, "t": "Bé có thể nối nhiều dây dẫn từ cùng một đầu ra của linh kiện."}
+{"i": 2648, "t": "Đầu vào mức 0"}
+{"i": 2649, "t": "Sẵn sàng"}
+{"i": 2650, "t": "Kết quả không được là một số âm đâu nhé."}
+{"i": 2651, "t": "Bé hãy tự viết phép cộng của mình rồi tính kết quả nhé."}
+{"i": 2652, "t": "Bé hãy tự viết phép trừ của mình rồi tính kết quả nhé."}
+{"i": 2653, "t": "Cẩn thận kìa, có quái vật Troggle!"}
+{"i": 2654, "t": "%1 không phải là số nguyên tố, các ước của nó là: %2"}
+{"i": 2655, "t": "1 không phải là số nguyên tố."}
+{"i": 2656, "t": "Các ước của %1 là: %2"}
+{"i": 2657, "t": "Các bội của %1 bao gồm %2 hoặc %3, nhưng %4 không phải là bội của %5."}
+{"i": 2658, "t": "Bé hãy nhấn phím \"Enter\" hoặc bấm vào mình để tiếp tục nhé."}
+{"i": 2659, "t": "Bé đã ăn nhầm số sai mất rồi."}
+{"i": 2660, "t": "Bé đã bị quái vật Troggle bắt mất rồi."}
+{"i": 2661, "t": "Khi mặt trời mọc, nước biển bắt đầu ấm dần lên và bốc hơi."}
+{"i": 2662, "t": "Tuyệt vời quá, bé đã hoàn thành vòng tuần hoàn của nước rồi! Bé có thể tiếp tục chơi nhé."}
+{"i": 2663, "t": "Giỏi lắm, khi bạn Tux về tới nhà, bé hãy bấm vào vòi hoa sen nhé."}
+{"i": 2664, "t": "Cây cối cũng tỏa hơi nước vào không khí qua quá trình thoát hơi nước. Hơi nước bay lên cao gặp lạnh sẽ ngưng tụ thành những giọt nước nhỏ li ti tạo nên mây. Khi mây gặp không khí lạnh trên đất liền, nước sẽ rơi xuống tạo thành mưa."}
+{"i": 2665, "t": "Bé nhìn kìa, tháp nước đã đầy ắp nước rồi! Hãy bấm vào trạm xử lý nước thải để khởi động trạm nhé."}
+{"i": 2666, "t": "Một phần nước thấm sâu và giữ lại giữa các tầng đá hoặc đất sét, gọi là mạch nước ngầm. Nhưng phần lớn nước sẽ chảy tràn trên mặt đất rồi theo các dòng sông đổ về lại biển khơi."}
+{"i": 2667, "t": "Mưa làm nước sông dâng lên và nguồn nước này được máy bơm đưa lên tháp nước để dẫn đến nhà chúng ta. Bé hãy bấm vào máy bơm để cấp nước cho người dân nhé."}
+{"i": 2668, "t": "Mặt trời là nhân tố chính của vòng tuần hoàn nước. Bé hãy bấm vào mặt trời để bắt đầu vòng tuần hoàn của nước nhé."}
+{"i": 2669, "t": "Vòng tuần hoàn của nước (còn gọi là chu trình thủy văn) là chuyến hành trình của nước luân chuyển từ mặt đất lên bầu trời rồi lại trở về mặt đất. Sức nóng của mặt trời cung cấp năng lượng làm nước từ biển và đại dương bốc hơi."}
+{"i": 2670, "t": "Hơi nước ngưng tụ tạo thành mây, và khi những đám mây trở nên nặng trĩu, trời sẽ đổ mưa. Bé hãy bấm vào đám mây nhé."}
+{"i": 2671, "t": "Nhiệm vụ của bé là hoàn thành vòng tuần hoàn của nước trước khi bạn Tux về tới nhà. Bé hãy bấm vào từng bộ phận tạo nên vòng tuần hoàn nhé: đầu tiên bấm vào mặt trời, tiếp theo là đám mây, trạm bơm nước bên bờ sông, trạm xử lý nước thải, và cuối cùng là mở van nước cho vòi hoa sen của bạn Tux."}
+{"i": 2672, "t": "A XOR B"}
+{"i": 2673, "t": "Cổng XOR cho đầu ra bằng 1 nếu số lượng giá trị 1 ở đầu vào là số lẻ, và bằng 0 nếu số lượng giá trị 1 ở đầu vào là số chẵn. Trong hoạt động này, bé đang thấy cổng XOR có 2 đầu vào. Kết quả đầu ra của cổng XOR 2 đầu vào như sau:"}
+{"i": 2674, "t": "Các mạch kỹ thuật số chỉ hoạt động với hai trạng thái: 0 và 1. Đây chính là nền tảng cơ bản của kỹ thuật máy tính. Trong thực tế, trạng thái 0 thường biểu thị mức điện áp xấp xỉ 0 vôn (nối đất), còn trạng thái 1 biểu thị mức điện áp nguồn của mạch."}
+{"i": 2675, "t": "Bé hãy tìm chú bướm màu xanh ngải cứu"}
+{"i": 2676, "t": "Bé hãy tìm chú bướm màu trắng thạch cao"}
+{"i": 2677, "t": "Bé hãy tìm chú bướm màu xanh hạnh nhân"}
+{"i": 2678, "t": "Bé hãy tìm chú bướm màu hổ phách"}
+{"i": 2679, "t": "Bé hãy tìm chú bướm màu tím thạch anh"}
+{"i": 2680, "t": "Bé hãy tìm chú bướm màu xanh tiểu hồi"}
+{"i": 2681, "t": "Bé hãy tìm chú bướm màu xanh ngọc biển"}
+{"i": 2682, "t": "Bé hãy tìm chú bướm màu tím cà"}
+{"i": 2683, "t": "Bé hãy tìm chú bướm màu nâu ánh đỏ"}
+{"i": 2684, "t": "Bé hãy tìm chú bướm màu xanh thiên thanh"}
+{"i": 2685, "t": "Bé hãy tìm chú bướm màu nâu bồ hóng"}
+{"i": 2686, "t": "Bé hãy tìm chú bướm màu xanh men ngọc"}
+{"i": 2687, "t": "Bé hãy tìm chú bướm màu xanh da trời"}
+{"i": 2688, "t": "Bé hãy tìm chú bướm màu trắng chì"}
+{"i": 2689, "t": "Bé hãy tìm chú bướm màu xanh lục vàng"}
+{"i": 2690, "t": "Bé hãy tìm chú bướm màu nâu hạt dẻ"}
+{"i": 2691, "t": "Bé hãy tìm chú bướm màu đỏ rượu vang"}
+{"i": 2692, "t": "Bé hãy tìm chú bướm màu xanh cô-ban"}
+{"i": 2693, "t": "Bé hãy tìm chú bướm màu hồng san hô"}
+{"i": 2694, "t": "Bé hãy tìm chú bướm màu vàng bắp"}
+{"i": 2695, "t": "Bé hãy tìm chú bướm màu đỏ thắm"}
+{"i": 2696, "t": "Bé hãy tìm chú bướm màu xanh lơ"}
+{"i": 2697, "t": "Bé hãy tìm chú bướm màu tím sẫm"}
+{"i": 2698, "t": "Bé hãy tìm chú bướm màu xám bồ câu"}
+{"i": 2699, "t": "Bé hãy tìm chú bướm màu xanh ngọc lục bảo"}
+{"i": 2700, "t": "Bé hãy tìm chú bướm màu vàng nâu nhạt"}
+{"i": 2701, "t": "Bé hãy tìm chú bướm màu hồng cánh sen"}
+{"i": 2702, "t": "Bé hãy tìm chú bướm màu đỏ ngọc lựu"}
+{"i": 2703, "t": "Bé hãy tìm chú bướm màu xanh xám mốc"}
+{"i": 2704, "t": "Bé hãy tìm chú bướm màu xanh xám"}
+{"i": 2705, "t": "Bé hãy tìm chú bướm màu nâu xám"}
+{"i": 2706, "t": "Bé hãy tìm chú bướm màu chàm"}
+{"i": 2707, "t": "Bé hãy tìm chú bướm màu trắng ngà"}
+{"i": 2708, "t": "Bé hãy tìm chú bướm màu xanh ngọc bích"}
+{"i": 2709, "t": "Bé hãy tìm chú bướm màu vàng thông rụng lá"}
+{"i": 2710, "t": "Bé hãy tìm chú bướm màu tím oải hương"}
+{"i": 2711, "t": "Bé hãy tìm chú bướm màu xanh địa y"}
+{"i": 2712, "t": "Bé hãy tìm chú bướm màu tím tử đinh hương"}
+{"i": 2713, "t": "Bé hãy tìm chú bướm màu xanh chanh"}
+{"i": 2714, "t": "Bé hãy tìm chú bướm màu hồng sẫm"}
+{"i": 2715, "t": "Bé hãy tìm chú bướm màu nâu gỗ gụ"}
+{"i": 2716, "t": "Bé hãy tìm chú bướm màu xanh khổng tước"}
+{"i": 2717, "t": "Bé hãy tìm chú bướm màu tím hoa cà"}
+{"i": 2718, "t": "Bé hãy tìm chú bướm màu vàng hoa trinh nữ"}
+{"i": 2719, "t": "Bé hãy tìm chú bướm màu xanh tím than"}
+{"i": 2720, "t": "Bé hãy tìm chú bướm màu vàng đất"}
+{"i": 2721, "t": "Bé hãy tìm chú bướm màu xanh ô-liu"}
+{"i": 2722, "t": "Bé hãy tìm chú bướm màu trắng sữa ánh ngọc"}
+{"i": 2723, "t": "Bé hãy tìm chú bướm màu xanh hạt dẻ cười"}
+{"i": 2724, "t": "Bé hãy tìm chú bướm màu bạch kim"}
+{"i": 2725, "t": "Bé hãy tìm chú bướm màu tím mận"}
+{"i": 2726, "t": "Bé hãy tìm chú bướm màu xanh Phổ"}
+{"i": 2727, "t": "Bé hãy tìm chú bướm màu tím đỏ"}
+{"i": 2728, "t": "Bé hãy tìm chú bướm màu đỏ hồng ngọc"}
+{"i": 2729, "t": "Bé hãy tìm chú bướm màu nâu gỉ sắt"}
+{"i": 2730, "t": "Bé hãy tìm chú bướm màu vàng nghệ tây"}
+{"i": 2731, "t": "Bé hãy tìm chú bướm màu xanh xô thơm"}
+{"i": 2732, "t": "Bé hãy tìm chú bướm màu hồng cá hồi"}
+{"i": 2733, "t": "Bé hãy tìm chú bướm màu xanh lam ngọc"}
+{"i": 2734, "t": "Bé hãy tìm chú bướm màu nâu mực"}
+{"i": 2735, "t": "Bé hãy tìm chú bướm màu nâu đất"}
+{"i": 2736, "t": "Bé hãy tìm chú bướm màu vàng lưu huỳnh"}
+{"i": 2737, "t": "Bé hãy tìm chú bướm màu trà"}
+{"i": 2738, "t": "Bé hãy tìm chú bướm màu xanh ngọc lam"}
+{"i": 2739, "t": "Bé hãy tìm chú bướm màu xanh biển sẫm"}
+{"i": 2740, "t": "Bé hãy tìm chú bướm màu kem va-ni"}
+{"i": 2741, "t": "Bé hãy tìm chú bướm màu xanh gỉ đồng"}
+{"i": 2742, "t": "Bé hãy tìm chú bướm màu đỏ thần sa"}
+{"i": 2743, "t": "Bé hãy tìm chú bướm màu xanh lục tươi"}
+{"i": 2744, "t": "Bé hãy tìm chú bướm màu đỏ rượu chát"}
+{"i": 2745, "t": "Bé có thể tự tạo màn chơi bằng cách mở trình thiết kế màn chơi trong phần cài đặt của hoạt động rồi tải tập tin của bé lên, hoặc chọn bộ màn chơi 'có sẵn' nhé."}
+{"i": 2746, "t": "Không tìm thấy tập tin '%1'!<br>Trò chơi sẽ chuyển về các màn chơi có sẵn."}
+{"i": 2747, "t": "Không"}
+{"i": 2748, "t": "Có"}
+{"i": 2749, "t": "Bé có những thay đổi chưa được lưu!<br/> Bé có chắc chắn muốn rời khỏi màn này và bỏ các thay đổi đó không?"}
+{"i": 2750, "t": "Thổ dân châu Úc là những cư dân đầu tiên sinh sống tại Úc. Họ ca hát và chơi các nhạc cụ truyền thống như kèn didgeridoo. Chiếc kèn này được làm từ một thân cây rỗng và có thể dài tới năm mét đó!"}
+{"i": 2751, "t": "Châu Phi"}
+{"i": 2752, "t": "Châu Úc"}
+{"i": 2753, "t": "Bò rừng bizon sống trên các đồng cỏ ở Bắc Mỹ và từng được người bản địa châu Mỹ săn bắt để làm thức ăn."}
+{"i": 2754, "t": "Con mèo"}
+{"i": 2755, "t": "Chichen Itza, có nghĩa là “ở miệng giếng của người Itza”, là một thành phố cổ của người Maya trên bán đảo Yucatan ở Mexico, nằm giữa Valladolid và Merida. Thành phố được xây dựng từ trước thời Christopher Columbus và có lẽ từng là trung tâm tôn giáo của vùng Yucatan trong một thời gian dài."}
+{"i": 2756, "t": "Con gà"}
+{"i": 2757, "t": "Tượng Chúa Cứu Thế"}
+{"i": 2758, "t": "Tượng Chúa Cứu Thế là bức tượng Chúa Giê-su theo phong cách Art Deco tại thành phố Rio de Janeiro, Brazil. Không chỉ là biểu tượng của Kitô giáo trên toàn thế giới, bức tượng còn trở thành biểu tượng văn hóa nổi tiếng của cả Rio de Janeiro lẫn đất nước Brazil."}
+{"i": 2759, "t": "Bé hãy bấm vào từng con vật trong nông trại để khám phá nhé."}
+{"i": 2760, "t": "Bé hãy bấm vào con vật trong nông trại phát ra tiếng kêu mà bé vừa nghe nhé."}
+{"i": 2761, "t": "Bé hãy bấm vào vị trí của công trình nổi tiếng được cho nhé."}
+{"i": 2762, "t": "Bé hãy bấm vào địa điểm phù hợp với giai điệu âm nhạc mà bé vừa nghe nhé."}
+{"i": 2763, "t": "Bé hãy bấm vào địa điểm phù hợp với đoạn giới thiệu nhé."}
+{"i": 2764, "t": "Bé hãy bấm vào nơi sinh sống của con vật được cho nhé."}
+{"i": 2765, "t": "Bé hãy bấm vào con vật phù hợp với lời mô tả nhé."}
+{"i": 2766, "t": "Đấu trường La Mã"}
+{"i": 2767, "t": "Con bò"}
+{"i": 2768, "t": "Con chó"}
+{"i": 2769, "t": "Con vịt"}
+{"i": 2770, "t": "Châu Âu là cái nôi của âm nhạc cổ điển. Những nhà soạn nhạc lừng danh như Bach, Beethoven và Mozart đã làm thay đổi lịch sử âm nhạc mãi mãi."}
+{"i": 2771, "t": "Nhạc cổ điển châu Âu"}
+{"i": 2772, "t": "Cùng khám phá các loài động vật hoang dã từ khắp nơi trên thế giới nhé."}
+{"i": 2773, "t": "Cùng khám phá âm nhạc thế giới nào! Bé hãy bấm vào những chiếc va-li nhé."}
+{"i": 2774, "t": "Âm nhạc dân gian của vùng đất này được gọi là nhạc Celtic, thường gắn liền với những bài thơ kể chuyện. Các nhạc cụ đặc trưng gồm có kèn túi, đàn vĩ cầm, sáo, đàn hạc và đàn phong cầm."}
+{"i": 2775, "t": "Con hươu cao cổ"}
+{"i": 2776, "t": "Con nhím"}

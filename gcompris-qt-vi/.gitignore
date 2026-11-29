@@ -1,0 +1,17 @@
+# Large binary build & distribution outputs
+dist/*.apk
+build/unaligned_*.apk
+build/aligned_*.apk
+build/rcc_unpacked/
+build/rcc/
+build/modified_rcc/
+build/core.rcc
+build/audio/voices-vi.rcc
+assets/share/GCompris/rcc/*.rcc
+
+# Python cache & temp files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+test_*.mp3
+test_single.py

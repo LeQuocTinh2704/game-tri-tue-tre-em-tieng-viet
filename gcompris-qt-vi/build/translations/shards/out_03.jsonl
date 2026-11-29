@@ -1,0 +1,149 @@
+{"i": 516, "t": "Trong phép trừ đặt tính dọc, các số được viết thẳng hàng số này dưới số kia, bắt đầu từ cột bên phải (hàng đơn vị). Số ở trên gọi là số bị trừ: đó là số lượng ban đầu trước khi bớt đi. Số ở dưới gọi là số trừ: đó là số lượng cần bớt đi từ số bị trừ để tìm ra hiệu. Kết quả được viết ở dòng dưới cùng. Để tính, bé bắt đầu lấy chữ số ở trên trừ đi chữ số ở dưới tại cột đầu tiên bên phải, rồi viết kết quả vào dòng dưới cùng của cột đó. Nếu chữ số ở trên nhỏ hơn chữ số ở dưới, bé có thể mượn rồi trả vào số trừ ở cột kế tiếp: ví dụ, khi thêm 10 đơn vị vào chữ số ở trên, bé cần cộng thêm 1 đơn vị vào chữ số phía dưới của cột kế tiếp bên trái. Đây gọi là cách mượn trả bù. Trong trò chơi này, bé hãy bấm vào ô chữ nhật trống bên trái chữ số ở trên để chọn 1, rồi sang cột kế tiếp bấm vào ô chữ nhật trống bên phải chữ số ở dưới để chọn +1. Tiếp theo, bé viết kết quả của cột đó vào dòng dưới cùng, và làm tương tự cho các cột tiếp theo đến khi hoàn tất phép tính. Khi đã tìm ra kết quả, hãy bấm nút OK để kiểm tra câu trả lời nhé. Ở một số màn chơi, bé cần tự đặt tính trước khi giải; khi đó, hãy bấm nút Sẵn sàng sau khi viết xong phép tính rồi mới bắt đầu tính nha."}
+{"i": 517, "t": "Ở những màn đầu tiên, Tux thong thả bước từng bước một trong mê cung theo mỗi lần bé bấm đi."}
+{"i": 518, "t": "Ở những màn đầu tiên, bé dùng phím mũi tên lên/xuống để điều chỉnh lực đẩy và phím phải/trái để chỉnh hướng bay. Trên màn hình cảm ứng, bé có thể điều khiển tên lửa bằng các nút tương ứng trên màn hình."}
+{"i": 519, "t": "Ở các màn cao hơn, bé có thể dùng phím phải/trái để xoay tàu vũ trụ. Khi xoay tàu, bé có thể dùng phím lên/xuống để tăng tốc theo các hướng nghiêng khác nhau."}
+{"i": 520, "t": "Ở màn một, bé tha hồ khám phá từng con vật trên màn hình. Bé hãy bấm vào một con vật để tìm hiểu tên gọi, tiếng kêu và hình dáng của nó nhé. Hãy nhớ thật kỹ những điều này vì bé sẽ được đố lại ở màn 2 và màn 3 đó!"}
+{"i": 521, "t": "Ở màn một, bé tha hồ khám phá từng con vật trên màn hình. Bé hãy bấm vào dấu chấm hỏi để tìm hiểu tên gọi và hình dáng của từng con vật nhé. Hãy nhớ thật kỹ những điều này vì bé sẽ được đố lại ở màn 2 đó!"}
+{"i": 522, "t": "Ở màn ba, một câu đố bất kỳ sẽ hiện ra và bé phải bấm vào đúng con vật khớp với lời mô tả đó."}
+{"i": 523, "t": "Ở màn hai, tiếng kêu của một con vật bất kỳ sẽ vang lên và bé hãy đoán xem đó là tiếng của con vật nào nhé. Hãy bấm vào con vật tương ứng. Nếu muốn nghe lại tiếng kêu, bé hãy bấm vào nút phát lại nha."}
+{"i": 524, "t": "Ở màn hai, một câu đố bất kỳ sẽ hiện ra và bé phải bấm vào đúng con vật khớp với lời mô tả đó."}
+{"i": 525, "t": "Ở một số màn chơi, bé cần tìm thứ trong tuần của một ngày cho trước. Khi đó, bé hãy bấm chọn thứ tương ứng trong danh sách nhé."}
+{"i": 526, "t": "Trong <b>trình tạo màn chơi</b>, bé có thể tự thiết kế màn chơi của riêng mình. Hãy chọn một trong các công cụ chỉnh sửa ở bên cạnh để thay đổi các ô bản đồ của màn chơi hiện tại:"}
+{"i": 527, "t": "Trong bảng cài đặt trò chơi, bé có thể chọn giữa bộ màn chơi 'Có sẵn' mặc định hoặc bộ màn chơi do chính bé tự tạo ('Người dùng'). Để tạo bộ màn chơi mới, hãy chọn 'Người dùng' và bấm vào nút tương ứng để mở trình tạo màn chơi."}
+{"i": 528, "t": "Trong phần cài đặt, bé có thể chọn ngôn ngữ mà mình muốn học."}
+{"i": 529, "t": "Trong trình tạo màn chơi, bé có thể chuyển đổi màn đang sửa bằng các nút mũi tên trên thanh công cụ. Khi quay lại trình tạo, bé có thể tiếp tục chỉnh sửa màn hiện tại và chơi thử lại nếu cần."}
+{"i": 530, "t": "Ở màn đầu tiên, bé hãy vui khám phá âm nhạc từ khắp nơi trên thế giới nhé. Bấm vào từng chiếc va li để tìm hiểu về âm nhạc của vùng đất đó và lắng nghe một đoạn nhạc ngắn. Hãy nghe thật kỹ nha, vì bé sẽ được đố lại ở màn 2 và màn 3 đó!"}
+{"i": 531, "t": "Trên bảng chính có bày một nhóm đồ vật, còn ở thanh bên cạnh lại có một nhóm đồ vật khác. Mỗi đồ vật ở thanh bên đều có mối liên hệ hợp lý với một đồ vật trên bảng chính. Bé hãy kéo từng đồ vật từ thanh bên thả vào đúng chỗ trên bảng chính nhé."}
+{"i": 532, "t": "Ở màn thứ hai, bé sẽ nghe một đoạn nhạc mẫu và phải chọn đúng vùng đất gắn liền với điệu nhạc đó. Hãy bấm vào nút phát lại nếu bé muốn nghe lại đoạn nhạc nhé."}
+{"i": 533, "t": "Ở thanh bên, bé có thể bấm vào biểu tượng công cụ để mở bảng công cụ."}
+{"i": 534, "t": "Ở màn thứ ba, bé hãy chọn đúng địa điểm khớp với lời mô tả trên màn hình nhé."}
+{"i": 535, "t": "Trong vùng làm việc, bé có thể kéo các linh kiện để di chuyển chúng."}
+{"i": 536, "t": "Trong trò chơi này, bé sẽ làm quen với môn cờ vua qua những ván đấu cùng một người bạn. Khi chọn bất kỳ quân cờ nào, các ô có thể đi tới sẽ sáng lên giúp bé dễ dàng hiểu cách di chuyển của từng quân.\n\nBé có thể chiếu hết nhanh hơn nếu làm theo những mẹo nhỏ sau đây:\n    Tìm cách dồn vua của đối phương vào góc bàn cờ.\n<b>Giải thích</b>: làm như vậy, vua đối phương sẽ chỉ còn 3 hướng để đi thay vì 8 hướng như khi ở vị trí thoáng hơn.\n    'Giăng bẫy'. Dùng các quân tốt làm mồi nhử.\n<b>Giải thích</b>: cách này giúp bé dụ đối phương bước ra khỏi 'vùng an toàn'.\n    Thật kiên nhẫn.\n<b>Giải thích</b>: đừng vội vàng hấp tấp, bé hãy kiên nhẫn nhé. Hãy suy nghĩ một chút và thử đoán xem đối phương sắp đi nước nào, nhờ đó bé có thể bắt quân đối phương hoặc bảo vệ quân của mình an toàn trước các đợt tấn công."}
+{"i": 537, "t": "Trong trò chơi này, bé sẽ làm quen với môn cờ vua qua những ván đấu cùng máy tính. Khi chọn bất kỳ quân cờ nào, các ô có thể đi tới sẽ sáng lên giúp bé dễ dàng hiểu cách di chuyển của từng quân. Ở màn đầu tiên, máy tính sẽ đi hoàn toàn ngẫu nhiên để bé có nhiều cơ hội chiến thắng hơn. Càng lên màn cao, máy tính sẽ đánh càng giỏi. Bé có thể dùng các nút mũi tên để tự chọn mức độ khó.\n\nBé có thể chiếu hết nhanh hơn nếu làm theo những mẹo nhỏ sau đây:\n    Tìm cách dồn vua của đối phương vào góc bàn cờ.\n<b>Giải thích</b>: làm như vậy, vua đối phương sẽ chỉ còn 3 hướng để đi thay vì 8 hướng như khi ở vị trí thoáng hơn.\n    'Giăng bẫy'. Dùng các quân tốt làm mồi nhử.\n<b>Giải thích</b>: cách này giúp bé dụ đối phương bước ra khỏi 'vùng an toàn'.\n    Thật kiên nhẫn.\n<b>Giải thích</b>: đừng vội vàng hấp tấp, bé hãy kiên nhẫn nhé. Hãy suy nghĩ một chút và thử đoán xem đối phương sắp đi nước nào, nhờ đó bé có thể bắt quân đối phương hoặc bảo vệ quân của mình an toàn trước các đợt tấn công."}
+{"i": 538, "t": "Trong trò chơi này, bé sẽ khám phá môn cờ vua bằng cách giải các thế cờ cuối ván. Khi chọn bất kỳ quân cờ nào, các ô có thể đi tới sẽ sáng lên giúp bé dễ dàng hiểu cách di chuyển của từng quân.\n\nBé có thể chiếu hết nhanh hơn nếu làm theo những mẹo nhỏ sau đây:\n    Tìm cách dồn vua của đối phương vào góc bàn cờ.\n<b>Giải thích</b>: làm như vậy, vua đối phương sẽ chỉ còn 3 hướng để đi thay vì 8 hướng như khi ở vị trí thoáng hơn.\n    'Giăng bẫy'. Dùng các quân tốt làm mồi nhử.\n<b>Giải thích</b>: cách này giúp bé dụ đối phương bước ra khỏi 'vùng an toàn'.\n    Thật kiên nhẫn.\n<b>Giải thích</b>: đừng vội vàng hấp tấp, bé hãy kiên nhẫn nhé. Hãy suy nghĩ một chút và thử đoán xem đối phương sắp đi nước nào, nhờ đó bé có thể bắt quân đối phương hoặc bảo vệ quân của mình an toàn trước các đợt tấn công."}
+{"i": 539, "t": "Trong mê cung này, hướng di chuyển được tính theo góc nhìn thứ nhất. Phím trái và phải dùng để quay người, còn phím lên dùng để tiến về phía trước."}
+{"i": 540, "t": "Làm quen với khái niệm trọng lực."}
+{"i": 541, "t": "Mê cung vô hình"}
+{"i": 542, "t": "Bé chỉ cần gõ chữ trên bàn phím thật hoặc bàn phím ảo giống như trong phần mềm soạn thảo văn bản.\n    Bấm vào nút 'Tiêu đề' sẽ làm chữ to lên. Tương tự, nút 'Tiêu đề phụ' sẽ làm chữ vừa phải, nhỏ hơn tiêu đề một chút. Bấm vào nút 'Đoạn văn' sẽ bỏ định dạng để chữ trở về bình thường."}
+{"i": 543, "t": "Các phím điều khiển:"}
+{"i": 544, "t": "Sử dụng bàn phím."}
+{"i": 545, "t": "Sút bóng vào khung thành."}
+{"i": 546, "t": "Biết đếm số."}
+{"i": 547, "t": "Biết bảng chữ cái."}
+{"i": 548, "t": "Biết bảng chữ cái và các chữ số."}
+{"i": 549, "t": "Biết các phép tính số học."}
+{"i": 550, "t": "Hiểu biết về các công trình nổi tiếng."}
+{"i": 551, "t": "Hiểu biết về ký hiệu âm nhạc và khuông nhạc."}
+{"i": 552, "t": "Hạ cánh an toàn"}
+{"i": 553, "t": "Học cách ứng dụng thực tế của phần bù tròn 10."}
+{"i": 554, "t": "Tìm hiểu về hệ thống điện sử dụng năng lượng tái tạo."}
+{"i": 555, "t": "Tìm hiểu về các loài vật ở nông trại, tiếng kêu của chúng và nhiều điều thú vị."}
+{"i": 556, "t": "Tìm hiểu về bội số và ước số."}
+{"i": 557, "t": "Tìm hiểu về số nguyên tố."}
+{"i": 558, "t": "Làm quen với một số công cụ vẽ tranh kỹ thuật số."}
+{"i": 559, "t": "Tìm hiểu về âm nhạc khắp thế giới."}
+{"i": 560, "t": "Khám phá hệ Mặt Trời."}
+{"i": 561, "t": "Tìm hiểu về vòng tuần hoàn của nước."}
+{"i": 562, "t": "Tìm hiểu về nhiều công trình nổi tiếng khắp thế giới và ghi nhớ vị trí của chúng."}
+{"i": 563, "t": "Tìm hiểu về các loài động vật hoang dã khắp thế giới và ghi nhớ nơi sinh sống của chúng."}
+{"i": 564, "t": "Tìm hiểu về động vật thế giới, những điều thú vị và vị trí của chúng trên bản đồ."}
+{"i": 565, "t": "Học phép cộng"}
+{"i": 566, "t": "Học phép cộng bằng cách gộp các nhóm số lượng."}
+{"i": 567, "t": "Học phép cộng số thập phân qua các hình khối trực quan."}
+{"i": 568, "t": "Học phép cộng với số thập phân."}
+{"i": 569, "t": "Học phép cộng với các số nhỏ."}
+{"i": 570, "t": "Học phép cộng."}
+{"i": 571, "t": "Tìm hiểu về quy luật logic."}
+{"i": 572, "t": "Tìm hiểu và ghi nhớ hệ thống chữ nổi Braille."}
+{"i": 573, "t": "Học số thập phân"}
+{"i": 574, "t": "Học các chữ số"}
+{"i": 575, "t": "Tìm hiểu cách hoạt động của phím đàn piano và cách viết nốt nhạc trên khuông nhạc."}
+{"i": 576, "t": "Học cách so sánh giá trị các con số."}
+{"i": 577, "t": "Học cách điều khiển tàu ngầm."}
+{"i": 578, "t": "Học cách đếm số ngày và tìm ngày tháng trên tờ lịch."}
+{"i": 579, "t": "Học cách viết các chữ cái thật vui nhộn."}
+{"i": 580, "t": "Học cách viết các chữ số thật vui nhộn."}
+{"i": 581, "t": "Học cách lập trình các bước chỉ dẫn để đi theo đường dẫn."}
+{"i": 582, "t": "Học cách gửi và nhận tin nhắn bằng mã Morse quốc tế."}
+{"i": 583, "t": "Học cách xem giờ trên đồng hồ kim."}
+{"i": 584, "t": "Học cách sử dụng lịch."}
+{"i": 585, "t": "Tìm hiểu kiến thức về hệ Mặt Trời. Nếu muốn khám phá thêm về thiên văn học, bé hãy thử tải KStars (https://edu.kde.org/kstars/) hoặc Stellarium (https://stellarium.org/), đây đều là các phần mềm thiên văn học miễn phí và tự do."}
+{"i": 586, "t": "Học các chữ cái viết thường và viết hoa."}
+{"i": 587, "t": "Học đếm số lượng"}
+{"i": 588, "t": "Học về số lượng bằng cách đếm xem cần bao nhiêu trái cam để biểu diễn con số được yêu cầu."}
+{"i": 589, "t": "Học phép trừ"}
+{"i": 590, "t": "Học phép trừ bằng cách đếm kết quả còn lại."}
+{"i": 591, "t": "Học phép trừ số thập phân qua các hình khối trực quan."}
+{"i": 592, "t": "Học phép trừ với số thập phân."}
+{"i": 593, "t": "Học phép trừ với các số nhỏ."}
+{"i": 594, "t": "Học phép trừ."}
+{"i": 595, "t": "Học thứ tự bảng chữ cái."}
+{"i": 596, "t": "Học tên các nốt nhạc ở khóa Fa và khóa Sol."}
+{"i": 597, "t": "Học các số có một chữ số và số lượng tương ứng của chúng."}
+{"i": 598, "t": "Học thứ tự các con số."}
+{"i": 599, "t": "Học dãy số liên tiếp."}
+{"i": 600, "t": "Tìm hiểu cách gọi tên mối quan hệ họ hàng trong gia đình."}
+{"i": 601, "t": "Học quy tắc đọc chữ số La Mã và luyện tập đổi qua lại với các chữ số thông thường (chữ số Ả Rập). Bé hãy bấm nút OK để kiểm tra câu trả lời nhé."}
+{"i": 602, "t": "Học cách liên hệ tiếng kêu của con vật với tên gọi và hình dáng của chúng."}
+{"i": 603, "t": "Luyện tính toán với bốn phép tính cộng, trừ, nhân, chia."}
+{"i": 604, "t": "Học cách đếm các khoảng chia."}
+{"i": 605, "t": "Học cách tìm phần bù tròn 10."}
+{"i": 606, "t": "Rèn kỹ năng tính hiệu của hai số trong thời gian giới hạn."}
+{"i": 607, "t": "Rèn kỹ năng tính tổng của hai số trong thời gian giới hạn."}
+{"i": 608, "t": "Học cách gõ theo đúng tiết tấu."}
+{"i": 609, "t": "Học cách xác định vị trí trên ô lưới và vẽ lại hình đối xứng theo mẫu."}
+{"i": 610, "t": "Học cách xác định vị trí trên ô lưới và vẽ lại đúng như hình mẫu."}
+{"i": 611, "t": "Học cách nhận biết các từ loại."}
+{"i": 612, "t": "Học cách tìm và đặt đúng vị trí các châu lục cùng nhiều quốc gia trên bản đồ thế giới."}
+{"i": 613, "t": "Học cách tìm và đặt đúng vị trí các vùng miền của từng quốc gia."}
+{"i": 614, "t": "Học cách ghép đồ vật với hình bóng của nó."}
+{"i": 615, "t": "Học cách ghép các hình học tương ứng."}
+{"i": 616, "t": "Học cách pha trộn các màu ánh sáng cơ bản để tạo ra màu được yêu cầu."}
+{"i": 617, "t": "Học cách pha trộn các màu sơn cơ bản để tạo ra màu được yêu cầu."}
+{"i": 618, "t": "Rèn kỹ năng nhân các con số trong thời gian giới hạn."}
+{"i": 619, "t": "Học cách sắp xếp chuỗi sự kiện theo đúng trình tự thời gian."}
+{"i": 620, "t": "Học cách sắp xếp thứ tự các con số."}
+{"i": 621, "t": "Học chơi cờ vua."}
+{"i": 622, "t": "Học cách đọc tia số có vạch chia."}
+{"i": 623, "t": "Học cách đọc, viết chữ số La Mã và chuyển đổi sang chữ số Ả Rập."}
+{"i": 624, "t": "Học cách đọc và viết chữ số La Mã."}
+{"i": 625, "t": "Học cách nhận biết số chẵn, số lẻ và thứ tự của chúng."}
+{"i": 626, "t": "Học cách nhận biết các loại nhạc cụ."}
+{"i": 627, "t": "Rèn khả năng nhận biết trình tự diễn biến của một câu chuyện."}
+{"i": 628, "t": "Học cách nhận biết những sắc màu mới lạ."}
+{"i": 629, "t": "Học cách biểu diễn phân số cho trước trên một hình vẽ."}
+{"i": 630, "t": "Học cách biểu diễn số lượng đồ vật."}
+{"i": 631, "t": "Học cách chia đều và luyện tập phép chia."}
+{"i": 632, "t": "Học cách giải phép cộng đặt tính dọc."}
+{"i": 633, "t": "Học cách giải phép trừ đặt tính dọc theo phương pháp mượn trả bù."}
+{"i": 634, "t": "Học cách giải phép trừ đặt tính dọc theo phương pháp mượn bằng tách gộp."}
+{"i": 635, "t": "Học đánh vần và viết đúng chính tả các từ."}
+{"i": 636, "t": "Học cách sử dụng tia số có vạch chia."}
+{"i": 637, "t": "Học cách dùng phần bù tròn 10 để sắp xếp thứ tự các số thật thuận tiện trong phép tính và tìm ra kết quả."}
+{"i": 638, "t": "Học cách dùng phần bù tròn 10 để sắp xếp thứ tự các số thật thuận tiện trong phép tính."}
+{"i": 639, "t": "Học cách dùng con lăn chuột hoặc thao tác chụm/tách hai ngón tay để phóng to và thu nhỏ."}
+{"i": 640, "t": "Học cách viết phân số tương ứng với hình minh họa cho trước."}
+{"i": 641, "t": "Học cách soạn văn bản bằng trình soạn thảo."}
+{"i": 642, "t": "Tìm hiểu các đơn vị đo thời gian (giờ, phút và giây). Tập chỉnh giờ trên đồng hồ kim."}
+{"i": 643, "t": "Tập xem đồng hồ"}
+{"i": 644, "t": "Hãy để trống ô nếu không có từ loại nào phù hợp."}
+{"i": 645, "t": "Hãy để trống ô nếu từ loại đó không phù hợp."}
+{"i": 646, "t": "Mũi tên Trái và Phải: ở các màn đầu dùng để sang ngang; ở các màn cao hơn dùng để xoay tàu vũ trụ"}
+{"i": 647, "t": "Mũi tên Trái và Phải: di chuyển con trỏ"}
+{"i": 648, "t": "Mũi tên Trái và Phải: di chuyển tàu vũ trụ"}
+{"i": 649, "t": "Mũi tên Trái và Phải: di chuyển bên trong một vùng"}
+{"i": 650, "t": "Mũi tên Trái và Phải: di chuyển bên trong vùng đã chọn"}
+{"i": 651, "t": "Mũi tên Trái và Phải: chọn nút ký hiệu"}
+{"i": 652, "t": "Mũi tên Trái và Phải: chuyển quãng tám trên bàn phím đàn"}
+{"i": 653, "t": "Mũi tên Trái và Phải: rẽ trái và rẽ phải"}
+{"i": 654, "t": "Mũi tên Trái và Phải: chọn một quân cờ"}
+{"i": 655, "t": "Mũi tên Trái và Phải: chọn mục trong danh sách từ loại hoặc các từ"}
+{"i": 656, "t": "Mũi tên Trái: chọn đáp án tay trái"}
+{"i": 657, "t": "Mũi tên Trái: di chuyển quân cờ sang trái"}
+{"i": 658, "t": "Giúp các bé khám phá hệ thống chữ nổi Braille."}
+{"i": 659, "t": "Chữ cái trong từ nào"}
+{"i": 660, "t": "Các phím chữ cái: gõ số La Mã (gồm I, V, X, L, C, D và M)"}
+{"i": 661, "t": "Màn 1: Bàn phím đàn piano cơ bản (chỉ có các phím trắng) để bé thử bấm vào các phím hình chữ nhật nhiều màu sắc và tập soạn nhạc."}
+{"i": 662, "t": "Màn 2: Khuông nhạc chuyển sang khóa Fa, nên các nốt nhạc sẽ trầm hơn so với màn trước."}
+{"i": 663, "t": "Màn 3: Có thêm tùy chọn đổi giữa khóa Sol và khóa Fa, đồng thời thêm các phím đàn màu đen (các nốt thăng)."}
+{"i": 664, "t": "Màn 4: Sử dụng ký hiệu dấu giáng cho các phím đàn màu đen."}

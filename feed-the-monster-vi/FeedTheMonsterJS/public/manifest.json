@@ -1,0 +1,15 @@
+{
+    "short_name": "Nuôi Quái Vật",
+    "name": "Nuôi Quái Vật",
+    "icons": [
+      {
+        "src": "./assets/images/favicon.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ],
+    "start_url": "index.html",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#FFFFFF"
+  }

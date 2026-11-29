@@ -1,0 +1,10 @@
+"Gimel" stands for "gants" or "all." If the dreidel lands on "gimel," take everything in the middle.
+bg.utf8="Гимел" означава "gants" или "всичко". Ако дрейдълът застане на "гимел", вземи всичко в средата.
+ca.utf8="Gimel" val per tot (ganz). Si el dreidel (dau aplanat) cau en gimmel, pren tot el que hi hagi al mig.
+fr.utf8=“Gimel” veut dire “tout” . Si la toupie s'arrête sur “gimmel”, tu prends tout ce qui est au milieu.
+is.utf8="Gimel" stendur fyrir "gants", eða "allt". Ef dreidel-skopparakringluteningurinn lendir á "gimel", skal taka allt sem er á miðjunni.
+ja.utf8=ユダヤきょうの おまつり 「ハヌーカ」のひの あそびで つかう コマ 「ドレイドル」　コマを まわして この「ギーメル」が でたら チップを ぜんぶ とれます。
+nn.utf8=Gimmel tyder «gantz» – alt saman. Viss dreidelen landar på gimmel, ta alt i potten.
+pt.utf8="Gimel" quer dizer "gants" ou "tudo". Se o dreidel aterrar no "gimel", pega-se em tudo o que estiver no meio.
+sv.utf8=Gimel betyder gants eller allt. Om dreideln landar på gimmel så ska du ta allt som finns i mitten.
+vi.utf8=Con quay chữ Gi-men.

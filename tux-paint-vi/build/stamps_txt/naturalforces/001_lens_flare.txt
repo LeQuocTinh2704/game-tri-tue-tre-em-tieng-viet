@@ -1,0 +1,6 @@
+Lens flare!
+fr.utf8=Éblouissement d'une lentille !
+ja.utf8=レンズフレア
+pt.utf8=Reflexo de lente!
+sv.utf8=Linsreflexer!
+vi.utf8=Ánh nắng chói chang.

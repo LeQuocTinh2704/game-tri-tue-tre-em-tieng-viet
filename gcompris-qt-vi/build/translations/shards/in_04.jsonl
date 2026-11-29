@@ -1,0 +1,191 @@
+{"i": 665, "c": "ActivityInfo", "s": "Level 5: Option to select a note duration (whole, half, quarter, eighth notes).", "fr": "Niveau 5 : option pour sélectionner la durée d'une note (ronde, blanche, noire, croche, double croche)."}
+{"i": 666, "c": "ActivityInfo", "s": "Level 6: Addition of rests (whole, half, quarter, eighth rests).", "fr": "Niveau 6 : ajout des silences (entier, demi, quart,huitième)."}
+{"i": 667, "c": "ActivityInfo", "s": "Level 7: Save your compositions and load pre-defined or saved melodies.", "fr": "Niveau 7 : enregistre tes compositions et charge des mélodies prédéfinies ou précédemment enregistrées."}
+{"i": 668, "c": "ActivityInfo", "s": "Lights off", "fr": "Éteins des lumières"}
+{"i": 669, "c": "ActivityInfo", "s": "Line up four tokens.", "fr": "Aligne quatre jetons."}
+{"i": 670, "c": "ActivityInfo", "s": "Lips - Repeat the question", "fr": "Lèvres – Répéter la question"}
+{"i": 671, "c": "ActivityInfo", "s": "Listen to a letter and click on it.", "fr": "Écoute le nom d'une lettre et clique dessus."}
+{"i": 672, "c": "ActivityInfo", "s": "Listen to the color and click on the matching duck.", "fr": "Écoute la couleur qui est prononcée et touche le canard correspondant."}
+{"i": 673, "c": "ActivityInfo", "s": "Listen to the rhythm played. When you're ready, click on the drum following the same rhythm. If you clicked at correct times, another rhythm is played. If not, you must try again.", "fr": "Écoute le rythme joué. Lorsque tu es prêt, clique sur le tambour en suivant le rythme donné. Si tu respectes le rythme un nouveau rythme te sera présenté, sinon il faut recommencer."}
+{"i": 674, "c": "ActivityInfo", "s": "Listen to the sound sequence played, and repeat it by clicking on the xylophone's bars. You can listen again the sound sequence by clicking on the repeat button.", "fr": "Écoute la séquence de sons jouée, et répète-la en cliquant sur les barres du xylophone. Tu peux entendre à nouveau la séquence en cliquant sur le bouton de répétition."}
+{"i": 675, "c": "ActivityInfo", "s": "Locate the countries", "fr": "Localise les pays"}
+{"i": 676, "c": "ActivityInfo", "s": "Locate the region", "fr": "Repère l'emplacement de la région"}
+{"i": 677, "c": "ActivityInfo", "s": "Logic-training activity.", "fr": "Activité d'entraînement à la stratégie."}
+{"i": 678, "c": "ActivityInfo", "s": "Logical association practice.", "fr": "Associations logiques"}
+{"i": 679, "c": "ActivityInfo", "s": "Logical associations", "fr": "Associations logiques"}
+{"i": 680, "c": "ActivityInfo", "s": "Look at the two sequences. Each fruit in the first sequence has been replaced by another fruit in the second sequence. Complete the second sequence by using the correct fruit, after studying this pattern.", "fr": "Regarde les deux listes. Chaque fruit de la première liste a été remplacé par un autre fruit de la seconde liste. Regarde bien le motif, et complète cette seconde liste en utilisant les bons fruits."}
+{"i": 681, "c": "ActivityInfo", "s": "Looking at the rockwall, you can see a sparkle somewhere. Move next to this sparkle and use the mousewheel or the zoom gesture to zoom in. When you reach the maximum zoom level, a gold nugget will appear at the position of the sparkle. Click on the gold nugget to collect it.", "fr": "En scrutant les roches, tu peux apercevoir des étincelles. Déplace-toi près de ces étincelles et utilise la roulette de ta souris ou le geste zoom (geste de la pince) pour zoomer. Lorsque tu atteins le niveau maximum de zoom, une pépite d'or apparaitra à la position de l'étincelle. Clique sur la pépite pour la récolter."}
+{"i": 682, "c": "ActivityInfo", "s": "Louis Braille Video: &lt;https://www.youtube.com/watch?v=9bdfC2j_4x4&gt;", "fr": "Vidéo sur Louis Braille : &lt; https://www.youtube.com/watch?v=9bdfC2j_4x4 &gt;"}
+{"i": 683, "c": "ActivityInfo", "s": "Make beautiful drawings by rolling the gear in the cogwheel with the chosen pen. Select a wheel size, a gear size, pen's settings and color from the popup panels, and press the play button to roll the gear. You can use the file menu to save your image, open a previously saved image, or create a new image with selected background color. Saving an image will save it in an SVG file (vector format), along with a PNG file (pixel format). Only the SVG file can be opened again from the activity.", "fr": "Réalise de magnifiques dessins en faisant tourner l'engrenage dans la roue dentée avec le stylo choisi. Sélectionne la taille de la roue, la taille de l'engrenage, les paramètres du stylo et la couleur dans les panneaux contextuels, puis appuie sur le bouton de lecture pour faire tourner l'engrenage. Tu peux utiliser le menu Fichier pour enregistrer ton image, ouvrir une image précédemment enregistrée ou créer une nouvelle image avec la couleur d'arrière-plan sélectionnée. L'enregistrement d'une image se fera dans un fichier SVG (format vectoriel), ainsi que dans un fichier PNG (format pixel). Seul le fichier SVG peut être rouvert à partir de l'activité."}
+{"i": 684, "c": "ActivityInfo", "s": "Make the ball go to Tux", "fr": "Envoie la balle à Tux"}
+{"i": 685, "c": "ActivityInfo", "s": "Match letters on the keyboard with letters on the screen.", "fr": "Associer les lettres du clavier avec les lettres présentées à l'écran."}
+{"i": 686, "c": "ActivityInfo", "s": "Match the objects with their shapes.", "fr": "Place les objets sur leur forme."}
+{"i": 687, "c": "ActivityInfo", "s": "Matching items", "fr": "Éléments correspondants"}
+{"i": 688, "c": "ActivityInfo", "s": "Maze", "fr": "Labyrinthe"}
+{"i": 689, "c": "ActivityInfo", "s": "Melody", "fr": "Mélodie"}
+{"i": 690, "c": "ActivityInfo", "s": "Memory game with images", "fr": "Jeu de mémoire visuelle"}
+{"i": 691, "c": "ActivityInfo", "s": "Memory game with images against Tux", "fr": "Jeu de mémoire visuelle contre Tux"}
+{"i": 692, "c": "ActivityInfo", "s": "Memory training.", "fr": "Pour entraîner la mémoire."}
+{"i": 693, "c": "ActivityInfo", "s": "Mental calculation, arithmetic equality, unit conversion.", "fr": "Calcul mental, égalité arithmétique, conversion d'unité."}
+{"i": 694, "c": "ActivityInfo", "s": "Mental calculation, arithmetic equality.", "fr": "Calcul mental, égalité arithmétique."}
+{"i": 695, "c": "ActivityInfo", "s": "Mining for gold", "fr": "Cherche de l'or"}
+{"i": 696, "c": "ActivityInfo", "s": "Mirror the given image", "fr": "Reproduis l'image symétrique"}
+{"i": 697, "c": "ActivityInfo", "s": "Missing letter", "fr": "Lettre manquante"}
+{"i": 698, "c": "ActivityInfo", "s": "Mixing light colors", "fr": "Mélange des couleurs de la lumière"}
+{"i": 699, "c": "ActivityInfo", "s": "Mixing light colors is just the opposite of mixing paint colors. The more light you add, the lighter the resulting color becomes. The primary colors of light are red, green and blue.", "fr": "Dans le cas de la lumière, c'est juste l'opposé du mélange des couleurs en peinture ! Plus tu ajoutes de lumière, plus la couleur résultante est claire. Les couleurs primaires de la lumière sont le rouge, le vert et le bleu."}
+{"i": 700, "c": "ActivityInfo", "s": "Mixing paint colors", "fr": "Mélange des couleurs de peinture"}
+{"i": 701, "c": "ActivityInfo", "s": "Money", "fr": "L'argent"}
+{"i": 702, "c": "ActivityInfo", "s": "Money with cents", "fr": "Monnaie avec les centimes"}
+{"i": 703, "c": "ActivityInfo", "s": "Motor coordination. Conceptual matching.", "fr": "Coordination motrice : déplacement précis de la main."}
+{"i": 704, "c": "ActivityInfo", "s": "Mouse click training", "fr": "Entraînement aux clics de la souris"}
+{"i": 705, "c": "ActivityInfo", "s": "Mouse-manipulation.", "fr": "Manipulation de la souris."}
+{"i": 706, "c": "ActivityInfo", "s": "Mouse-manipulation: movement, drag and drop.", "fr": "Manipulation de la souris : mouvement, glisser-déposer."}
+{"i": 707, "c": "ActivityInfo", "s": "Mouse/keyboard manipulation.", "fr": "Manipulation du clavier / de la souris."}
+{"i": 708, "c": "ActivityInfo", "s": "Move Tux along the path to reach the target.", "fr": "Déplace Tux le long du chemin pour atteindre la cible."}
+{"i": 709, "c": "ActivityInfo", "s": "Move a piece by dragging it. The symmetrical button appears on items that support it. Drag the rotation button or around selected piece to rotate it. Check the activity 'Baby Puzzle' for a simpler introduction to tangram.", "fr": "Déplace une pièce en la faisant glisser. Le bouton de symétrie apparait sur les éléments qui le prennent en charge. Clique sur le bouton de rotation ou fais glisser ton doigt autour de la pièce pour la faire tourner si nécessaire. Pour débuter, des objets plus simples à assembler sont disponibles dans l'activité « Puzzle simple »."}
+{"i": 710, "c": "ActivityInfo", "s": "Move a piece by dragging it. Use the rotation button if necessary. More complicated levels can be found in tangram activity.", "fr": "Déplace une pièce en la faisant glisser. Clique sur le bouton de rotation ou fais glisser ton doigt autour de la pièce pour la faire tourner si nécessaire. Des formes plus compliquées à assembler peuvent être trouvées dans l'activité du jeu du Tangram."}
+{"i": 711, "c": "ActivityInfo", "s": "Move and click the mouse.", "fr": "Déplacement et clic de la souris."}
+{"i": 712, "c": "ActivityInfo", "s": "Move and click using the mouse, physics basics.", "fr": "Déplace et clique sur la souris, bases de la physique."}
+{"i": 713, "c": "ActivityInfo", "s": "Move animals to their homes using a left click or right click on your mouse.", "fr": "Déplace les animaux à leur maisons en utilisant les boutons gauche et droit de ta souris."}
+{"i": 714, "c": "ActivityInfo", "s": "Move each item to recreate the image.", "fr": "Déplace chaque élément pour recréer l'image."}
+{"i": 715, "c": "ActivityInfo", "s": "Move the helicopter to catch the clouds following the order of the alphabet.", "fr": "Déplace l'hélicoptère pour attraper les nuages en suivant l'ordre alphabétique."}
+{"i": 716, "c": "ActivityInfo", "s": "Move the helicopter to catch the clouds having even or odd numbers.", "fr": "Déplace l'hélicoptère pour attraper les nuages contenant des nombres pairs ou impairs."}
+{"i": 717, "c": "ActivityInfo", "s": "Move the helicopter to catch the clouds in the correct order.", "fr": "Déplace l'hélicoptère pour attraper les nuages dans l'ordre croissant."}
+{"i": 718, "c": "ActivityInfo", "s": "Move the items in the blue frame to match their position in the model frame. To select an item, just click on it. Next to the crane, you will find four arrows that let you move the selected item. You can also swipe up/down/left/right to move the selected item.", "fr": "Déplace les éléments dans le cadre bleu afin de refaire le modèle de droite. A côté de la grue, tu trouveras 4 flèches pour bouger ces éléments. Pour sélectionner les éléments il suffit d'utiliser ces flèches. Si tu préfères tu peux utiliser les flèches du clavier, la barre d'espace ou la touche de tabulation. Sur la version mobile, tu peux faire glisser les éléments pour les faire passer dans le cadre de gauche."}
+{"i": 719, "c": "ActivityInfo", "s": "Move the mouse or touch the screen", "fr": "Déplace la souris ou touche l'écran"}
+{"i": 720, "c": "ActivityInfo", "s": "Move the mouse or touch the screen and observe the result.", "fr": "Déplace la souris ou touche l'écran puis observe le résultat."}
+{"i": 721, "c": "ActivityInfo", "s": "Move the mouse or touch the screen on the blocks to make them disappear.", "fr": "Déplace la souris ou touche l'écran sur les rectangles jusqu'à ce que tous les blocs disparaissent."}
+{"i": 722, "c": "ActivityInfo", "s": "Move the mouse or touch the screen to erase the blocks and discover the hidden picture.", "fr": "Déplace la souris ou touche l'écran tactile pour tout effacer et découvrir l'image située derrière les blocs."}
+{"i": 723, "c": "ActivityInfo", "s": "Move the mouse or your finger over the lock which is represented as a red part in the hose-pipe. This will move it, bringing it, part by part, up to the fire. Be careful, if you move off the hose, the lock will go backward.", "fr": "Déplace la souris ou ton doigt sur le bouchon représenté en rouge dans le tuyau. Cela te permet de conduire l'eau jusqu'au feu. Attention, si tu sors du tuyau le bouchon recule."}
+{"i": 724, "c": "ActivityInfo", "s": "Move the objects to reproduce the given shape.", "fr": "Déplace les objets pour reproduire l'assemblage donné."}
+{"i": 725, "c": "ActivityInfo", "s": "Move the spaceship to avoid hitting the planets and reach the space station.", "fr": "Garde ton vaisseau spatial au milieu en évitant les collisions avec les planètes ou les astéroïdes"}
+{"i": 726, "c": "ActivityInfo", "s": "Move the spaceship with the left and right keys, or with the buttons on the screen for mobile devices. Try to stay near the center of the screen and anticipate by looking at the size and direction of the arrow showing the gravity force.", "fr": "Déplace le vaisseau spatial en utilisant les flèches gauche et droite, ou avec les boutons sur l'écran de ton appareil mobile. Essaie de rester au centre de l'écran et d'anticiper en prenant compte de la taille et de la direction de la flèche montrant la force de gravité."}
+{"i": 727, "c": "ActivityInfo", "s": "Move the tower from the left-hand side onto the right-side peg.", "fr": "Reproduis à l'identique la tour de gauche sur le piquet le plus à droite."}
+{"i": 728, "c": "ActivityInfo", "s": "Multiple-choice questions", "fr": "Questions à choix multiples"}
+{"i": 729, "c": "ActivityInfo", "s": "Multiplication and division memory game", "fr": "Jeu de mémoire sur la multiplication et la division"}
+{"i": 730, "c": "ActivityInfo", "s": "Multiplication and division memory game against Tux", "fr": "Jeu de mémoire sur la multiplication et la division contre Tux"}
+{"i": 731, "c": "ActivityInfo", "s": "Multiplication memory game", "fr": "Jeu de mémoire sur la multiplication"}
+{"i": 732, "c": "ActivityInfo", "s": "Multiplication memory game against Tux", "fr": "Jeu de mémoire sur la multiplication contre Tux"}
+{"i": 733, "c": "ActivityInfo", "s": "Multiplication of numbers", "fr": "Multiplications"}
+{"i": 734, "c": "ActivityInfo", "s": "Multiplication tables from 1 to 10.", "fr": "Tables de multiplication de 1 à 10."}
+{"i": 735, "c": "ActivityInfo", "s": "Multiplication, division.", "fr": "Connaître les tables de multiplication et de division."}
+{"i": 736, "c": "ActivityInfo", "s": "Multiplication.", "fr": "Connaître les tables de multiplication."}
+{"i": 737, "c": "ActivityInfo", "s": "Music instruments", "fr": "Instruments de musique"}
+{"i": 738, "c": "ActivityInfo", "s": "My first keyboard", "fr": "Clavier basique"}
+{"i": 739, "c": "ActivityInfo", "s": "My first mouse", "fr": "La souris des débutants"}
+{"i": 740, "c": "ActivityInfo", "s": "My first word processor", "fr": "Mon premier traitement de texte"}
+{"i": 741, "c": "ActivityInfo", "s": "Name that note", "fr": "Donne un nom à cette note"}
+{"i": 742, "c": "ActivityInfo", "s": "Name the image", "fr": "Nomme l'image"}
+{"i": 743, "c": "ActivityInfo", "s": "Navigate the ball to the door by tilting the box.", "fr": "Fais rouler la balle jusqu'à la porte en inclinant le plateau."}
+{"i": 744, "c": "ActivityInfo", "s": "Navigate the ball to the door. Be careful not to make it fall into the holes. Numbered-contact buttons in the box need to be touched in the correct order to unlock the door. You can move the ball by tilting your mobile device. On desktop platforms use the arrow keys to simulate tilting.", "fr": "Guide la bille vers la porte. Fais attention à ne pas la faire tomber dans un trou. La porte s'ouvrira si tu touches les nombres proposés dans le bon ordre. Pour déplacer la bille, fais pencher ton téléphone ou ta tablette. Sur PC utilise les flèches du clavier."}
+{"i": 745, "c": "ActivityInfo", "s": "Nine men's morris (against Tux)", "fr": "Jeu du moulin (contre Tux)"}
+{"i": 746, "c": "ActivityInfo", "s": "Nine men's morris (with a friend)", "fr": "Jeu du moulin (avec un ami)"}
+{"i": 747, "c": "ActivityInfo", "s": "Number sequence", "fr": "Suite de nombres"}
+{"i": 748, "c": "ActivityInfo", "s": "Numbers from 1 to 10 and addition.", "fr": "Nombres compris entre 1 et 10 et additions."}
+{"i": 749, "c": "ActivityInfo", "s": "Numbers from 1 to 30 and addition.", "fr": "Nombres compris entre 1 et 30 et additions."}
+{"i": 750, "c": "ActivityInfo", "s": "Numbers from 1 to 30 and additions.", "fr": "Nombres compris entre 1 et 30 et additions."}
+{"i": 751, "c": "ActivityInfo", "s": "Numbers from 1 to 50 and addition.", "fr": "Nombres compris entre 1 et 50 et additions."}
+{"i": 752, "c": "ActivityInfo", "s": "Numbers with dice", "fr": "Les nombres avec des dés"}
+{"i": 753, "c": "ActivityInfo", "s": "Numbers with dominoes", "fr": "Les nombres avec des dominos"}
+{"i": 754, "c": "ActivityInfo", "s": "Numbers: type the result", "fr": "Nombres : saisis le résultat"}
+{"i": 755, "c": "ActivityInfo", "s": "Numerical order", "fr": "L'ordre numérique"}
+{"i": 756, "c": "ActivityInfo", "s": "Observe the two pictures carefully. There are some slight differences. When you find a difference you must click on it.", "fr": "Observe les deux images attentivement. Il y a quelques petites différences. Quand tu trouves une différence, tu dois cliquer dessus."}
+{"i": 757, "c": "ActivityInfo", "s": "Odd levels display a vertical line on the staff following the rhythm: click on the drum when the line is in the middle of the notes.", "fr": "Les niveaux impairs affichent une barre verticale sur la portée qui marque le rythme : clique sur le tambour lorsque la ligne est au milieu des notes."}
+{"i": 758, "c": "ActivityInfo", "s": "On levels 1 to 5 you will practice treble clef notes and on levels 6 to 10 you will practice bass clef notes.", "fr": "Les niveaux 1 à 5 permettent de travailler la clé de sol et les niveaux de 6 à 10 la clé de fa."}
+{"i": 759, "c": "ActivityInfo", "s": "Operate a canal lock", "fr": "Fonctionnement d'une écluse"}
+{"i": 760, "c": "ActivityInfo", "s": "Operator keys (+, -, *, /): select operator", "fr": "Touche opérateur (+, -, *, /) : sélectionner l'opérateur"}
+{"i": 761, "c": "ActivityInfo", "s": "Ordering chronology", "fr": "Ordonne chronologiquement"}
+{"i": 762, "c": "ActivityInfo", "s": "Ordering letters", "fr": "Ordonne les lettres de l'alphabet"}
+{"i": 763, "c": "ActivityInfo", "s": "Ordering numbers", "fr": "Ordonne les nombres"}
+{"i": 764, "c": "ActivityInfo", "s": "Ordering sentences", "fr": "Ordonne les mots d'une phrase"}
+{"i": 765, "c": "ActivityInfo", "s": "Paints and inks absorb different colors of the light falling on it, subtracting it from what you see. The more ink you add, the more light is absorbed, and the darker the resulting color becomes. We can mix just three primary colors to make many new colors. The primary colors for paint/ink are cyan (a special shade of blue), magenta (a special shade of pink), and yellow.", "fr": "En peinture, les encres absorbent différentes couleurs de la lumière qui leur arrivent dessus, enlevant ces couleurs à ce que tu vois. Plus tu ajoutes d'encre, plus la lumière est absorbée et plus le mélange de couleurs parait sombre. On peut en mélangeant seulement 3 couleurs primaires en obtenir beaucoup d'autres. Les couleurs primaires pour la peinture ou l'encre sont le cyan (une sorte de bleu), le magenta (une sorte de rose), et le jaune."}
+{"i": 766, "c": "ActivityInfo", "s": "Path decoding", "fr": "Décode le chemin"}
+{"i": 767, "c": "ActivityInfo", "s": "Path encoding", "fr": "Encode le chemin"}
+{"i": 768, "c": "ActivityInfo", "s": "Penalty kick", "fr": "Penalty"}
+{"i": 769, "c": "ActivityInfo", "s": "Photo hunter", "fr": "Trouve les différences"}
+{"i": 770, "c": "ActivityInfo", "s": "Photos taken from Wikipedia.", "fr": "Les images sont issues de Wikipedia."}
+{"i": 771, "c": "ActivityInfo", "s": "Piano composition", "fr": "Composition pour piano"}
+{"i": 772, "c": "ActivityInfo", "s": "Pilot a submarine", "fr": "Pilote un sous-marin"}
+{"i": 773, "c": "ActivityInfo", "s": "Pilot the spaceship towards the green landing area.", "fr": "Conduis le vaisseau jusqu'à la plate-forme d'atterrissage verte."}
+{"i": 774, "c": "ActivityInfo", "s": "Place colors/shapes on the graph so that no two adjacent nodes have the same color. Select a node, then select an item in the list to place it on the node.", "fr": "Place les couleurs/formes sur le graphe de telle sorte que deux nœuds adjacents n'aient pas la même couleur. Sélectionne un nœud, puis sélectionne un élément dans la liste pour le placer sur le nœud."}
+{"i": 775, "c": "ActivityInfo", "s": "Place the continents and countries on the world map.", "fr": "Place les continents et les pays sur la carte du monde."}
+{"i": 776, "c": "ActivityInfo", "s": "Place the items in the best way to count them.", "fr": "Déplace les éléments et arrange-les au mieux pour pouvoir les compter."}
+{"i": 777, "c": "ActivityInfo", "s": "Place the regions on the country maps.", "fr": "Fais glisser et dépose les régions sur les cartes de pays."}
+{"i": 778, "c": "ActivityInfo", "s": "Place three marks in a row.", "fr": "Place trois symboles sur la même ligne."}
+{"i": 779, "c": "ActivityInfo", "s": "Place values on a graduated line.", "fr": "Place les valeurs sur la ligne graduée."}
+{"i": 780, "c": "ActivityInfo", "s": "Play checkers (against Tux)", "fr": "Joue aux dames (contre Tux)"}
+{"i": 781, "c": "ActivityInfo", "s": "Play checkers (with a friend)", "fr": "Joue aux dames (avec un ami)"}
+{"i": 782, "c": "ActivityInfo", "s": "Play chess (against Tux)", "fr": "Joue aux échecs (contre Tux)"}
+{"i": 783, "c": "ActivityInfo", "s": "Play chess (with a friend)", "fr": "Joue aux échecs (avec un ami)"}
+{"i": 784, "c": "ActivityInfo", "s": "Play oware (against Tux)", "fr": "Joue à Owaré (contre Tux)"}
+{"i": 785, "c": "ActivityInfo", "s": "Play oware (with a friend)", "fr": "Joue à l'Owaré (avec un ami)"}
+{"i": 786, "c": "ActivityInfo", "s": "Play piano", "fr": "Joue du piano"}
+{"i": 787, "c": "ActivityInfo", "s": "Play rhythm", "fr": "Bats la mesure"}
+{"i": 788, "c": "ActivityInfo", "s": "Play the Oware strategy game against Tux.", "fr": "Fais une partie du jeu de stratégie Owaré contre Tux."}
+{"i": 789, "c": "ActivityInfo", "s": "Play the Oware strategy game with a friend.", "fr": "Fais une partie du jeu de stratégie Owaré avec un ami."}
+{"i": 790, "c": "ActivityInfo", "s": "Play the end of a chess game against Tux.", "fr": "Joue la fin de la partie d'échec contre Tux."}
+{"i": 791, "c": "ActivityInfo", "s": "Play the game Nine men's morris against Tux.", "fr": "Joue au jeu du moulin contre Tux."}
+{"i": 792, "c": "ActivityInfo", "s": "Play the game Nine men's morris with a friend.", "fr": "Joue au jeu du moulin avec un ami."}
+{"i": 793, "c": "ActivityInfo", "s": "Play with Tux. First take turns to place nine pieces, and then take turns to move your pieces. If you have only 3 pieces left, you can make them fly to any vacant spot. A player wins when the other player can't move any piece or has only 2 pieces left.", "fr": "Joue avec Tux. Pour commencer, chaque joueur place à tour de rôle ses neuf pions. Ensuite, chaque joueur déplace à tour de rôle un de ses pions vers un emplacement libre adjacent, en essayant de créer un nouvel alignement de trois de ses jetons. S'il y arrive, il peut alors capturer un pion de son adversaire. Si un joueur n'a plus que trois pions, il peut les faire voler vers n'importe quel emplacement libre. Un joueur gagne lorsque l'autre joueur ne peut plus déplacer de pion ou s'il ne lui reste plus que deux pions."}
+{"i": 794, "c": "ActivityInfo", "s": "Play with Tux. Take turns to click on the square which you want to mark. The first player to create a line of 3 marks wins.", "fr": "Joue avec Tux. Tour à tour, clique sur la case dans laquelle tu veux déposer un jeton. Tu peux aussi utiliser les touches flèches pour déplacer le jeton à gauche ou à droite, et la touche flèche bas ou la barre espace pour faire tomber le jeton. Le premier qui aligne trois jetons a gagné."}
+{"i": 795, "c": "ActivityInfo", "s": "Play with Tux. Take turns to click the line in which you want to drop a token. The first player to create a line of 4 tokens wins.", "fr": "Joue avec Tux. Tour à tour, clique sur la colonne sur laquelle tu veux déposer un jeton. Tu peux aussi utiliser les touches flèches pour déplacer le jeton à gauche ou à droite, et la touche flèche bas ou la barre espace pour faire tomber le jeton. Le premier qui aligne 4 jetons a gagné."}
+{"i": 796, "c": "ActivityInfo", "s": "Play with a friend. First take turns to place nine pieces, and then take turns to move your pieces. If you have only 3 pieces left, you can make them fly to any vacant spot. A player wins when the other player can't move any piece or has only 2 pieces left.", "fr": "Joue avec un ami. Pour commencer, chaque joueur place à tour de rôle ses neuf pions. Ensuite, chaque joueur déplace à tour de rôle un de ses pions vers un emplacement libre adjacent, en essayant de créer un nouvel alignement de trois de ses jetons. S'il y arrive, il peut alors capturer un pion de son adversaire. Si un joueur n'a plus que trois pions, il peut les faire voler vers n'importe quel emplacement libre. Un joueur gagne lorsque l'autre joueur ne peut plus déplacer de pion ou s'il ne lui reste plus que deux pions."}
+{"i": 797, "c": "ActivityInfo", "s": "Play with a friend. Take turns to click on the square which you want to mark. The first player to create a line of 3 marks wins.", "fr": "Joue avec un ami. Tour à tour, clique sur la case dans laquelle tu veux déposer un jeton. Tu peux aussi utiliser les touches flèches pour déplacer le jeton à gauche ou à droite, et la touche flèche bas ou la barre espace pour faire tomber le jeton. Le premier qui aligne trois jetons a gagné."}
+{"i": 798, "c": "ActivityInfo", "s": "Play with a friend. Take turns to click the line in which you want to drop a token. The first player to create a line of 4 tokens wins.", "fr": "Joue avec un ami. Tour à tour, clique sur la colonne sur laquelle tu veux déposer un jeton. Tu peux aussi utiliser les touches flèches pour déplacer le jeton à gauche ou à droite, et la touche flèche bas ou la barre espace pour faire tomber le jeton. Le premier qui aligne 4 jetons a gagné."}
+{"i": 799, "c": "ActivityInfo", "s": "Players take turns moving the seeds. On each turn, a player chooses one of the six houses under their control. The player removes all seeds from that house and distributes them, in a process called sowing, into the following houses (counter-clockwise). Seeds are not distributed into the end scoring houses, nor into the house drawn from. The starting house is always left empty; if it contained 12 (or more) seeds, it is skipped, and the twelfth seed is placed in the next house.", "fr": "Les joueurs déplacent les graines à tour de rôle. Lors de son tour, un joueur choisit l'une des six maisons qu'il contrôle. Le joueur retire toutes les graines de cette maison et les distribue, en en déposant une dans chaque maison dans le sens inverse des aiguilles d'une montre à partir de cette maison, dans un processus appelé semis. Les graines ne sont pas distribuées ni dans les maisons marquant le point final, ni dans la maison de départ. La maison de départ est toujours laissée vide. Si elle contient 12 graines (ou plus), elle est ignorée et la douzième graine est placée dans la maison suivante."}
+{"i": 800, "c": "ActivityInfo", "s": "Point the relatives", "fr": "Trouve les liens de parenté recherchés"}
+{"i": 801, "c": "ActivityInfo", "s": "Practice addition and subtraction.", "fr": "Pratiquer les tables d'addition et de soustraction."}
+{"i": 802, "c": "ActivityInfo", "s": "Practice addition of several numbers.", "fr": "Pratiquer les additions de plusieurs nombres."}
+{"i": 803, "c": "ActivityInfo", "s": "Practice addition with a target game", "fr": "Additions avec un jeu de fléchettes"}
+{"i": 804, "c": "ActivityInfo", "s": "Practice addition, multiplication, division and subtraction.", "fr": "Entraînement aux opérations d'addition, de multiplication, de division et de soustraction."}
+{"i": 805, "c": "ActivityInfo", "s": "Practice addition, subtraction, multiplication and division.", "fr": "Entraînement aux opérations d'addition, de soustraction, de multiplication et de division."}
+{"i": 806, "c": "ActivityInfo", "s": "Practice addition, subtraction, multiplication, division.", "fr": "Pratiquer les tables des quatre opérations."}
+{"i": 807, "c": "ActivityInfo", "s": "Practice addition.", "fr": "Pratiquer les tables d'addition."}
+{"i": 808, "c": "ActivityInfo", "s": "Practice braille letters.", "fr": "Coder en braille."}
+{"i": 809, "c": "ActivityInfo", "s": "Practice comparing numbers.", "fr": "S'entrainer à comparer des nombres."}
+{"i": 810, "c": "ActivityInfo", "s": "Practice counting and money usage, including cents.", "fr": "Apprendre compter et utiliser de la monnaie, avec des centimes."}
+{"i": 811, "c": "ActivityInfo", "s": "Practice counting and money usage.", "fr": "Apprendre à compter et utiliser de la monnaie."}
+{"i": 812, "c": "ActivityInfo", "s": "Practice counting small quantities.", "fr": "S'entrainer à dénombrer des petites quantités."}
+{"i": 813, "c": "ActivityInfo", "s": "Practice counting with a time limit.", "fr": "Apprendre à dénombrer dans un temps limité."}
+{"i": 814, "c": "ActivityInfo", "s": "Practice decomposed calculation.", "fr": "S'entrainer à calculer en ligne."}
+{"i": 815, "c": "ActivityInfo", "s": "Practice division.", "fr": "Pratiquer les tables de division."}
+{"i": 816, "c": "ActivityInfo", "s": "Practice fine motor skills and basic counting.", "fr": "Entraînement à la motricité et au comptage."}
+{"i": 817, "c": "ActivityInfo", "s": "Practice money usage by giving Tux his change.", "fr": "Apprends à manipuler de l'argent en rendant la monnaie à Tux."}
+{"i": 818, "c": "ActivityInfo", "s": "Practice money usage including cents.", "fr": "Apprends à manipuler de l'argent avec les centimes."}
+{"i": 819, "c": "ActivityInfo", "s": "Practice money usage.", "fr": "Manipulation des billets et pièces."}
+{"i": 820, "c": "ActivityInfo", "s": "Practice motor coordination, moving the hand precisely.", "fr": "Coordination motrice : déplacement précis de la main."}
+{"i": 821, "c": "ActivityInfo", "s": "Practice motor-coordination.", "fr": "Coordination motrice."}
+{"i": 822, "c": "ActivityInfo", "s": "Practice multiplication and division.", "fr": "Pratiquer les tables de multiplication et de division."}
+{"i": 823, "c": "ActivityInfo", "s": "Practice multiplication.", "fr": "Pratiquer les tables de multiplication."}
+{"i": 824, "c": "ActivityInfo", "s": "Practice numeration.", "fr": "Entraînement à la numération en faisant jouer la mémoire."}
+{"i": 825, "c": "ActivityInfo", "s": "Practice ordering numbers.", "fr": "Savoir lire et ordonner des nombres."}
+{"i": 826, "c": "ActivityInfo", "s": "Practice ordering words to form a meaningful sentence.", "fr": "Apprendre à ordonner des mots pour former une phrase qui a du sens."}
+{"i": 827, "c": "ActivityInfo", "s": "Practice playing checkers.", "fr": "S'entrainer à jouer aux dames."}
+{"i": 828, "c": "ActivityInfo", "s": "Practice reading numbers.", "fr": "Pratiquer l'association de l'écriture chiffrée d'un nombre avec son écriture en lettre."}
+{"i": 829, "c": "ActivityInfo", "s": "Practice recognizing different colors.", "fr": "Apprendre à reconnaître différentes couleurs."}
+{"i": 830, "c": "ActivityInfo", "s": "Practice subtraction.", "fr": "Pratiquer les tables de soustraction."}
+{"i": 831, "c": "ActivityInfo", "s": "Practice the addition of numbers.", "fr": "Entraînement à l'addition de nombres."}
+{"i": 832, "c": "ActivityInfo", "s": "Practice the division operation.", "fr": "Entraînement à la division."}
+{"i": 833, "c": "ActivityInfo", "s": "Practice the multiplication operation.", "fr": "Entraînement à la multiplication."}
+{"i": 834, "c": "ActivityInfo", "s": "Practice the subtraction operation.", "fr": "Entraînement à la soustraction."}
+{"i": 835, "c": "ActivityInfo", "s": "Practice using a keyboard.", "fr": "Pratiquer l'utilisation du clavier."}
+{"i": 836, "c": "ActivityInfo", "s": "Practice using a mouse or touchscreen to touch specific points.", "fr": "Manipuler la souris ou utiliser l'écran tactile, s'entrainer à cliquer ou appuyer sur des points précis."}
+{"i": 837, "c": "ActivityInfo", "s": "Practice writing in braille.", "fr": "Entraine-toi à écrire en braille."}
+{"i": 838, "c": "ActivityInfo", "s": "Press the ball, and drag behind it to draw the aiming line. The longer the line, the more powerful the kick. When you release the line, the ball will follow its direction. You score a goal when the ball reaches the other edge of the field.", "fr": "Pour tirer, appuie sur la balle puis tire vers l'arrière pour créer une ligne de visée. Plus la ligne est longue plus le tir sera fort. Le ballon suivra la direction de la ligne au moment du lâcher. Le but est validé lorsque le ballon atteint l'autre bord du terrain."}
+{"i": 839, "c": "ActivityInfo", "s": "Press the left and right arrow keys at the same time, to make the ball go in a straight line.", "fr": "Appuie sur les touches fléchées gauche et droite en même temps pour envoyer la balle droit devant."}
+{"i": 840, "c": "ActivityInfo", "s": "Press the left and right arrow keys at the same time, to make the ball go in a straight line. On a touch screen you have to touch the two hands at the same time.", "fr": "Appuie sur les touches fléchées gauche et droite en même temps pour envoyer la balle droit devant. Sur un écran tactile, tu dois toucher les deux mains en même temps."}
+{"i": 841, "c": "ActivityInfo", "s": "Prime numbers are numbers that are only divisible by themselves and 1. For example, 3 is a prime number, but 4 isn't (because 4 is divisible by 2). You can think of prime numbers as very small families: they only ever have two people in them! Only themselves and 1. You can't fit any other numbers into them with nothing left over. 5 is one of these lonely numbers (only 5 × 1 = 5), but you can see that 6 has 2 and 3 in its family as well (6 × 1 = 6, 2 × 3 = 6). So 6 is not a prime number.", "fr": "Les nombres premiers sont des nombres qui ne sont divisibles que par eux-mêmes et par 1. Par exemple 3 est un nombre premier, mais 4 n'en est pas un, car 4 est divisible par 2. Tu peux penser aux nombres premiers comme une toute petite famille : elle ne contient toujours que deux personnes ! Uniquement le nombre lui-même et 1. Un autre exemple, 5 fait partie de ces nombres uniques, sa famille contient seulement 5 * 1 = 5 et 1. Par contre 6 n'est pas un nombre premier, la famille contiendrait 6 * 1 = 6, 3 * 2 = 6 et 1, ce qui fait plus que le nombre lui-même et 1."}
+{"i": 842, "c": "ActivityInfo", "s": "Program the path", "fr": "Programmer le chemin"}
+{"i": 843, "c": "ActivityInfo", "s": "Program the path to help Tux catch the fish.", "fr": "Programme le chemin de Tux pour qu'il attrape le poisson."}
+{"i": 844, "c": "ActivityInfo", "s": "Provide audio-visual feedback when using the mouse to help discovering its usage for young children.", "fr": "Produit des sons et des effets visuels lors de l'utilisation de la souris pour aider à découvrir son utilisation."}
+{"i": 845, "c": "ActivityInfo", "s": "Put each item at the same place as in the given example.", "fr": "Place chaque élément au même endroit, comme dans l'exemple donné"}
+{"i": 846, "c": "ActivityInfo", "s": "Question Mark - Help", "fr": "Point d'interrogation – Aide"}
+{"i": 847, "c": "ActivityInfo", "s": "Quit - Quit GCompris (Ctrl+Q)", "fr": "Quitter – Quitter GCompris (Ctrl+Q)"}
+{"i": 848, "c": "ActivityInfo", "s": "R: switch filling of the left ballast tank", "fr": "touche R : remplir la citerne de ballast de gauche"}
+{"i": 849, "c": "ActivityInfo", "s": "Railroad", "fr": "Assemble le train"}
+{"i": 850, "c": "ActivityInfo", "s": "Read a graduated line", "fr": "Repérage sur ligne graduée"}
+{"i": 851, "c": "ActivityInfo", "s": "Read a list of words and say if a given word is in it.", "fr": "Lis une liste de mots et détermine si un mot donné y figure."}
+{"i": 852, "c": "ActivityInfo", "s": "Read a vertical list of words and say if a given word is in it.", "fr": "Lis la liste de mots à la verticale et détermine si un mot donné en fait partie."}
+{"i": 853, "c": "ActivityInfo", "s": "Read about some key events in the life of the braille system inventor, and remember their chronological order.", "fr": "Apprends des évènements clés de la vie de l'inventeur du système braille et rappelle-toi de leur ordre chronologique."}
+{"i": 854, "c": "ActivityInfo", "s": "Read the history of Louis Braille, his biography, and the invention of the braille system. Click on the previous and next buttons to move between the story pages. At the end, arrange the sequence in chronological order.", "fr": "Lis l'histoire de Louis Braille, sa biographie et l'invention du système braille. Clique sur les boutons précédent et suivant pour te déplacer d'une page à l'autre de son histoire. À la fin, tu dois placer les différents évènements de sa vie dans l'ordre chronologique."}
+{"i": 855, "c": "ActivityInfo", "s": "Read the instructions and perform the requested calculation to find the date. Then select this date on the calendar, and validate your answer by clicking on the OK button.", "fr": "Sélectionne la date demandée sur le calendrier."}

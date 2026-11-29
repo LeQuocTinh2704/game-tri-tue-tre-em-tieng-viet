@@ -1,0 +1,8 @@
+Saturn—the second largest planet in our solar system—and the one with the most rings. It's a gas giant.
+ca.utf8=Saturn, el segon planeta més gran del sistema solar i el que té més anells. És un gegant gasós.
+fr.utf8=Saturne--la deuxième plus grosse planète de notre système solaire--et celle avec le plus grand nombre d'anneaux.
+ja.utf8=「どせい」 たいようけいで ２ばんめにおおきなわくせいで、いちばん おおきな わが あり、ガスで できています。
+pt.utf8=Saturno, o segundo maior planeta do nosso sistema solar e o que tem mais anéis. É um gigante gasoso.
+sq.utf8=Saturni - planeti i dytë për nga madhësia në sistemin tonë diellor— dhe ai me më shumë unaza. Është një gjigant i gaztë.
+sv.utf8=Saturnus - den näst största planeten i vårt solsystem - och den med flest ringar. Det är en gasjätte.
+vi.utf8=Sao Thổ, hành tinh có vành đai rất đẹp.

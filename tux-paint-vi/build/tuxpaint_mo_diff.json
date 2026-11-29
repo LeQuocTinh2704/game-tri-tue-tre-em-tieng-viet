@@ -1,0 +1,1317 @@
+[
+  {
+    "msgid": "3D Glasses",
+    "old": "Gạch thủy tinh",
+    "new": "Kính 3D"
+  },
+  {
+    "msgid": "A drawing program for children",
+    "old": "Một chương trình vẽ cho trẻ em",
+    "new": "Phần mềm tập vẽ cho bé"
+  },
+  {
+    "msgid": "About Tux Paint",
+    "old": "Về Tux Sơn",
+    "new": "Về Tux Paint"
+  },
+  {
+    "msgid": "Add a flowing ribbon to your picture.",
+    "old": "Nhấn để thêm một ruy-băng vào tranh.",
+    "new": "Chạm để thêm một ruy-băng vào tranh."
+  },
+  {
+    "msgid": "An ellipse is a stretched circle.",
+    "old": "Hình bầu dục là hình quả trứng.",
+    "new": "Hình bầu dục là hình trái trứng."
+  },
+  {
+    "msgid": "Back",
+    "old": "Lùi",
+    "new": "Quay lại"
+  },
+  {
+    "msgid": "Brushes",
+    "old": "Chổi",
+    "new": "Cọ vẽ"
+  },
+  {
+    "msgid": "Choose a background color and click to turn the corner of the page over.",
+    "old": "Chọn một màu nền, sau đó Nhấn chuột để gấp góc của trang.",
+    "new": "Chọn một màu nền, sau đó Chạm để gấp góc của trang."
+  },
+  {
+    "msgid": "Choose a picture and then click “Open”, “Export”, or “Erase”. Click “Slides” to create a slideshow animation or “Back“ to return to your current picture.",
+    "old": "Chọn một tranh và nhấn “Mở”, “Xuất”, hoặc “Xóa”. Chọn “Trình chiếu” để tạo một trình chiếu hoặc “Lùi” để trở về tranh hiện tại của em.",
+    "new": "Chọn một tranh rồi chạm “Mở”, “Xuất” hoặc “Xóa”. Chạm “Trình chiếu” để xem ảnh động hoặc “Quay lại” để về tranh của bé."
+  },
+  {
+    "msgid": "Choose a picture and then click “Open”, “Export”, “Template“, or “Erase”. Click “Slides” to create a slideshow animation or “Back“ to return to your current picture.",
+    "old": "Chọn một tranh và nhấn “Mở”, “Xuất”, “Mẫu“, hoặc “Xóa”. Chọn “Trình chiếu” để tạo một trình chiếu hoặc “Lùi” để trở về tranh hiện tại của em.",
+    "new": "Chọn một tranh rồi chạm “Mở”, “Xuất”, “Mẫu” hoặc “Xóa”. Chạm “Trình chiếu” để xem ảnh động hoặc “Quay lại” để về tranh của bé."
+  },
+  {
+    "msgid": "Choose a style of text. Click on your drawing and you can start typing. Press [Enter] or [Tab] to complete the text.",
+    "old": "Hãy chọn một kiểu dáng văn bản. Nhấn chuột vào bản vẽ, sau đó em có thể gõ . Bấm phím [Enter] hay [Tab] để kết thúc gõ đoạn văn.",
+    "new": "Chọn kiểu chữ rồi chạm vào tranh để viết chữ. Nhấn [Enter] hoặc [Tab] khi viết xong."
+  },
+  {
+    "msgid": "Choose a style of text. Click on your drawing and you can start typing. Press [Enter] or [Tab] to complete the text. By using the selector button and clicking an existing label, you can move it, edit it, and change its text style.",
+    "old": "Hãy chọn một kiểu dáng văn bản. Nhấn chuột vào bản vẽ, sau đó em có thể gõ . Bấm phím [Enter] hay [Tab] để kết thúc gõ đoạn văn. Bằng cách sử dụng nút lựa chọn và nhấn vào một nhãn đã tồn tại thì em cũng có thể di chuyển nó, chỉnh sửa nó và thay đổi kiểu dáng văn bản của nó.",
+    "new": "Chọn kiểu chữ rồi chạm vào tranh để viết chữ. Nhấn [Enter] hoặc [Tab] khi viết xong. Bé cũng có thể chạm vào nhãn chữ có sẵn để kéo, sửa chữ hoặc đổi kiểu chữ."
+  },
+  {
+    "msgid": "Choose the pictures you want, then click “Play”.",
+    "old": "Chọn những tranh em muốn, sau đó bấm nút “Chạy”.",
+    "new": "Chọn những tranh bé muốn, rồi chạm nút “Chạy”."
+  },
+  {
+    "msgid": "Click and drag around your picture to look through it with a kaleidoscope!",
+    "old": "Nhấn và kéo chuột để làm biến tranh thành Trình chiếu qua kính vạn hoa.",
+    "new": "Chạm và kéo tay để nhìn tranh qua kính vạn hoa!"
+  },
+  {
+    "msgid": "Click and drag left and right to separate your picture's red and cyan, to make anaglyphs you can view with 3D glasses!",
+    "old": "Nhấn và kéo chuột sang trái và phải để tách tranh thành phần xanh và đỏ, để em có thểxem bằng kính 3D!",
+    "new": "Chạm và kéo sang trái và phải để tách màu xanh đỏ xem bằng kính 3D!"
+  },
+  {
+    "msgid": "Click and drag left and right to separate your picture's red and cyan, to make anaglyphs you can view with 3D glasses! Use the size option to choose different types.",
+    "old": "Nhấn và kéo sang trái và phải để tách tranh thành phần xanh và đỏ, để em có thể xem bằng kính 3D! Sử dụng tùy chọn kích cỡ để chọn nhiều kiểu khác nhau.",
+    "new": "Chạm và kéo sang trái và phải để tách màu xanh đỏ xem bằng kính 3D! Dùng cỡ cọ để chọn nhiều kiểu khác nhau."
+  },
+  {
+    "msgid": "Click and drag the mouse around to add a reflection to your picture.",
+    "old": "Nhấn và kéo chuột để thêm hiệu ứng phản xạ vào phần của tranh.",
+    "new": "Chạm và kéo tay để thêm hiệu ứng phản xạ vào phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse around to blur the image.",
+    "old": "Nhấn và kéo chuột để làm mờ tranh.",
+    "new": "Chạm và kéo tay để làm mờ tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse around to change colors to their opposites -- their complementary colors.",
+    "old": "Nhấn và kéo chuột xung quanh để thay đổi màu của phần của tranh thành màu bổ sung của nhau.",
+    "new": "Chạm và kéo tay để thay đổi màu của phần của tranh thành màu bổ sung của nhau."
+  },
+  {
+    "msgid": "Click and drag the mouse around to change the color of parts of your picture.",
+    "old": "Nhấn và kéo chuột xung quanh để thay đổi màu của phần của tranh.",
+    "new": "Chạm và kéo tay để thay đổi màu của phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse around to draw in calligraphy.",
+    "old": "Nhấn và kéo chuột để vẽ theo kiểu dáng chữ viết đẹp.",
+    "new": "Chạm và kéo tay để vẽ theo kiểu dáng chữ viết đẹp."
+  },
+  {
+    "msgid": "Click and drag the mouse around to draw in freehand; it will be smoothed when you let go.",
+    "old": "Nhấn và kéo chuột. Khi em thả nút chuột, nó sẽ làm trơn tranh.",
+    "new": "Chạm và kéo tay để vẽ tự do; khi bé thả tay, nét vẽ sẽ mượt hơn."
+  },
+  {
+    "msgid": "Click and drag the mouse around to draw loop-the-loops.",
+    "old": "Nhấn và kéo chuột để vẽ các đường lò xo.",
+    "new": "Chạm và kéo tay để vẽ các đường lò xo."
+  },
+  {
+    "msgid": "Click and drag the mouse around to draw squiggles.",
+    "old": "Nhấn và kéo chuột vẽ các đường ngoằn ngoèo.",
+    "new": "Chạm và kéo tay vẽ các đường ngoằn ngoèo."
+  },
+  {
+    "msgid": "Click and drag the mouse around to draw with wet, smudgy paint.",
+    "old": "Nhấn và kéo chuột để vẽ bằng sơn ướt làm nhoè.",
+    "new": "Chạm và kéo tay để vẽ bằng sơn ướt làm nhoè."
+  },
+  {
+    "msgid": "Click and drag the mouse around to make the picture blocky.",
+    "old": "Nhấn và kéo chuột để làm cho tranh có hiệu ứng khối.",
+    "new": "Chạm và kéo tay để làm cho tranh có hiệu ứng khối."
+  },
+  {
+    "msgid": "Click and drag the mouse around to make the picture drip.",
+    "old": "Nhấn và kéo chuột để làm cho tranh nhỏ giọt.",
+    "new": "Chạm và kéo tay để làm cho tranh nhỏ giọt."
+  },
+  {
+    "msgid": "Click and drag the mouse around to make your painting negative.",
+    "old": "Nhấn và kéo chuột xung quanh để làm cho tranh có hiệu ứng bản âm.",
+    "new": "Chạm và kéo tay để làm cho tranh có hiệu ứng bản âm."
+  },
+  {
+    "msgid": "Click and drag the mouse around to smudge the picture.",
+    "old": "Nhấn và kéo chuột xung quanh để làm nhoè tranh.",
+    "new": "Chạm và kéo tay để làm nhoè tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse around to turn parts of your picture into white and a color you choose.",
+    "old": "Nhấn và kéo chuột xung quanh để chuyển đổi đổi phần của tranh sang một màu được chọn.",
+    "new": "Chạm và kéo tay để chuyển đổi đổi phần của tranh sang một màu được chọn."
+  },
+  {
+    "msgid": "Click and drag the mouse around to turn the picture into a cartoon.",
+    "old": "Nhấn và kéo chuột để biến tranh thành tranh hoạt hình.",
+    "new": "Chạm và kéo tay để biến tranh thành tranh hoạt hình."
+  },
+  {
+    "msgid": "Click and drag the mouse around to turn the picture into a chalk drawing.",
+    "old": "Nhấn và kéo chuột để biến tranh thành tranh phấn.",
+    "new": "Chạm và kéo tay để biến tranh thành tranh phấn."
+  },
+  {
+    "msgid": "Click and drag the mouse to add a hexagonal mosaic to parts of your picture.",
+    "old": "Nhấn và kéo chuột để thêm một mẫu khảm hình sáu cạnh vào phần của tranh.",
+    "new": "Chạm và kéo tay để thêm một mẫu khảm hình sáu cạnh vào phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to add a mosaic effect to parts of your picture.",
+    "old": "Nhấn và kéo chuột để thêm hiệu ứng khảm vào phần của tranh.",
+    "new": "Chạm và kéo tay để thêm hiệu ứng khảm vào phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to add a square mosaic to parts of your picture.",
+    "old": "Nhấn và kéo chuột để thêm một mẫu khảm hình vuông vào phần của tranh.",
+    "new": "Chạm và kéo tay để thêm một mẫu khảm hình vuông vào phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to add an irregular mosaic to parts of your picture.",
+    "old": "Nhấn và kéo chuột để thêm một mẫu khảm không đều vào phần của tranh.",
+    "new": "Chạm và kéo tay để thêm một mẫu khảm không đều vào phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to add noise to parts of your picture.",
+    "old": "Nhấn và kéo chuột để thêm nhiễu trên phần của tranh.",
+    "new": "Chạm và kéo tay để thêm nhiễu trên phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to cause distortion in your picture.",
+    "old": "Nhấn và kéo chuột để làm méo mó tranh.",
+    "new": "Chạm và kéo tay để làm méo mó tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to change the colors in parts of your picture.",
+    "old": "Nhấn và kéo chuột để thay đổi màu sắc trong một phần của tranh của em.",
+    "new": "Chạm và kéo tay để thay đổi màu sắc trong một phần của tranh của bé."
+  },
+  {
+    "msgid": "Click and drag the mouse to cover an area with foamy bubbles.",
+    "old": "Nhấn và kéo chuột để trải ra một vùng bằng bong bóng sủi bọt.",
+    "new": "Chạm và kéo tay để trải ra một vùng bằng bong bóng sủi bọt."
+  },
+  {
+    "msgid": "Click and drag the mouse to create a black and white silhouette.",
+    "old": "Nhấn và kéo chuột để tạo một hình bóng đen trắng.",
+    "new": "Chạm và kéo tay để tạo một hình bóng đen trắng."
+  },
+  {
+    "msgid": "Click and drag the mouse to darken parts of your picture.",
+    "old": "Nhấn chuột và di chuyển nó để làm tối một phần của tranh.",
+    "new": "Chạm và kéo tay để làm tối một phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to desaturate parts of your picture.",
+    "old": "Nhấn chuột và di chuyển nó để làm nhạt một phần của tranh.",
+    "new": "Chạm và kéo tay để làm nhạt một phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to draw a pattern across the picture.",
+    "old": "Nhấn và kéo chuột để vẽ lên tranh bằng họa tiết",
+    "new": "Chạm và kéo tay để vẽ lên tranh bằng họa tiết"
+  },
+  {
+    "msgid": "Click and drag the mouse to draw a pattern that is symmetric across the picture.",
+    "old": "Nhấn và kéo chuột để vẽ lên tranh bằng họa tiết đối xứng.",
+    "new": "Chạm và kéo tay để vẽ lên tranh bằng họa tiết đối xứng."
+  },
+  {
+    "msgid": "Click and drag the mouse to draw with symmetric brushes (a kaleidoscope).",
+    "old": "Nhấn và kéo chuột để vẽ bằng các bút đối xứng (kính vạn hoa).",
+    "new": "Chạm và kéo tay để vẽ bằng các cọ đối xứng (kính vạn hoa)."
+  },
+  {
+    "msgid": "Click and drag the mouse to draw with two brushes that are symmetric across the left and right of your picture.",
+    "old": "Nhấn và kéo chuột để vẽ bằng 2 chổi đối xứng qua phía bên trái vàphải của tranh.",
+    "new": "Chạm và kéo tay để vẽ bằng hai cọ đối xứng trái và phải."
+  },
+  {
+    "msgid": "Click and drag the mouse to draw with two brushes that are symmetric across the top and bottom of your picture.",
+    "old": "Nhấn và kéo chuột để vẽ bằng 2 chổi đối xứng qua phía trên vàdưới của tranh.",
+    "new": "Chạm và kéo tay để vẽ bằng hai cọ đối xứng trên và dưới."
+  },
+  {
+    "msgid": "Click and drag the mouse to emboss the picture.",
+    "old": "Nhấn và kéo chuột để làm nổi tranh.",
+    "new": "Chạm và kéo tay để làm nổi tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to entirely desaturate parts of your picture that don't match the chosen color.",
+    "old": "Nhấn và kéo chuột xung quanh để làm nhạt phần màu của tranh KHÔNG khớp với màu đã chọn.",
+    "new": "Chạm và kéo tay để làm nhạt phần màu của tranh KHÔNG khớp với màu đã chọn."
+  },
+  {
+    "msgid": "Click and drag the mouse to entirely desaturate parts of your picture that match the chosen color.",
+    "old": "Nhấn và kéo chuột để làm đậm phần màu của tranh khớp với màu đã chọn.",
+    "new": "Chạm và kéo tay để làm nhạt phần màu giống với màu đã chọn."
+  },
+  {
+    "msgid": "Click and drag the mouse to lighten parts of your picture.",
+    "old": "Nhấn chuột và di chuyển nó để làm sáng một phần của tranh.",
+    "new": "Chạm và kéo tay để làm sáng một phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to paint with a metallic color.",
+    "old": "Nhấn và kéo chuột để sơn bằng một màu kim loại.",
+    "new": "Chạm và kéo tay để sơn bằng một màu kim loại."
+  },
+  {
+    "msgid": "Click and drag the mouse to put glass tile over your picture.",
+    "old": "Nhấn và kéo chuột để lát gạch thủy tinh trên tranh.",
+    "new": "Chạm và kéo tay để lát gạch thủy tinh trên tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to saturate parts of your picture.",
+    "old": "Nhấn và kéo chuột để làm đậm một phần của tranh.",
+    "new": "Chạm và kéo tay để làm đậm một phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to sharpen parts of your picture.",
+    "old": "Nhấn và kéo chuột để làm sắc phần của tranh.",
+    "new": "Chạm và kéo tay để làm sắc phần của tranh."
+  },
+  {
+    "msgid": "Click and drag the mouse to trace edges in parts of your picture.",
+    "old": "Nhấn và kéo chuột để đồ lại các cạnh của phần của tranh.",
+    "new": "Chạm và kéo tay để đồ lại các cạnh của phần của tranh."
+  },
+  {
+    "msgid": "Click and drag to add fur to your picture.",
+    "old": "Nhấn và kéo chuột để vẽ lông lên tranh.",
+    "new": "Chạm và kéo tay để vẽ lông lên tranh."
+  },
+  {
+    "msgid": "Click and drag to apply a glowing \"bloom\" effect to parts of your image.",
+    "old": "Nhấn và kéo chuột để thêm hiệu ứng phát sáng vào phần của tranh.",
+    "new": "Chạm và kéo tay để thêm hiệu ứng phát sáng vào phần của tranh."
+  },
+  {
+    "msgid": "Click and drag to draw a beam of light on your picture.",
+    "old": "Nhấn và kéo chuột để vẽ một tia ánh sáng trên tranh.",
+    "new": "Chạm và kéo tay để vẽ một tia ánh sáng trên tranh."
+  },
+  {
+    "msgid": "Click and drag to draw a flower stalk. Let go to finish the flower.",
+    "old": "Nhấn và kéo chuột để vẽ một cuống hoa. Buông chuột để hoàn thành hoa.",
+    "new": "Chạm và kéo tay để vẽ thân hoa. Thả tay để hoa nở nhé."
+  },
+  {
+    "msgid": "Click and drag to draw a tornado funnel on your picture.",
+    "old": "Nhấn và kéo chuột để vẽ một cái phễu bão trên tranh.",
+    "new": "Chạm và kéo tay để vẽ một cái phễu bão trên tranh."
+  },
+  {
+    "msgid": "Click and drag to draw an \"Exclusive Or\" (XOR) effect",
+    "old": "Nhấn và kéo chuột để vẽ hiệu ứng \"Exclusive Or\" (XOR)",
+    "new": "Chạm và kéo tay để vẽ hiệu ứng \"Exclusive Or\" (XOR)"
+  },
+  {
+    "msgid": "Click and drag to draw arrows made of string art.",
+    "old": "Nhấn và kéo chuột để vẽ mũi tên kiểu dây.",
+    "new": "Chạm và kéo tay để vẽ mũi tên kiểu dây."
+  },
+  {
+    "msgid": "Click and drag to draw bricks.",
+    "old": "Nhấn và kéo chuột để vẽ nhiều gạch lớn.",
+    "new": "Chạm và kéo tay để vẽ những viên gạch."
+  },
+  {
+    "msgid": "Click and drag to draw grass. Don’t forget the dirt!",
+    "old": "Nhấn và kéo chuột để vẽ cỏ. Đừng quên vẽ đất!",
+    "new": "Chạm và kéo tay để vẽ cỏ. Đừng quên vẽ đất!"
+  },
+  {
+    "msgid": "Click and drag to draw large bricks.",
+    "old": "Nhấn và kéo chuột để vẽ nhiều gạch lớn.",
+    "new": "Chạm và kéo tay để vẽ nhiều gạch lớn."
+  },
+  {
+    "msgid": "Click and drag to draw large pixels.",
+    "old": "Nhấn và kéo chuột để vẽ các điểm ảnh lớn.",
+    "new": "Chạm và kéo tay để vẽ các điểm ảnh lớn."
+  },
+  {
+    "msgid": "Click and drag to draw lines with an isometric projection.",
+    "old": "Nhấn và kéo chuột để vẽ đường thằng theo phép chiếu isometric.",
+    "new": "Chạm và kéo tay để vẽ đường thẳng theo phép chiếu isometric."
+  },
+  {
+    "msgid": "Click and drag to draw lines with dimetric projection.",
+    "old": "Nhấn và kéo chuột để vẽ đường thẳng theo phép chiếu dimetric.",
+    "new": "Chạm và kéo tay để vẽ đường thẳng theo phép chiếu dimetric."
+  },
+  {
+    "msgid": "Click and drag to draw lines with oblique projection (right-facing).",
+    "old": "Nhấn và kéo chuột để vẽ đường thẳng theo phép chiếu oblique (nhìn sang phải).",
+    "new": "Chạm và kéo tay để vẽ đường thẳng theo phép chiếu oblique (nhìn sang phải)."
+  },
+  {
+    "msgid": "Click and drag to draw lines with oblique projection.",
+    "old": "Nhấn và kéo chuột để vẽ đường thẳng theo phép chiếu oblique.",
+    "new": "Chạm và kéo tay để vẽ đường thẳng theo phép chiếu oblique."
+  },
+  {
+    "msgid": "Click and drag to draw lines with trimetric projection.",
+    "old": "Nhấn và kéo chuột để vẽ đường thẳng theo phép chiếu trimetric.",
+    "new": "Chạm và kéo tay để vẽ đường thẳng theo phép chiếu trimetric."
+  },
+  {
+    "msgid": "Click and drag to draw lines with your 1-point perspective vanishing point.",
+    "old": "Nhấn và kéo chuột để vẽ đường thẳng bằng công cụ vẽ phối cảnh 1-điểm.",
+    "new": "Chạm và kéo tay để vẽ đường thẳng bằng công cụ vẽ phối cảnh 1-điểm."
+  },
+  {
+    "msgid": "Click and drag to draw lines with your 2-point perspective vanishing points.",
+    "old": "Nhấn và kéo chuột để vẽ đường thẳng bằng công cụ vẽ phối cảnh 2-điểm.",
+    "new": "Chạm và kéo tay để vẽ đường thẳng bằng công cụ vẽ phối cảnh 2-điểm."
+  },
+  {
+    "msgid": "Click and drag to draw lines with your 3-point perspective vanishing points (downward perspective).",
+    "old": "Nhấn và kéo chuột để vẽ đường thẳng bằng công cụ vẽ phối cảnh 3-điểm (nhìn từ trên xuống).",
+    "new": "Chạm và kéo tay để vẽ đường thẳng bằng công cụ vẽ phối cảnh 3-điểm (nhìn từ trên xuống)."
+  },
+  {
+    "msgid": "Click and drag to draw lines with your 3-point perspective vanishing points.",
+    "old": "Nhấn và kéo chuột để vẽ đường thẳng bằng công cụ vẽ phối cảnh 3-điểm.",
+    "new": "Chạm và kéo tay để vẽ đường thẳng bằng công cụ vẽ phối cảnh 3-điểm."
+  },
+  {
+    "msgid": "Click and drag to draw repetitive patterns.",
+    "old": "Nhấn và kéo chuột để vẽ các hoạ tiết lặp lại.",
+    "new": "Chạm và kéo tay để vẽ các hoạ tiết lặp lại."
+  },
+  {
+    "msgid": "Click and drag to draw small bricks.",
+    "old": "Nhấn và kéo chuột để vẽ nhiều gạch nhỏ.",
+    "new": "Chạm và kéo tay để vẽ nhiều gạch nhỏ."
+  },
+  {
+    "msgid": "Click and drag to draw string art. Drag top-bottom to draw less or more lines, left or right to make a bigger hole.",
+    "old": "Nhấn và kéo chuột để vẽ theo kiểu dây. Kéo từ trên xuống dưới để vẽ nhiều hoặc ít đường hơn, kéo từ trái qua phải để tạo một hố lớn hơn.",
+    "new": "Chạm và kéo tay để vẽ theo kiểu dây. Kéo từ trên xuống dưới để vẽ nhiều hoặc ít đường hơn, kéo từ trái qua phải để tạo một hố lớn hơn."
+  },
+  {
+    "msgid": "Click and drag to draw train track rails on your picture.",
+    "old": "Nhấn và kéo chuột để vẽ đường xe lửa trên tranh.",
+    "new": "Chạm và kéo tay để vẽ đường xe lửa trên tranh."
+  },
+  {
+    "msgid": "Click and drag to fill an area by hand, using a brush.",
+    "old": "Nhấn để tô đầy một vùng bằng màu bằng công cụ chổi.",
+    "new": "Chạm và kéo tay để tô màu một vùng bằng cọ vẽ."
+  },
+  {
+    "msgid": "Click and drag to fill an area with a linear gradient (from the chosen color to transparent).",
+    "old": "Nhấn và kéo chuột để tô đầy một vùng bằng một dải màu (từ màu được chọn đến trong suốt).",
+    "new": "Chạm và kéo tay để tô đầy một vùng bằng một dải màu (từ màu được chọn đến trong suốt)."
+  },
+  {
+    "msgid": "Click and drag to fill an area with a linear gradient (from the chosen color to transparent). (Your gradient’s angle is %.0f degrees.)",
+    "old": "Nhấn và kéo chuột để tô đầy một vùng bằng một dải màu (từ màu được chọn đến màu trong suốt). (Góc của dải màu của em là %.0f độ.)",
+    "new": "Chạm và kéo tay để tô dải màu thẳng (từ màu đã chọn đến trong suốt). (Góc dải màu của bé là %.0f độ.)"
+  },
+  {
+    "msgid": "Click and drag to fill the canvas with a checkerboard pattern.",
+    "old": "Nhấn và kéo chuột để tô tranh bằng họa tiết bàn cờ.",
+    "new": "Chạm và kéo tay để tô tranh bằng họa tiết bàn cờ."
+  },
+  {
+    "msgid": "Click and drag to make parts of your picture look like they are on television.",
+    "old": "Nhấn và kéo chuột để làm cho phần của tranh nhìn như trên TV.",
+    "new": "Chạm và kéo tay để làm cho phần của tranh nhìn như trên TV."
+  },
+  {
+    "msgid": "Click and drag to paint a maze on your picture.",
+    "old": "Nhấn và kéo chuột để vẽ một mê cung trên tranh.",
+    "new": "Chạm và kéo tay để vẽ một mê cung trên tranh."
+  },
+  {
+    "msgid": "Click and drag to replace parts of your image with a dithered pattern of dots in your chosen color.",
+    "old": "Nhấn và kéo chuột để đổi một phần của tranh thành họa tiết màu rải hạt theo màu em đã chọn.",
+    "new": "Chạm và kéo tay để đổi một phần của tranh thành họa tiết màu rải hạt theo màu bé đã chọn."
+  },
+  {
+    "msgid": "Click and drag to replace parts of your image with a dithered pattern of dots using the picture's original colors.",
+    "old": "Nhấn và kéo chuột để đổi một phần của tranh thành họa tiết màu rải hạt theo màu của tranh.",
+    "new": "Chạm và kéo tay để đổi một phần của tranh thành họa tiết màu rải hạt theo màu của tranh."
+  },
+  {
+    "msgid": "Click and drag to separate your picture's colors.",
+    "old": "Nhấn và kéo chuột để vẽ tách màu khỏi tranh.",
+    "new": "Chạm và kéo tay để vẽ tách màu khỏi tranh."
+  },
+  {
+    "msgid": "Click and drag to shift your picture around on the canvas.",
+    "old": "Nhấn và kéo chuột để dịch tranh xung quanh vùng vẽ.",
+    "new": "Chạm và kéo tay để dịch tranh xung quanh vùng vẽ."
+  },
+  {
+    "msgid": "Click and drag to simulate double vision.",
+    "old": "Nhấn và kéo chuột để mô phỏng tầm nhìn đôi.",
+    "new": "Chạm và kéo tay để mô phỏng tầm nhìn đôi."
+  },
+  {
+    "msgid": "Click and drag to squirt toothpaste onto your picture.",
+    "old": "Nhấn và kéo chuột để làm kem đánh răng vọt ra lên tranh.",
+    "new": "Chạm và kéo tay để làm kem đánh răng vọt ra lên tranh."
+  },
+  {
+    "msgid": "Click and drag to stretch part of your picture vertically or horizontally.",
+    "old": "Nhấn và kéo chuột để làm giãn tranh theo hướng dọc hoặc hướng ngang.",
+    "new": "Chạm và kéo tay để làm giãn tranh theo hướng dọc hoặc hướng ngang."
+  },
+  {
+    "msgid": "Click and drag to transform parts of your picture to brushstroke rays.",
+    "old": "Nhấn và kéo chuột để biến phần của tranh thành các nét cọ tia.",
+    "new": "Chạm và kéo tay để biến phần của tranh thành các nét cọ tia."
+  },
+  {
+    "msgid": "Click and drag to transform parts of your picture to circular brushstrokes.",
+    "old": "Nhấn và kéo chuột để biến phần của tranh thành các nét cọ tròn.",
+    "new": "Chạm và kéo tay để biến phần của tranh thành các nét cọ tròn."
+  },
+  {
+    "msgid": "Click and drag to turn your drawing into a newspaper.",
+    "old": "Nhấn và kéo chuột để chuyển đổi tranh sang giấy báo.",
+    "new": "Chạm và kéo tay để chuyển đổi tranh sang giấy báo."
+  },
+  {
+    "msgid": "Click and drag up to rush in or drag down to rush out the picture.",
+    "old": "Nhấn và kéo chuột lên để cho tranh chạy đến, hoặc kéo xuống để cho tranh chạy đi.",
+    "new": "Chạm và kéo tay lên để cho tranh chạy đến, hoặc kéo xuống để cho tranh chạy đi."
+  },
+  {
+    "msgid": "Click and drag up to zoom in or drag down to zoom out the picture.",
+    "old": "Nhấn và kéo chuột lên để phóng to, hoặc kéo xuống để thu nhỏ tranh.",
+    "new": "Chạm và kéo tay lên để phóng to, hoặc kéo xuống để thu nhỏ tranh."
+  },
+  {
+    "msgid": "Click and drag up to zoom in the picture. Drag down to zoom out and tile the picture.",
+    "old": "Nhấn và kéo chuột lên để phóng to, hoặc kéo xuống để thu nhỏ và lát tranh.",
+    "new": "Chạm và kéo tay lên để phóng to, hoặc kéo xuống để thu nhỏ và lát tranh."
+  },
+  {
+    "msgid": "Click and start drawing your rosette.",
+    "old": "Nhấn để bắt đầu vẽ một hình hoa thị.",
+    "new": "Chạm để bắt đầu vẽ một hình hoa thị."
+  },
+  {
+    "msgid": "Click in your drawing to adjust the angle used by the dimetric projection painting tool.",
+    "old": "Nhấn vào tranh để chỉnh sửa góc của công cụ vẽ phép chiếu dimetric.",
+    "new": "Chạm vào tranh để chỉnh sửa góc của công cụ vẽ phép chiếu dimetric."
+  },
+  {
+    "msgid": "Click in your drawing to adjust the angle used by the oblique projection painting tool.",
+    "old": "Nhấn vào tranh để chỉnh sửa góc của công cụ vẽ phép chiếu oblique.",
+    "new": "Chạm vào tranh để chỉnh sửa góc của công cụ vẽ phép chiếu oblique."
+  },
+  {
+    "msgid": "Click in your drawing to adjust the angles used by the trimetric projection painting tool.",
+    "old": "Nhấn vào tranh để chỉnh sửa góc của công cụ vẽ phép chiếu trimetric.",
+    "new": "Chạm vào tranh để chỉnh sửa góc của công cụ vẽ phép chiếu trimetric."
+  },
+  {
+    "msgid": "Click in your drawing to pick a vanishing point for the 1-point perspective painting tool.",
+    "old": "Nhấn tranh để chọn một điểm biến mất cho công cụ vẽ phối cảnh 1-điểm.",
+    "new": "Chạm vào tranh để chọn một điểm biến mất cho công cụ vẽ phối cảnh 1-điểm."
+  },
+  {
+    "msgid": "Click in your picture if you wish to reposition this label, type to change the text, and use the options to change its text style. Press [Enter] or [Tab] when you're finished.",
+    "old": "Nhấn vào tranh nếu em muốn thay đổi vị trí của nhãn này, gõ để thay đổichữ, và sử dụng các tùy chọn để đổi kiểu chữ. Nhấn [Enter] hoặc [Tab] để hoàntất.",
+    "new": "Chạm vào tranh để dời nhãn chữ này, gõ để đổi chữ và dùng các nút để đổi kiểu chữ. Nhấn [Enter] hoặc [Tab] để hoàn tất."
+  },
+  {
+    "msgid": "Click multiple times in your picture to create a filled polygon. You may drag points to alter the shape. Drag adjacent points together to merge them. Connect the first and last points to complete the shape.",
+    "old": "Nhấn vào tranh nhiều lần để tạo một đa giác chứa màu. Em có thể di  chuyển các điểm để thay đổi hình dạng. Kéo 2 điểm kề lại với nhau để kết hợp chúng. Nối điểm đầu và điểm cuối để hoàn thành hình đa giác.",
+    "new": "Chạm vào tranh nhiều lần để tạo hình đa giác tô màu. Bé có thể kéo các điểm để chỉnh hình, kéo hai điểm gần nhau để gộp lại, và nối điểm đầu với điểm cuối để hoàn thành."
+  },
+  {
+    "msgid": "Click on part of your picture to create a fisheye effect.",
+    "old": "Nhấn vào phần của tranh để tạo hiệu ứng mắt cá.",
+    "new": "Chạm vào phần của tranh để tạo hiệu ứng mắt cá."
+  },
+  {
+    "msgid": "Click on the corners and drag where you want to stretch the picture.",
+    "old": "Nhấn vào góc và kéo để kéo giãn tranh ở nơi đó.",
+    "new": "Chạm vào góc và kéo để kéo giãn tranh ở nơi đó."
+  },
+  {
+    "msgid": "Click once to pick a spot to begin cloning. Click again and drag to clone that part of the picture.",
+    "old": "Nhấn lần đầu để chọn phần để sao chép. Nhấn lần nữa và kéo để sao chép phần đó lên chỗ khác của tranh.",
+    "new": "Chạm lần đầu để chọn phần để sao chép. Chạm lần nữa và kéo để sao chép phần đó lên chỗ khác của tranh."
+  },
+  {
+    "msgid": "Click the part of your picture where would you like a puzzle.",
+    "old": "Nhấn vào phần của tranh mà em muốn thấy hình ghép.",
+    "new": "Chạm vào phần của tranh mà bé muốn thấy hình ghép."
+  },
+  {
+    "msgid": "Click the primary colors (red, yellow, and blue), white (to tint), grey (to tone), and black (to shade), to mix together a new color.",
+    "old": "Nhấn các màu cơ bản (đỏ, vàng, xanh), trắng (để làm sáng), xám (để hạ màu), , và đem (để làm tối), để trộn thành màu mới.",
+    "new": "Chạm các màu cơ bản (đỏ, vàng, xanh), trắng (làm sáng), xám (làm dịu) và đen (làm tối) để pha thành màu mới."
+  },
+  {
+    "msgid": "Click to add a hexagonal mosaic to your entire picture.",
+    "old": "Nhấn để thêm một mẫu khảm hình sáu cạnh vào toàn bộ tranh.",
+    "new": "Chạm để thêm một mẫu khảm hình sáu cạnh vào toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to add a mosaic effect to your entire picture.",
+    "old": "Nhấn để thêm hiệu ứng khảm vào toàn bộ tranh.",
+    "new": "Chạm để thêm hiệu ứng khảm vào toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to add a square mosaic to your entire picture.",
+    "old": "Nhấn để thêm một mẫu khảm hình vuông vào toàn bộ tranh.",
+    "new": "Chạm để thêm một mẫu khảm hình vuông vào toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to add an irregular mosaic to your entire picture.",
+    "old": "Nhấn để thêm một mẫu khảm không đều vào toàn bộ tranh.",
+    "new": "Chạm để thêm một mẫu khảm không đều vào toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to add noise to your entire picture.",
+    "old": "Nhấn để thêm nhiễu trên toàn bộ tranh.",
+    "new": "Chạm để thêm nhiễu trên toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to add snow balls to your picture.",
+    "old": "Nhấn để thêm các hòn tuyết vào tranh.",
+    "new": "Chạm để thêm các hòn tuyết vào tranh."
+  },
+  {
+    "msgid": "Click to add snow flakes to your picture.",
+    "old": "Nhấn để thêm các bông tuyết vào tranh.",
+    "new": "Chạm để thêm các bông tuyết vào tranh."
+  },
+  {
+    "msgid": "Click to apply a glowing \"bloom\" effect to your entire image.",
+    "old": "Nhấn để thêm hiệu ứng phát sáng vào toàn bộ tranh.",
+    "new": "Chạm để thêm hiệu ứng phát sáng vào toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to apply an \"Exclusive Or\" (XOR) effect on the whole picture",
+    "old": "Nhấn để vẽ hiệu ứng \"Exclusive Or\" (XOR) lên toàn bộ tranh.",
+    "new": "Chạm để vẽ hiệu ứng \"Exclusive Or\" (XOR) lên toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to blur the entire image.",
+    "old": "Nhấn để làm mờ toàn bộ tranh.",
+    "new": "Chạm để làm mờ toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to change the color of your entire picture.",
+    "old": "Nhấn để thay đổi màu của toàn bộ tranh.",
+    "new": "Chạm để thay đổi màu của toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to change the colors in your entire picture.",
+    "old": "Nhấn chuột để thay đổi màu sắc trong toàn bộ tranh của em.",
+    "new": "Chạm để thay đổi màu sắc trong toàn bộ tranh của bé."
+  },
+  {
+    "msgid": "Click to cover your entire picture in glass tiles.",
+    "old": "Nhấn để trải ra toàn bộ tranh dùng gạch thủy tinh.",
+    "new": "Chạm để trải ra toàn bộ tranh dùng gạch thủy tinh."
+  },
+  {
+    "msgid": "Click to cover your picture with rain drops.",
+    "old": "Nhấn để trải ra tranh bằng giọt mưa.",
+    "new": "Chạm để trải ra tranh bằng giọt mưa."
+  },
+  {
+    "msgid": "Click to create a black and white silhouette of your entire picture.",
+    "old": "Nhấn để chuyển đổi toàn bộ tranh sang hình bóng đen trắng.",
+    "new": "Chạm để chuyển đổi toàn bộ tranh sang hình bóng đen trắng."
+  },
+  {
+    "msgid": "Click to darken your entire picture.",
+    "old": "Nhấn để làm tối toàn bộ tranh.",
+    "new": "Chạm để làm tối toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to desaturate your entire picture.",
+    "old": "Nhấn để làm nhạt toàn bộ tranh.",
+    "new": "Chạm để làm nhạt toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to emboss the entire picture.",
+    "old": "Nhấn để làm nổi toàn bộ tranh.",
+    "new": "Chạm để làm nổi toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to entirely desaturate the parts of your picture that don't match the chosen color.",
+    "old": "Nhấn để làm nhạt phần màu của tranh KHÔNG khớp với màu đã chọn.",
+    "new": "Chạm để làm nhạt phần màu của tranh KHÔNG khớp với màu đã chọn."
+  },
+  {
+    "msgid": "Click to entirely desaturate the parts of your picture that match the chosen color.",
+    "old": "Nhấn để làm nhạt phần màu của tranh khớp với màu đã chọn.",
+    "new": "Chạm để làm nhạt phần màu của tranh khớp với màu đã chọn."
+  },
+  {
+    "msgid": "Click to fill an area with a radial gradient (from the chosen color to transparent).",
+    "old": "Nhấn để tô một vùng bằng một dải màu tròn (từ màu được chọn đến trong suốt).",
+    "new": "Chạm để tô một vùng bằng một dải màu tròn (từ màu được chọn đến trong suốt)."
+  },
+  {
+    "msgid": "Click to fill an area with a shaped gradient (from the chosen color to transparent).",
+    "old": "Nhấn để tô một vùng bằng một dải màu theo hình (từ màu được chọn đến màu trong suốt).",
+    "new": "Chạm để tô một vùng bằng một dải màu theo hình (từ màu được chọn đến màu trong suốt)."
+  },
+  {
+    "msgid": "Click to fill an area with a solid color.",
+    "old": "Nhấn để tô đầy một vùng bằng một màu duy nhất.",
+    "new": "Chạm để tô đầy một vùng bằng một màu duy nhất."
+  },
+  {
+    "msgid": "Click to flip the picture upside-down.",
+    "old": "Nhấn để quay hình lộn ngược.",
+    "new": "Chạm để lật ngược bức tranh."
+  },
+  {
+    "msgid": "Click to lighten your entire picture.",
+    "old": "Nhấn để làm sáng toàn bộ tranh.",
+    "new": "Chạm để làm sáng toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to make a mirror image.",
+    "old": "Nhấn để tạo một hình phản chiếu.",
+    "new": "Chạm để tạo một hình phản chiếu."
+  },
+  {
+    "msgid": "Click to make a puzzle in fullscreen mode.",
+    "old": "Nhấn để tạo hình ghép ở chế độ toàn màn hình.",
+    "new": "Chạm để tạo hình ghép ở chế độ toàn màn hình."
+  },
+  {
+    "msgid": "Click to make ripples appear over your picture.",
+    "old": "Nhấn để làm cho gợn sóng xuất hiện trên tranh.",
+    "new": "Chạm để làm cho gợn sóng xuất hiện trên tranh."
+  },
+  {
+    "msgid": "Click to make the entire picture blocky.",
+    "old": "Nhấn để toàn bộ tranh có hiệu ứng khối.",
+    "new": "Chạm để toàn bộ tranh có hiệu ứng khối."
+  },
+  {
+    "msgid": "Click to make the entire picture drip.",
+    "old": "Nhấn để làm sắc toàn bộ tranh.",
+    "new": "Chạm để làm cả tranh nhỏ giọt."
+  },
+  {
+    "msgid": "Click to make the picture horizontally wavy. Click toward the top for shorter waves, the bottom for taller waves, the left for small waves, and the right for long waves.",
+    "old": "Nhấn để làm cho tranh gợn sóng theo chiều ngang. Nhấn chuột gần trên để tạo sóng ngắn hơn, gần dưới cho sóng cao hơn, gần bên trái cho sóng nhỏ, và gần bên phải cho sóng dài.",
+    "new": "Chạm để làm cho tranh gợn sóng theo chiều ngang. Chạm gần trên để tạo sóng ngắn hơn, gần dưới cho sóng cao hơn, gần bên trái cho sóng nhỏ, và gần bên phải cho sóng dài."
+  },
+  {
+    "msgid": "Click to make the picture vertically wavy. Click toward the top for shorter waves, the bottom for taller waves, the left for small waves, and the right for long waves.",
+    "old": "Nhấn để làm cho tranh gợn sóng theo chiều dọc. Nhấn chuột gần trên để tạo sóng ngắn hơn, gần dưới cho sóng cao hơn, gần bên trái cho sóng nhỏ, và gần bên phải cho sóng dài.",
+    "new": "Chạm để làm cho tranh gợn sóng theo chiều dọc. Chạm gần trên để tạo sóng ngắn hơn, gần dưới cho sóng cao hơn, gần bên trái cho sóng nhỏ, và gần bên phải cho sóng dài."
+  },
+  {
+    "msgid": "Click to make your picture look like it's on television.",
+    "old": "Nhấn để làm cho toàn bộ tranh nhìn như trên TV.",
+    "new": "Chạm để làm cho toàn bộ tranh nhìn như trên TV."
+  },
+  {
+    "msgid": "Click to place a googly eye, then drag and release to make it look that direction.",
+    "old": "Nhấn để đặt một con mắt ngốc nghếch, sau đó kéo và thả để làm cho con mắt nhìn theo hướng đó.",
+    "new": "Chạm để đặt một mắt ngộ nghĩnh, sau đó kéo và thả để làm cho con mắt nhìn theo hướng đó."
+  },
+  {
+    "msgid": "Click to place a large googly eye, then drag and release to make it look that direction.",
+    "old": "Nhấn để đặt một con mắt ngốc nghếch lớn, sau đó kéo và thả để làm cho con mắt nhìn theo hướng đó.",
+    "new": "Chạm để đặt một mắt ngộ nghĩnh lớn, sau đó kéo và thả để làm cho con mắt nhìn theo hướng đó."
+  },
+  {
+    "msgid": "Click to place a rain drop onto your picture.",
+    "old": "Nhấn để đặt một giọt mưa vào tranh.",
+    "new": "Chạm để đặt một giọt mưa vào tranh."
+  },
+  {
+    "msgid": "Click to place a small googly eye, then drag and release to make it look that direction.",
+    "old": "Nhấn để đặt một con mắt ngốc nghếch nhỏ, sau đó kéo và thả để làm cho con mắt nhìn theo hướng đó.",
+    "new": "Chạm để đặt một mắt ngộ nghĩnh nhỏ, sau đó kéo và thả để làm cho con mắt nhìn theo hướng đó."
+  },
+  {
+    "msgid": "Click to replace your entire image with a dithered pattern of dots in your chosen color.",
+    "old": "Nhấn để đổi toàn tranh thành họa tiết màu rải hạt theo màu em đã chọn.",
+    "new": "Chạm để đổi toàn tranh thành họa tiết màu rải hạt theo màu bé đã chọn."
+  },
+  {
+    "msgid": "Click to replace your entire image with a dithered pattern of dots using the picture's original colors.",
+    "old": "Nhấn để đổi toàn bộ tranh thành họa tiết màu rải hạt theo màu của tranh.",
+    "new": "Chạm để đổi toàn bộ tranh thành họa tiết màu rải hạt theo màu của tranh."
+  },
+  {
+    "msgid": "Click to saturate your entire picture.",
+    "old": "Nhấn để làm đậm toàn bộ tranh.",
+    "new": "Chạm để làm đậm toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to sharpen the entire picture.",
+    "old": "Nhấn để làm sắc toàn bộ tranh.",
+    "new": "Chạm để làm sắc toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to start drawing a hypotrochoid. Drag left/right to change the size of the fixed circle, and up/down to change the size of the circle rolling inside it. Then pen is on the edge of the rolling circle.",
+    "old": "Nhấn để vẽ một hypotrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm trên cạnh hình tròn lăn.",
+    "new": "Chạm để vẽ một hypotrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm trên cạnh hình tròn lăn."
+  },
+  {
+    "msgid": "Click to start drawing a hypotrochoid. Drag left/right to change the size of the fixed circle, and up/down to change the size of the circle rolling inside it. Then pen is outside the rolling circle.",
+    "old": "Nhấn để vẽ một hypotrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm ngoài hình tròn lăn.",
+    "new": "Chạm để vẽ một hypotrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm ngoài hình tròn lăn."
+  },
+  {
+    "msgid": "Click to start drawing a hypotrochoid. Drag left/right to change the size of the fixed circle, and up/down to change the size of the circle rolling inside it. Then pen is within the rolling circle.",
+    "old": "Nhấn để vẽ một hypotrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm trong hình tròn lăn.",
+    "new": "Chạm để vẽ một hypotrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm trong hình tròn lăn."
+  },
+  {
+    "msgid": "Click to start drawing a hypotrochoid. Drag left/right to change the size of the fixed circle, and up/down to change the size of the circle rolling inside it. Use the size option to change where the pen is.",
+    "old": "Nhấn để vẽ một hypotrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Sử dụng tùy chọn kích cỡ để thay đổi vị trí của bút.",
+    "new": "Chạm để vẽ một hypotrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Sử dụng tùy chọn kích cỡ để thay đổi vị trí của bút."
+  },
+  {
+    "msgid": "Click to start drawing a line. Let go to complete it.",
+    "old": "Nhấn để bắt đầu vẽ một đường thẳng. Thả nút chuột để hoàn tất.",
+    "new": "Chạm và kéo tay để vẽ một đường thẳng. Thả tay để hoàn tất."
+  },
+  {
+    "msgid": "Click to start drawing an epitrochoid. Drag left/right to change the size of the fixed circle, and up/down to change the size of the circle rolling outside of it. Then pen is on the edge of the rolling circle.",
+    "old": "Nhấn để vẽ một epitrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm trên cạnh hình tròn lăn.",
+    "new": "Chạm để vẽ một epitrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm trên cạnh hình tròn lăn."
+  },
+  {
+    "msgid": "Click to start drawing an epitrochoid. Drag left/right to change the size of the fixed circle, and up/down to change the size of the circle rolling outside of it. Then pen is outside the rolling circle.",
+    "old": "Nhấn để vẽ một epitrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm ngoài hình tròn lăn.",
+    "new": "Chạm để vẽ một epitrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm ngoài hình tròn lăn."
+  },
+  {
+    "msgid": "Click to start drawing an epitrochoid. Drag left/right to change the size of the fixed circle, and up/down to change the size of the circle rolling outside of it. Then pen is within the rolling circle.",
+    "old": "Nhấn để vẽ một epitrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm trong hình tròn lăn.",
+    "new": "Chạm để vẽ một epitrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Bút vẽ nằm trong hình tròn lăn."
+  },
+  {
+    "msgid": "Click to start drawing an epitrochoid. Drag left/right to change the size of the fixed circle, and up/down to change the size of the circle rolling outside of it. Use the size option to change where the pen is.",
+    "old": "Nhấn để vẽ một epitrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Sử dụng tùy chọn kích cỡ để thay đổi vị trí của bút.",
+    "new": "Chạm để vẽ một epitrochoid. Kéo sang trái/phải để đổi cỡ của hình tròn đứng yên, và lên/xuống để đổi cỡ của hình tròn lăn. Sử dụng tùy chọn kích cỡ để thay đổi vị trí của bút."
+  },
+  {
+    "msgid": "Click to surround your picture with repetitive patterns.",
+    "old": "Nhấn để tạo họa tiết lặp lại xung quanh tranh.",
+    "new": "Chạm để tạo họa tiết lặp lại xung quanh tranh."
+  },
+  {
+    "msgid": "Click to throw confetti!",
+    "old": "Nhấn để ném hoa giấy !",
+    "new": "Chạm để tung hoa giấy!"
+  },
+  {
+    "msgid": "Click to trace edges in your entire picture.",
+    "old": "Nhấn để đồ lại các cạnh của toàn bộ tranh.",
+    "new": "Chạm để đồ lại các cạnh của toàn bộ tranh."
+  },
+  {
+    "msgid": "Click to turn all colors in your painting into their opposites -- their complementary colors.",
+    "old": "Nhấn và kéo chuột xung quanh để thay đổi toàn bộ màu của tranh thành màu bổ sung của nhau.",
+    "new": "Chạm và kéo tay để thay đổi toàn bộ màu của tranh thành màu bổ sung của nhau."
+  },
+  {
+    "msgid": "Click to turn the entire picture into a cartoon.",
+    "old": "Nhấn để biến toàn bộ tranh thành tranh hoạt hình.",
+    "new": "Chạm để biến toàn bộ tranh thành tranh hoạt hình."
+  },
+  {
+    "msgid": "Click to turn the entire picture into a chalk drawing.",
+    "old": "Nhấn chuột để biến toàn bộ tranh thành tranh phấn.",
+    "new": "Chạm để biến toàn bộ tranh thành tranh phấn."
+  },
+  {
+    "msgid": "Click to turn your drawing into a newspaper.",
+    "old": "Nhấn để chuyển đổi tranh sang giấy báo.",
+    "new": "Chạm để chuyển đổi tranh sang giấy báo."
+  },
+  {
+    "msgid": "Click to turn your entire picture into a maze.",
+    "old": "Nhấn chuột để biến tranh thành mê cung.",
+    "new": "Chạm để biến tranh thành mê cung."
+  },
+  {
+    "msgid": "Click to turn your entire picture into brushstroke rays.",
+    "old": "Nhấn chuột để biến toàn bộ tranh thành các nét cọ tia.",
+    "new": "Chạm để biến toàn bộ tranh thành các nét cọ tia."
+  },
+  {
+    "msgid": "Click to turn your entire picture into circular brushstrokes.",
+    "old": "Nhấn chuột để biến toàn bộ tranh thành các nét vẽ cọ tròn.",
+    "new": "Chạm để biến toàn bộ tranh thành các nét vẽ cọ tròn."
+  },
+  {
+    "msgid": "Click to turn your entire picture into white and a color you choose.",
+    "old": "Nhấn để chuyển đổi toàn bộ tranh sang màu trắng và một màu được chọn.",
+    "new": "Chạm để chuyển đổi toàn bộ tranh sang màu trắng và một màu được chọn."
+  },
+  {
+    "msgid": "Click to turn your painting into its negative.",
+    "old": "Nhấn để chuyển đổi tranh sang bản âm.",
+    "new": "Chạm để chuyển đổi tranh sang bản âm."
+  },
+  {
+    "msgid": "Click to turn your picture into 2-by-2 panels.",
+    "old": "Nhấn để biến tranh thành dạng tranh 4 khung.",
+    "new": "Chạm để biến tranh thành dạng tranh 4 khung."
+  },
+  {
+    "msgid": "Click towards the edge of your picture to pull window blinds over it. Move perpendicularly to open or close the blinds.",
+    "old": "Nhấn chuột gần cạnh của tranh để kéo rèm cửa sổ qua nó. Di chuyển theo hướng vuông góc để mở hoặc đóng cái rèm.",
+    "new": "Chạm gần cạnh của tranh để kéo rèm cửa sổ qua nó. Di chuyển theo hướng vuông góc để mở hoặc đóng cái rèm."
+  },
+  {
+    "msgid": "Click where you want your rainbow to start, drag to where you want it to end, and then let go to draw a rainbow.",
+    "old": "Nhấn vào vị trí cần bắt đầu cầu vồng, kéo đến vị trí kết thúc, sau đó thả nút để vẽ một cầu vồng.",
+    "new": "Chạm vào vị trí cần bắt đầu cầu vồng, kéo đến vị trí kết thúc, sau đó thả tay để vẽ một cầu vồng."
+  },
+  {
+    "msgid": "Click, drag, and release to draw a lightning bolt between two points.",
+    "old": "Nhấn và kéo chuột để vẽ một tia chớp giữa 2 điểm trên tranh.",
+    "new": "Chạm và kéo tay để vẽ một tia chớp giữa 2 điểm trên tranh."
+  },
+  {
+    "msgid": "Clicking an existing label (or press [Tab] to cycle through them and [Enter] to choose). Then, you can move it, edit it, and change its text style.",
+    "old": "Chọn một nhãn có sẵn (hoặc nhấn [Tab] để lần lượt đi qua từng nhãn và [Enter] để chọn). Sao đó, em có thể di chuyển, chỉnh sửa và đổi kiểu chữ của nó.",
+    "new": "Chọn một nhãn chữ có sẵn (hoặc nhấn [Tab] để đổi nhãn và [Enter] để chọn). Sau đó, bé có thể di chuyển, sửa chữ và đổi kiểu chữ."
+  },
+  {
+    "msgid": "Cool!",
+    "old": "Tuyệt!",
+    "new": "Tuyệt quá!"
+  },
+  {
+    "msgid": "Dark green!",
+    "old": "Xanh lá cây thẫm!",
+    "new": "Xanh lá đậm!"
+  },
+  {
+    "msgid": "Do you really want to quit?",
+    "old": "Em có thực sự muốn thoát không?",
+    "new": "Bé có muốn thoát không?"
+  },
+  {
+    "msgid": "Drag the mouse to rotate the stamp. Click to draw it. (It is rotated %d degrees.)",
+    "old": "Di chuột để xoay hình. Nhấn để vẽ nó. (Độ xoay là %d độ.)",
+    "new": "Kéo tay để xoay hình dán rồi chạm để dán. (Đang xoay %d độ.)"
+  },
+  {
+    "msgid": "Erase",
+    "old": "Xoá",
+    "new": "Xóa"
+  },
+  {
+    "msgid": "Eraser",
+    "old": "Xoá",
+    "new": "Cục gôm"
+  },
+  {
+    "msgid": "Eraser!",
+    "old": "Xoá!",
+    "new": "Cục gôm!"
+  },
+  {
+    "msgid": "Erasers",
+    "old": "Xoá",
+    "new": "Cục gôm"
+  },
+  {
+    "msgid": "Fill",
+    "old": "Tô đầy",
+    "new": "Tô màu"
+  },
+  {
+    "msgid": "Glass Tile",
+    "old": "Gạch thủy tinh",
+    "new": "Gạch thủy tinh"
+  },
+  {
+    "msgid": "Good job!",
+    "old": "Tốt!",
+    "new": "Giỏi quá!"
+  },
+  {
+    "msgid": "Googly Eyes",
+    "old": "Con mắt ngốc nghếch",
+    "new": "Mắt ngộ nghĩnh"
+  },
+  {
+    "msgid": "Hide Tux Paint",
+    "old": "Ẩn Tux Sơn",
+    "new": "Ẩn Tux Paint"
+  },
+  {
+    "msgid": "Hold the button to stretch the shape.",
+    "old": "Nhấn giữ nút chuột để kéo giãn hình.",
+    "new": "Chạm giữ và kéo tay để kéo giãn hình."
+  },
+  {
+    "msgid": "Hold the button to stretch the shape. (It has an aspect ratio of \"%.2g:1\".)",
+    "old": "Nhấn giữ nút chuột để kéo giãn hình. (Tỉ lệ của nó là \"%.2g:1\".)",
+    "new": "Chạm giữ và kéo tay để kéo giãn hình. (Tỉ lệ là \"%.2g:1\".)"
+  },
+  {
+    "msgid": "If you quit, you’ll lose your picture! Save it?",
+    "old": "Nếu thoát thì tranh của em sẽ bị mất! Em có muốn lưu không?",
+    "new": "Nếu thoát thì tranh của bé sẽ bị mất! Bé có muốn lưu không?"
+  },
+  {
+    "msgid": "Keep it up!",
+    "old": "Tiếp tục như thế nhé!",
+    "new": "Cố lên nhé!"
+  },
+  {
+    "msgid": "Kids are presented with a blank canvas and a variety of drawing tools to help them be creative.",
+    "old": "Các trẻ được hiển thị một bức tranh trắng và một loạt các công cụ để giúp các em sáng tạo.",
+    "new": "Các bé sẽ có trang giấy trắng cùng nhiều công cụ tập vẽ để thỏa sức sáng tạo."
+  },
+  {
+    "msgid": "Lavender!",
+    "old": "Hoa oải hương!",
+    "new": "Tím nhạt!"
+  },
+  {
+    "msgid": "Let go of the button to complete the line.",
+    "old": "Buông nút chuột để vẽ xong đường.",
+    "new": "Thả tay để hoàn tất đường thẳng."
+  },
+  {
+    "msgid": "Let go of the button to complete the line. (Your line’s angle is %.0f degrees.)",
+    "old": "Thả nút chuột để hoàn thành vẽ đường. (Độ dốc của đường của em là %.0f độ.)",
+    "new": "Thả tay để hoàn tất đường thẳng. (Góc của đường thẳng là %.0f độ.)"
+  },
+  {
+    "msgid": "Light green!",
+    "old": "Xanh lá mạ!",
+    "new": "Xanh lá nhạt!"
+  },
+  {
+    "msgid": "Lines",
+    "old": "Đường",
+    "new": "Đường thẳng"
+  },
+  {
+    "msgid": "Magic",
+    "old": "Ma thuật",
+    "new": "Phép màu"
+  },
+  {
+    "msgid": "Metal Paint",
+    "old": "Sơn kim",
+    "new": "Màu kim loại"
+  },
+  {
+    "msgid": "Move the mouse to rotate the shape. Click to draw it.",
+    "old": "Di chuột để xoay hình. Nhấn để vẽ nó.",
+    "new": "Kéo tay để xoay hình rồi chạm để vẽ."
+  },
+  {
+    "msgid": "Move the mouse to rotate the shape. Click to draw it. (It is rotated %d degrees.)",
+    "old": "Di chuột để xoay hình. Nhấn để vẽ nó. (Nó đang xoay %d độ.)",
+    "new": "Kéo tay để xoay hình rồi chạm để vẽ. (Đang xoay %d độ.)"
+  },
+  {
+    "msgid": "No, take me back!",
+    "old": "Không, cho em quay lại!",
+    "new": "Không, cho bé quay lại!"
+  },
+  {
+    "msgid": "Paint",
+    "old": "Sơn",
+    "new": "Vẽ"
+  },
+  {
+    "msgid": "Pick a color and a brush shape to draw with.",
+    "old": "Chọn một màu và một kiểu chổi để vẽ.",
+    "new": "Chọn một màu và một nét cọ để vẽ."
+  },
+  {
+    "msgid": "Pick a color or picture with which to start a new drawing.",
+    "old": "Hãy chọn một màu hay tranh để bắt đầu một bản vẽ mới.",
+    "new": "Bé hãy chọn một màu nền hoặc tranh mẫu để bắt đầu vẽ nhé."
+  },
+  {
+    "msgid": "Pick a magical effect to use on your drawing!",
+    "old": "Chọn một phép ma thuật để dùng trên tranh của em!",
+    "new": "Chọn một phép màu vui nhộn để trang trí tranh nhé!"
+  },
+  {
+    "msgid": "Pick a picture to stamp around your drawing.",
+    "old": "Chọn một tranh để đánh dấu vòng quanh bản vẽ của em.",
+    "new": "Chọn một hình dán để dán lên tranh của bé."
+  },
+  {
+    "msgid": "Pick a shape. Click to start drawing, drag, and let go when it is the size and shape you want.",
+    "old": "Chọn một hình. Nhấn để bắt đầu vẽ, kéo, và thả nút chuột khi hình đang ở kích cỡ và hình dạng mong muốn.",
+    "new": "Chọn một hình. Chạm, kéo tay rồi thả tay khi hình vừa ý bé."
+  },
+  {
+    "msgid": "Pick a shape. Click to start drawing, drag, and let go when it is the size and shape you want. Move around to rotate it, and click again to draw it.",
+    "old": "Chọn một hình. Nhấn để bắt đầu vẽ, kéo, và thả nút chuột khi hình đang ở kích cỡ và hình dạng mong muốn. Di chuột xung quanh để xoay nó, và nhấn một lần nữa để hoàn tất.",
+    "new": "Chọn một hình. Chạm, kéo tay rồi thả tay khi hình vừa ý. Kéo xoay quanh để chỉnh góc và chạm lần nữa để vẽ."
+  },
+  {
+    "msgid": "Printing…",
+    "old": "Dang in…",
+    "new": "Đang in…"
+  },
+  {
+    "msgid": "Quit Tux Paint",
+    "old": "Thoát Tux Sơn",
+    "new": "Thoát Tux Paint"
+  },
+  {
+    "msgid": "Radial",
+    "old": "Xoay",
+    "new": "Tỏa tròn"
+  },
+  {
+    "msgid": "Remember to use the left mouse button!",
+    "old": "Hãy nhớ dùng nút bên trái của chuột!",
+    "new": "Bé hãy chạm nhẹ lên màn hình nhé!"
+  },
+  {
+    "msgid": "Replace the picture with your changes?",
+    "old": "Thay tranh bằng các thay đổi của em không?",
+    "new": "Bé có muốn lưu đè lên tranh cũ không?"
+  },
+  {
+    "msgid": "Save your picture first?",
+    "old": "Trước tiên có nên lưu tranh này không?",
+    "new": "Bé có muốn lưu tranh trước không?"
+  },
+  {
+    "msgid": "Select a color from your drawing.",
+    "old": "Chọn một màu từ tranh của em.",
+    "new": "Chọn một màu từ tranh của bé."
+  },
+  {
+    "msgid": "Shapes",
+    "old": "Hình",
+    "new": "Hình khối"
+  },
+  {
+    "msgid": "Smooth",
+    "old": "Cầu vồng",
+    "new": "Làm mượt"
+  },
+  {
+    "msgid": "Sorry! Your picture could not turned into a template!",
+    "old": "Xin lỗi! Không thể chuyển tranh của em thành mẫu!",
+    "new": "Xin lỗi! Không thể chuyển tranh của bé thành mẫu!"
+  },
+  {
+    "msgid": "Stamp",
+    "old": "Dấu",
+    "new": "Hình dán"
+  },
+  {
+    "msgid": "Stamps",
+    "old": "Dấu",
+    "new": "Hình dán"
+  },
+  {
+    "msgid": "Tan!",
+    "old": "Vỏ dà!",
+    "new": "Màu da!"
+  },
+  {
+    "msgid": "Text",
+    "old": "Văn bản",
+    "new": "Viết chữ"
+  },
+  {
+    "msgid": "The Paint Brush tool lets you draw freehand, using various brushes and colors",
+    "old": "Công cụ chổi cho phép vẽ tự do với nhiều kiểu chổi và màu khác nhau",
+    "new": "Công cụ cọ vẽ giúp bé vẽ tự do với nhiều nét cọ và màu sắc khác nhau"
+  },
+  {
+    "msgid": "The Stamp tool is like a set of rubber stamps or stickers",
+    "old": "Công cụ đóng dấu được sử dụng để tô nhanh họa tiết hoặc sticker",
+    "new": "Công cụ hình dán giúp bé chọn hình dễ thương để dán lên tranh"
+  },
+  {
+    "msgid": "The font is \"%1$s (%2$s)\", %3$d pixels tall. Click on your drawing and you can start typing. Press [Enter] or [Tab] to complete the text.",
+    "old": "Phông chữ này là \"%1$s (%2$s)\", cao %3$d điểm ảnh.Chọn một kiểu dáng văn bản. Nhấn chuột vào bản vẽ, sau đó em có thể gõ chữ. Bấm phím [Enter] hay [Tab] để kết thúc gõ đoạn văn.",
+    "new": "Phông chữ này là \"%1$s (%2$s)\", cao %3$d điểm ảnh. Chạm vào tranh để viết chữ rồi nhấn [Enter] hoặc [Tab] khi xong."
+  },
+  {
+    "msgid": "The font is \"%1$s (%2$s)\", %3$d pixels tall. Click on your drawing and you can start typing. Press [Enter] or [Tab] to complete the text. By using the selector button and clicking an existing label, you can move it, edit it, and change its text style.",
+    "old": "Phông chữ này là \"%1$s (%2$s)\", cao %3$d điểm ảnh. Chọn một kiểu dáng văn bản. Nhấn chuột vào bản vẽ, sau đó em có thể gõ chữ. Bấm phím [Enter] hay [Tab] để kết thúc gõ đoạn văn. Bằng cách sử dụng nút lựa chọn và nhấn vào một nhãn đã tồn tại thì em cũng có thể di chuyển nó, chỉnh sửa nó và thay đổi kiểu dáng văn bản của nó.",
+    "new": "Phông chữ này là \"%1$s (%2$s)\", cao %3$d điểm ảnh. Chạm vào tranh để viết chữ rồi nhấn [Enter] hoặc [Tab] khi xong. Bé cũng có thể chạm vào nhãn chữ có sẵn để kéo, sửa chữ hoặc đổi kiểu chữ."
+  },
+  {
+    "msgid": "This brush changes depending on the angle, and is animated; its shape changes as you draw!",
+    "old": "Kiểu chổi này thay đổi dựa trên góc, và nó có thể cử động; nó thay đổi hình dáng khi em vẽ!",
+    "new": "Kiểu cọ này thay đổi dựa trên góc, và nó có thể cử động; nó thay đổi hình dáng khi bé vẽ!"
+  },
+  {
+    "msgid": "This brush changes depending on the angle.",
+    "old": "Kiểu chổi này thay đổi dựa trên góc.",
+    "new": "Kiểu cọ này thay đổi dựa trên góc."
+  },
+  {
+    "msgid": "This brush is animated; its shape changes as you draw!",
+    "old": "Kiểu chổi này có thể cử động; nó thay đổi hình dáng khi em vẽ!",
+    "new": "Kiểu cọ này có thể cử động; nó thay đổi hình dáng khi bé vẽ!"
+  },
+  {
+    "msgid": "This brush's spacing is now 1 pixel!",
+    "old": "Khoảng cách giữa các lần tô của chổi giờ là 1 điểm ảnh!",
+    "new": "Khoảng cách giữa các lần tô của cọ vẽ giờ là 1 điểm ảnh!"
+  },
+  {
+    "msgid": "This brush's spacing is now about %1$d %2$d/%3$d times as big as the brush shape.",
+    "old": "Khoảng cách giữa các lần tô của chổi này là %1$d %2$d/%3$d lần độ lớn của chổi.",
+    "new": "Khoảng cách giữa các lần tô của cọ vẽ này là %1$d %2$d/%3$d lần độ lớn của cọ vẽ."
+  },
+  {
+    "msgid": "This brush's spacing is now about %1$d/%2$d the size of the brush shape.",
+    "old": "Khoảng cách giữa các lần tô của chổi này là %1$d/%2$d lần độ lớn của chổi.",
+    "new": "Khoảng cách giữa các lần tô của cọ vẽ này là %1$d/%2$d lần độ lớn của cọ vẽ."
+  },
+  {
+    "msgid": "This brush's spacing is now about %d times as big as the brush shape.",
+    "old": "Khoảng cách giữa các lần tô của chổi này là %d lần độ lớn của chổi.",
+    "new": "Khoảng cách giữa các lần tô của cọ vẽ này là %d lần độ lớn của cọ vẽ."
+  },
+  {
+    "msgid": "This brush's spacing is now about the size of the brush shape.",
+    "old": "Khoảng cách giữa các lần tô của chổi này là độ lớn của chổi.",
+    "new": "Khoảng cách giữa các lần tô của cọ vẽ này là độ lớn của cọ vẽ."
+  },
+  {
+    "msgid": "Tint",
+    "old": "Nhuốm",
+    "new": "Nhuộm màu"
+  },
+  {
+    "msgid": "Transparent Erasers.",
+    "old": "Các gôm tẩy trắng.",
+    "new": "Cục gôm trong suốt."
+  },
+  {
+    "msgid": "Tux Paint",
+    "old": "Tux Sơn",
+    "new": "Tux Paint"
+  },
+  {
+    "msgid": "Tux Paint (Fullscreen)",
+    "old": "Tux Sơn (Toàn màn hình)",
+    "new": "Tux Paint (Toàn màn hình)"
+  },
+  {
+    "msgid": "Tux Paint comes with numerous pre-drawn coloring-book style images",
+    "old": "Tux Sơn đi kèm với nhiều bức phác họa đã được vẽ trước để tô màu",
+    "new": "Tux Paint có sẵn nhiều tranh vẽ nét để bé tập tô màu"
+  },
+  {
+    "msgid": "Tux Paint is a free, award-winning drawing program for children ages 3 to 12. Tux Paint is used in schools around the world as a computer literacy drawing activity. It combines an easy-to-use interface, fun sound effects, and an encouraging cartoon mascot who guides children as they use the program.",
+    "old": "Tux Sơn là một chương trình vẽ miễn phí đạt giải dành cho trẻ từ tuổi 3 đến 12. Tux Sơn được dùng trong trường học khắp quốc tế dưới dạng hoạt động vẽ điện tử. Chương trình kết hợp giao diện dễ hiểu, các âm thanh vui nhộn với một nhân vật đại diện để hướng dẫn các em sử dụng chương trình.",
+    "new": "Tux Paint là phần mềm tập vẽ miễn phí dành cho các bé. Giao diện dễ chạm, âm thanh vui nhộn cùng chú chim cánh cụt Tux dễ thương sẽ đồng hành với bé khi vẽ tranh."
+  },
+  {
+    "msgid": "Xor Colors",
+    "old": "Màu",
+    "new": "Màu XOR"
+  },
+  {
+    "msgid": "Yes, I’m done!",
+    "old": "Có, em đã xong!",
+    "new": "Có, bé xong rồi!"
+  },
+  {
+    "msgid": "You already turned this picture into a template. Look for it in the “New“ dialog!",
+    "old": "Em đã chuyển tranh này thành mẫu rồi. Tìm nó ở trong hộp thoại “Mới“ (New)!",
+    "new": "Bé đã chuyển tranh này thành mẫu rồi. Tìm mẫu trong mục “Mới” nhé!"
+  },
+  {
+    "msgid": "You can draw in rainbow colors!",
+    "old": "Em có thể vẽ bằng các màu cầu vồng!",
+    "new": "Bé có thể vẽ bằng các màu cầu vồng!"
+  },
+  {
+    "msgid": "You can draw just like Picasso!",
+    "old": "Giờ em có thể vẽ như Picasso!",
+    "new": "Giờ bé có thể vẽ như Picasso!"
+  },
+  {
+    "msgid": "You can’t print yet!",
+    "old": "Em chưa có thể in được!",
+    "new": "Bé chưa in được đâu!"
+  },
+  {
+    "msgid": "Your color is %1$s %2$s and %3$s %4$s.",
+    "old": "Màu của em là %1$s %2$s và %3$s %4$s.",
+    "new": "Màu của bé là %1$s %2$s và %3$s %4$s."
+  },
+  {
+    "msgid": "Your color is %1$s %2$s, %3$s %4$s, %5$s %6$s, %7$s %8$s, %9$s %10$s, and %11$s %12$s.",
+    "old": "Màu của em là %1$s %2$s, %3$s %4$s, %5$s %6$s, %7$s %8$s, %9$s %10$s, và %11$s %12$s.",
+    "new": "Màu của bé là %1$s %2$s, %3$s %4$s, %5$s %6$s, %7$s %8$s, %9$s %10$s, và %11$s %12$s."
+  },
+  {
+    "msgid": "Your color is %1$s %2$s, %3$s %4$s, %5$s %6$s, %7$s %8$s, and %9$s %10$s.",
+    "old": "Màu của em là %1$s %2$s, %3$s %4$s, %5$s %6$s, %7$s %8$s, và %9$s %10$s.",
+    "new": "Màu của bé là %1$s %2$s, %3$s %4$s, %5$s %6$s, %7$s %8$s, và %9$s %10$s."
+  },
+  {
+    "msgid": "Your color is %1$s %2$s, %3$s %4$s, %5$s %6$s, and %7$s %8$s.",
+    "old": "Màu của em là %1$s %2$s, %3$s %4$s, %5$s %6$s, và %7$s %8$s.",
+    "new": "Màu của bé là %1$s %2$s, %3$s %4$s, %5$s %6$s, và %7$s %8$s."
+  },
+  {
+    "msgid": "Your color is %1$s %2$s, %3$s %4$s, and %5$s %6$s.",
+    "old": "Màu của em là %1$s %2$s, %3$s %4$s và %5$s %6$s.",
+    "new": "Màu của bé là %1$s %2$s, %3$s %4$s và %5$s %6$s."
+  },
+  {
+    "msgid": "Your color is %1$s %2$s.",
+    "old": "Màu của em là %1$s %2$s.",
+    "new": "Màu của bé là %1$s %2$s."
+  },
+  {
+    "msgid": "Your image has been saved!",
+    "old": "Ảnh của em đã được lưu!",
+    "new": "Tranh của bé đã được lưu rồi!"
+  },
+  {
+    "msgid": "Your picture has been exported to \"%s\"!",
+    "old": "Ảnh của em đã được in ra!",
+    "new": "Tranh của bé đã được xuất ra \"%s\"!"
+  },
+  {
+    "msgid": "Your picture has been printed!",
+    "old": "Ảnh của em đã được in!",
+    "new": "Tranh của bé đã được in rồi!"
+  },
+  {
+    "msgid": "Your picture is now available as a template in the “New“ dialog!",
+    "old": "Tranh của em đã được hiện dưới dạng mẫu trong hộp thoại “Mới“ (New)!",
+    "new": "Tranh của bé đã thành mẫu trong mục “Mới” rồi!"
+  },
+  {
+    "msgid": "Your slideshow GIF has been exported to \"%s\"!",
+    "old": "Ảnh GIF của em đã được in vào \"%s\"!",
+    "new": "Ảnh GIF của bé đã được xuất ra \"%s\"!"
+  }
+]

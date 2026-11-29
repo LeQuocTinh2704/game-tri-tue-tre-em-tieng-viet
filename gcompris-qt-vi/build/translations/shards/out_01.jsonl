@@ -1,0 +1,160 @@
+{"i": 197, "t": "Cờ đam gồm hai người chơi ngồi đối diện nhau qua bàn cờ. Một người cầm quân sẫm màu, người kia cầm quân sáng màu. Hai bên thay phiên nhau đi cờ và không được phép đi quân của đối phương. Mỗi nước đi là di chuyển một quân cờ theo đường chéo sang một ô trống kề bên. Nếu ô chéo kề bên có quân của đối phương và ô ngay phía sau nó đang trống, người chơi sẽ nhảy qua đầu quân đối phương để ăn quân đó (và lấy quân đó ra khỏi bàn cờ).\nTrò chơi chỉ sử dụng các ô sẫm màu trên bàn cờ. Quân cờ thường chỉ được tiến chéo vào ô trống. Luật bắt buộc phải ăn quân nếu có thể ăn. Người chơi nào hết quân trước hoặc bị vây kín không thể đi tiếp sẽ thua cuộc.\nKhi một quân cờ thường tiến đến hàng cuối cùng phía bên kia bàn cờ (hàng phong vua), nó sẽ được phong làm quân Vua (đánh dấu bằng cách chồng thêm một quân cờ lên trên) và có thêm khả năng đặc biệt như đi lùi về sau. Nếu trên đường chéo có quân đối phương có thể ăn được, quân Vua được phép di chuyển xa tùy ý dọc theo đường chéo đó và nhảy qua ăn quân đối phương từ bất kỳ khoảng cách nào rồi đáp xuống một ô trống bất kỳ ngay phía sau quân bị ăn.\n"}
+{"i": 198, "t": "Bé hãy chọn các lệnh từ bảng chọn và sắp xếp chúng theo thứ tự để dẫn bạn Tux tới đích nhé."}
+{"i": 199, "t": "Trình tự thời gian"}
+{"i": 200, "t": "Bé hãy bấm vào câu trả lời để chọn, rồi bấm nút OK để xác nhận. Có câu hỏi chỉ cần chọn một đáp án, có câu hỏi cần chọn nhiều đáp án. Với một số câu hỏi, sau khi xác nhận xong sẽ có bảng giải thích hiện ra: sau khi đọc xong, bé bấm vào bất kỳ đâu để đóng bảng đó lại nhé."}
+{"i": 201, "t": "Bấm điểm và vẽ hình"}
+{"i": 202, "t": "Chạm vào chữ cái thường"}
+{"i": 203, "t": "Bé hãy bấm vào một hành tinh hoặc Mặt Trời rồi trả lời các câu hỏi tương ứng nhé. Mỗi câu hỏi có 4 lựa chọn, trong đó chỉ có một đáp án đúng hoàn toàn (100%). Bé hãy cố gắng trả lời cho đến khi thanh đo độ chính xác đạt mức 100% nhé."}
+{"i": 204, "t": "Chạm vào chữ cái hoa"}
+{"i": 205, "t": "Bé hãy bấm vào các bộ phận hoạt động như: mặt trời, đám mây, đập thủy điện, pin mặt trời, trạm điện gió và các trạm biến áp để khởi động lại toàn bộ hệ thống điện nhé. Khi hệ thống đã có điện trở lại và Tux đang ở trong nhà, bé hãy bấm công tắc bật đèn giúp bạn ấy. Để chiến thắng, bé cần bật tất cả các thiết bị tiêu thụ điện trong khi mọi nguồn phát điện đều đang hoạt động."}
+{"i": 206, "t": "Bé hãy bấm vào các bộ phận hoạt động như: mặt trời, đám mây, trạm bơm và nhà máy xử lý nước thải để khởi động lại toàn bộ hệ thống cấp thoát nước nhé. Khi hệ thống đã hoạt động trở lại và Tux đứng dưới vòi hoa sen, bé hãy bấm nút mở nước cho bạn ấy tắm nhé."}
+{"i": 207, "t": "Bấm vào những chú cá"}
+{"i": 208, "t": "Bé hãy bấm vào biểu tượng trái banh để chọn số lượng bóng muốn đặt, rồi bấm nút OK để xếp bóng vào các lỗ trống. Bé sẽ chiến thắng nếu bạn Tux buộc phải đặt trái banh cuối cùng. Nếu bé muốn nhường Tux đi trước, chỉ cần bấm vào bạn ấy ngay từ đầu nhé."}
+{"i": 209, "t": "Bé hãy bấm vào biểu tượng trái banh để chọn số lượng bóng muốn đặt, rồi bấm nút OK để xếp bóng vào các lỗ trống. Bé sẽ chiến thắng nếu người bạn chơi cùng buộc phải đặt trái banh cuối cùng nhé."}
+{"i": 210, "t": "Bé hãy bấm vào các đồng xu hoặc tờ tiền ở phía dưới màn hình để thối lại tiền thừa cho Tux nhé. Nếu muốn lấy bớt một đồng xu hay tờ tiền ra, bé hãy bấm vào nó ở khung phía trên màn hình."}
+{"i": 211, "t": "Bé hãy bấm vào các đồng xu hoặc tờ tiền ở phía dưới màn hình để trả tiền nhé. Nếu muốn lấy bớt một đồng xu hay tờ tiền ra, bé hãy bấm vào nó ở khung phía trên màn hình."}
+{"i": 212, "t": "Bé hãy bấm vào đúng nhạc cụ nhé."}
+{"i": 213, "t": "Bé hãy bấm vào các nhạc cụ đúng nhé."}
+{"i": 214, "t": "Bé hãy bấm vào quân đô-mi-nô để chỉ ra có bao nhiêu tảng băng nằm giữa bạn Tux và chú cá nhé. Bé có thể bấm chuột phải vào quân đô-mi-nô để đếm lùi lại. Khi xong xuôi, hãy bấm nút OK hoặc nhấn phím Enter."}
+{"i": 215, "t": "Bé hãy bấm vào các ô vuông trên lưới để đưa bạn Tux tới đích theo đúng hướng các mũi tên chỉ dẫn nhé."}
+{"i": 216, "t": "Bé hãy chạm vào chiếc nón để mở ra nhé. Có bao nhiêu ngôi sao đã chui vào dưới nón nào? Bé hãy đếm thật kỹ, rồi bấm vào khung bên dưới để chọn số sao tương ứng và bấm nút OK để kiểm tra nhé."}
+{"i": 217, "t": "Bé hãy chạm vào chiếc nón để mở ra nhé. Các ngôi sao chui vào dưới nón rồi có vài ngôi sao bay ra ngoài. Bé hãy tính xem còn lại bao nhiêu ngôi sao nằm dưới chiếc nón nhé. Bấm vào khung bên dưới để chọn câu trả lời và bấm nút OK để xác nhận."}
+{"i": 218, "t": "Bé hãy bấm vào các hình cho đến khi chọn được dãy đáp án mà bé cho là đúng, sau đó bấm nút OK. Một chấm đen có nghĩa là bé đã chọn đúng hình và đặt đúng vị trí, còn một chấm trắng có nghĩa là có hình đúng nhưng đang đặt sai vị trí. Ở các màn đầu, bạn Tux còn gợi ý thêm bằng cách đóng khung vuông màu đen quanh hình vừa đúng loại vừa đúng chỗ, và khung vuông màu trắng quanh hình đúng loại nhưng sai chỗ. Ở màn 4 và màn 8, một hình có thể xuất hiện lặp lại nhiều lần.<br/>Bé có thể dùng nút chuột phải để đổi các hình theo chiều ngược lại, hoặc dùng bảng chọn để lấy trực tiếp hình từ danh sách. Nhấn giữ hai giây vào một ô để tự động chọn lại hình vừa dùng trước đó tại vị trí này. Bấm đúp vào một hình trong lịch sử đoán trước đó để đánh dấu là 'đúng'. Những hình đã đánh dấu sẽ tự động được điền sẵn cho lượt đoán hiện tại và các lượt sau cho đến khi bé bấm đúp lần nữa để bỏ đánh dấu."}
+{"i": 219, "t": "Bé hãy bấm vào nút phát lại nếu muốn nghe lại tiết tấu nhé."}
+{"i": 220, "t": "Bé hãy chạm vào đúng màu sắc được đọc tên nhé."}
+{"i": 221, "t": "Bé hãy bấm vào các chấm tròn để tìm hiểu về các danh lam thắng cảnh, sau đó xác định vị trí của chúng trên bản đồ nhé."}
+{"i": 222, "t": "Bé hãy bấm hoặc kéo một mảnh ghép bất kỳ nằm cạnh ô trống để trượt mảnh đó sang ô trống nhé."}
+{"i": 223, "t": "Bấm chuột hoặc chạm tay"}
+{"i": 224, "t": "Bé hãy bấm chuột hoặc chạm tay vào các ô gạch để làm chúng biến mất nhé."}
+{"i": 225, "t": "Bé hãy bấm chuột hoặc chạm vào các đồng xu hay tờ tiền ở phía dưới màn hình để trả tiền nhé. Nếu muốn lấy bớt một đồng xu hay tờ tiền ra, hãy bấm hoặc chạm vào nó ở khung phía trên màn hình."}
+{"i": 226, "t": "Bé hãy bấm chuột hoặc chạm tay để xóa hết các ô che phủ và khám phá bức tranh ẩn bên dưới nhé."}
+{"i": 227, "t": "Bé hãy tô màu các nút trên sơ đồ sao cho không có hai nút nào nối liền nhau mà lại trùng màu nhé."}
+{"i": 228, "t": "Màu sắc cơ bản"}
+{"i": 229, "t": "Giao tiếp bằng mã Morse quốc tế."}
+{"i": 230, "t": "So sánh các số"}
+{"i": 231, "t": "Bé hãy so sánh các con số và chọn dấu so sánh thích hợp nhé."}
+{"i": 232, "t": "Hoàn thành các bài tập rèn luyện ngôn ngữ."}
+{"i": 233, "t": "Hoàn thành dãy sắp xếp các loại trái cây."}
+{"i": 234, "t": "Ghép hình vào bóng"}
+{"i": 235, "t": "Bé hãy hoàn thành bức tranh bằng cách kéo từng mảnh ghép ở bên cạnh thả vào đúng vị trí tương ứng nhé."}
+{"i": 236, "t": "Để giải được câu đố này, bé cần sự kiên nhẫn và kỹ năng tính toán số học."}
+{"i": 237, "t": "Để giải được câu đố này, bé cần sự kiên nhẫn và khả năng suy luận hợp lý."}
+{"i": 238, "t": "Khái niệm về tuần, tháng và năm."}
+{"i": 239, "t": "Ý tưởng lấy từ bộ trò chơi EPI."}
+{"i": 240, "t": "Nối các chấm tròn để vẽ các chữ số từ 0 đến 9."}
+{"i": 241, "t": "Nối các chấm tròn để vẽ các chữ cái."}
+{"i": 242, "t": "Nút chạm: thêm hoặc xóa một nút chạm số. Bé có thể dùng ô tăng giảm số để điều chỉnh giá trị của nút chạm. Mỗi con số chỉ được đặt tối đa một lần trên bản đồ."}
+{"i": 243, "t": "Điều khiển vòi nước"}
+{"i": 244, "t": "Điều khiển các bộ phận khác nhau của tàu ngầm (động cơ, bể dằn nước và bánh lái lặn) để đưa tàu về đích."}
+{"i": 245, "t": "Xếp lại tòa tháp giống mẫu bên phải sang cọc trống."}
+{"i": 246, "t": "Đếm xem có bao nhiêu ngôi sao nằm dưới chiếc nón ảo thuật."}
+{"i": 247, "t": "Đếm khoảng cách"}
+{"i": 248, "t": "Đếm số lượng đồ vật"}
+{"i": 249, "t": "Đếm số chấm trên xúc xắc trước khi chúng rơi chạm đất."}
+{"i": 250, "t": "Đếm tổng số chấm trên quân đô-mi-nô trước khi nó rơi chạm đất."}
+{"i": 251, "t": "Kỹ năng đếm số."}
+{"i": 252, "t": "Tập đếm."}
+{"i": 253, "t": "Tạo mạch điện số và mô phỏng hoạt động theo thời gian thực."}
+{"i": 254, "t": "Tạo sơ đồ mạch điện tương tự và mô phỏng hoạt động theo thời gian thực."}
+{"i": 255, "t": "Tạo và mô phỏng mạch điện số."}
+{"i": 256, "t": "Tạo và mô phỏng sơ đồ mạch điện tương tự."}
+{"i": 257, "t": "Bé hãy ghép các cặp số có tổng bằng 10 ở trong mỗi dấu ngoặc đơn nhé. Chọn một số rồi chọn một số khác trong cùng phép tính để đổi chỗ hai số cho nhau. Ở mỗi dòng, hãy nhập tổng cuối cùng vào ô cuối. Khi làm xong tất cả các dòng, bấm nút OK để kiểm tra kết quả. Nếu có dòng nào chưa đúng, biểu tượng dấu chéo sẽ hiện ra ở dòng đó. Bé hãy sửa lại chỗ sai rồi bấm nút OK lần nữa nhé."}
+{"i": 258, "t": "Bé hãy ghép các cặp số có tổng bằng 10 ở trong mỗi dấu ngoặc đơn nhé. Chọn một số rồi chọn một số khác trong cùng phép tính để đổi chỗ hai số cho nhau. Khi làm xong tất cả các dòng, bấm nút OK để kiểm tra kết quả. Nếu có dòng nào chưa đúng, biểu tượng dấu chéo sẽ hiện ra ở dòng đó. Bé hãy sửa lại chỗ sai rồi bấm nút OK lần nữa nhé."}
+{"i": 259, "t": "Bé hãy tạo các cặp số có tổng bằng 10 nhé. Chọn một số trong danh sách, sau đó bấm vào ô trống của phép tính để đặt số vừa chọn vào đó."}
+{"i": 260, "t": "Bé hãy tạo các ô chữ nổi Braille tương ứng với các chữ cái trên dải băng nhé. Nếu cần trợ giúp, bé có thể xem bảng chữ nổi bằng cách bấm vào biểu tượng ô chữ nổi Braille màu xanh dương."}
+{"i": 261, "t": "Biểu diễn phân số"}
+{"i": 262, "t": "Tự tay vẽ bức tranh của riêng bé."}
+{"i": 263, "t": "Dấu chéo: xóa sạch nội dung một ô trên bản đồ"}
+{"i": 264, "t": "Ctrl + A: chọn toàn bộ văn bản"}
+{"i": 265, "t": "Ctrl + C: sao chép đoạn văn bản đã chọn"}
+{"i": 266, "t": "Ctrl + D: xóa đoạn văn bản đã chọn"}
+{"i": 267, "t": "Ctrl + N, phím Delete hoặc Backspace: tạo bức tranh mới"}
+{"i": 268, "t": "Ctrl + O: mở một bức tranh"}
+{"i": 269, "t": "Ctrl + S: lưu bức tranh"}
+{"i": 270, "t": "Ctrl + Shift + Z: làm lại"}
+{"i": 271, "t": "Ctrl + V: dán đoạn văn bản đã sao chép hoặc cắt"}
+{"i": 272, "t": "Ctrl + X: cắt đoạn văn bản đã chọn"}
+{"i": 273, "t": "Ctrl + Y: làm lại thao tác vừa hủy"}
+{"i": 274, "t": "Ctrl + Z: hoàn tác"}
+{"i": 275, "t": "Ctrl + Z: hoàn tác thao tác vừa làm"}
+{"i": 276, "t": "Ctrl+B: Hiện hoặc ẩn thanh điều khiển"}
+{"i": 277, "t": "Ctrl+F: Bật hoặc tắt chế độ toàn màn hình"}
+{"i": 278, "t": "Ctrl+S: Hiện hoặc ẩn thanh danh mục trò chơi"}
+{"i": 279, "t": "Kiến thức văn hóa."}
+{"i": 280, "t": "Phím D hoặc mũi tên phải: tăng tốc độ"}
+{"i": 281, "t": "Mốc thời gian của các phương tiện giao thông được tham khảo từ &lt;https://www.wikipedia.org&gt;."}
+{"i": 282, "t": "Hệ đếm thập phân."}
+{"i": 283, "t": "Bé hãy tách các số trong phép cộng để tạo thành những cặp số có tổng bằng 10 ở trong mỗi dấu ngoặc đơn nhé. Chọn một số trong danh sách, rồi bấm vào một ô trống của phép tính để đưa số đó vào."}
+{"i": 284, "t": "Phím Delete hoặc Backspace: xóa đồ vật đang chọn khỏi khung trả lời"}
+{"i": 285, "t": "Phím Delete: xóa nốt nhạc đang chọn hoặc xóa tất cả"}
+{"i": 286, "t": "Phím Delete: xóa lệnh đang chọn khỏi vùng chính / vùng thủ tục / vùng vòng lặp"}
+{"i": 287, "t": "Phím Delete: đặt lại câu trả lời của bé"}
+{"i": 288, "t": "Mô tả vị trí tương đối của một đồ vật."}
+{"i": 289, "t": "Nhận biết bàn tay trong hình là tay phải hay tay trái."}
+{"i": 290, "t": "Giúp bé hiểu thêm về sự phong phú của âm nhạc trên khắp thế giới."}
+{"i": 291, "t": "Giúp bé nắm vững vị trí nốt nhạc trên khuông và tên gọi các nốt, làm bước đệm cho trò chơi 'Đánh đàn dương cầm' và 'Soạn nhạc dương cầm'."}
+{"i": 292, "t": "Giúp bé làm quen với việc sáng tác nhạc và thêm yêu thích chơi nhạc trên phím đàn dương cầm. Trò chơi này giới thiệu nhiều kiến thức âm nhạc cơ bản, nhưng thế giới sáng tác nhạc vẫn còn rất nhiều điều thú vị để khám phá. Nếu bé yêu thích trò chơi này và muốn thử sức với công cụ chuyên sâu hơn, hãy thử tải Minuet (https://minuet.kde.org/) – phần mềm mã nguồn mở dạy âm nhạc, hoặc MuseScore (https://musescore.org) – công cụ viết bản nhạc mã nguồn mở nhé."}
+{"i": 293, "t": "Rèn luyện khả năng phán đoán trước và tưởng tượng không gian."}
+{"i": 294, "t": "Rèn luyện khả năng phán đoán trước và tư duy chiến thuật."}
+{"i": 295, "t": "Rèn luyện khả năng phán đoán trước, tư duy chiến thuật và tưởng tượng không gian."}
+{"i": 296, "t": "Rèn luyện kỹ năng phối hợp vận động khéo léo."}
+{"i": 297, "t": "Rèn luyện khả năng quan sát và tưởng tượng không gian."}
+{"i": 298, "t": "Rèn luyện tư duy suy luận, phân biệt màu sắc và ghi nhớ vị trí."}
+{"i": 299, "t": "Rèn luyện khả năng quan sát các chi tiết nhỏ."}
+{"i": 300, "t": "Rèn luyện khả năng định hướng không gian, ghi nhớ vị trí và xếp lại theo mẫu."}
+{"i": 301, "t": "Rèn luyện tư duy chiến thuật, kỹ năng đếm và làm phép trừ."}
+{"i": 302, "t": "Rèn luyện kỹ năng quan sát, đọc sơ đồ bản đồ và làm theo chỉ dẫn đường đi."}
+{"i": 303, "t": "Rèn luyện tư duy suy luận (kết nối dữ kiện, suy diễn) và định hướng không gian kết hợp với tính toán."}
+{"i": 304, "t": "Rèn luyện kỹ năng tư duy suy luận (kết nối dữ kiện, suy diễn) và định hướng không gian."}
+{"i": 305, "t": "Rèn luyện khả năng định hướng không gian và tìm đường đi."}
+{"i": 306, "t": "Rèn luyện khả năng định hướng không gian, tìm đường đi và trí nhớ hình ảnh."}
+{"i": 307, "t": "Rèn luyện tư duy chiến thuật và khả năng định hướng không gian."}
+{"i": 308, "t": "Rèn luyện kỹ năng tư duy chiến thuật."}
+{"i": 309, "t": "Rèn luyện tư duy chiến thuật."}
+{"i": 310, "t": "Rèn luyện tư duy chiến thuật, tập phân biệt màu sắc và ghi nhớ vị trí tương đối."}
+{"i": 311, "t": "Rèn luyện kỹ năng chiến thuật của bé."}
+{"i": 312, "t": "Mạch điện số"}
+{"i": 313, "t": "Các phím số từ 1 đến 7: các phím đàn trắng"}
+{"i": 314, "t": "Các phím số từ 1 đến 6: chọn hoặc bỏ chọn các chấm tương ứng"}
+{"i": 315, "t": "Các phím số: nhập một số"}
+{"i": 316, "t": "Các phím số: nhập các chữ số"}
+{"i": 317, "t": "Các phím số: nhập câu trả lời cho mục đang chọn"}
+{"i": 318, "t": "Các phím số: chọn một màu"}
+{"i": 319, "t": "Các phím số: nhập chữ số Ả Rập"}
+{"i": 320, "t": "Các phím số: nhập câu trả lời của bé"}
+{"i": 321, "t": "Khám phá và luyện chơi cờ vua."}
+{"i": 322, "t": "Khám phá các đường cong hoa văn thước xoay và dùng chúng làm công cụ vẽ tranh kỹ thuật số."}
+{"i": 323, "t": "Khám phá cách pha trộn màu ánh sáng."}
+{"i": 324, "t": "Khám phá cách pha trộn màu vẽ."}
+{"i": 325, "t": "Khám phá mã Morse quốc tế"}
+{"i": 326, "t": "Khám phá hệ chữ nổi Braille"}
+{"i": 327, "t": "Khám phá bàn phím."}
+{"i": 328, "t": "Phân biệt bàn tay phải và bàn tay trái từ nhiều góc nhìn khác nhau. Nhận thức không gian."}
+{"i": 329, "t": "Phép chia"}
+{"i": 330, "t": "Trò chơi lật thẻ nhớ phép chia"}
+{"i": 331, "t": "Trò chơi lật thẻ nhớ phép chia cùng Tux"}
+{"i": 332, "t": "Phép chia các số"}
+{"i": 333, "t": "Phép chia các số nhỏ."}
+{"i": 334, "t": "Phép chia."}
+{"i": 335, "t": "Bấm chuột một lần vào vùng giữa màn hình sẽ hiện ra một dấu mốc ngay tại vị trí vừa bấm."}
+{"i": 336, "t": "Cánh cửa: Đặt vị trí cánh cửa"}
+{"i": 337, "t": "Bé hãy bấm đúp chuột hoặc chạm hai lần liên tiếp vào một bên khung thành để sút bóng nhé. Bé có thể bấm đúp bằng nút chuột trái, phải hoặc giữa đều được. Nếu bé bấm không đủ nhanh, bạn Tux sẽ bắt được bóng đấy. Khi đó, bé hãy bấm vào trái banh để đặt bóng về lại vị trí ban đầu nhé."}
+{"i": 338, "t": "Bấm đúp chuột hoặc chạm hai lần liên tiếp vào một góc khung thành để ghi bàn."}
+{"i": 339, "t": "Chạm hai lần hoặc bấm đúp chuột"}
+{"i": 340, "t": "Bé hãy chạm hai lần hoặc bấm đúp chuột vào các ô gạch để làm chúng biến mất nhé."}
+{"i": 341, "t": "Bé hãy chạm hai lần hoặc bấm đúp chuột để xóa các ô che phủ và khám phá bức tranh ẩn bên dưới nhé."}
+{"i": 342, "t": "Phím mũi tên xuống: chọn đồ vật trước đó"}
+{"i": 343, "t": "Phím mũi tên xuống: quay ngược lại"}
+{"i": 344, "t": "Kéo và thả từng hình vào đúng ô phía trên tên gọi của nó."}
+{"i": 345, "t": "Kéo và thả các quả cân để giữ cân thăng bằng và tính khối lượng."}
+{"i": 346, "t": "Kéo và thả các quả cân để giữ cho cân thăng bằng."}
+{"i": 347, "t": "Kéo và thả các bức tranh để sắp xếp thành câu chuyện đúng trình tự."}
+{"i": 348, "t": "Kéo và thả các mảnh ghép để khôi phục lại những bức tranh gốc."}
+{"i": 349, "t": "Kéo và thả các hình vào đúng bóng tương ứng của chúng."}
+{"i": 350, "t": "Bé hãy kéo và thả từng chiếc đĩa trên cùng một, từ cột này sang cột khác, để xếp lại tòa tháp ở bên trái sang chiếc cọc ở bên phải nhé. Các đĩa có thể di chuyển qua lại tự do trên các cọc nhưng phải tuân theo hai quy tắc: mỗi lần chỉ được di chuyển một đĩa, và không bao giờ được đặt đĩa lớn đè lên đĩa nhỏ hơn."}
+{"i": 351, "t": "Bé hãy kéo và thả từng chiếc đĩa trên cùng một, từ cột này sang cột khác, để xếp lại tòa tháp giống mẫu bên phải sang chiếc cọc trống nhé."}
+{"i": 352, "t": "Kéo và thả các hình để ghép đôi tương ứng với nhau."}
+{"i": 353, "t": "Kéo và thả các mảnh bản đồ vào đúng vị trí để hoàn thành bản đồ."}
+{"i": 354, "t": "Kéo và thả các vùng lãnh thổ vào đúng vị trí để hoàn thành bản đồ."}
+{"i": 355, "t": "Kéo và thả các hình vào đúng vị trí tương ứng của chúng."}
+{"i": 356, "t": "Bé hãy kéo từng hình ảnh ở khung bên cạnh thả vào đúng tên gọi tương ứng trong khung chính, sau đó bấm nút OK để kiểm tra câu trả lời nhé."}

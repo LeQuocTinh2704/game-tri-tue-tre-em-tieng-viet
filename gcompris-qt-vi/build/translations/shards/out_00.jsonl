@@ -1,0 +1,197 @@
+{"i": 0, "t": "1 người chơi"}
+{"i": 1, "t": "12 giờ"}
+{"i": 2, "t": "2 người chơi"}
+{"i": 3, "t": "24 giờ"}
+{"i": 4, "t": "Quản trị"}
+{"i": 5, "t": "Tất cả các từ"}
+{"i": 6, "t": "Chữ số Ả Rập"}
+{"i": 7, "t": "Chữ số Ả Rập"}
+{"i": 8, "t": "Chế độ đánh giá"}
+{"i": 9, "t": "Tự động"}
+{"i": 10, "t": "Có sẵn"}
+{"i": 11, "t": "Có sẵn"}
+{"i": 12, "t": "Chọn số người chơi"}
+{"i": 13, "t": "Màu sắc"}
+{"i": 14, "t": "Khó"}
+{"i": 15, "t": "Cách hiển thị chữ số"}
+{"i": 16, "t": "Khám phá nhóm phân loại bằng cách gom các đồ vật cùng loại lại với nhau"}
+{"i": 17, "t": "Hiển thị các nốt nhạc có màu."}
+{"i": 18, "t": "Hiển thị các nốt nhạc không màu."}
+{"i": 19, "t": "Hiển thị bộ đếm"}
+{"i": 20, "t": "Hiển thị hình ảnh cần tìm làm gợi ý"}
+{"i": 21, "t": "Chấm tròn"}
+{"i": 22, "t": "Dễ"}
+{"i": 23, "t": "Bật giọng đọc"}
+{"i": 24, "t": "Ngón tay"}
+{"i": 25, "t": "Chế độ tự do"}
+{"i": 26, "t": "Chuyển sang màn tiếp theo"}
+{"i": 27, "t": "Làm nổi bật điểm tiếp theo"}
+{"i": 28, "t": "Chế độ học tập"}
+{"i": 29, "t": "Tải các màn đã lưu"}
+{"i": 30, "t": "Chữ thường"}
+{"i": 31, "t": "Thủ công"}
+{"i": 32, "t": "Trung bình"}
+{"i": 33, "t": "Chữ hoa và chữ thường"}
+{"i": 34, "t": "Chưa chọn"}
+{"i": 35, "t": "Số lần hoàn tác: %1"}
+{"i": 36, "t": "Nút OK"}
+{"i": 37, "t": "Chỉ 5 từ"}
+{"i": 38, "t": "Phát âm chữ cái khi gõ phím"}
+{"i": 39, "t": "Gom tất cả các đồ vật thuộc cùng một nhóm (có tính điểm)"}
+{"i": 40, "t": "Gom tất cả các đồ vật thuộc cùng một nhóm (không tính điểm)"}
+{"i": 41, "t": "Chữ số La Mã"}
+{"i": 42, "t": "Chọn cách hiển thị quân đô-mi-nô"}
+{"i": 43, "t": "Chọn hệ thống giờ đồng hồ"}
+{"i": 44, "t": "Chọn kiểu chữ (hoa/thường) cho các chữ cái cần tìm"}
+{"i": 45, "t": "Chọn độ khó"}
+{"i": 46, "t": "Chọn bộ màn chơi"}
+{"i": 47, "t": "Chọn ngôn ngữ"}
+{"i": 48, "t": "Chọn chế độ chơi"}
+{"i": 49, "t": "Đã chọn"}
+{"i": 50, "t": "Hình dạng"}
+{"i": 51, "t": "Đọc to từ cần tìm (nếu có) khi còn lại ba lượt đoán"}
+{"i": 52, "t": "Tốc độ"}
+{"i": 53, "t": "Bắt đầu trò chơi để mở trình chỉnh sửa"}
+{"i": 54, "t": "Bắt đầu trò chơi để tải các màn của bé"}
+{"i": 55, "t": "Mở trình chỉnh sửa"}
+{"i": 56, "t": "Chế độ hướng dẫn"}
+{"i": 57, "t": "Chữ hoa"}
+{"i": 58, "t": "Chế độ chỉ dùng chữ hoa"}
+{"i": 59, "t": "Người dùng"}
+{"i": 60, "t": "Xác nhận câu trả lời"}
+{"i": 61, "t": "Cảnh báo: đặt số lần hoàn tác quá cao có thể làm ứng dụng bị đóng đột ngột nếu thiết bị không có đủ bộ nhớ."}
+{"i": 62, "t": "&lt;, &gt; hoặc =: nhập dấu tương ứng"}
+{"i": 63, "t": "Phím +: tăng góc bánh lái lặn"}
+{"i": 64, "t": "Phím -: giảm góc bánh lái lặn"}
+{"i": 65, "t": "1, 2 hoặc 3 ngôi sao đỏ - từ 7 tuổi trở lên"}
+{"i": 66, "t": "1, 2 hoặc 3 ngôi sao vàng - từ 2 đến 6 tuổi"}
+{"i": 67, "t": "<b>Bể dằn nước</b>"}
+{"i": 68, "t": "<b>Bánh lái lặn</b>"}
+{"i": 69, "t": "<b>Động cơ</b>"}
+{"i": 70, "t": "<b>Điều khiển bằng bàn phím:</b>"}
+{"i": 71, "t": "<b>Điều khiển bằng bàn phím:</b>"}
+{"i": 72, "t": "<b>Phím tắt bàn phím:</b>"}
+{"i": 73, "t": "Một số thập phân được hiển thị trên màn hình. Bé hãy kéo mũi tên để chọn một phần của thanh đơn vị, rồi kéo phần đã chọn vào khung trống. Lặp lại các bước này cho đến khi số lượng thanh thả vào khớp với số thập phân đề bài. Sau đó bấm nút OK để kiểm tra kết quả nhé."}
+{"i": 74, "t": "Một chữ số được hiển thị trên màn hình. Bé hãy tô đầy số hình tròn tương ứng với chữ số đó rồi xác nhận câu trả lời nhé."}
+{"i": 75, "t": "Một phép chia được hiển thị trên màn hình. Bé hãy tính nhẩm thật nhanh kết quả rồi dùng bàn phím máy tính hoặc bàn phím trên màn hình để nhập số. Bé phải thật nhanh tay trả lời trước khi các chú chim cánh cụt trên khinh khí cầu đáp xuống đất nhé!"}
+{"i": 76, "t": "Một cây gia phả hiện ra cùng với hướng dẫn.\nCác vòng tròn được nối với nhau bằng các đường kẻ để thể hiện mối quan hệ họ hàng. Các cặp vợ chồng được đánh dấu bằng hình chiếc nhẫn trên đường nối.\nBé hãy bấm vào cặp thành viên trong gia đình có mối quan hệ theo yêu cầu nhé."}
+{"i": 77, "t": "Một cây gia phả hiện ra trên màn hình.\nCác vòng tròn được nối với nhau bằng các đường kẻ để thể hiện mối quan hệ họ hàng. Các cặp vợ chồng được đánh dấu bằng hình chiếc nhẫn trên đường nối.\nBé là người ở trong vòng tròn màu trắng. Hãy chọn cách gọi đúng dành cho người ở trong vòng tròn màu cam nhé.\n"}
+{"i": 78, "t": "Hoạt động trả lời các câu hỏi trắc nghiệm nhiều lựa chọn."}
+{"i": 79, "t": "Bấm chuột trái vào chú cá để đưa cá về ao. Bấm chuột phải vào chú khỉ để đưa khỉ lên cây. Nếu bé bấm nhầm nút chuột, màn hình sẽ hiện thông báo nhắc bé."}
+{"i": 80, "t": "Một chữ cái được hiển thị trên lá cờ gắn sau máy bay. Bé hãy chọn tất cả các từ trong danh sách có chứa chữ cái đó rồi bấm nút OK nhé."}
+{"i": 81, "t": "Máy sẽ đọc to một chữ cái. Bé hãy chạm vào chữ cái tương ứng ở khung chính nhé. Bé có thể nghe đọc lại bằng cách chạm vào biểu tượng cái miệng."}
+{"i": 82, "t": "Một phép nhân được hiển thị trên màn hình. Bé hãy tính nhẩm thật nhanh kết quả rồi dùng bàn phím máy tính hoặc bàn phím trên màn hình để nhập tích hai số. Bé phải thật nhanh tay trả lời trước khi các chú chim cánh cụt trên khinh khí cầu đáp xuống đất nhé!"}
+{"i": 83, "t": "Phím A hoặc mũi tên trái: giảm tốc độ"}
+{"i": 84, "t": "Một bức tranh hiện ra ở khung chính cùng một từ còn thiếu chữ cái bên dưới. Bé hãy bấm vào chữ cái còn thiếu để hoàn thành từ, hoặc gõ chữ cái đó trên bàn phím nhé."}
+{"i": 85, "t": "Đề bài yêu cầu một số lượng nhất định. Bé hãy kéo mũi tên để chọn một số trái cam, rồi kéo chỗ cam đã chọn vào khung trống. Lặp lại các bước này cho đến khi tổng số cam thả vào đúng bằng số lượng yêu cầu. Sau đó bấm nút OK để kiểm tra kết quả nhé."}
+{"i": 86, "t": "Một hình được chia thành các phần bằng nhau hiện ra trên màn hình. Bé hãy chọn đúng số phần để biểu diễn phân số đã cho nhé."}
+{"i": 87, "t": "Trò chơi đơn giản giúp bé làm quen với bàn phím."}
+{"i": 88, "t": "Trò chơi giải đố trượt khối"}
+{"i": 89, "t": "Một phép trừ được hiển thị trên màn hình. Bé hãy tính kết quả, tô đầy số hình tròn tương ứng rồi xác nhận câu trả lời nhé."}
+{"i": 90, "t": "Một phép trừ được hiển thị trên màn hình. Bé hãy tính nhẩm thật nhanh kết quả rồi dùng bàn phím máy tính hoặc bàn phím trên màn hình để nhập số. Bé phải thật nhanh tay trả lời trước khi các chú chim cánh cụt trên khinh khí cầu đáp xuống đất nhé!"}
+{"i": 91, "t": "Một phép trừ hai số thập phân được hiển thị trên màn hình. Số thứ nhất của phép trừ được biểu diễn bằng các thanh. Mỗi thanh ứng với một đơn vị, và mỗi ô vuông nhỏ trong thanh ứng với một phần mười đơn vị đó. Bé hãy bấm vào các ô vuông để bớt đi số thứ hai và thể hiện kết quả của phép tính nhé."}
+{"i": 92, "t": "Một đoàn tàu hiện ra trong vài giây. Bé hãy xếp lại đúng đoàn tàu đó ở phía trên màn hình bằng cách kéo các toa tàu và đầu máy phù hợp lên nhé. Muốn bỏ một toa ra khỏi khung trả lời, bé chỉ cần kéo nó xuống dưới."}
+{"i": 93, "t": "Một từ được viết trên bảng. Một danh sách các từ xếp theo hàng ngang sẽ hiện ra rồi biến mất. Từ trên bảng có xuất hiện trong danh sách đó không hả bé?"}
+{"i": 94, "t": "Một từ được viết trên bảng. Một danh sách các từ xếp theo cột dọc sẽ hiện ra rồi biến mất. Từ trên bảng có xuất hiện trong danh sách đó không hả bé?"}
+{"i": 95, "t": "Biết đếm số."}
+{"i": 96, "t": "Khả năng phân biệt màu sắc, hình dạng khác nhau và nhận biết vị trí."}
+{"i": 97, "t": "Trò chơi lật thẻ nhớ phép cộng và phép trừ"}
+{"i": 98, "t": "Trò chơi lật thẻ nhớ phép cộng và phép trừ cùng Tux"}
+{"i": 99, "t": "Phép cộng và phép trừ."}
+{"i": 100, "t": "Trò chơi lật thẻ nhớ phép cộng"}
+{"i": 101, "t": "Trò chơi lật thẻ nhớ phép cộng cùng Tux"}
+{"i": 102, "t": "Phép cộng các số"}
+{"i": 103, "t": "Bảng cộng."}
+{"i": 104, "t": "Phép cộng số thập phân"}
+{"i": 105, "t": "Phép cộng, trừ, nhân, chia."}
+{"i": 106, "t": "Phép cộng."}
+{"i": 107, "t": "Màu sắc nâng cao"}
+{"i": 108, "t": "Sau khi thu thập được cục vàng, bé hãy lăn con lăn chuột hoặc chụm hai ngón tay để thu nhỏ màn hình lại. Khi thu nhỏ hết cỡ, một ánh lấp lánh khác sẽ xuất hiện chỉ chỗ cục vàng tiếp theo. Hãy thu thập đủ số vàng để hoàn thành màn chơi nhé."}
+{"i": 109, "t": "Xếp bốn quân thẳng hàng (đấu với Tux)"}
+{"i": 110, "t": "Xếp bốn quân thẳng hàng (chơi cùng bạn)"}
+{"i": 111, "t": "Trò chơi lật thẻ nhớ bốn phép tính"}
+{"i": 112, "t": "Trò chơi lật thẻ nhớ bốn phép tính cùng Tux"}
+{"i": 113, "t": "Tất cả các công cụ (trừ công cụ xóa) đều bật/tắt vật tương ứng trên ô được bấm: bé có thể đặt một vật bằng cách bấm vào ô trống, và bấm lại vào chính ô đó bằng cùng công cụ để gỡ vật đó ra."}
+{"i": 114, "t": "Thứ tự bảng chữ cái"}
+{"i": 115, "t": "Một phép cộng được hiển thị trên màn hình. Bé hãy tính kết quả, tô đầy số hình tròn tương ứng rồi xác nhận câu trả lời nhé."}
+{"i": 116, "t": "Một phép cộng được hiển thị trên màn hình. Bé hãy tính nhẩm thật nhanh kết quả rồi dùng bàn phím máy tính hoặc bàn phím trên màn hình để nhập số. Bé phải thật nhanh tay trả lời trước khi các chú chim cánh cụt trên khinh khí cầu đáp xuống đất nhé!"}
+{"i": 117, "t": "Một phép cộng hai số thập phân được hiển thị trên màn hình. Bé hãy kéo mũi tên để chọn một phần của thanh đơn vị, rồi kéo phần đã chọn vào khung trống. Lặp lại các bước này cho đến khi số lượng thanh thả vào khớp với kết quả phép cộng, sau đó bấm nút OK để kiểm tra câu trả lời nhé."}
+{"i": 118, "t": "Mạch điện tương tự"}
+{"i": 119, "t": "Trả lời các câu hỏi do thầy cô gửi."}
+{"i": 120, "t": "Tính toán trước nước đi để buộc đối phương phải đặt bóng vào lỗ cuối cùng."}
+{"i": 121, "t": "Sắp xếp các sự kiện đã cho theo đúng trình tự thời gian."}
+{"i": 122, "t": "Sắp xếp các chữ cái đã cho theo thứ tự bảng chữ cái xuôi hoặc ngược như yêu cầu."}
+{"i": 123, "t": "Sắp xếp các số đã cho theo thứ tự tăng dần hoặc giảm dần như yêu cầu."}
+{"i": 124, "t": "Sắp xếp các từ đã cho để tạo thành một câu có nghĩa."}
+{"i": 125, "t": "Bé hãy sắp xếp các bức tranh để tạo thành một câu chuyện mạch lạc nhé. Kéo các tranh từ thanh bên cạnh vào các chấm tròn tương ứng, sau đó bấm nút OK để kiểm tra câu trả lời."}
+{"i": 126, "t": "Mũi tên - Hiển thị màn chơi hiện tại. Bấm vào để chọn màn chơi khác"}
+{"i": 127, "t": "Các phím mũi tên: điều hướng"}
+{"i": 128, "t": "Các phím mũi tên: di chuyển một mảnh ghép vào ô trống."}
+{"i": 129, "t": "Các phím mũi tên: di chuyển máy bay trực thăng"}
+{"i": 130, "t": "Các phím mũi tên: di chuyển đồ vật đang chọn"}
+{"i": 131, "t": "Các phím mũi tên: di chuyển"}
+{"i": 132, "t": "Các phím mũi tên: di chuyển trong lưới ô"}
+{"i": 133, "t": "Các phím mũi tên: di chuyển trong khung mẫu và khung trả lời"}
+{"i": 134, "t": "Các phím mũi tên: di chuyển bên trong một vùng"}
+{"i": 135, "t": "Các phím mũi tên: di chuyển giữa các con số và dấu phép tính"}
+{"i": 136, "t": "Các phím mũi tên: di chuyển trong văn bản"}
+{"i": 137, "t": "Các phím mũi tên: di chuyển qua các câu trả lời"}
+{"i": 138, "t": "Ghép hình"}
+{"i": 139, "t": "Xác định từ loại được yêu cầu cho các từ tương ứng."}
+{"i": 140, "t": "Xác định các từ loại được yêu cầu cho các từ tương ứng."}
+{"i": 141, "t": "Liên hệ cách viết số thập phân với hình biểu diễn tương ứng."}
+{"i": 142, "t": "Ở các màn cao hơn, chế độ chạy nhanh sẽ tự động bật. Nếu bé muốn dùng tính năng này ở các màn đầu hoặc muốn tắt đi ở các màn nâng cao, hãy chạm vào biểu tượng \"chân trần / giày thể thao\" ở góc trên bên trái màn hình để bật hoặc tắt chế độ chạy nhanh nhé."}
+{"i": 143, "t": "Ở những màn đầu tiên, Tux thong thả đi từng bước một trong mê cung mỗi khi bé bấm di chuyển."}
+{"i": 144, "t": "Trò chơi lật thẻ nhớ âm thanh"}
+{"i": 145, "t": "Trò chơi lật thẻ nhớ âm thanh cùng Tux"}
+{"i": 146, "t": "Phím Backspace hoặc Delete: hủy phép tính vừa làm"}
+{"i": 147, "t": "Phím Backspace hoặc Delete: xóa hình cuối cùng khỏi dải hoa văn"}
+{"i": 148, "t": "Phím Backspace hoặc Delete: hoàn tác"}
+{"i": 149, "t": "Phím Backspace: xóa chữ số cuối cùng"}
+{"i": 150, "t": "Phím Backspace: xóa chữ số cuối cùng trong câu trả lời của bé"}
+{"i": 151, "t": "Phím Backspace: xóa một số"}
+{"i": 152, "t": "Phím Backspace: chọn từ trước đó"}
+{"i": 153, "t": "Phím Backspace: hoàn tác"}
+{"i": 154, "t": "Hộp thăng bằng"}
+{"i": 155, "t": "Giữ cân thăng bằng"}
+{"i": 156, "t": "Cân thăng bằng với Hệ đo lường Quốc tế"}
+{"i": 157, "t": "Cân thăng bằng với hệ đo lường Anh - Mỹ"}
+{"i": 158, "t": "Viên bi: đặt vị trí xuất phát cho viên bi"}
+{"i": 159, "t": "Trò chơi đặt bóng vào lỗ (đấu với Tux)"}
+{"i": 160, "t": "Trò chơi đặt bóng vào lỗ (chơi cùng bạn)"}
+{"i": 161, "t": "Đếm số cơ bản."}
+{"i": 162, "t": "Kiến thức cơ bản về lịch."}
+{"i": 163, "t": "Biết tính toán bằng các phép cộng, trừ, nhân và chia."}
+{"i": 164, "t": "Bóng đèn nhị phân"}
+{"i": 165, "t": "Bảng chữ nổi Braille."}
+{"i": 166, "t": "Vui học chữ nổi Braille"}
+{"i": 167, "t": "Ý tưởng làm mượt nét cọ từ:"}
+{"i": 168, "t": "Phát triển tư duy phân loại khái niệm và mở rộng hiểu biết."}
+{"i": 169, "t": "Xây lại đúng theo mẫu"}
+{"i": 170, "t": "Tính xem có bao nhiêu ngôi sao bên dưới chiếc nón ảo thuật."}
+{"i": 171, "t": "Tính toán để tìm ra số 24."}
+{"i": 172, "t": "Tính nhanh bằng cách ghép tròn 10"}
+{"i": 173, "t": "Xem lịch"}
+{"i": 174, "t": "Biết đếm số."}
+{"i": 175, "t": "Biết nhận mặt chữ cái."}
+{"i": 176, "t": "Biết kéo thả đồ vật bằng chuột hoặc màn hình cảm ứng."}
+{"i": 177, "t": "Biết di chuyển chuột hoặc dùng màn hình cảm ứng và bấm đúng vị trí."}
+{"i": 178, "t": "Biết di chuyển chuột và bấm chính xác vào các điểm."}
+{"i": 179, "t": "Biết di chuyển chuột, đọc số và đếm đến 15 cho màn đầu tiên."}
+{"i": 180, "t": "Biết đọc hướng dẫn và suy nghĩ hợp lý để tìm đường đi."}
+{"i": 181, "t": "Biết đếm số chấm trên quân đô-mi-nô."}
+{"i": 182, "t": "Biết đọc."}
+{"i": 183, "t": "Ăn hết các quân cờ của đối phương trước khi đối phương ăn hết quân của bé."}
+{"i": 184, "t": "Việc ăn hạt chỉ diễn ra khi hạt cuối cùng người chơi rải trong lượt đó làm cho một ô nhà của đối phương có đúng hai hoặc ba hạt. Khi đó, người chơi sẽ ăn hết số hạt trong ô nhà này, và có thể ăn thêm nữa: nếu hạt kế cuối cũng làm cho ô nhà trước đó của đối phương có đúng hai hoặc ba hạt thì số hạt đó cũng được ăn luôn, cứ tiếp tục lùi lại như vậy cho đến khi gặp một ô không có hai hoặc ba hạt, hoặc không thuộc về đối phương. Các hạt ăn được sẽ bỏ vào kho điểm của người chơi. Tuy nhiên, nếu một nước đi ăn sạch toàn bộ hạt của đối phương khiến đối phương không còn hạt để chơi tiếp, thì nước đó không được ăn hạt và toàn bộ hạt vẫn để nguyên trên bàn cờ."}
+{"i": 185, "t": "Trò chơi lật thẻ nhớ ghép chữ hoa và chữ thường"}
+{"i": 186, "t": "Trò chơi lật thẻ nhớ ghép chữ hoa và chữ thường cùng Tux"}
+{"i": 187, "t": "Bé hãy bắt tất cả những chú cá đang bơi bằng cách bấm chuột hoặc chạm ngón tay vào chúng nhé."}
+{"i": 188, "t": "Bé hãy bắt tất cả những chú cá đang bơi trước khi chúng bơi ra khỏi bể nhé."}
+{"i": 189, "t": "Bé hãy điều khiển trực thăng bay đi bắt các chữ cái trong bảng chữ cái nhé. Nếu dùng bàn phím, hãy bấm các phím mũi tên để lái trực thăng. Nếu dùng chuột hoặc màn hình cảm ứng, bé chỉ cần bấm hoặc chạm vào vị trí muốn bay tới. Để biết chữ cái tiếp theo cần bắt, bé có thể tự ghi nhớ hoặc nhìn vào góc dưới bên phải màn hình."}
+{"i": 190, "t": "Bé hãy bắt những đám mây theo thứ tự số tăng dần nhé. Nếu dùng bàn phím, hãy bấm các phím mũi tên để lái trực thăng. Nếu dùng chuột hoặc màn hình cảm ứng, bé chỉ cần bấm hoặc chạm vào vị trí muốn bay tới. Để biết con số tiếp theo cần bắt, bé có thể tự ghi nhớ hoặc nhìn vào số ở góc dưới bên phải màn hình."}
+{"i": 191, "t": "Phân loại theo nhóm"}
+{"i": 192, "t": "Phân loại các đồ vật vào hai nhóm đúng và không đúng."}
+{"i": 193, "t": "Bé hãy pha màu ánh sáng bằng cách kéo thanh trượt trên các đèn pin hoặc bấm vào nút + và -. Sau đó bấm nút OK để kiểm tra câu trả lời nhé."}
+{"i": 194, "t": "Bé hãy pha màu vẽ bằng cách kéo thanh trượt trên các tuýp màu hoặc bấm vào nút + và -. Sau đó bấm nút OK để kiểm tra câu trả lời nhé."}
+{"i": 195, "t": "Bé hãy quan sát tốc độ và hướng di chuyển của bia ngắm, rồi bấm vào bia để phóng phi tiêu nhé. Khi đã phóng hết phi tiêu, bé hãy tính tổng điểm của mình và nhập số điểm bằng bàn phím."}
+{"i": 196, "t": "Cờ đam gồm hai người chơi ngồi đối diện nhau qua bàn cờ. Một người cầm quân sẫm màu, người kia cầm quân sáng màu. Hai bên thay phiên nhau đi cờ và không được phép đi quân của đối phương. Mỗi nước đi là di chuyển một quân cờ theo đường chéo sang một ô trống kề bên. Nếu ô chéo kề bên có quân của đối phương và ô ngay phía sau nó đang trống, người chơi sẽ nhảy qua đầu quân đối phương để ăn quân đó (và lấy quân đó ra khỏi bàn cờ).\nTrò chơi chỉ sử dụng các ô sẫm màu trên bàn cờ. Quân cờ thường chỉ được tiến chéo vào ô trống. Luật bắt buộc phải ăn quân nếu có thể ăn. Người chơi nào hết quân trước hoặc bị vây kín không thể đi tiếp sẽ thua cuộc.\nKhi một quân cờ thường tiến đến hàng cuối cùng phía bên kia bàn cờ (hàng phong vua), nó sẽ được phong làm quân Vua (đánh dấu bằng cách chồng thêm một quân cờ lên trên) và có thêm khả năng đặc biệt như đi lùi về sau. Nếu trên đường chéo có quân đối phương có thể ăn được, quân Vua được phép di chuyển xa tùy ý dọc theo đường chéo đó và nhảy qua ăn quân đối phương từ bất kỳ khoảng cách nào rồi đáp xuống một ô trống bất kỳ ngay phía sau quân bị ăn."}

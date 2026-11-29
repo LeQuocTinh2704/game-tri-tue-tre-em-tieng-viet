@@ -1,0 +1,354 @@
+{
+  "total": 42,
+  "passed": 39,
+  "failed": 0,
+  "skipped": 3,
+  "per_apk": {
+    "shared": {
+      "PASS": 3,
+      "FAIL": 0,
+      "SKIP": 0
+    },
+    "tux": {
+      "PASS": 12,
+      "FAIL": 0,
+      "SKIP": 1
+    },
+    "ftm": {
+      "PASS": 14,
+      "FAIL": 0,
+      "SKIP": 1
+    },
+    "candy": {
+      "PASS": 10,
+      "FAIL": 0,
+      "SKIP": 1
+    }
+  },
+  "results": [
+    {
+      "check_id": "T1.PKG.05",
+      "apk_key": "shared",
+      "tier": 1,
+      "status": "PASS",
+      "message": "Zero excluded games or stray .idsig files in C:\\Users\\ADMIN\\.gemini\\antigravity\\scratch\\kids_games_vi"
+    },
+    {
+      "check_id": "T1.DOC.01",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "TUX_PAINT_INSPECTION.md present (13747 chars)"
+    },
+    {
+      "check_id": "T1.DOC.02",
+      "apk_key": "shared",
+      "tier": 1,
+      "status": "PASS",
+      "message": "VOICE_INVESTIGATION_REPORT.md present (19758 chars)"
+    },
+    {
+      "check_id": "T1.FTM.EXISTS",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "FeedTheMonster_v1.8.0_vi.apk (24,977,169 B)"
+    },
+    {
+      "check_id": "T1.FTM.PKG.01",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "zipalign OK (281 entries, 245 stored)"
+    },
+    {
+      "check_id": "T1.FTM.PKG.02",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "v1+v2+v3 verified, 1 signer (5d008cf7aec5...)",
+      "details": {
+        "rc": 0,
+        "verifies": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "num_signers": 1,
+        "cert_sha256": "5d008cf7aec583d7d477023b7ac4ddb41b4719fd05b4d6feb9313c031a145ec9"
+      }
+    },
+    {
+      "check_id": "T1.FTM.PKG.03",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "package=vn.kids.feedthemonster, targetSdk=33, activity=vn.kids.feedthemonster.MainActivity"
+    },
+    {
+      "check_id": "T1.FTM.01",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "web_root='assets/www/', json=assets/www/lang/vietnamese/ftm_vietnamese.json, 1 JS file(s), lang=['vietnamese']"
+    },
+    {
+      "check_id": "T1.TUX.EXISTS",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "TuxPaint_v0.9.35_vi.apk (88,143,596 B)"
+    },
+    {
+      "check_id": "T1.TUX.PKG.01",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "zipalign OK (5086 entries, 2994 stored)"
+    },
+    {
+      "check_id": "T1.TUX.PKG.02",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "v1+v2+v3 verified, 1 signer (5d008cf7aec5...)",
+      "details": {
+        "rc": 0,
+        "verifies": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "num_signers": 1,
+        "cert_sha256": "5d008cf7aec583d7d477023b7ac4ddb41b4719fd05b4d6feb9313c031a145ec9"
+      }
+    },
+    {
+      "check_id": "T1.TUX.01",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "org.tuxpaint, targetSdk=34, arm64-v8a, lang=vietnamese"
+    },
+    {
+      "check_id": "T1.TUX.CORE",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "tuxpaint.mo, vi.ttf, and 951 *_desc_vi.ogg present"
+    },
+    {
+      "check_id": "T1.CANDY.EXISTS",
+      "apk_key": "candy",
+      "tier": 1,
+      "status": "PASS",
+      "message": "CandyMemory_v1.7.0_vi.apk (7,005,076 B)"
+    },
+    {
+      "check_id": "CM-T1-01",
+      "apk_key": "candy",
+      "tier": 1,
+      "status": "PASS",
+      "message": "se.tube42.kidsmem.android, targetSdk=33, se.tube42.kidsmem.android.MainActivity, arm64-v8a"
+    },
+    {
+      "check_id": "CM-T1-02",
+      "apk_key": "candy",
+      "tier": 1,
+      "status": "PASS",
+      "message": "se.tube42.kidsmem.android.MainActivity has android:exported=true"
+    },
+    {
+      "check_id": "CM-T1-03",
+      "apk_key": "candy",
+      "tier": 1,
+      "status": "PASS",
+      "message": "zipalign OK (67 entries, 47 stored); v1+v2+v3 verified, 1 signer (5d008cf7aec5...)",
+      "details": {
+        "rc": 0,
+        "verifies": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "num_signers": 1,
+        "cert_sha256": "5d008cf7aec583d7d477023b7ac4ddb41b4719fd05b4d6feb9313c031a145ec9"
+      }
+    },
+    {
+      "check_id": "CM-T1-04",
+      "apk_key": "candy",
+      "tier": 1,
+      "status": "PASS",
+      "message": "Roboto-Regular.ttf + 15 baseline + 8 guidance .ogg(s)"
+    },
+    {
+      "check_id": "T2.FTM.01",
+      "apk_key": "ftm",
+      "tier": 2,
+      "status": "PASS",
+      "message": "0 remote URLs, 96 unique local MP3s (391 refs) resolved under 'assets/www/'"
+    },
+    {
+      "check_id": "T2.FTM.02",
+      "apk_key": "ftm",
+      "tier": 2,
+      "status": "PASS",
+      "message": "96 MP3s decoded cleanly (44100Hz mono) with 96 unique hashes"
+    },
+    {
+      "check_id": "T2.FTM.03",
+      "apk_key": "ftm",
+      "tier": 2,
+      "status": "PASS",
+      "message": "FeedbackTexts capitalized, 77 levels valid, L0 segments disjoint/unique, 100% NFC"
+    },
+    {
+      "check_id": "T2.FTM.04",
+      "apk_key": "ftm",
+      "tier": 2,
+      "status": "PASS",
+      "message": "NotoSans-Regular.ttf covers all 146 VN chars"
+    },
+    {
+      "check_id": "T2.TUX.01",
+      "apk_key": "tux",
+      "tier": 2,
+      "status": "PASS",
+      "message": "tuxpaint.cfg has single active lang=vietnamese and nolockfile=yes"
+    },
+    {
+      "check_id": "T2.TUX.02",
+      "apk_key": "tux",
+      "tier": 2,
+      "status": "PASS",
+      "message": "tuxpaint.mo (496 entries) valid Language:vi, UTF-8, NFC, child-friendly, safe printf"
+    },
+    {
+      "check_id": "T2.TUX.03",
+      "apk_key": "tux",
+      "tier": 2,
+      "status": "PASS",
+      "message": "default_font.ttf and locale/vi.ttf cover all 146 VN chars"
+    },
+    {
+      "check_id": "T2.TUX.04",
+      "apk_key": "tux",
+      "tier": 2,
+      "status": "PASS",
+      "message": "0 foreign _desc_*.ogg, 951 *_desc_vi.ogg paired, 953 .txt NFC clean"
+    },
+    {
+      "check_id": "T2.TUX.05",
+      "apk_key": "tux",
+      "tier": 2,
+      "status": "PASS",
+      "message": "All 951 *_desc_vi.ogg are ZIP_STORED, 44100Hz mono, ffmpeg-verified"
+    },
+    {
+      "check_id": "CM-T2-01",
+      "apk_key": "candy",
+      "tier": 2,
+      "status": "PASS",
+      "message": "Roboto-Regular.ttf covers all 146 VN chars"
+    },
+    {
+      "check_id": "CM-T2-02",
+      "apk_key": "candy",
+      "tier": 2,
+      "status": "PASS",
+      "message": "All 23 .ogg files (15 baseline + 8 guidance: ['guide_almost.ogg', 'guide_intro.ogg', 'guide_mismatch0.ogg', 'guide_mismatch1.ogg', 'guide_tier_hard.ogg', 'guide_tier_normal.ogg', 'guide_win0.ogg', 'guide_win1.ogg']) valid 44100Hz mono"
+    },
+    {
+      "check_id": "FTM-T3-01",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "Resolved web_root='assets/www/' with index.html and single locale ['vietnamese']"
+    },
+    {
+      "check_id": "FTM-T3-02",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "96 local audio refs resolved; 0 remote URLs; 3 OtherAudios decoded"
+    },
+    {
+      "check_id": "FTM-T3-03",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "FeedbackTexts capitalized, L0 segments disjoint/unique, 100% NFC"
+    },
+    {
+      "check_id": "FTM-T3-04",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "0 telemetry/Workbox CDN/remote URLs across HTML, JS, and classes.dex"
+    },
+    {
+      "check_id": "FTM-T3-05",
+      "apk_key": "ftm",
+      "tier": 3,
+      "status": "PASS",
+      "message": "Vietnamese default literal present, Atma-SemiBold removed, NotoSans-Regular covers VN"
+    },
+    {
+      "check_id": "TUX-T3-01",
+      "apk_key": "tux",
+      "tier": 3,
+      "status": "PASS",
+      "message": "Tux Paint APK ready for Tier 4 launch smoke"
+    },
+    {
+      "check_id": "CM-T3-01",
+      "apk_key": "candy",
+      "tier": 3,
+      "status": "PASS",
+      "message": "JVM logic runner (java:GameProgressionTest) passed"
+    },
+    {
+      "check_id": "CM-T3-02",
+      "apk_key": "candy",
+      "tier": 3,
+      "status": "PASS",
+      "message": "All 4 R3 behaviors (CM-BEH-01..04) covered with assertions and verified output"
+    },
+    {
+      "check_id": "CM-T3-03",
+      "apk_key": "candy",
+      "tier": 3,
+      "status": "PASS",
+      "message": "classes.dex includes expanded Vietnamese NFC FONT_CHARSET (21/21 markers)"
+    },
+    {
+      "check_id": "T3.XAPK.01",
+      "apk_key": "shared",
+      "tier": 3,
+      "status": "PASS",
+      "message": "3 distinct packages ['vn.kids.feedthemonster', 'org.tuxpaint', 'se.tube42.kidsmem.android'] share gcompris_vi cert 5d008cf7aec5..."
+    },
+    {
+      "check_id": "T4.FTM.SMOKE",
+      "apk_key": "ftm",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    },
+    {
+      "check_id": "T4.TUX.SMOKE",
+      "apk_key": "tux",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    },
+    {
+      "check_id": "T4.CANDY.SMOKE",
+      "apk_key": "candy",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    }
+  ],
+  "kids_dir": "C:\\Users\\ADMIN\\.gemini\\antigravity\\scratch\\kids_games_vi",
+  "apk": "all",
+  "tier": "all"
+}

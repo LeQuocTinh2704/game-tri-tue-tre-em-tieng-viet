@@ -1,0 +1,197 @@
+{"i": 0, "c": "ActivityConfig", "s": "1 player", "fr": "Un joueur"}
+{"i": 1, "c": "ActivityConfig", "s": "12 hours", "fr": "12 heures"}
+{"i": 2, "c": "ActivityConfig", "s": "2 players", "fr": "Deux joueurs"}
+{"i": 3, "c": "ActivityConfig", "s": "24 hours", "fr": "24 heures"}
+{"i": 4, "c": "ActivityConfig", "s": "Admin", "fr": "Personnalisé"}
+{"i": 5, "c": "ActivityConfig", "s": "All the words", "fr": "Tous les mots"}
+{"i": 6, "c": "ActivityConfig", "s": "Arabic numbers", "fr": "Nombres arabes"}
+{"i": 7, "c": "ActivityConfig", "s": "Arabic numerals", "fr": "Nombres arabes"}
+{"i": 8, "c": "ActivityConfig", "s": "Assessment Mode", "fr": "Mode évaluation"}
+{"i": 9, "c": "ActivityConfig", "s": "Automatic", "fr": "Automatique"}
+{"i": 10, "c": "ActivityConfig", "s": "Built-in", "fr": "Intégré"}
+{"i": 11, "c": "ActivityConfig", "s": "BuiltIn", "fr": "Intégré"}
+{"i": 12, "c": "ActivityConfig", "s": "Choose number of players", "fr": "Choisis le nombre de joueurs"}
+{"i": 13, "c": "ActivityConfig", "s": "Colors", "fr": "Couleurs"}
+{"i": 14, "c": "ActivityConfig", "s": "Difficult", "fr": "Difficile"}
+{"i": 15, "c": "ActivityConfig", "s": "Digits representation", "fr": "Représentation numérique"}
+{"i": 16, "c": "ActivityConfig", "s": "Discover a category, grouping items together", "fr": "Découvre une catégorie en regroupant des éléments"}
+{"i": 17, "c": "ActivityConfig", "s": "Display colored notes.", "fr": "Afficher les notes avec coloration."}
+{"i": 18, "c": "ActivityConfig", "s": "Display colorless notes.", "fr": "Afficher les notes sans coloration."}
+{"i": 19, "c": "ActivityConfig", "s": "Display counters", "fr": "Afficher les compteurs"}
+{"i": 20, "c": "ActivityConfig", "s": "Display the image to find as hint", "fr": "Une partie de l'image correspondant au mot est découverte à chaque mauvaise lettre entrée"}
+{"i": 21, "c": "ActivityConfig", "s": "Dots", "fr": "Points"}
+{"i": 22, "c": "ActivityConfig", "s": "Easy", "fr": "Facile"}
+{"i": 23, "c": "ActivityConfig", "s": "Enable voices", "fr": "Activer les voix"}
+{"i": 24, "c": "ActivityConfig", "s": "Fingers", "fr": "Doigts"}
+{"i": 25, "c": "ActivityConfig", "s": "Free Mode", "fr": "Mode libre"}
+{"i": 26, "c": "ActivityConfig", "s": "Go to the next level", "fr": "Aller au niveau suivant"}
+{"i": 27, "c": "ActivityConfig", "s": "Highlight next point", "fr": "Mettre en valeur le prochain point"}
+{"i": 28, "c": "ActivityConfig", "s": "Learning Mode", "fr": "Mode apprentissage"}
+{"i": 29, "c": "ActivityConfig", "s": "Load saved levels", "fr": "Charger les niveaux existants"}
+{"i": 30, "c": "ActivityConfig", "s": "Lower Case", "fr": "Minuscules"}
+{"i": 31, "c": "ActivityConfig", "s": "Manual", "fr": "Manuel"}
+{"i": 32, "c": "ActivityConfig", "s": "Medium", "fr": "Moyen"}
+{"i": 33, "c": "ActivityConfig", "s": "Mixed Case", "fr": "Majuscules et minuscules"}
+{"i": 34, "c": "ActivityConfig", "s": "Not Selected", "fr": "Non sélectionné"}
+{"i": 35, "c": "ActivityConfig", "s": "Number of undo: %1", "fr": "Nombre d'annulations : %1"}
+{"i": 36, "c": "ActivityConfig", "s": "OK button", "fr": "Bouton OK"}
+{"i": 37, "c": "ActivityConfig", "s": "Only 5 words", "fr": "Seulement 5 mots"}
+{"i": 38, "c": "ActivityConfig", "s": "Play characters' sound when typed", "fr": "Joue le son du caractère quand il est saisi au clavier"}
+{"i": 39, "c": "ActivityConfig", "s": "Put together all the items from a category (with score)", "fr": "Rassemble les éléments appartenant à une même catégorie (score affiché)"}
+{"i": 40, "c": "ActivityConfig", "s": "Put together all the items from a category (without score)", "fr": "Rassemble les éléments appartenant à une même catégorie (score non affiché)"}
+{"i": 41, "c": "ActivityConfig", "s": "Roman numbers", "fr": "Nombres romains"}
+{"i": 42, "c": "ActivityConfig", "s": "Select Domino Representation", "fr": "Sélectionner la représentation des points sur les dominos"}
+{"i": 43, "c": "ActivityConfig", "s": "Select a clock system", "fr": "Sélectionner un système d'horloge"}
+{"i": 44, "c": "ActivityConfig", "s": "Select the case for the letters to search", "fr": "Sélectionne la casse (minuscule/majuscule) que tu veux utiliser."}
+{"i": 45, "c": "ActivityConfig", "s": "Select your difficulty", "fr": "Choisis ta difficulté"}
+{"i": 46, "c": "ActivityConfig", "s": "Select your level set", "fr": "Choisis ta collection de niveaux"}
+{"i": 47, "c": "ActivityConfig", "s": "Select your locale", "fr": "Choisis ta langue"}
+{"i": 48, "c": "ActivityConfig", "s": "Select your mode", "fr": "Choisis ton mode"}
+{"i": 49, "c": "ActivityConfig", "s": "Selected", "fr": "Sélectionné"}
+{"i": 50, "c": "ActivityConfig", "s": "Shapes", "fr": "Formes"}
+{"i": 51, "c": "ActivityConfig", "s": "Speak the words to find (if available) when three attempts are remaining", "fr": "Prononce les mots à découvrir (si disponibles), lorsqu'il reste trois essais."}
+{"i": 52, "c": "ActivityConfig", "s": "Speed", "fr": "Vitesse"}
+{"i": 53, "c": "ActivityConfig", "s": "Start the activity to access the editor", "fr": "Débuter l'activité pour avoir accès à l'éditeur"}
+{"i": 54, "c": "ActivityConfig", "s": "Start the activity to load your levels", "fr": "Débuter l'activité pour charger tes niveaux"}
+{"i": 55, "c": "ActivityConfig", "s": "Start the editor", "fr": "Démarrer l'éditeur"}
+{"i": 56, "c": "ActivityConfig", "s": "Tutorial Mode", "fr": "Mode apprentissage"}
+{"i": 57, "c": "ActivityConfig", "s": "Upper Case", "fr": "Majuscules"}
+{"i": 58, "c": "ActivityConfig", "s": "Uppercase only mode", "fr": "Mode majuscule seulement"}
+{"i": 59, "c": "ActivityConfig", "s": "User", "fr": "Utilisateur"}
+{"i": 60, "c": "ActivityConfig", "s": "Validate answers", "fr": "Confirme les réponses"}
+{"i": 61, "c": "ActivityConfig", "s": "Warning: setting the number of undo too high can make the application crash if your device doesn't have enough memory.", "fr": "Attention : définir un nombre trop élevé d'annulations peut provoquer le plantage de l'application si votre appareil ne dispose pas de suffisamment de mémoire."}
+{"i": 62, "c": "ActivityInfo", "s": "&lt;, &gt; or =: enter the corresponding symbol", "fr": "&lt;, &gt; ou = : saisir le signe correspondant"}
+{"i": 63, "c": "ActivityInfo", "s": "+: increase diving planes angle", "fr": "touche + : augmenter l'angle des gouvernails"}
+{"i": 64, "c": "ActivityInfo", "s": "-: decrease diving planes angle", "fr": "touche - : diminuer l'angle des gouvernails"}
+{"i": 65, "c": "ActivityInfo", "s": "1, 2 or 3 red stars - 7 years and up", "fr": "1, 2 ou 3 étoiles rouges – 7 ans et plus"}
+{"i": 66, "c": "ActivityInfo", "s": "1, 2 or 3 yellow stars - from 2 to 6 years old", "fr": "1, 2 ou 3 étoiles jaunes – de 2 à 6 ans"}
+{"i": 67, "c": "ActivityInfo", "s": "<b>Ballast tanks</b>", "fr": "<b>Citernes de ballast</b>"}
+{"i": 68, "c": "ActivityInfo", "s": "<b>Diving planes</b>", "fr": "<b>Gouvernails</b>"}
+{"i": 69, "c": "ActivityInfo", "s": "<b>Engine</b>", "fr": "<b>Moteur</b>"}
+{"i": 70, "c": "ActivityInfo", "s": "<b>Keyboard Controls:</b>", "fr": "<b>Pour contrôler avec le clavier :</b>"}
+{"i": 71, "c": "ActivityInfo", "s": "<b>Keyboard controls:</b>", "fr": "<b>Pour contrôler avec le clavier :</b>"}
+{"i": 72, "c": "ActivityInfo", "s": "<b>Keyboard shortcuts:</b>", "fr": "<b>Raccourcis clavier :</b>"}
+{"i": 73, "c": "ActivityInfo", "s": "A decimal number is displayed. Drag the arrow to select a part of the unit bar, and drag the selected part of the bar to the empty area. Repeat these steps until the number of dropped bars corresponds to the displayed decimal number. Then click on the OK button to validate your answer.", "fr": "Un nombre décimal est affiché. Fais glisser la flèche pour sélectionner une partie de la barre, puis fais glisser la partie sélectionnée de la barre vers la zone vide. Répète ces étapes jusqu'à ce que le nombre de barres déposées corresponde au nombre décimal affiché. Clique ensuite sur le bouton OK pour valider ta réponse."}
+{"i": 74, "c": "ActivityInfo", "s": "A digit is displayed on the screen. Fill the number of circles corresponding to the number represented by the digit and validate your answer.", "fr": "Un chiffre est affiché à l'écran. Clique sur les cercles pour obtenir la quantité de cercles remplis correspondant au nombre représenté par ce chiffre."}
+{"i": 75, "c": "ActivityInfo", "s": "A division is displayed on the screen. Quickly find the result and use your computer's keyboard or the on-screen keypad to type it. You have to be fast and submit the answer before the penguins in their balloon land!", "fr": "Une division est affichée à l'écran. Trouve rapidement le résultat et utilise le clavier de ton ordinateur ou le clavier tactile pour le saisir. Tu dois être rapide et donner ta réponse avant que les manchots dans leur ballon n'atterrissent !"}
+{"i": 76, "c": "ActivityInfo", "s": "A family tree is shown, with some instructions.\nThe circles are linked with lines to mark the relationships. Married couples are marked with a ring on the link.\nClick on a pair of family members which have the given relationship.", "fr": "Un arbre généalogique est présenté ainsi que des instructions. Les cercles sont reliés par des lignes blanches pour symboliser des relations de parenté. Le mariage entre deux personnes est symbolisé par une alliance.\nClique sur le nom de la relation existant entre les deux personnes sélectionnées."}
+{"i": 77, "c": "ActivityInfo", "s": "A family tree is shown.\nThe circles are linked with lines to mark the relations. Married couples are marked with a ring on the link.\nYou are the person in the white circle. Select the name you should call the person in the orange circle.\n", "fr": "Dans l'arbre généalogique les lignes blanches reliant les cercles symbolisent les relations entre deux personnes. Les personnes mariées ont deux anneaux entrelacés sur leur ligne.\nLa personne entourée en blanc vous représente. Sélectionne la relation qui te lie avec la personne entourée en orange.\n"}
+{"i": 78, "c": "ActivityInfo", "s": "A generic activity for multiple-choice questions.", "fr": "Une activité générique de questions à choix multiples."}
+{"i": 79, "c": "ActivityInfo", "s": "A left click on a fish will move it to the pond. A right click on a monkey will move it to the tree. A message will show if you make the wrong click.", "fr": "Un clic avec le bouton gauche sur un poisson va l'amener dans l'étang. Un clic avec le bouton droit sur un singe va l'amener dans l'arbre. Un message apparaitra si tu n'utilises pas le bon bouton."}
+{"i": 80, "c": "ActivityInfo", "s": "A letter is displayed on the flag attached to the plane. Select all the words in the list containing this letter and then press the OK button.", "fr": "Une lettre est écrite et/ou parlée. Des mots sont affichés, l'enfant doit trouver le ou les mots contenant cette lettre."}
+{"i": 81, "c": "ActivityInfo", "s": "A letter is spoken. Click on the matching letter in the main area. You can listen to the letter again by clicking on the mouth icon.", "fr": "Une lettre est prononcée. Clique sur la lettre correspondante dans la zone principale. Tu peux réécouter la lettre en cliquant sur l'icône bouche."}
+{"i": 82, "c": "ActivityInfo", "s": "A multiplication is displayed on the screen. Quickly find the result and use your computer's keyboard or the on-screen keypad to type the product of the numbers. You have to be fast and submit the answer before the penguins in their balloon land!", "fr": "Une multiplication est affichée à l'écran. Trouve rapidement le résultat et utilise le clavier de ton ordinateur ou le clavier tactile pour le saisir. Tu dois être rapide et donner ta réponse avant que les manchots dans leur ballon n'atterrissent !"}
+{"i": 83, "c": "ActivityInfo", "s": "A or Left arrow: decrease the velocity", "fr": "touche A ou flèche de gauche : freiner"}
+{"i": 84, "c": "ActivityInfo", "s": "A picture is displayed in the main area, and an incomplete word is written under the picture. Click on the missing letter to complete the word, or type the letter on your keyboard.", "fr": "Un objet est affiché dans la zone principale. Un mot incomplet est inscrit sous l'image. Sélectionne la lettre manquante pour compléter le mot ou saisis cette lettre sur ton clavier."}
+{"i": 85, "c": "ActivityInfo", "s": "A quantity is requested. Drag the arrow to select a number of oranges, and drag the selected oranges to the empty area. Repeat these steps until the number of dropped oranges corresponds to the requested quantity. Then click on the OK button to validate your answer.", "fr": "Une quantité est demandée. Fais glisser la flèche pour sélectionner un nombre d'oranges, puis fais glisser les oranges sélectionnées vers la zone vide. Répète ces étapes jusqu'à ce que le nombre d'oranges déposées corresponde à la quantité demandée. Clique sur le bouton OK pour valider ta réponse."}
+{"i": 86, "c": "ActivityInfo", "s": "A shape split in equal parts is displayed. Select the appropriate number of parts to represent the given fraction.", "fr": "Une forme divisée en parts égales est affichée. Sélectionne le nombre approprié de parts pour représenter la fraction donnée."}
+{"i": 87, "c": "ActivityInfo", "s": "A simple activity to discover the keyboard.", "fr": "Une activité simple pour découvrir le clavier."}
+{"i": 88, "c": "ActivityInfo", "s": "A sliding-block puzzle game", "fr": "Embouteillage"}
+{"i": 89, "c": "ActivityInfo", "s": "A subtraction is displayed on the screen. Calculate the result, fill the corresponding number of circles and validate your answer.", "fr": "Une soustraction est affichée. Calcule le résultat, remplis le nombre correspondant de cercles et confirme ta réponse."}
+{"i": 90, "c": "ActivityInfo", "s": "A subtraction is displayed on the screen. Quickly find the result and use your computer's keyboard or the on-screen keypad to type it. You have to be fast and submit the answer before the penguins in their balloon land!", "fr": "Une soustraction est affichée à l'écran. Trouve rapidement le résultat et utilise le clavier de ton ordinateur ou le clavier tactile pour le saisir. Tu dois être rapide et donner ta réponse avant que les manchots dans leur ballon n'atterrissent !"}
+{"i": 91, "c": "ActivityInfo", "s": "A subtraction with two decimal numbers is displayed. The first number from the subtraction is represented with bars. Each bar represents one unit, and each square in the bar represent one tenth of this unit. Click on the squares to subtract the second number and represent the result of the operation", "fr": "Une soustraction avec deux nombres décimaux est affichée. Le premier nombre de la soustraction est représenté par des barres. Chaque barre représente une unité complète et chaque carré de la barre représente un dixième de cette unité. Clique sur les carrés pour soustraire le second nombre et présente le résultat de l'opération."}
+{"i": 92, "c": "ActivityInfo", "s": "A train is displayed for a few seconds. Rebuild it at the top of the screen by dragging the appropriate items. Remove an item from the answer area by dragging it down.", "fr": "Un train, composé d'une locomotive et de wagons, est présenté pendant quelques secondes en haut de l'écran. Reproduis-le en faisant glisser les wagons et la locomotive en haut de l'écran. Pour enlever un élément fais le glisser vers le bas."}
+{"i": 93, "c": "ActivityInfo", "s": "A word is shown on the board. A list of words, displayed horizontally, will appear and disappear. Did the given word appear in the list?", "fr": "Un mot est affiché sur le tableau. Une liste de mots affichés horizontalement apparaitra et disparaitra. Est-ce que le mot appartient à cette liste ?"}
+{"i": 94, "c": "ActivityInfo", "s": "A word is shown on the board. A list of words, displayed vertically, will appear and disappear. Did the given word appear in the list?", "fr": "Un mot est affiché sur le tableau. Une liste de mots affichés verticalement apparaitra et disparaitra. Est-ce que le mot appartient à cette liste ?"}
+{"i": 95, "c": "ActivityInfo", "s": "Ability to count.", "fr": "Savoir compter."}
+{"i": 96, "c": "ActivityInfo", "s": "Ability to distinguish different colors/shapes, sense of positions.", "fr": "Capacité à distinguer les différentes couleurs/formes, les positions."}
+{"i": 97, "c": "ActivityInfo", "s": "Addition and subtraction memory game", "fr": "Jeu de mémoire sur l'addition et la soustraction"}
+{"i": 98, "c": "ActivityInfo", "s": "Addition and subtraction memory game against Tux", "fr": "Jeu de mémoire sur l'addition et la soustraction, contre Tux"}
+{"i": 99, "c": "ActivityInfo", "s": "Addition and subtraction.", "fr": "Connaître les tables d'addition et de soustraction."}
+{"i": 100, "c": "ActivityInfo", "s": "Addition memory game", "fr": "Jeu de mémoire sur l'addition"}
+{"i": 101, "c": "ActivityInfo", "s": "Addition memory game against Tux", "fr": "Jeu de mémoire sur l'addition, contre Tux"}
+{"i": 102, "c": "ActivityInfo", "s": "Addition of numbers", "fr": "Additions"}
+{"i": 103, "c": "ActivityInfo", "s": "Addition tables.", "fr": "Tables d'addition."}
+{"i": 104, "c": "ActivityInfo", "s": "Addition with decimal numbers", "fr": "Additions avec des nombres décimaux"}
+{"i": 105, "c": "ActivityInfo", "s": "Addition, subtraction, multiplication, division.", "fr": "Pratiquer les tables d'addition, de soustraction, de multiplication et de division."}
+{"i": 106, "c": "ActivityInfo", "s": "Addition.", "fr": "Comprendre la notion d'ajouter une quantité."}
+{"i": 107, "c": "ActivityInfo", "s": "Advanced colors", "fr": "Couleurs avancées"}
+{"i": 108, "c": "ActivityInfo", "s": "After collecting the nugget, use the mousewheel or the pinch gesture to zoom out again. When you reach the minimum zoom level, another sparkle will appear, showing the next gold nugget to collect. Collect enough nuggets to complete the level.", "fr": "Après avoir récolté la pépite, utilise la roulette de la souris ou le geste de pincement pour dé-zoomer. Une fois que tu atteins le niveau minimum du zoom, une autre pépite apparaitra. Collecte assez de pépites pour compléter le niveau."}
+{"i": 109, "c": "ActivityInfo", "s": "Align four (against Tux)", "fr": "4 en ligne (contre Tux)"}
+{"i": 110, "c": "ActivityInfo", "s": "Align four (with a friend)", "fr": "4 en ligne (avec un ami)"}
+{"i": 111, "c": "ActivityInfo", "s": "All operations memory game", "fr": "Jeu de mémoire sur toutes les opérations"}
+{"i": 112, "c": "ActivityInfo", "s": "All operations memory game against Tux", "fr": "Jeu de mémoire toutes opérations sur le calcul, contre Tux"}
+{"i": 113, "c": "ActivityInfo", "s": "All tools (except the clear-tool) toggle their respective target on the clicked cell: An item can be placed by clicking on an empty cell, and by clicking again on the same cell with the same tool, you can remove it again.", "fr": "Tous les outils (excepté l'outil de suppression) sélectionnent l'élément qui leur est rattaché à partir de la cellule cliquée : un élément peut être placé en cliquant sur une cellule vide. En cliquant de nouveau sur la même cellule avec le même outil, tu peux le supprimer."}
+{"i": 114, "c": "ActivityInfo", "s": "Alphabet sequence", "fr": "Ordre alphabétique"}
+{"i": 115, "c": "ActivityInfo", "s": "An addition is displayed on the screen. Calculate the result, fill the corresponding number of circles and validate your answer.", "fr": "Une addition est affichée. Calcule le résultat, remplis le nombre correspondant de cercles et confirme ta réponse."}
+{"i": 116, "c": "ActivityInfo", "s": "An addition is displayed on the screen. Quickly find the result and use your computer's keyboard or the on-screen keypad to type it. You have to be fast and submit the answer before the penguins land in their balloon!", "fr": "Une addition est affichée à l'écran. Trouve rapidement le résultat et utilise le clavier de ton ordinateur ou le clavier tactile pour le saisir. Tu dois être rapide et donner ta réponse avant que les manchots dans leur ballon n'atterrissent !"}
+{"i": 117, "c": "ActivityInfo", "s": "An addition with two decimal numbers is displayed. Drag the arrow to select a part of the unit bar, and drag the selected part of the bar to the empty area. Repeat these steps until the number of dropped bars corresponds to the result of the addition, and click on the OK button to validate your answer.", "fr": "Une addition avec deux nombres décimaux est affichée. Fais glisser la flèche pour sélectionner une partie de la barre et fais glisser la partie sélectionnée de la barre vers la zone vide. Répète ces étapes jusqu'à ce que le nombre de barres déposées corresponde au résultat de l'addition. Enfin, clique sur le bouton OK pour valider ta réponse."}
+{"i": 118, "c": "ActivityInfo", "s": "Analog electricity", "fr": "Électronique analogique"}
+{"i": 119, "c": "ActivityInfo", "s": "Answer questions sent by the teacher.", "fr": "Réponds aux questions envoyées par l'enseignant."}
+{"i": 120, "c": "ActivityInfo", "s": "Anticipate and force the other player to place a ball in the last hole.", "fr": "Anticipe et force l'autre joueur à poser une balle dans le dernier trou."}
+{"i": 121, "c": "ActivityInfo", "s": "Arrange the given events in their chronological order.", "fr": "Mets les évènements donnés dans l'ordre chronologique."}
+{"i": 122, "c": "ActivityInfo", "s": "Arrange the given letters in alphabetical order or in reverse alphabetical order as requested.", "fr": "Ordonne les lettres données selon un ordre alphabétique croissant ou décroissant comme demandé."}
+{"i": 123, "c": "ActivityInfo", "s": "Arrange the given numbers in ascending or descending order as requested.", "fr": "Ordonne les nombres donnés selon un ordre croissant ou décroissant comme demandé."}
+{"i": 124, "c": "ActivityInfo", "s": "Arrange the given words to form a meaningful sentence.", "fr": "Mets les mots donnés dans le bon ordre pour former une phrase qui a du sens."}
+{"i": 125, "c": "ActivityInfo", "s": "Arrange the pictures to make a coherent story. Drag the pictures from the sidebar to the corresponding dots, then click the OK button to validate your answer.", "fr": "Ordonne les images afin d'obtenir une histoire cohérente. Fais glisser les pièces depuis le présentoir sur les points rouges, puis clique sur le bouton OK pour valider ta réponse."}
+{"i": 126, "c": "ActivityInfo", "s": "Arrows - Display the current level. Click to select another level", "fr": "Flèches – Afficher le niveau actuel. Appuyer pour choisir un autre niveau"}
+{"i": 127, "c": "ActivityInfo", "s": "Arrows: directions", "fr": "Flèches : directions"}
+{"i": 128, "c": "ActivityInfo", "s": "Arrows: move a piece to the empty space.", "fr": "Flèches : déplace une pièce sur l'emplacement vide."}
+{"i": 129, "c": "ActivityInfo", "s": "Arrows: move the helicopter", "fr": "Flèches : déplacer l'hélicoptère."}
+{"i": 130, "c": "ActivityInfo", "s": "Arrows: move the selected item", "fr": "Flèches : déplacer l'objet sélectionné"}
+{"i": 131, "c": "ActivityInfo", "s": "Arrows: navigate", "fr": "Flèches : se déplacer"}
+{"i": 132, "c": "ActivityInfo", "s": "Arrows: navigate in the grid", "fr": "Flèches : se déplacer dans la grille"}
+{"i": 133, "c": "ActivityInfo", "s": "Arrows: navigate in the sample area and in the answer area", "fr": "Flèches : se déplacer dans la zone avec les wagons ou celle de la réponse"}
+{"i": 134, "c": "ActivityInfo", "s": "Arrows: navigate inside an area", "fr": "Flèches : se déplacer dans la zone"}
+{"i": 135, "c": "ActivityInfo", "s": "Arrows: navigate inside numbers and operators", "fr": "Flèches : se déplacer dans les nombres et les opérateurs"}
+{"i": 136, "c": "ActivityInfo", "s": "Arrows: navigate inside the text", "fr": "Flèches : se déplacer dans le texte"}
+{"i": 137, "c": "ActivityInfo", "s": "Arrows: navigate through the answers", "fr": "Flèches : se déplacer parmi les réponses"}
+{"i": 138, "c": "ActivityInfo", "s": "Assemble the puzzle", "fr": "Assemble le puzzle"}
+{"i": 139, "c": "ActivityInfo", "s": "Assign the requested grammatical class to the corresponding words.", "fr": "Attribue la classe grammaticale aux mots correspondants."}
+{"i": 140, "c": "ActivityInfo", "s": "Assign the requested grammatical classes to the corresponding words.", "fr": "Attribue les classes grammaticales demandées aux mots correspondants."}
+{"i": 141, "c": "ActivityInfo", "s": "Associate the decimal form of a number with its graphic representation.", "fr": "Associer l'écriture décimale d'un nombre à sa représentation graphique."}
+{"i": 142, "c": "ActivityInfo", "s": "At higher levels, run-fast-mode will be enabled automatically. If you want to use this feature in earlier levels or want to disable it in advanced levels, click on the \"barefoot / sportshoe\" icon in the upper left corner of the screen to toggle the run-fast-mode.\t", "fr": "Pour les niveaux avancés, le « mode-course-rapide » est activé automatiquement. Si tu veux l'utiliser pour les premiers niveaux ou si tu veux le désactiver pour les niveaux élevés, clique sur l'icône « pieds nus / chaussures de sport » dans le coin en haut à gauche de l'écran pour le (dés)activer."}
+{"i": 143, "c": "ActivityInfo", "s": "At the first levels, Tux walks comfortably, one step on each move request, through the maze.", "fr": "Dans les premiers niveaux, Tux marche paisiblement dans le labyrinthe, un pas à chaque fois."}
+{"i": 144, "c": "ActivityInfo", "s": "Audio memory game", "fr": "Jeu de mémoire auditive"}
+{"i": 145, "c": "ActivityInfo", "s": "Audio memory game against Tux", "fr": "Jeu de mémoire auditive, contre Tux"}
+{"i": 146, "c": "ActivityInfo", "s": "Backspace or Delete: cancel last operation", "fr": "Retour arrière ou suppression : annuler la dernière opération"}
+{"i": 147, "c": "ActivityInfo", "s": "Backspace or Delete: remove last token from the frieze", "fr": "Retour arrière ou suppression : retirer la dernière forme de la frise"}
+{"i": 148, "c": "ActivityInfo", "s": "Backspace or Delete: undo", "fr": "Retour arrière ou suppression : annuler"}
+{"i": 149, "c": "ActivityInfo", "s": "Backspace: delete the last digit", "fr": "Touche retour arrière : effacer le dernier chiffre"}
+{"i": 150, "c": "ActivityInfo", "s": "Backspace: delete the last digit in your answer", "fr": "Touche retour arrière : effacer le dernier chiffre de ta réponse"}
+{"i": 151, "c": "ActivityInfo", "s": "Backspace: erase a number", "fr": "Retour arrière : supprimer un nombre"}
+{"i": 152, "c": "ActivityInfo", "s": "Backspace: select the previous word", "fr": "Touche retour arrière : choisir le mot précédent"}
+{"i": 153, "c": "ActivityInfo", "s": "Backspace: undo", "fr": "Retour arrière : annuler"}
+{"i": 154, "c": "ActivityInfo", "s": "Balance box", "fr": "Jeu d'équilibre"}
+{"i": 155, "c": "ActivityInfo", "s": "Balance the scales properly", "fr": "La balance de Roberval"}
+{"i": 156, "c": "ActivityInfo", "s": "Balance using the International System of Units", "fr": "Équilibre en utilisant le Système international d'unités"}
+{"i": 157, "c": "ActivityInfo", "s": "Balance using the imperial system of units", "fr": "Équilibre en utilisant les unités de système impérial"}
+{"i": 158, "c": "ActivityInfo", "s": "Ball: set the starting position of the ball", "fr": "Bille : placer la position initiale de la bille"}
+{"i": 159, "c": "ActivityInfo", "s": "Bargame (against Tux)", "fr": "Jeu de la barre (contre Tux)"}
+{"i": 160, "c": "ActivityInfo", "s": "Bargame (with a friend)", "fr": "Jeu de la barre (avec un ami)"}
+{"i": 161, "c": "ActivityInfo", "s": "Basic enumeration.", "fr": "Numération simple."}
+{"i": 162, "c": "ActivityInfo", "s": "Basics of calendar.", "fr": "Savoir lire un calendrier."}
+{"i": 163, "c": "ActivityInfo", "s": "Being able to calculate using addition, subtraction, multiplication and division.", "fr": "Être capable de calculer en utilisant les opérations d'addition, de soustraction, de multiplication et de division."}
+{"i": 164, "c": "ActivityInfo", "s": "Binary bulbs", "fr": "Les nombres binaires"}
+{"i": 165, "c": "ActivityInfo", "s": "Braille alphabet.", "fr": "Codes de l'alphabet braille."}
+{"i": 166, "c": "ActivityInfo", "s": "Braille fun", "fr": "Braille ludique"}
+{"i": 167, "c": "ActivityInfo", "s": "Brush smoothing concept from:", "fr": "Concept du lissage de brosse de :"}
+{"i": 168, "c": "ActivityInfo", "s": "Build conceptual thinking and enrich knowledge.", "fr": "Construire une notion en catégorisant des éléments illustrant cette notion."}
+{"i": 169, "c": "ActivityInfo", "s": "Build the same model", "fr": "Reconstruis le même modèle"}
+{"i": 170, "c": "ActivityInfo", "s": "Calculate how many stars are under the magic hat.", "fr": "Compte les objets présents sous le chapeau magique."}
+{"i": 171, "c": "ActivityInfo", "s": "Calculate to find 24.", "fr": "Calcule pour trouver 24."}
+{"i": 172, "c": "ActivityInfo", "s": "Calculate with ten's complement", "fr": "Calcule avec les compléments à 10"}
+{"i": 173, "c": "ActivityInfo", "s": "Calendar", "fr": "Calendrier"}
+{"i": 174, "c": "ActivityInfo", "s": "Can count.", "fr": "Savoir compter."}
+{"i": 175, "c": "ActivityInfo", "s": "Can decode letters.", "fr": "Décodage des lettres."}
+{"i": 176, "c": "ActivityInfo", "s": "Can drag items using a mouse or touchscreen.", "fr": "Savoir faire glisser et déposer des éléments dans deux zones prédéfinies."}
+{"i": 177, "c": "ActivityInfo", "s": "Can move a mouse or use a touchscreen and click on the correct place.", "fr": "Savoir déplacer la souris ou utiliser un écran tactile et cliquer au bon endroit."}
+{"i": 178, "c": "ActivityInfo", "s": "Can move the mouse and click accurately on points.", "fr": "Tu dois savoir déplacer la souris et cliquer à des endroits précis."}
+{"i": 179, "c": "ActivityInfo", "s": "Can move the mouse, can read numbers and count up to 15 for the first level.", "fr": "Savoir déplacer la souris, lire des nombres et compter jusqu'à 15 pour le premier niveau."}
+{"i": 180, "c": "ActivityInfo", "s": "Can read instructions, and think logically to find a path.", "fr": "Savoir lire et réfléchir de façon logique pour trouver un chemin."}
+{"i": 181, "c": "ActivityInfo", "s": "Can read numbers on a domino.", "fr": "Savoir lire les quantités sur un domino."}
+{"i": 182, "c": "ActivityInfo", "s": "Can read.", "fr": "Savoir lire."}
+{"i": 183, "c": "ActivityInfo", "s": "Capture all your opponent's pieces before your opponent captures all of yours.", "fr": "Capture toutes les pièces de ton adversaire avant qu'il ne capture les tiennes."}
+{"i": 184, "c": "ActivityInfo", "s": "Capturing occurs only when a player brings the count of an opponent's house to exactly two or three with the final seed he sowed in that turn. This always captures the seeds in the corresponding house, and possibly more: if the previous-to-last seed also brought an opponent's house to two or three, these are captured as well, and so on until a house is reached which does not contain two or three seeds or does not belong to the opponent. The captured seeds are placed in the player's scoring house. However, if a move would capture all of an opponent's seeds, the capture is forfeited since this would prevent the opponent from continuing the game, and the seeds are instead left on the board.", "fr": "Une fois que toutes les graines ont été semées, la capture se produit seulement si la dernière maison ayant reçu des graines contient exactement deux ou trois graines. Si l'avant-dernière graine a également porté le nombre de graines de la maison de l'adversaire à deux ou trois, celles-ci sont également capturées, et ainsi de suite jusqu'à ce qu'une maison ne contenant pas deux ou trois graines ou n'appartenant pas à l'adversaire soit atteinte. Les graines capturées sont placées dans la maison du joueur marquant les points. Cependant, si un coup permet de capturer toutes les graines de l'adversaire, la capture est abandonnée car elle empêcherait l'adversaire de continuer la partie et les graines sont laissées sur le plateau."}
+{"i": 185, "c": "ActivityInfo", "s": "Case association memory game", "fr": "Jeu de mémoire sur les majuscules et minuscules"}
+{"i": 186, "c": "ActivityInfo", "s": "Case association memory game against Tux", "fr": "Jeu de mémoire sur les majuscules et minuscules, contre Tux"}
+{"i": 187, "c": "ActivityInfo", "s": "Catch all the moving fish by clicking or touching them with your finger.", "fr": "Attrape tous les poissons en cliquant dessus ou en les touchant avec ton doigt."}
+{"i": 188, "c": "ActivityInfo", "s": "Catch all the swimming fish before they leave the fish tank.", "fr": "Clique sur tous les poissons avant qu'ils ne quittent l'aquarium."}
+{"i": 189, "c": "ActivityInfo", "s": "Catch the alphabet letters. With a keyboard use the arrow keys to move the helicopter. With a pointing device you just click or tap on the target location. To know which letter you have to catch you can either remember it or check the bottom right corner.", "fr": "Attrape les lettres de l'alphabet. Avec le clavier, utilise les touches fléchées pour déplacer l'hélicoptère. Avec la souris ou sur un écran tactile, clique ou tape simplement sur l'endroit où tu veux aller. Pour savoir quelle lettre tu dois attraper, tu peux soit t'en souvenir, soit vérifier dans le coin en bas à droite."}
+{"i": 190, "c": "ActivityInfo", "s": "Catch the clouds in increasing order. With a keyboard, use the arrow keys to move the helicopter. With a pointing device, just click or tap on the target location. To know which number you have to catch you can either remember it or check the number on the bottom right corner.", "fr": "Attrape les nuages dans l'ordre croissant. Avec le clavier, utilise les touches flèches pour déplacer l'hélicoptère. Avec un périphérique de pointage, clique ou tape simplement sur l'endroit ou tu veux aller. Pour savoir quel nombre tu dois attraper, tu peux soit t'en souvenir, soit vérifier dans le coin en bas à droite."}
+{"i": 191, "c": "ActivityInfo", "s": "Categorization", "fr": "Catégorisation"}
+{"i": 192, "c": "ActivityInfo", "s": "Categorize the items into correct and incorrect groups.", "fr": "Classe les éléments en deux groupes distincts."}
+{"i": 193, "c": "ActivityInfo", "s": "Change the color by moving the sliders on the flashlights or by clicking on the + and - buttons. Then click on the OK button to validate your answer.", "fr": "Modifie la couleur en bougeant les curseurs sur les lampes ou en cliquant sur le bouton + et le bouton -. Puis clique sur le bouton OK pour confirmer ta réponse."}
+{"i": 194, "c": "ActivityInfo", "s": "Change the color by moving the sliders on the paint tubes or by clicking on the + and - buttons. Then click on the OK button to validate your answer.", "fr": "Modifie la couleur en bougeant les curseurs sur les tubes de peinture ou en cliquant sur le bouton + et le bouton -. Puis clique sur le bouton OK pour confirmer ta réponse."}
+{"i": 195, "c": "ActivityInfo", "s": "Check the speed and direction of the target, and then click on it to launch a dart. When all your darts are thrown, you are asked to count your score. Enter the score with the keyboard.", "fr": "Pour commencer, vérifie la vitesse et la direction de la cible et clique dessus pour lancer une flèche. Quand toutes tes flèches sont lancées, on te demande de comptabiliser ton score. Saisis le score avec le clavier."}
+{"i": 196, "c": "ActivityInfo", "s": "Checkers is played by two opponents, on opposite sides of the gameboard. One player has the dark pieces; the other has the light pieces. Players alternate turns. A player may not move an opponent's piece. A move consists of moving a piece diagonally to an adjacent unoccupied square. If the adjacent square contains an opponent's piece, and the square immediately beyond it is vacant, the piece may be captured (and removed from the game) by jumping over it.\nOnly the dark squares of the checkered board are used. A piece may move only diagonally into an unoccupied square. Capturing is mandatory. The player without pieces remaining, or who cannot move due to being blocked, loses the game.\nWhen a man reaches the crownhead or kings row (the farthest row forward), it becomes a king, and is marked by placing an additional piece on top of the first man, and acquires additional powers including the ability to move backwards. If there is a piece in a diagonal that a king can capture, he can move any distance along the diagonal, and may capture an opposing man any distance away by jumping to any of the unoccupied squares immediately beyond it.", "fr": "Le jeu de dames se joue à 2 joueurs, chacun étant d'un côté du plateau. Un joueur a les pions noirs, l'autre les blancs. Le jeu se joue à tour de rôle. Un joueur ne peut pas déplacer un pion adverse. Un déplacement consiste à bouger un pion en diagonale vers une case inoccupée. Si la case contient un pion adverse et que celle juste après est vide, le pion doit être capturé (et retiré du jeu) en sautant par-dessus.\nSeules les cases noires du plateau sont utilisées. La capture est obligatoire (s'il y en a plusieurs possibles, celle qui capture le plus de pièces doit être réalisée). Le joueur qui n'a plus de pions ou qui ne peut plus bouger perd la partie.\nQuand un pion atteint la dernière ligne, il devient un roi et on rajoute un pion dessus pour le marquer en tant que tel. Il dispose de nouveaux pouvoirs dont la possibilité de se déplacer en arrière. S'il y a une pièce dans une diagonale que le roi peut capturer, il peut bouger à n'importe quelle distance dans cette diagonale et capturer ce pion quelle que soit la distance en sautant toutes les cases avant."}

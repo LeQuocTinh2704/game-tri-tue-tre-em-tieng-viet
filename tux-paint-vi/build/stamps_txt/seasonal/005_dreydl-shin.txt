@@ -1,0 +1,10 @@
+"Shin" stands for "shtel arayn," or "put in." If the dreidel lands on "shin," put an object into the middle.
+bg.utf8="Шин" означава "shtel arayn" или "слагам". Ако дрейдълът застане на "шин", постави обект в средата.
+ca.utf8="Shin" val per posar (shtel arayn). Si el dreidel cau en shin, posa un objecte al mig.
+fr.utf8=“Shin” veut dire "shtel arayn" ou “mettre”. Si la toupie s'arrête sur “shin”, place un objet au milieu.
+is.utf8="Shin" stendur fyrir "shtel arayn", eða "setja inn". Ef dreidel-skopparakringluteningurinn lendir á "shin", skal setja hlut á miðjuna.
+ja.utf8=ユダヤきょうの おまつり 「ハヌーカ」のひの あそびで つかう コマ 「ドレイドル」　コマを まわして この「シン」が でたら チップを おきます。
+nn.utf8=Sjin (sin/shin) tyder «shtel» – legg inn. Viss dreidelen landar på sjin, legg eit spelestykke i potten.
+pt.utf8="Shin" quer dizer "shtel arayn" ou "pôr dentro". Se o dreidel aterrar no "shin", coloca-se um objeto no meio.
+sv.utf8="Shin" står för "shtel arayn", eller "lägg i" Om dreideln landar på "shin" ska du lägga ett föremål i mitten.
+vi.utf8=Con quay chữ Sin.

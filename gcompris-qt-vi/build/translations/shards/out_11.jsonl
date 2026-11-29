@@ -1,0 +1,240 @@
+{"i": 2162, "t": "Không"}
+{"i": 2163, "t": "Mở thư mục"}
+{"i": 2164, "t": "Lưu"}
+{"i": 2165, "t": "Đã lưu thành công!"}
+{"i": 2166, "t": "Tìm kiếm"}
+{"i": 2167, "t": "Không thể xóa tệp!"}
+{"i": 2168, "t": "Có"}
+{"i": 2169, "t": "Góc bo tròn"}
+{"i": 2170, "t": "Công cụ hình học"}
+{"i": 2171, "t": "Kích cỡ vòng tròn trong"}
+{"i": 2172, "t": "Công cụ chuyển màu"}
+{"i": 2173, "t": "Bé hãy tìm con số được yêu cầu."}
+{"i": 2174, "t": "Bé hãy đặt con số đã cho lên tia số."}
+{"i": 2175, "t": "Bé hãy tìm tất cả các từ thuộc các từ loại được yêu cầu."}
+{"i": 2176, "t": "Phân tích từ loại"}
+{"i": 2177, "t": "Học cách nhận biết các từ loại."}
+{"i": 2178, "t": "Để trống ô nếu không có từ loại nào phù hợp."}
+{"i": 2179, "t": "Bé hãy chọn một từ loại trong danh sách, rồi chọn ô bên dưới một từ để gán từ loại cho từ đó."}
+{"i": 2180, "t": "Bé hãy tìm tất cả các từ thuộc từ loại được yêu cầu."}
+{"i": 2181, "t": "Các từ loại"}
+{"i": 2182, "t": "Học cách nhận biết các từ loại."}
+{"i": 2183, "t": "Để trống ô nếu từ loại không phù hợp."}
+{"i": 2184, "t": "Bé hãy chọn từ loại trong danh sách, rồi chọn ô bên dưới một từ để gán từ loại cho từ đó."}
+{"i": 2185, "t": "Tuy nhiên, vì lực này tỉ lệ nghịch với bình phương khoảng cách giữa hai vật tương tác, nên khoảng cách càng xa thì lực hấp dẫn càng yếu."}
+{"i": 2186, "t": "Lực hấp dẫn có mặt ở khắp nơi trong vũ trụ và định luật vạn vật hấp dẫn của Newton mở rộng khái niệm trọng lực ra ngoài Trái Đất. Lực hút hấp dẫn này phụ thuộc trực tiếp vào khối lượng của cả hai vật và tỉ lệ nghịch với bình phương khoảng cách giữa tâm của chúng."}
+{"i": 2187, "t": "Vì lực hấp dẫn tỉ lệ thuận với khối lượng của cả hai vật tương tác, nên các vật có khối lượng càng lớn sẽ hút nhau với lực hấp dẫn càng mạnh."}
+{"i": 2188, "t": "Bé hãy cố gắng giữ tàu ở gần giữa màn hình và phán đoán trước bằng cách quan sát độ lớn và hướng của mũi tên nhé."}
+{"i": 2189, "t": "Mục tiêu của bé là điều khiển tàu vũ trụ tránh va vào các hành tinh cho đến khi tới được trạm vũ trụ. Mũi tên cho biết hướng và độ mạnh của lực hấp dẫn tác động lên tàu của bé."}
+{"i": 2190, "t": "Số lỗi: %1"}
+{"i": 2191, "t": "Bé hãy dùng bốn con số cùng các phép tính cho sẵn để tính ra 24."}
+{"i": 2192, "t": "Đoán số: %1"}
+{"i": 2193, "t": "GCompris được phát triển bởi cộng đồng KDE, bạn có thể tham gia dịch GCompris cùng nhóm biên dịch tại <a href=\"%2\">%2</a>"}
+{"i": 2194, "t": "Rất tiếc, hiện chúng tôi chưa có bản dịch cho ngôn ngữ của bạn."}
+{"i": 2195, "t": "Chúng tôi đã chuyển sang tiếng Anh cho trò chơi này, nhưng bé có thể chọn một ngôn ngữ khác trong hộp thoại cài đặt."}
+{"i": 2196, "t": "Bé hãy xếp một tòa tháp ở vùng trống giống hệt tòa tháp bên phải nhé"}
+{"i": 2197, "t": "Bé hãy chuyển toàn bộ chồng đĩa sang cọc bên phải, mỗi lần một đĩa nhé."}
+{"i": 2198, "t": "Chọn các câu lệnh"}
+{"i": 2199, "t": "Tiếp theo"}
+{"i": 2200, "t": "Trước đó"}
+{"i": 2201, "t": "Bỏ qua"}
+{"i": 2202, "t": "Bắt đầu"}
+{"i": 2203, "t": "Khóa Fa"}
+{"i": 2204, "t": "Đã thêm khóa Fa"}
+{"i": 2205, "t": "Khóa Sol"}
+{"i": 2206, "t": "Đã thêm khóa Sol"}
+{"i": 2207, "t": "Gia tốc: %1"}
+{"i": 2208, "t": "Độ cao: %1"}
+{"i": 2209, "t": "Nhiên liệu: %1"}
+{"i": 2210, "t": "Trọng lực: %1"}
+{"i": 2211, "t": "Vận tốc: %1"}
+{"i": 2212, "t": "GCompris được phát triển bởi cộng đồng KDE, bạn có thể tham gia dịch GCompris cùng nhóm biên dịch tại <a href=\"%2\">%2</a>"}
+{"i": 2213, "t": "Rất tiếc, hiện chúng tôi chưa có bản dịch cho ngôn ngữ của bạn."}
+{"i": 2214, "t": "Chúng tôi đã chuyển sang tiếng Anh cho trò chơi này, nhưng bé có thể chọn một ngôn ngữ khác trong hộp thoại cài đặt."}
+{"i": 2215, "t": "hành động"}
+{"i": 2216, "t": "tính từ"}
+{"i": 2217, "t": "động vật"}
+{"i": 2218, "t": "bộ phận cơ thể"}
+{"i": 2219, "t": "quần áo"}
+{"i": 2220, "t": "màu sắc"}
+{"i": 2221, "t": "xây dựng"}
+{"i": 2222, "t": "cảm xúc"}
+{"i": 2223, "t": "thức ăn"}
+{"i": 2224, "t": "trái cây"}
+{"i": 2225, "t": "đồ nội thất"}
+{"i": 2226, "t": "đồ gia dụng"}
+{"i": 2227, "t": "nghề nghiệp"}
+{"i": 2228, "t": "thiên nhiên"}
+{"i": 2229, "t": "con số"}
+{"i": 2230, "t": "đồ vật"}
+{"i": 2231, "t": "khác"}
+{"i": 2232, "t": "con người"}
+{"i": 2233, "t": "thực vật"}
+{"i": 2234, "t": "thể thao"}
+{"i": 2235, "t": "dụng cụ"}
+{"i": 2236, "t": "phương tiện giao thông"}
+{"i": 2237, "t": "rau củ"}
+{"i": 2238, "t": "Ngôn ngữ của GCompris"}
+{"i": 2239, "t": "Mặc định theo hệ thống"}
+{"i": 2240, "t": "Màn hình hiển thị một số thập phân. Thanh có mũi tên biểu thị một đơn vị tròn, và mỗi ô vuông nhỏ bên trong biểu thị một phần mười của đơn vị đó."}
+{"i": 2241, "t": "Bé hãy biểu diễn số: %1"}
+{"i": 2242, "t": "Bé hãy biểu diễn kết quả của: %1 + %2"}
+{"i": 2243, "t": "Bé hãy biểu diễn kết quả của: %1 - %2"}
+{"i": 2244, "t": "Bé hãy kéo mũi tên để chọn một phần của thanh, rồi kéo phần đã chọn thả vào vùng trống. Lặp lại các bước này cho đến khi số thanh đã thả khớp với số thập phân hiển thị. Sau đó bấm nút OK để kiểm tra câu trả lời nhé."}
+{"i": 2245, "t": "Bé hãy nhập kết quả: %1"}
+{"i": 2246, "t": "Bé hãy biểu diễn số lượng: %1"}
+{"i": 2247, "t": "Màn hình hiển thị phép cộng hai số thập phân. Thanh có mũi tên biểu thị một đơn vị tròn, và mỗi ô vuông nhỏ bên trong biểu thị một phần mười của đơn vị đó."}
+{"i": 2248, "t": "Bé hãy kéo mũi tên để chọn một phần của thanh, rồi kéo phần đã chọn thả vào vùng trống. Lặp lại các bước này cho đến khi số thanh đã thả khớp với kết quả phép cộng, rồi bấm nút OK để kiểm tra câu trả lời nhé."}
+{"i": 2249, "t": "Nếu câu trả lời đã đúng, bé hãy nhập kết quả tương ứng rồi bấm nút OK để xác nhận câu trả lời nhé."}
+{"i": 2250, "t": "Màn hình hiển thị phép trừ hai số thập phân. Bên dưới, số thứ nhất của phép trừ được biểu diễn bằng các thanh. Một thanh biểu thị một đơn vị tròn, và mỗi ô vuông nhỏ bên trong biểu thị một phần mười của đơn vị đó."}
+{"i": 2251, "t": "Bé hãy bấm vào các ô vuông để bớt đi và thể hiện kết quả của phép tính, sau đó bấm nút OK để kiểm tra câu trả lời nhé."}
+{"i": 2252, "t": "Nếu câu trả lời đã đúng, bé hãy nhập kết quả tương ứng rồi bấm nút OK để xác nhận câu trả lời nhé."}
+{"i": 2253, "t": "Màn hình yêu cầu một số lượng nhất định. Mũi tên cho phép bé chọn tối đa 10 trái cam."}
+{"i": 2254, "t": "Bé hãy kéo mũi tên để chọn số trái cam, rồi kéo những trái cam đã chọn thả vào vùng trống. Lặp lại các bước này cho đến khi đủ số lượng cam theo yêu cầu. Sau đó bấm nút OK để kiểm tra câu trả lời nhé."}
+{"i": 2255, "t": "Tay trái"}
+{"i": 2256, "t": "Tay phải"}
+{"i": 2257, "t": "GCompris được phát triển bởi cộng đồng KDE, bạn có thể tham gia dịch GCompris cùng nhóm biên dịch tại <a href=\"%2\">%2</a>"}
+{"i": 2258, "t": "Rất tiếc, hiện chúng tôi chưa có bản dịch cho ngôn ngữ của bạn."}
+{"i": 2259, "t": "Chúng tôi đã chuyển sang tiếng Anh cho trò chơi này, nhưng bé có thể chọn một ngôn ngữ khác trong hộp thoại cài đặt."}
+{"i": 2260, "t": "Xuất xứ: %1"}
+{"i": 2261, "t": "Tên bài: %1"}
+{"i": 2262, "t": "Bé hãy chạm vào chiếc nón để bắt đầu trò chơi"}
+{"i": 2263, "t": "Bé hãy nhìn kỹ vị trí của mình, rồi chuyển lại sang chế độ tàng hình để tiếp tục di chuyển nhé"}
+{"i": 2264, "t": "Tiếp tục"}
+{"i": 2265, "t": "Thoát"}
+{"i": 2266, "t": "Trò chơi này cần có âm thanh, nên vẫn sẽ phát một số âm thanh ngay cả khi giọng đọc hoặc hiệu ứng âm thanh đã bị tắt trong phần cài đặt chính."}
+{"i": 2267, "t": "Giai điệu"}
+{"i": 2268, "t": "Tiếp tục"}
+{"i": 2269, "t": "Thoát"}
+{"i": 2270, "t": "Trò chơi này cần có âm thanh, nên vẫn sẽ phát một số âm thanh ngay cả khi giọng đọc hoặc hiệu ứng âm thanh đã bị tắt trong phần cài đặt chính."}
+{"i": 2271, "t": "Cài đặt hoạt động"}
+{"i": 2272, "t": "Số học"}
+{"i": 2273, "t": "Thí nghiệm"}
+{"i": 2274, "t": "Mỹ thuật"}
+{"i": 2275, "t": "GCompris đã ngắt kết nối khỏi máy chủ của giáo viên."}
+{"i": 2276, "t": "GCompris đã mất kết nối với máy chủ của giáo viên."}
+{"i": 2277, "t": "GCompris đã kết nối với máy chủ của giáo viên và người dùng đã được xác thực."}
+{"i": 2278, "t": "GCompris đã kết nối với máy chủ của giáo viên, nhưng mật khẩu nhập cho người dùng đã chọn bị sai."}
+{"i": 2279, "t": "GCompris đã kết nối với máy chủ của giáo viên, nhưng người dùng chưa được xác thực."}
+{"i": 2280, "t": "GCompris hiện không kết nối với máy chủ của giáo viên."}
+{"i": 2281, "t": "Địa lý"}
+{"i": 2282, "t": "Lịch sử"}
+{"i": 2283, "t": "Chữ cái"}
+{"i": 2284, "t": "Tư duy logic"}
+{"i": 2285, "t": "Đo lường"}
+{"i": 2286, "t": "Âm nhạc"}
+{"i": 2287, "t": "Không"}
+{"i": 2288, "t": "Đếm số"}
+{"i": 2289, "t": "Bé hãy lưu các trò chơi yêu thích vào đây bằng cách chạm vào hình ông mặt trời ở góc trên bên phải của trò chơi đó nhé."}
+{"i": 2290, "t": "Tìm hoạt động cụ thể"}
+{"i": 2291, "t": "Từ vựng"}
+{"i": 2292, "t": "Từ ngữ"}
+{"i": 2293, "t": "Có"}
+{"i": 2294, "t": "Bạn vừa chọn một ngôn ngữ mới, bạn có muốn tải xuống các tệp âm thanh tương ứng ngay bây giờ không?"}
+{"i": 2295, "t": "Bé hãy tiếp tục thu nhỏ cho đến khi nhìn thấy tia lấp lánh nhé."}
+{"i": 2296, "t": "Bé hãy tìm tia lấp lánh và phóng to quanh chỗ đó. Nếu dùng chuột, hãy trỏ vào tia lấp lánh rồi lăn con lăn chuột. Nếu dùng bàn di chuột, hãy trỏ vào tia lấp lánh rồi vuốt một ngón tay ở vùng bên phải hoặc hai ngón tay ở giữa. Trên màn hình cảm ứng, bé hãy đặt hai ngón tay lên tia lấp lánh rồi kéo tách ra hai phía nhé."}
+{"i": 2297, "t": "Chà, cẩn thận nhé, bé đang phóng to ở quá xa tia lấp lánh rồi."}
+{"i": 2298, "t": "Chà, bé ở quá xa cục vàng nên không nhìn thấy được. Hãy thu nhỏ lại rồi phóng to thật sát vào tia lấp lánh nhé."}
+{"i": 2299, "t": "Bây giờ bé hãy thu nhỏ lại và thử tìm một tia lấp lánh khác nhé."}
+{"i": 2300, "t": "Bây giờ bé đã thấy cục vàng rồi, hãy bấm vào để lấy nó nhé."}
+{"i": 2301, "t": "Bây giờ bé đã thấy tia lấp lánh rồi, tiếp tục phóng to vào đó nhé."}
+{"i": 2302, "t": "Giỏi lắm, bé đang phóng to đúng rồi. Hãy tiếp tục cho đến khi nhìn thấy cục vàng nhé."}
+{"i": 2303, "t": "GCompris được phát triển bởi cộng đồng KDE, bạn có thể tham gia dịch GCompris cùng nhóm biên dịch tại <a href=\"%2\">%2</a>"}
+{"i": 2304, "t": "Rất tiếc, hiện chúng tôi chưa có bản dịch cho ngôn ngữ của bạn."}
+{"i": 2305, "t": "Chúng tôi đã chuyển sang tiếng Anh cho trò chơi này, nhưng bé có thể chọn một ngôn ngữ khác trong hộp thoại cài đặt."}
+{"i": 2306, "t": "Chữ cái/Chữ số: %1"}
+{"i": 2307, "t": "Mã Morse: %1"}
+{"i": 2308, "t": "Cổng KHÔNG-VÀ cho đầu ra ngược lại với cổng VÀ. Nếu tất cả các đầu vào đều bằng 1 thì đầu ra bằng 0, và chỉ cần một đầu vào bằng 0 thì đầu ra sẽ bằng 1:"}
+{"i": 2309, "t": "KHÔNG (A VÀ B)"}
+{"i": 2310, "t": "Sau khi đặt hết các quân cờ, bé và Tux sẽ lần lượt di chuyển chúng. Hãy bấm vào một quân cờ của bé, rồi bấm vào một ô trống liền kề để di chuyển tới đó. Các chấm màu xanh lá cho biết những ô bé có thể đi."}
+{"i": 2311, "t": "Nếu chỉ còn lại 3 quân cờ, các quân cờ của bé sẽ có khả năng 'bay' và có thể di chuyển tới bất kỳ ô trống nào trên bàn cờ."}
+{"i": 2312, "t": "Nếu xếp được một hàng 3 quân thẳng hàng, bé hãy chọn một quân cờ của Tux để lấy ra khỏi bàn cờ. Không được lấy các quân cờ đang nằm trong hàng 3 quân của đối phương, trừ khi trên bàn cờ không còn quân nào khác."}
+{"i": 2313, "t": "Nếu bé vây kín không cho máy đi tiếp hoặc làm máy chỉ còn dưới 3 quân cờ, bé sẽ chiến thắng."}
+{"i": 2314, "t": "Bé và Tux bắt đầu với 9 quân cờ mỗi bên, và lần lượt đặt quân cờ của mình vào các ô trống trên bàn cờ (bằng cách bấm vào các ô đó)."}
+{"i": 2315, "t": "Cổng KHÔNG-HOẶC cho đầu ra ngược lại với cổng HOẶC. Chỉ cần có một đầu vào bằng 1 thì đầu ra sẽ bằng 0. Để có đầu ra bằng 1, tất cả các đầu vào đều phải bằng 0:"}
+{"i": 2316, "t": "KHÔNG (A HOẶC B)"}
+{"i": 2317, "t": "Cổng KHÔNG (còn gọi là bộ đảo) cho đầu ra ngược lại với đầu vào. Đầu vào bằng 0 sẽ cho đầu ra bằng 1. Đầu vào bằng 1 sẽ cho đầu ra bằng 0:"}
+{"i": 2318, "t": "KHÔNG A"}
+{"i": 2319, "t": "%1%"}
+{"i": 2320, "t": "Tiếp tục"}
+{"i": 2321, "t": "Nốt mới: %1"}
+{"i": 2322, "t": "Thoát"}
+{"i": 2323, "t": "Trò chơi này cần có âm thanh, nên vẫn sẽ phát một số âm thanh ngay cả khi giọng đọc hoặc hiệu ứng âm thanh đã bị tắt trong phần cài đặt chính."}
+{"i": 2324, "t": "Bé hãy bắt các số chẵn nhé."}
+{"i": 2325, "t": "Bé hãy bắt các số lẻ nhé."}
+{"i": 2326, "t": "Số chẵn là những số có số dư bằng 0 khi chia cho 2."}
+{"i": 2327, "t": "Bài tập kiểm tra mức độ hiểu bài của bé."}
+{"i": 2328, "t": "Số lẻ là những số có số dư khác 0 khi chia cho 2."}
+{"i": 2329, "t": "Trò chơi này dạy bé về số chẵn và số lẻ."}
+{"i": 2330, "t": "Số dư nghĩa là gì?"}
+{"i": 2331, "t": "Mạch điện tử số chỉ hoạt động với hai trạng thái: 0 và 1. Đây là nền tảng cơ bản của kỹ thuật máy tính. Trong thực tế, trạng thái 0 thường biểu thị mức điện áp gần bằng 0 vôn và trạng thái 1 biểu thị mức điện áp nguồn của mạch điện."}
+{"i": 2332, "t": "Các số"}
+{"i": 2333, "t": "Phép tính"}
+{"i": 2334, "t": "Nốt móc đơn"}
+{"i": 2335, "t": "Dấu lặng đơn"}
+{"i": 2336, "t": "Đã thêm dấu lặng đơn"}
+{"i": 2337, "t": "Nốt giáng"}
+{"i": 2338, "t": "Nốt trắng"}
+{"i": 2339, "t": "Dấu lặng trắng"}
+{"i": 2340, "t": "Đã thêm dấu lặng trắng"}
+{"i": 2341, "t": "Lời bài hát"}
+{"i": 2342, "t": "Phát giai điệu"}
+{"i": 2343, "t": "Nốt đen"}
+{"i": 2344, "t": "Dấu lặng đen"}
+{"i": 2345, "t": "Đã thêm dấu lặng đen"}
+{"i": 2346, "t": "Nốt thăng"}
+{"i": 2347, "t": "Hoàn tác"}
+{"i": 2348, "t": "Nốt tròn"}
+{"i": 2349, "t": "Dấu lặng tròn"}
+{"i": 2350, "t": "Đã thêm dấu lặng tròn"}
+{"i": 2351, "t": "A HOẶC B"}
+{"i": 2352, "t": "Cổng HOẶC cho đầu ra bằng 1 nếu có bất kỳ đầu vào nào bằng 1, ngược lại đầu ra sẽ bằng 0:"}
+{"i": 2353, "t": "Bé hãy bấm hoặc chạm vào trái banh để đưa bóng về vị trí ban đầu nhé."}
+{"i": 2354, "t": "Bé hãy bấm đúp hoặc chạm hai lần vào phía khung thành mà bé muốn sút bóng vào nhé."}
+{"i": 2355, "t": "Bé hãy bấm vào những điểm khác biệt giữa hai bức tranh nhé."}
+{"i": 2356, "t": "Bé hãy kéo thanh trượt để xem các điểm khác biệt nhé."}
+{"i": 2357, "t": "La%1"}
+{"i": 2358, "t": "La♭%1"}
+{"i": 2359, "t": "La♯%1"}
+{"i": 2360, "t": "Si%1"}
+{"i": 2361, "t": "Si♭%1"}
+{"i": 2362, "t": "Đô%1"}
+{"i": 2363, "t": "Đô♯%1"}
+{"i": 2364, "t": "Rê%1"}
+{"i": 2365, "t": "Rê♭%1"}
+{"i": 2366, "t": "Rê♯%1"}
+{"i": 2367, "t": "Mi%1"}
+{"i": 2368, "t": "Mi♭%1"}
+{"i": 2369, "t": "Pha%1"}
+{"i": 2370, "t": "Pha♯%1"}
+{"i": 2371, "t": "Son%1"}
+{"i": 2372, "t": "Son♭%1"}
+{"i": 2373, "t": "Son♯%1"}
+{"i": 2374, "t": "Tiếp tục"}
+{"i": 2375, "t": "Không"}
+{"i": 2376, "t": "Giai điệu có sẵn"}
+{"i": 2377, "t": "Thoát"}
+{"i": 2378, "t": "Bé hãy chọn loại giai điệu muốn mở."}
+{"i": 2379, "t": "Trò chơi này cần có âm thanh, nên vẫn sẽ phát một số âm thanh ngay cả khi giọng đọc hoặc hiệu ứng âm thanh đã bị tắt trong phần cài đặt chính."}
+{"i": 2380, "t": "Có"}
+{"i": 2381, "t": "Bé chưa chọn nốt nhạc nào. Bé có muốn xóa tất cả các nốt nhạc không?"}
+{"i": 2382, "t": "Giai điệu bé đã lưu"}
+{"i": 2383, "t": "Bé hãy bấm vào các phím đàn dương cầm tương ứng với các nốt nhạc đã cho nhé."}
+{"i": 2384, "t": "Tiếp tục"}
+{"i": 2385, "t": "Thoát"}
+{"i": 2386, "t": "Trò chơi này cần có âm thanh, nên vẫn sẽ phát một số âm thanh ngay cả khi giọng đọc hoặc hiệu ứng âm thanh đã bị tắt trong phần cài đặt chính."}
+{"i": 2387, "t": "Tiếp tục"}
+{"i": 2388, "t": "Bé hãy nhìn theo vạch thẳng đứng và bấm vào cái trống hoặc nhấn phím cách (Space) để gõ đúng nhịp nhé."}
+{"i": 2389, "t": "Thoát"}
+{"i": 2390, "t": "Trò chơi này cần có âm thanh, nên vẫn sẽ phát một số âm thanh ngay cả khi giọng đọc hoặc hiệu ứng âm thanh đã bị tắt trong phần cài đặt chính."}
+{"i": 2391, "t": "Bé hãy lắng nghe máy đếm nhịp để căn khoảng thời gian và gõ đúng tiết tấu nhé."}
+{"i": 2392, "t": "- Bấm vào bất kỳ câu lệnh nào trong <b>vùng câu lệnh</b> để thêm vào <b>Hàm chính</b>."}
+{"i": 2393, "t": "- Các câu lệnh sẽ chạy lần lượt theo thứ tự cho đến khi hết lệnh, hoặc gặp đường cụt, hoặc khi Tux đến được chỗ con cá."}
+{"i": 2394, "t": "- Để <b>chuyển đổi</b> giữa <b>vùng Vòng lặp</b> và <b>vùng Hàm chính</b> khi thêm lệnh, bé hãy bấm vào nhãn <b>Vòng lặp</b> hoặc <b>Hàm chính</b>."}
+{"i": 2395, "t": "- Để <b>chuyển đổi</b> giữa <b>vùng Thủ tục</b> và <b>vùng Hàm chính</b> khi thêm lệnh, bé hãy bấm vào nhãn <b>Thủ tục</b> hoặc <b>Hàm chính</b>."}
+{"i": 2396, "t": "<b>1. Tiến lên trước:</b> Đưa Tux tiến lên một bước theo hướng đang nhìn."}
+{"i": 2397, "t": "<b>2. Rẽ trái:</b> Quay Tux sang bên trái."}
+{"i": 2398, "t": "<b>3. Rẽ phải:</b> Quay Tux sang bên phải."}
+{"i": 2399, "t": "<b>Vòng lặp</b> là một chuỗi câu lệnh được <b>lặp đi lặp lại liên tục theo đúng số lần ghi bên trong</b>."}
+{"i": 2400, "t": "<b>Thủ tục</b> là một nhóm câu lệnh dùng lại được nhiều lần và có thể <b>gọi ra bất cứ chỗ nào cần dùng trong chương trình</b>."}
+{"i": 2401, "t": "Vùng câu lệnh:"}

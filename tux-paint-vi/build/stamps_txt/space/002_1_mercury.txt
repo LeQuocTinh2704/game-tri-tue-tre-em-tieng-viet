@@ -1,0 +1,8 @@
+Mercury—the planet closest to the Sun, and the smallest. It has almost no atmosphere.
+ca.utf8=Mercuri, el planeta més proper al sol, i el més petit. Gairebé no té atmosfera.
+fr.utf8=Mercure--la planète la plus proche du soleil, et aussi la plus petite. Elle n'a pratiquement pas d'atmosphère.
+ja.utf8=「すいせい」 たいように いちばん ちかくて いちばん ちいさい わくせいです。 たいきは ほとんど ありません。
+pt.utf8=Mercúrio, o planeta mais próximo do Sol e o mais pequeno. Quase não tem atmosfera.
+sq.utf8=Mërkuri - planeti më i afërt me Diellin dhe më i vogli. Thuajse s’ka fare atmosferë.
+sv.utf8=Merkurius - planeten närmast solen och är den minsta. Den har nästan ingen atmosfär.
+vi.utf8=Sao Thủy, hành tinh nhỏ nhất và gần Mặt Trời nhất.

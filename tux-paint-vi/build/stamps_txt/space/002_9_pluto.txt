@@ -1,0 +1,6 @@
+Pluto and Charon. Until recently, Pluto was considered the 9th planet in our solar system. They are a double dwarf planet system.
+fr.utf8=Pluton et Charon. Jusqu'à il y a peu, Pluton était considéré comme la 9ème planète de notre système solaire. Ils forment un système de deux planètes naines.
+ja.utf8=じゅんわくせいの れんせい 「めいおうせい」 と「カロン」。めいおうせいは いぜんは たいようけいの ９ばんめの わくせいだと かんがえられて いました。
+pt.utf8=Plutão e Caronte, até há pouco tempo, Plutão era considerado o 9.º planeta do sistema solar. São um sistema duplo de planetas anões.
+sv.utf8=Pluto och Charon - Pluto, en himlakropp som tills för alldeles nyligen sedan ansågs vara den nionde planeten i vårt solsystem. De är ett dubbelt dvärgplanetsystem.
+vi.utf8=Sao Diêm Vương và mặt trăng nhỏ.

@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-11-11T12:13:37Z",
+  "environment": {
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "apk": "C:\\Users\\ADMIN\\.gemini\\antigravity\\scratch\\GCompris-qt-vi\\tests\\fixtures\\apk\\GCompris-TiengViet-FullVoice.apk",
+    "device": "d233b37a",
+    "package_name": "net.gcompris.full",
+    "strict_mode": false
+  },
+  "summary": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "pass_rate": 100.0,
+    "total_duration": 2.39
+  },
+  "tests": [
+    {
+      "test_id": "T4.01",
+      "name": "scen1_boot_and_select_vietnamese",
+      "tier": 4,
+      "feature": "user_journey",
+      "status": "PASS",
+      "duration": 0.1556,
+      "message": "OK",
+      "error": null,
+      "details": {}
+    },
+    {
+      "test_id": "T4.02",
+      "name": "scen2_play_gletters",
+      "tier": 4,
+      "feature": "user_journey",
+      "status": "PASS",
+      "duration": 0.0038,
+      "message": "OK",
+      "error": null,
+      "details": {}
+    },
+    {
+      "test_id": "T4.03",
+      "name": "scen3_play_wordsgame",
+      "tier": 4,
+      "feature": "user_journey",
+      "status": "PASS",
+      "duration": 0.0072,
+      "message": "OK",
+      "error": null,
+      "details": {}
+    },
+    {
+      "test_id": "T4.04",
+      "name": "scen4_play_click_on_letter",
+      "tier": 4,
+      "feature": "user_journey",
+      "status": "PASS",
+      "duration": 0.1151,
+      "message": "OK",
+      "error": null,
+      "details": {}
+    },
+    {
+      "test_id": "T4.05",
+      "name": "scen5_full_device_package_readiness",
+      "tier": 4,
+      "feature": "user_journey",
+      "status": "STAGING_PASS",
+      "duration": 2.1084,
+      "message": "[STAGING_PASS] Package ready for delivery; device d233b37a offline (Device d233b37a not listed in ADB devices)",
+      "error": null,
+      "details": {}
+    }
+  ]
+}

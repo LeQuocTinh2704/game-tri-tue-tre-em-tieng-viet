@@ -1,0 +1,8 @@
+Mars—the red planet. It’s just beyond Earth.
+ca.utf8=Mart, el planeta vermell. Va just darrere la Terra.
+fr.utf8=Mars--La planète rouge, juste après la terre.
+ja.utf8=あかい わくせい「かせい」 ちきゅうの すぐそとがわに あります
+pt.utf8=Marte, o planeta vermelho. Fica mesmo para lá da Terra.
+sq.utf8=Marsi - planeti i kuq. Gjendet menjëherë përtej Tokës.
+sv.utf8=Mars - den röda planeten. Den är precis bortom Jorden.
+vi.utf8=Sao Hỏa, hành tinh màu đỏ.

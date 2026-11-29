@@ -1,0 +1,201 @@
+{"i": 2576, "c": "TutorialDataset", "s": "Create a circuit using the provided components so that the bulb glows when the output of the first switch is less than or equal to the output of the second switch.", "fr": "Crée un circuit en utilisant les composants fournis pour que l'ampoule s'allume lorsque la tension en sortie du premier interrupteur est inférieure ou égale à la tension en sortie du second interrupteur."}
+{"i": 2577, "c": "TutorialDataset", "s": "Create a voltage source loop with the provided batteries. Then click on the warning box to make it disappear and click on the OK button.", "fr": "Crée une boucle de source de tension avec les piles fournies. Clique ensuite sur la case d'avertissement pour la faire disparaitre et clique sur le bouton OK."}
+{"i": 2578, "c": "TutorialDataset", "s": "Digital light", "fr": "LED"}
+{"i": 2579, "c": "TutorialDataset", "s": "Display the number 6 in the seven segment display.", "fr": "Affiche le nombre 6 sur l'afficheur 7 segments."}
+{"i": 2580, "c": "TutorialDataset", "s": "Electric current intensity or simply current is a flow of electric charge. One can imagine like a flow of electrons.", "fr": "Un courant électrique est un mouvement d'ensemble de porteurs de charges électriques. On peut l'imaginer comme un flux d'électrons."}
+{"i": 2581, "c": "TutorialDataset", "s": "Electrical energy more than a certain limit can break an LED. In this activity, you can click on the broken red LED after disconnecting from the circuit to repair it.", "fr": "L'énergie électrique au delà d'un certain seuil peut endommager une diode électroluminescente. Dans cette activité, tu peux cliquer sur la diode électroluminescente rouge endommagée après sa déconnexion du circuit pour la réparer."}
+{"i": 2582, "c": "TutorialDataset", "s": "For a detailed description of battery and bulb, click on those and then click on the info button.", "fr": "Pour une description détaillée concernant la pile et l'ampoule, clique sur ces derniers et ensuite clique sur le bouton « Info »."}
+{"i": 2583, "c": "TutorialDataset", "s": "For a more detailed description about the NAND gate, select it and click on the info button.", "fr": "Pour obtenir plus de détails sur la porte NON-ET, sélectionne-la et clique sur le bouton « info »."}
+{"i": 2584, "c": "TutorialDataset", "s": "For a more detailed description about the NOR gate, select it and click on the info button.", "fr": "Pour obtenir plus de détails sur la porte NON-OU, sélectionne-la et clique sur le bouton « info »."}
+{"i": 2585, "c": "TutorialDataset", "s": "For example, if two terminals of one battery are directly connected together, it creates a voltage source loop.", "fr": "Par exemple, si deux bornes d'une pile sont directement connectées ensemble, cela crée une boucle de source de tension."}
+{"i": 2586, "c": "TutorialDataset", "s": "If both terminals of some batteries are directly connected together or they are shorted, then those batteries create a voltage source loop and they cannot act as a voltage source for the circuit.", "fr": "Si les deux bornes de certaines piles sont directement connectées ensemble, ces piles créent un court circuit et ne peuvent pas servir de source de tension pour le circuit."}
+{"i": 2587, "c": "TutorialDataset", "s": "It takes 4 bits as input represented in the binary coded decimal (BCD) format and converts the BCD number into a seven segment code.", "fr": "Ce composant convertit un code binaire (BCD) présent en entrée vers un code permettant d'allumer les 7 segments d'un afficheur."}
+{"i": 2588, "c": "TutorialDataset", "s": "Light the bulb and observe the displayed values.", "fr": "Allume l'ampoule et observe les valeurs affichées."}
+{"i": 2589, "c": "TutorialDataset", "s": "Light the bulb so that the bulb glows with 5V using the provided components.", "fr": "Allume l'ampoule de façon qu'elle brille avec du 5 V en utilisant les composants fournis."}
+{"i": 2590, "c": "TutorialDataset", "s": "Light the bulb using both the switches so that the bulb glows only when either the first switch is on and the second switch is off, or when the first switch is off and the second switch is on.", "fr": "Allume l'ampoule en utilisant les deux interrupteurs en faisant en sorte qu'elle brille si le premier interrupteur est fermé et le second ouvert ou que le premier interrupteur est ouvert et le second fermé."}
+{"i": 2591, "c": "TutorialDataset", "s": "Light the bulb using the provided NAND gate.", "fr": "Allume la LED en utilisant la porte NON-ET fournie."}
+{"i": 2592, "c": "TutorialDataset", "s": "Light the bulb using the provided NOR gate.", "fr": "Allume la LED en utilisant la porte NON-OU."}
+{"i": 2593, "c": "TutorialDataset", "s": "Light the bulb using the provided XOR gate.", "fr": "Allume la LED en utilisant la porte OU exclusif."}
+{"i": 2594, "c": "TutorialDataset", "s": "Light the bulb using the provided components so that the bulb glows if the first switch is turned ON, or if both the second and the third switches are turned on.", "fr": "Allume l'ampoule en utilisant les composants fournis en faisant l'un des deux cas suivants : seul le premier interrupteur est mis à ON, ou seuls les interrupteurs deux et trois sont allumés en même temps."}
+{"i": 2595, "c": "TutorialDataset", "s": "Light the bulb using the three switches so that the bulb glows if any of the switches are turned on.", "fr": "Allume l'ampoule en utilisant les trois interrupteurs en faisant en sorte qu'elle brille si au moins un des interrupteurs est fermé."}
+{"i": 2596, "c": "TutorialDataset", "s": "Light the bulb using the three switches so that the bulb glows only if all the three switches are turned on.", "fr": "Allume l'ampoule en utilisant les trois interrupteurs en faisant en sorte qu'elle brille si tous les interrupteurs sont fermés."}
+{"i": 2597, "c": "TutorialDataset", "s": "Light the bulb using the three switches so that the bulb glows when odd number of the switches are turned on.", "fr": "Allume l'ampoule en utilisant les trois interrupteurs en faisant en sorte qu'elle brille si un nombre impair d'interrupteurs sont fermés."}
+{"i": 2598, "c": "TutorialDataset", "s": "Light the bulb using the two switches so that the bulb glows when one of the switch is on and the other is off.", "fr": "Allume l'ampoule en utilisant les deux interrupteurs en faisant en sorte qu'elle brille si un interrupteur est ouvert et l'autre fermé."}
+{"i": 2599, "c": "TutorialDataset", "s": "Light the red LED using the provided components.", "fr": "Allume la diode électroluminescente rouge en utilisant les composants fournis."}
+{"i": 2600, "c": "TutorialDataset", "s": "NAND gate", "fr": "Porte NON-ET"}
+{"i": 2601, "c": "TutorialDataset", "s": "NOR gate", "fr": "Porte NON-OU"}
+{"i": 2602, "c": "TutorialDataset", "s": "NOT gate", "fr": "Porte NON"}
+{"i": 2603, "c": "TutorialDataset", "s": "OR gate", "fr": "Porte OU"}
+{"i": 2604, "c": "TutorialDataset", "s": "One can limit the electrical energy by restricting the current flow in a circuit. That means using a resistor.", "fr": "L'énergie électrique peut être limitée en réduisant le flux de courant dans un circuit. Cela nécessite l'utilisation d'une résistance."}
+{"i": 2605, "c": "TutorialDataset", "s": "One input", "fr": "Une entrée"}
+{"i": 2606, "c": "TutorialDataset", "s": "Or, if two batteries are forming a closed circuit together, it creates a voltage source loop.", "fr": "Ou, si deux piles forment ensemble un circuit fermé, cela crée un court circuit."}
+{"i": 2607, "c": "TutorialDataset", "s": "Red LED", "fr": "Diode électroluminescente rouge"}
+{"i": 2608, "c": "TutorialDataset", "s": "Resistor", "fr": "Résistance"}
+{"i": 2609, "c": "TutorialDataset", "s": "Rheostat", "fr": "Rhéostat"}
+{"i": 2610, "c": "TutorialDataset", "s": "Signal generator", "fr": "Générateur de signaux"}
+{"i": 2611, "c": "TutorialDataset", "s": "Simple connector", "fr": "Connecteur simple"}
+{"i": 2612, "c": "TutorialDataset", "s": "Switch", "fr": "Un interrupteur"}
+{"i": 2613, "c": "TutorialDataset", "s": "The AND gate produces an output of 1 when both of its input terminals are of value 1.", "fr": "La porte ET délivre un signal égal à 1 dès que ses deux entrées sont égales à 1. Sinon la sortie est égale à 0."}
+{"i": 2614, "c": "TutorialDataset", "s": "The BCD counter placed under it is a special type of counter which can count from 0 to 9 and back to 0 on application of a clock signal.", "fr": "Un compteur BCD permet de compter de 0 à 9 puis de revenir à 0. On passe d'un nombre au suivant à la fréquence de l'horloge placée en entrée."}
+{"i": 2615, "c": "TutorialDataset", "s": "The NAND gate takes two binary inputs and produces one binary output.", "fr": "La porte NON-ET possède 2 entrées et délivre une sortie."}
+{"i": 2616, "c": "TutorialDataset", "s": "The NOT gate takes a single binary input and flips the value in the output.", "fr": "La porte logique NON a une seule entrée et inverse sa valeur."}
+{"i": 2617, "c": "TutorialDataset", "s": "The OR gate produces an output of 1 when at least one of its input terminals is of value 1.", "fr": "La porte OU délivre un signal de sortie égal à 1 aussitôt qu'un signal d'entrée est à 1. Pour obtenir un 0 en sortie toutes les sorties doivent être égales à 0."}
+{"i": 2618, "c": "TutorialDataset", "s": "The XOR Gate takes two binary inputs and produces one binary output.", "fr": "La porte OU exclusif possède deux entrées et délivre un signal de sortie."}
+{"i": 2619, "c": "TutorialDataset", "s": "The battery is providing too much energy to the LED.", "fr": "La pile fournit trop d'énergie à la diode électroluminescente."}
+{"i": 2620, "c": "TutorialDataset", "s": "The component in the middle is a BCD to seven segment converter.", "fr": "Le composant situé au milieu est un décodeur (convertisseur) BCD 7 segments."}
+{"i": 2621, "c": "TutorialDataset", "s": "The conventional symbol for current is I. The unit of current is ampere under the International System of Units, which is denoted as A.", "fr": "Le symbole conventionnel du courant est « I ». L'unité de courant est l'ampère dans le système international d'unités, son symbole est « A »."}
+{"i": 2622, "c": "TutorialDataset", "s": "The conventional symbol for resistance is R. The unit of measure of resistance is ohm under the International System of Units, which is denoted as Ω.", "fr": "Le symbole conventionnel de la résistance est « R ». L'unité de résistance est l'ohm dans le système international d'unités, son symbole est « Ω »."}
+{"i": 2623, "c": "TutorialDataset", "s": "The conventional symbol for voltage is V. The unit of measure of voltage is volt under the International System of Units, which is denoted as V.", "fr": "Le symbole conventionnel de la tension est « V ». L'unité de tension est le volt dans le système international d'unités, son symbole est « V »."}
+{"i": 2624, "c": "TutorialDataset", "s": "The digital light glows when its terminal is connected with an input of 1.", "fr": "La LED s'allume lorsque son entrée est connectée à un niveau logique 1."}
+{"i": 2625, "c": "TutorialDataset", "s": "The first condition is current flow in it should be in the direction of the arrow. That means the positive terminal of the battery connected to the terminal at the tail of the arrow shown, and the negative terminal to the head side. This condition is called forward bias.", "fr": "La première condition est que le flux de courant la traversant soit dans le sens de la flèche. Cela signifie que la borne positive de la pile est connectée à la queue de la flèche affichée et que la borne négative le soit côté tête. Cette condition est appelée la polarisation directe."}
+{"i": 2626, "c": "TutorialDataset", "s": "The output of the NAND gate is zero if both of its inputs are 1. Else, the output is one.", "fr": "La sortie d'une porte NON-ET délivre un niveau 0 si ses deux entrées sont à 1. Sinon, le niveau de sortie est égal à 1."}
+{"i": 2627, "c": "TutorialDataset", "s": "The output of the XOR gate is one if the number of 1 in the input is odd. Else, the output is zero.", "fr": "La sortie d'une porte OU exclusif est égale à 1 si le nombre de 1 en entrée est impair. Sinon, la sortie est égale à 0."}
+{"i": 2628, "c": "TutorialDataset", "s": "The output of the converter is connected to the seven segment display, to view the value of the input provided.", "fr": "Les sorties d'un convertisseur sont connectées aux segments de l'afficheur qui permet de lire un chiffre représentant la valeur donnée en entrée."}
+{"i": 2629, "c": "TutorialDataset", "s": "The signal generator on the left is used to generate alternating signals between 0 and 1 in a given time period taken as input. The time period by default is 1 second, but it can be changed between 0.25 and 2s.", "fr": "Le générateur de signal fournit un signal en créneaux (0, 1, 0, 1, etc.). Le délai entre un 0 et un 1 est variable et peut être réglé en utilisant une entrée. Par défaut la période du signal est égale à 1s, mais elle peut évoluer entre 0,25 et 2 secondes."}
+{"i": 2630, "c": "TutorialDataset", "s": "The travelling path is called a circuit. Electrical devices can work only in a closed circuit. Wires can be used to connect devices and create the circuit.", "fr": "Le chemin parcouru par le courant est appelé un circuit. Les composants électriques ne peuvent fonctionner qu'en circuit fermé. Les fils peuvent être utilisés pour connecter les composants et créer un circuit."}
+{"i": 2631, "c": "TutorialDataset", "s": "To connect two terminals, click on a first terminal, then on a second terminal.", "fr": "Pour connecter deux terminaux avec un fil, clique sur le premier terminal puis sur le second."}
+{"i": 2632, "c": "TutorialDataset", "s": "To repair a broken bulb in this activity, click on it after disconnecting it from the circuit. Don't forget to disable the delete button after removing the connected wires.", "fr": "Pour réparer une ampoule défectueuse dans cette activité, clique dessus après l'avoir déconnectée du circuit. N'oublie pas de désactiver le bouton « Supprimer » après avoir retiré les câbles de connexion."}
+{"i": 2633, "c": "TutorialDataset", "s": "Too much current in an electrical circuit can damage the connected devices.", "fr": "Trop de courant dans un circuit électrique peut endommager les composants connectés."}
+{"i": 2634, "c": "TutorialDataset", "s": "Turn on the bulb using the provided battery. To connect two terminals, click on a terminal, then on a second terminal.", "fr": "Allume l'ampoule en utilisant la pile fournie. Pour connecter deux terminaux avec un fil, clique sur le premier terminal puis sur le second."}
+{"i": 2635, "c": "TutorialDataset", "s": "Turn on the digital light using an AND gate and the provided inputs.", "fr": "Allume la LED en utilisant une porte ET et les entrées fournies."}
+{"i": 2636, "c": "TutorialDataset", "s": "Turn on the digital light using an OR gate and the provided inputs.", "fr": "Allume la LED en utilisant une porte OU et les entrées fournies."}
+{"i": 2637, "c": "TutorialDataset", "s": "Turn on the digital light using the provided components.", "fr": "Allume la LED en utilisant les composants fournis."}
+{"i": 2638, "c": "TutorialDataset", "s": "Turn on the digital light using the provided inputs.", "fr": "Allume la LED en utilisant les entrées fournies."}
+{"i": 2639, "c": "TutorialDataset", "s": "Use the gates so that the bulb glows only when the switch is on.", "fr": "Fais en sorte que l'ampoule soit allumée seulement quand l'interrupteur est fermé."}
+{"i": 2640, "c": "TutorialDataset", "s": "Use the gates so that the bulb glows only when the switch is turned off and doesn't glow when the switch is turned on.", "fr": "Fais en sorte que l'ampoule soit allumée seulement quand l'interrupteur est fermé."}
+{"i": 2641, "c": "TutorialDataset", "s": "Use the gates so that the bulb glows when the switch is turned off and doesn't glow when the switch is turned on.", "fr": "Utilise les portes de façon à ce que l'ampoule s'allume quand l'interrupteur est ouvert et ne s'allume pas quand ce dernier est fermé."}
+{"i": 2642, "c": "TutorialDataset", "s": "Voltage or electric potential difference is what makes a current in a circuit. It is like a \"push\" or \"pull\" for electric charge.", "fr": "La tension ou la différence de potentiel électrique est ce qui produit un courant dans un circuit. Ceci revient à pousser ou à attirer une charge électrique."}
+{"i": 2643, "c": "TutorialDataset", "s": "When connecting two terminals which are not supposed to be connected, it creates a short circuit (also called short) in the electrical circuit.", "fr": "Lorsque tu connectes deux bornes qui ne sont pas censées être connectées, cela crée un court-circuit dans le circuit électrique."}
+{"i": 2644, "c": "TutorialDataset", "s": "XOR gate", "fr": "Porte OU EXCLUSIF"}
+{"i": 2645, "c": "TutorialDataset", "s": "You can change the rheostat value by dragging its slider.", "fr": "Tu peux modifier la valeur du rhéostat en déplaçant son curseur."}
+{"i": 2646, "c": "TutorialDataset", "s": "You can click on the switch to open and close it.", "fr": "Tu peux cliquer sur un interrupteur pour l'ouvrir ou le fermer."}
+{"i": 2647, "c": "TutorialDataset", "s": "You can draw multiple wires from the output terminal of a component.", "fr": "Il est possible d'avoir plusieurs connexions à partir de la sortie d'un composant."}
+{"i": 2648, "c": "TutorialDataset", "s": "Zero input", "fr": "Aucune entrée"}
+{"i": 2649, "c": "VerticalSubtraction", "s": "Ready", "fr": "Je suis prêt"}
+{"i": 2650, "c": "VerticalSubtraction", "s": "The result should not be a negative number.", "fr": "Le résultat ne doit pas être un nombre négatif."}
+{"i": 2651, "c": "VerticalSubtraction", "s": "Write your own addition and solve it.", "fr": "Écris l'addition de ton choix et résous la."}
+{"i": 2652, "c": "VerticalSubtraction", "s": "Write your own subtraction and solve it.", "fr": "Écris la soustraction de ton choix et résous la."}
+{"i": 2653, "c": "WarnMonster", "s": "Be careful, a troggle!", "fr": "Attention, un Troggle !"}
+{"i": 2654, "c": "Warning", "s": "%1 is a non-prime number, its divisors are: %2", "fr": "%1 n'est pas un nombre premier, ses diviseurs sont : %2"}
+{"i": 2655, "c": "Warning", "s": "1 is not a prime number.", "fr": "1 n'est pas un nombre premier."}
+{"i": 2656, "c": "Warning", "s": "Divisors of %1 are: %2", "fr": "Les diviseurs de %1 sont : %2"}
+{"i": 2657, "c": "Warning", "s": "Multiples of %1 include %2 or %3 but %4 is not a multiple of %5.", "fr": "Les multiples de %1 incluent %2 ou %3 mais %4 n'est pas multiple de %5."}
+{"i": 2658, "c": "Warning", "s": "Press \"Return\" or click on me to continue.", "fr": "Appuie sur « Entrée » ou clique-moi dessus pour continuer."}
+{"i": 2659, "c": "Warning", "s": "You ate a wrong number.", "fr": "Tu as mangé un mauvais nombre."}
+{"i": 2660, "c": "Warning", "s": "You were eaten by a Troggle.", "fr": "Tu as été mangé par un Troggle."}
+{"i": 2661, "c": "Watercycle", "s": "As the sun rises, the water of the sea starts heating and evaporates.", "fr": "À partir du moment où le soleil se lève, l'eau de la mer commence à chauffer et s'évapore."}
+{"i": 2662, "c": "Watercycle", "s": "Fantastic, you have completed the water cycle. You can continue playing.", "fr": "Félicitations, tu as complété le cycle de l'eau. Tu peux continuer à jouer."}
+{"i": 2663, "c": "Watercycle", "s": "Great, click on the shower, as Tux arrives home.", "fr": "Super, appuies sur la douche dès que Tux arrive dans sa maison."}
+{"i": 2664, "c": "Watercycle", "s": "Plants also lose water to the air through transpiration. The water vapor cools down forming tiny droplets in clouds. When the clouds meet cool air over the land, precipitation is triggered and falls down as rain.", "fr": "Grâce à la transpiration, l'eau contenue dans les plantes s'évapore aussi dans l'air. La vapeur d'eau refroidit pour former de minuscules gouttelettes dans les nuages. Quand les nuages rencontrent l'air frais au-dessus des terres, les précipitations se déclenchent et il pleut."}
+{"i": 2665, "c": "Watercycle", "s": "See the tower filled with water. Activate the sewage treatment station by clicking on it.", "fr": "Regarde la tour qui se remplit d'eau. Active la station de traitement des déchets en appuyant dessus."}
+{"i": 2666, "c": "Watercycle", "s": "Some of the water is trapped between rock or clay layers, called groundwater. But most of the water flows as runoff, eventually returning to the seas via rivers.", "fr": "Une partie de l'eau est piégée entre la roche et l'argile, appelée couches souterraines. Mais la plus grande partie de l'eau coule sous forme de ruissellement, pour finalement retourner dans les mers par les rivières."}
+{"i": 2667, "c": "Watercycle", "s": "The rain causes rivers to swell up and this water is transported to us via motor pumps through water-towers. Click on the motor pump to supply water to residents.", "fr": "Les rivières se remplissent grâce à la pluie et cette eau nous est acheminée à travers les châteaux d'eau. Clique sur la pompe à moteur pour fournir de l'eau aux résidents."}
+{"i": 2668, "c": "Watercycle", "s": "The sun is the main component of the water cycle. Click on the sun to start the water cycle.", "fr": "Le Soleil est l'élément principal du cycle de l'eau. Appuie sur le Soleil pour démarrer le cycle de l'eau."}
+{"i": 2669, "c": "Watercycle", "s": "The water cycle (also known as the hydrologic cycle) is the journey water takes as it circulates from the land to the sky and back again. The sun's heat provides energy to evaporate water from water bodies like oceans.", "fr": "Le cycle de l'eau (aussi connu sous le nom de cycle hydrologique) est le voyage que fait l'eau quand elle circule entre la terre et le ciel. La chaleur du Soleil fournit de l'énergie pour faire évaporer l'eau des étendues d'eau comme les océans."}
+{"i": 2670, "c": "Watercycle", "s": "Water vapor condenses to form clouds and when clouds become heavy, it rains. Click on the cloud.", "fr": "La vapeur d'eau se condense pour former des nuages et quand les nuages deviennent lourds, il pleut. Clique sur le nuage."}
+{"i": 2671, "c": "Watercycle", "s": "Your goal is to complete the water cycle before Tux reaches home. Click on the different components which make up the water cycle. First click on the sun, then on the cloud, the water pumping station near the river, the sewage treatment, and at last regulate the switch to provide water to Tux's shower.", "fr": "Ton but est de compléter le cycle de l'eau avant que Tux n'arrive à sa maison. Appuie sur les différents composants qui constituent le cycle de l'eau. Appuie en premier sur le Soleil, puis le nuage, la station de pompage à eau à côté de la rivière, la station de traitement des eaux usées et finalement, tourne le robinet pour faire couler l'eau dans la douche de Tux."}
+{"i": 2672, "c": "XorGate", "s": "A XOR B", "fr": "A OU EXCLUSIF B"}
+{"i": 2673, "c": "XorGate", "s": "An XOR gate outputs 1 if the number of 1 in inputs is odd, and 0 if number of 1 in inputs is even. In this activity, a 2 inputs XOR gate is shown. The output for a 2 inputs XOR gate is:", "fr": "La porte OU exclusif délivre un signal égal à 1 dès qu'une des entrées seulement est égale à 1. Sinon la sortie est égale à 0. Dans cette activité, une porte OU exclusif à 2 entrées est affichée. La sortie d'une telle porte est :"}
+{"i": 2674, "c": "Zero", "s": "Digital circuits work with only two states: 0 and 1. It is the basics of computer technics. In reality, 0 is often the representation of a voltage nearly equal to ground voltage and 1 is the representation of the supply voltage of a circuit.", "fr": "L'électronique numérique n'a besoin que de deux états pour fonctionner. L'état 0 et l'état 1. Elle permet de manipuler ces états pour obtenir le résultat d'opérations telles que les additions, les soustractions, etc. Elle est à la base des techniques de l'informatique. En réalité, 0 est souvent la représentation d'un voltage presque égal à 0 volt, et 1 la représentation d'un voltage presque égal au voltage d'entrée du circuit."}
+{"i": 2675, "c": "advanced_colors", "s": "Find the absinthe butterfly", "fr": "Trouve le papillon absinthe"}
+{"i": 2676, "c": "advanced_colors", "s": "Find the alabaster butterfly", "fr": "Trouve le papillon albâtre"}
+{"i": 2677, "c": "advanced_colors", "s": "Find the almond butterfly", "fr": "Trouve le papillon amande"}
+{"i": 2678, "c": "advanced_colors", "s": "Find the amber butterfly", "fr": "Trouve le papillon ambre"}
+{"i": 2679, "c": "advanced_colors", "s": "Find the amethyst butterfly", "fr": "Trouve le papillon améthyste"}
+{"i": 2680, "c": "advanced_colors", "s": "Find the anise butterfly", "fr": "Trouve le papillon anis"}
+{"i": 2681, "c": "advanced_colors", "s": "Find the aquamarine butterfly", "fr": "Trouve le papillon aigue-marine"}
+{"i": 2682, "c": "advanced_colors", "s": "Find the aubergine butterfly", "fr": "Trouve le papillon aubergine"}
+{"i": 2683, "c": "advanced_colors", "s": "Find the auburn butterfly", "fr": "Trouve le papillon auburn"}
+{"i": 2684, "c": "advanced_colors", "s": "Find the azure butterfly", "fr": "Trouve le papillon azur"}
+{"i": 2685, "c": "advanced_colors", "s": "Find the bistre butterfly", "fr": "Trouve le papillon bistre"}
+{"i": 2686, "c": "advanced_colors", "s": "Find the celadon butterfly", "fr": "Trouve le papillon céladon"}
+{"i": 2687, "c": "advanced_colors", "s": "Find the cerulean butterfly", "fr": "Trouve le papillon céruléen"}
+{"i": 2688, "c": "advanced_colors", "s": "Find the ceruse butterfly", "fr": "Trouve le papillon céruse"}
+{"i": 2689, "c": "advanced_colors", "s": "Find the chartreuse butterfly", "fr": "Trouve le papillon chartreuse"}
+{"i": 2690, "c": "advanced_colors", "s": "Find the chestnut butterfly", "fr": "Trouve le papillon alezan"}
+{"i": 2691, "c": "advanced_colors", "s": "Find the claret butterfly", "fr": "Trouve le papillon bordeaux"}
+{"i": 2692, "c": "advanced_colors", "s": "Find the cobalt butterfly", "fr": "Trouve le papillon cobalt"}
+{"i": 2693, "c": "advanced_colors", "s": "Find the coral butterfly", "fr": "Trouve le papillon corail"}
+{"i": 2694, "c": "advanced_colors", "s": "Find the corn butterfly", "fr": "Trouve le papillon blé"}
+{"i": 2695, "c": "advanced_colors", "s": "Find the crimson butterfly", "fr": "Trouve le papillon carmin"}
+{"i": 2696, "c": "advanced_colors", "s": "Find the cyan butterfly", "fr": "Trouve le papillon cyan"}
+{"i": 2697, "c": "advanced_colors", "s": "Find the dark purple butterfly", "fr": "Trouve le papillon violine"}
+{"i": 2698, "c": "advanced_colors", "s": "Find the dove butterfly", "fr": "Trouve le papillon grège"}
+{"i": 2699, "c": "advanced_colors", "s": "Find the emerald butterfly", "fr": "Trouve le papillon émeraude"}
+{"i": 2700, "c": "advanced_colors", "s": "Find the fawn butterfly", "fr": "Trouve le papillon chamois"}
+{"i": 2701, "c": "advanced_colors", "s": "Find the fuchsia butterfly", "fr": "Trouve le papillon fuchsia"}
+{"i": 2702, "c": "advanced_colors", "s": "Find the garnet butterfly", "fr": "Trouve le papillon grenat"}
+{"i": 2703, "c": "advanced_colors", "s": "Find the glaucous butterfly", "fr": "Trouve le papillon glauque"}
+{"i": 2704, "c": "advanced_colors", "s": "Find the grayish blue butterfly", "fr": "Trouve le papillon pétrole"}
+{"i": 2705, "c": "advanced_colors", "s": "Find the grayish brown butterfly", "fr": "Trouve le papillon bis"}
+{"i": 2706, "c": "advanced_colors", "s": "Find the indigo butterfly", "fr": "Trouve le papillon indigo"}
+{"i": 2707, "c": "advanced_colors", "s": "Find the ivory butterfly", "fr": "Trouve le papillon ivoire"}
+{"i": 2708, "c": "advanced_colors", "s": "Find the jade butterfly", "fr": "Trouve le papillon jade"}
+{"i": 2709, "c": "advanced_colors", "s": "Find the larch butterfly", "fr": "Trouve le papillon mélèze"}
+{"i": 2710, "c": "advanced_colors", "s": "Find the lavender butterfly", "fr": "Trouve le papillon lavande"}
+{"i": 2711, "c": "advanced_colors", "s": "Find the lichen butterfly", "fr": "Trouve le papillon lichen"}
+{"i": 2712, "c": "advanced_colors", "s": "Find the lilac butterfly", "fr": "Trouve le papillon lilas"}
+{"i": 2713, "c": "advanced_colors", "s": "Find the lime butterfly", "fr": "Trouve le papillon tilleul"}
+{"i": 2714, "c": "advanced_colors", "s": "Find the magenta butterfly", "fr": "Trouve le papillon magenta"}
+{"i": 2715, "c": "advanced_colors", "s": "Find the mahogany butterfly", "fr": "Trouve le papillon acajou"}
+{"i": 2716, "c": "advanced_colors", "s": "Find the malachite butterfly", "fr": "Trouve le papillon malachite"}
+{"i": 2717, "c": "advanced_colors", "s": "Find the mauve butterfly", "fr": "Trouve le papillon parme"}
+{"i": 2718, "c": "advanced_colors", "s": "Find the mimosa butterfly", "fr": "Trouve le papillon mimosa"}
+{"i": 2719, "c": "advanced_colors", "s": "Find the navy butterfly", "fr": "Trouve le papillon marine"}
+{"i": 2720, "c": "advanced_colors", "s": "Find the ochre butterfly", "fr": "Trouve le papillon ocre"}
+{"i": 2721, "c": "advanced_colors", "s": "Find the olive butterfly", "fr": "Trouve le papillon olive"}
+{"i": 2722, "c": "advanced_colors", "s": "Find the opaline butterfly", "fr": "Trouve le papillon opalin"}
+{"i": 2723, "c": "advanced_colors", "s": "Find the pistachio butterfly", "fr": "Trouve le papillon pistache"}
+{"i": 2724, "c": "advanced_colors", "s": "Find the platinum butterfly", "fr": "Trouve le papillon platine"}
+{"i": 2725, "c": "advanced_colors", "s": "Find the plum butterfly", "fr": "Trouve le papillon prune"}
+{"i": 2726, "c": "advanced_colors", "s": "Find the prussian blue butterfly", "fr": "Trouve le papillon bleu de Prusse"}
+{"i": 2727, "c": "advanced_colors", "s": "Find the purple butterfly", "fr": "Trouve le papillon pourpre"}
+{"i": 2728, "c": "advanced_colors", "s": "Find the ruby butterfly", "fr": "Trouve le papillon garance"}
+{"i": 2729, "c": "advanced_colors", "s": "Find the rust butterfly", "fr": "Trouve le papillon rouille"}
+{"i": 2730, "c": "advanced_colors", "s": "Find the saffron butterfly", "fr": "Trouve le papillon safran"}
+{"i": 2731, "c": "advanced_colors", "s": "Find the sage butterfly", "fr": "Trouve le papillon sauge"}
+{"i": 2732, "c": "advanced_colors", "s": "Find the salmon butterfly", "fr": "Trouve le papillon saumon"}
+{"i": 2733, "c": "advanced_colors", "s": "Find the sapphire butterfly", "fr": "Trouve le papillon saphir"}
+{"i": 2734, "c": "advanced_colors", "s": "Find the sepia butterfly", "fr": "Trouve le papillon sépia"}
+{"i": 2735, "c": "advanced_colors", "s": "Find the sienna butterfly", "fr": "Trouve le papillon terre de Sienne"}
+{"i": 2736, "c": "advanced_colors", "s": "Find the sulfur butterfly", "fr": "Trouve le papillon soufre"}
+{"i": 2737, "c": "advanced_colors", "s": "Find the tea butterfly", "fr": "Trouve le papillon thé"}
+{"i": 2738, "c": "advanced_colors", "s": "Find the turquoise butterfly", "fr": "Trouve le papillon turquoise"}
+{"i": 2739, "c": "advanced_colors", "s": "Find the ultramarine butterfly", "fr": "Trouve le papillon outremer"}
+{"i": 2740, "c": "advanced_colors", "s": "Find the vanilla butterfly", "fr": "Trouve le papillon vanille"}
+{"i": 2741, "c": "advanced_colors", "s": "Find the verdigris butterfly", "fr": "Trouve le papillon vert-de-gris"}
+{"i": 2742, "c": "advanced_colors", "s": "Find the vermilion butterfly", "fr": "Trouve le papillon vermillon"}
+{"i": 2743, "c": "advanced_colors", "s": "Find the veronese butterfly", "fr": "Trouve le papillon véronaise"}
+{"i": 2744, "c": "advanced_colors", "s": "Find the wine butterfly", "fr": "Trouve le papillon lie-de-vin"}
+{"i": 2745, "c": "balancebox", "s": "Either create your levels by starting the level editor in the activity settings menu and then load your file, or choose the 'built-in' level set.", "fr": "Tu peux au choix créer tes niveaux en démarrant l'éditeur de niveaux à partir de la configuration de l'activité puis en chargeant ton fichier, ou bien en choisissant l'option « intégré »."}
+{"i": 2746, "c": "balancebox", "s": "The file '%1' is missing!<br>Falling back to builtin levels.", "fr": "Le fichier « %1 ». est manquant !<br>Retour aux niveaux par défaut."}
+{"i": 2747, "c": "balanceboxeditor", "s": "No", "fr": "Non"}
+{"i": 2748, "c": "balanceboxeditor", "s": "Yes", "fr": "Oui"}
+{"i": 2749, "c": "balanceboxeditor", "s": "You have unsaved changes!<br/> Do you really want to leave this level and lose your changes?", "fr": "Tu as des changements non-enregistrés !<br/> Souhaites-tu vraiment quitter ce niveau et perdre ces changements ?"}
+{"i": 2750, "c": "board1", "s": "Aboriginals were the first people to live in Australia. They sing and play instruments, like the didgeridoo. It is made from a log and can be up to five meters long!", "fr": "Les aborigènes ont été le premier peuple à vivre en Australie. Ils chantent et jouent des instruments comme le didgeridoo. Il est fabriqué à partir d'un tronc et peut mesurer jusqu'à cinq mètres de long !"}
+{"i": 2751, "c": "board1", "s": "Africa", "fr": "Afrique"}
+{"i": 2752, "c": "board1", "s": "Australia", "fr": "Australie"}
+{"i": 2753, "c": "board1", "s": "Bisons live on the plains of North America and were hunted by the Native Americans for food.", "fr": "Les bisons vivent dans les plaines de l'Amérique du Nord et ont été chassés par les peuples autochtones pour se nourrir."}
+{"i": 2754, "c": "board1", "s": "Cat", "fr": "Le chat"}
+{"i": 2755, "c": "board1", "s": "Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was established before the period of Christopher Columbus and probably served as the religion center of Yucatan for a while.", "fr": "Chichén Itzá est une ancienne ville maya située entre Valladolid et Mérida au Mexique. Chichén Itzá fut probablement, au dixième siècle, le principal centre religieux du Yucatán. Aujourd'hui, c'est un des sites archéologiques les plus visités de la région.\nLe site a été classé au patrimoine mondial de l'UNESCO en 1988."}
+{"i": 2756, "c": "board1", "s": "Chicken", "fr": "Le poulet"}
+{"i": 2757, "c": "board1", "s": "Christ the Redeemer", "fr": "Le Christ Rédempteur"}
+{"i": 2758, "c": "board1", "s": "Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, Brazil. A symbol of Christianity across the world, the statue has also become a cultural icon of both Rio de Janeiro and Brazil.", "fr": "La statue du Christ Rédempteur (en portugais O Cristo Redentor) est une immense statue située sur le sommet du mont Corcovado.\nIl domine intégralement la baie de Rio de Janeiro au Brésil. C'est le monument le plus célèbre du Brésil et l'une des plus célèbres au monde.\nSa construction a commencé en 1926 et s'est terminée en 1931 et il est classé monument historique depuis 1973."}
+{"i": 2759, "c": "board1", "s": "Click on each farm animal to discover them.", "fr": "Clique sur chaque animal pour le découvrir."}
+{"i": 2760, "c": "board1", "s": "Click on the farm animal that makes the sound you hear.", "fr": "Clique sur l'animal de la ferme qui produit le son que tu entends."}
+{"i": 2761, "c": "board1", "s": "Click on the location of the given monument.", "fr": "Clique sur l'endroit où le monument est situé."}
+{"i": 2762, "c": "board1", "s": "Click on the location that matches the music you hear.", "fr": "Clique sur l'emplacement qui correspond à la musique écoutée."}
+{"i": 2763, "c": "board1", "s": "Click on the location that matches the text.", "fr": "Clique sur l'emplacement qui correspond au texte."}
+{"i": 2764, "c": "board1", "s": "Click on the location where the given animal lives.", "fr": "Clique sur l'endroit où vit l'animal donné."}
+{"i": 2765, "c": "board1", "s": "Click the animal that matches the description.", "fr": "Clique sur l'animal qui correspond à la description."}
+{"i": 2766, "c": "board1", "s": "Colosseum", "fr": "Le Colisée"}
+{"i": 2767, "c": "board1", "s": "Cow", "fr": "La vache"}
+{"i": 2768, "c": "board1", "s": "Dog", "fr": "Le chien"}
+{"i": 2769, "c": "board1", "s": "Duck", "fr": "Le canard"}
+{"i": 2770, "c": "board1", "s": "Europe is the home of classical music. Famous composers like Bach, Beethoven, and Mozart forever changed music history.", "fr": "L'Europe est la patrie de la musique classique. Des compositeurs célèbres comme Bach, Beethoven et Mozart ont changé à jamais l'histoire de la musique."}
+{"i": 2771, "c": "board1", "s": "European Classical Music", "fr": "Musique classique européenne"}
+{"i": 2772, "c": "board1", "s": "Explore wild animals from around the world.", "fr": "Faire connaissance avec les animaux sauvages du monde."}
+{"i": 2773, "c": "board1", "s": "Explore world music. Click on the suitcases.", "fr": "Fais connaissance avec les musiques du monde. Clique sur les mallettes."}
+{"i": 2774, "c": "board1", "s": "Folk music of this region is called celtic music. It often incorporates a narrative poem or story. Typical instruments include bagpipes, fiddles, flutes, harps, and accordions.", "fr": "La musique populaire de cette région est appelée musique celtique ; elle contient souvent un poème narratif ou une histoire. Ses instruments caractéristiques sont la cornemuse, le violon, la flûte, la harpe et l'accordéon."}
+{"i": 2775, "c": "board1", "s": "Giraffe", "fr": "La girafe"}
+{"i": 2776, "c": "board1", "s": "Hedgehog", "fr": "Le hérisson"}

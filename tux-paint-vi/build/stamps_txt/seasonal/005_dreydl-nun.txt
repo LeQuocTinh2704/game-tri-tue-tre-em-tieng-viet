@@ -1,0 +1,10 @@
+"Nun" stands for "nisht," or "nothing." If the dreidel lands on "nun," you do nothing.
+bg.utf8="Нън" означава "nisht" или "нищо". Ако дрейдълът застане на "нън", не прави нищо.
+ca.utf8="Nun" val per res (nitch). Si el dreidel cau en nun, no facis res.
+fr.utf8=“Nun” veut dire “rien”. Si la toupie s'arrête sur “nun”, tu ne fais rien.
+is.utf8="Nun" stendur fyrir "nisht", eða "ekkert". Ef dreidel-skopparakringluteningurinn lendir á "nun", gerirðu ekkert.
+ja.utf8=ユダヤきょうの おまつり 「ハヌーカ」のひの あそびで つかう コマ 「ドレイドル」　コマを まわして この「ヌン」が でたら なにも しません。
+nn.utf8=Nun tyder «nisht» – ingenting. Viss dreidelen landar på nun, får du ingenting.
+pt.utf8="Nun" quer dizer "nisht" ou "nada". Se o dreidel aterrar no "nun", nada se faz.
+sv.utf8=Nun betyder nisht eller ingenting. Om dreideln landar på nun så gör du ingenting.
+vi.utf8=Con quay chữ Nun.

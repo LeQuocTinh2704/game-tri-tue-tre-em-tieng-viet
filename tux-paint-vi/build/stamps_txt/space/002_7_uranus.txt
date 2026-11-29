@@ -1,0 +1,8 @@
+Uranus—one of the ice giants in our solar system. It's tilted almost sideways!
+ca.utf8=Urà, un dels gegants de glaç del sistema solar. El seu eix de rotació està molt tombat.
+fr.utf8=Uranus--une des géantes glaciaires de notre système solaire. Elle est tout à fait inclinée sur le côté !
+ja.utf8=「てんのうせい」たいようけいにある おおきな こおりの わくせいの ひとつです。 ほとんど よこだおしで まわっています。
+pt.utf8=Úrano, um dos gigantes de gelo do nosso sistema solar. Está inclinado quase para o lado!
+sq.utf8=Urani - njëri nga “gjigantët e akullt” në sistemin tonë diellor. Thuajse është anash!
+sv.utf8=Uranus - en av isjättarna i vårt solsystem. Den lutar nästan i sidled!
+vi.utf8=Sao Thiên Vương, hành tinh băng giá nghiêng một bên.
