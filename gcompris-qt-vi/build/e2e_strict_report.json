@@ -3,7 +3,7 @@
   "environment": {
     "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
     "apk": "C:\\Users\\ADMIN\\.gemini\\antigravity\\scratch\\GCompris-qt-vi\\dist\\GCompris-TiengViet-FullVoice.apk",
-    "device": "d233b37a",
+    "device": "configured-device",
     "package_name": "net.gcompris.full",
     "strict_mode": true
   },

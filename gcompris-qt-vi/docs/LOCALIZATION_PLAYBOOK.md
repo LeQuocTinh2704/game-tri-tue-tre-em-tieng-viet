@@ -1,3 +1,5 @@
+> **Cập nhật v1.1.0:** Đây là ghi chép của pipeline Edge-TTS ban đầu. Bộ âm thanh hiện tại sử dụng VieNeu-TTS Trúc Ly; xem [`../../docs/VIENEU_VOICE_SELECTION.md`](../../docs/VIENEU_VOICE_SELECTION.md) và [`../../docs/AUDIO_QUALITY_JUDGE_REPORT.md`](../../docs/AUDIO_QUALITY_JUDGE_REPORT.md).
+
 # GCompris-qt-vi Localization, Audio Tuning & Low-RAM Packaging Playbook
 
 > **Purpose**: Practical end-to-end engineering playbook documenting the localization, Southern Vietnamese TTS tuning, Qt 6 binary packaging, low-memory (`< 150 MB RAM`) verification, and root-cause fixes implemented in `GCompris-qt-vi`. Designed for direct reuse when localizing and packaging the next 1–2 preschool Android games.
@@ -209,7 +211,7 @@ Before the M2 memory refactor, running the full E2E verification suite on a `7.7
 4. **Streaming Entry-by-Entry APK Assembly (`tools/build_apk.py:106–150, 198–205`)**:
    - Copies entries one-by-one from `gcompris-arm64.apk` into `UNALIGNED_APK`, deletes `payload` (`del payload`) after every `writestr()`, and immediately deletes `UNALIGNED_APK`, `ALIGNED_UNSIGNED_APK`, and `.idsig` after signing.
 5. **Separated `--strict-apk` from `--strict` (`tests/run_e2e_tests.py`)**:
-   - Preserved `--strict` returning exit code `1` when ADB device `d233b37a` is offline (as asserted by `verify_challenger_e2e.py`), while adding `--strict-apk` to forbid stale `tests/fixtures/` fallbacks and enforce full production APK + RCC + `.qm` + `data3` parity even when no Android phone is plugged in (`88 PASS + 5 STG_OK = 93/93`).
+   - Preserved `--strict` returning exit code `1` when ADB device `<device serial>` is offline (as asserted by `verify_challenger_e2e.py`), while adding `--strict-apk` to forbid stale `tests/fixtures/` fallbacks and enforce full production APK + RCC + `.qm` + `data3` parity even when no Android phone is plugged in (`88 PASS + 5 STG_OK = 93/93`).
 
 ### Empirical Post-Fix Memory & Runtime Benchmarks (`reviewer_m2` / `challenger_2_summary.json`)
 
@@ -270,7 +272,7 @@ Use this phase-by-phase workflow directly for the next games (e.g., `FeedTheMons
 
 ### Phase 4: Sequential Low-RAM Verification Checklist (`< 150 MB RAM`)
 
-Run these commands **one at a time** (never in parallel) from `C:\Users\ADMIN\.gemini\antigravity\scratch\GCompris-qt-vi`:
+Run these commands **one at a time** (never in parallel) from `<local-workspace>\scratch\GCompris-qt-vi`:
 
 ```powershell
 # 1. M1 deliverable & dataset/QM integrity (~38–45 MB)
@@ -286,7 +288,7 @@ python tests/run_e2e_tests.py --no-color --strict-apk --verbose
 python tests/verify_challenger_e2e.py
 
 # 5–7. SDK paths below ($sdk) are workstation-specific; substitute your local Android SDK build-tools & JDK 17 paths on another PC
-$sdk = 'C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini'
+$sdk = '<local-workspace>\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini'
 
 # 5. Zip alignment check (~4 MB)
 & "$sdk\android-14\zipalign.exe" -c -v 4 dist\GCompris-TiengViet-FullVoice.apk
@@ -300,7 +302,7 @@ $sdk = 'C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658
 
 ### Phase 5: Physical Device / ADB Smoke-Test Checklist
 
-Because ADB device `d233b37a` was offline during M2 (`5` ADB tests reported `STG_OK`), execute this manual smoke check whenever an Android device is connected (Airplane Mode / Wi-Fi OFF to prove 100% offline operation):
+Because ADB device `<device serial>` was offline during M2 (`5` ADB tests reported `STG_OK`), execute this manual smoke check whenever an Android device is connected (Airplane Mode / Wi-Fi OFF to prove 100% offline operation):
 
 - [ ] Install cleanly: `adb install -r dist\GCompris-TiengViet-FullVoice.apk` (verify `Success`).
 - [ ] Enable **Airplane Mode** (no internet) and launch `net.gcompris.full`.

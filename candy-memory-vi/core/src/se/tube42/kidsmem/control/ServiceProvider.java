@@ -114,12 +114,24 @@ public class ServiceProvider
 
     public static void playVoice(Sound s)
     {
-        if(s == null || !Settings.sound)
+        playVoice(s, false);
+    }
+
+    public static void playVoice(Sound s, boolean isToggleConfirmation)
+    {
+        if(SoundPolicy.shouldStopActiveVoiceBeforeTrigger())
+            stopVoice();
+
+        if(s == null || !SoundPolicy.shouldPlayGameplayAudio(Settings.sound, isToggleConfirmation))
             return;
 
-        stopVoice();
         current_voice = s;
         s.play(0.95f);
+    }
+
+    public static void playSoundToggle(Sound onSound, Sound offSound, boolean soundEnabled)
+    {
+        playVoice(soundEnabled ? onSound : offSound, SoundPolicy.shouldPlayToggleConfirmation(soundEnabled));
     }
 
     public static void playVoiceOne(Sound [] ss)

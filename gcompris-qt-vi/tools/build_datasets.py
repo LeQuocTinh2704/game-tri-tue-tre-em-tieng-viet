@@ -323,7 +323,7 @@ def build_lang_content_dataset(reference_en_path: str) -> Dict[str, Any]:
 
 def main():
     repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-    apk_path = r'C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\apks\gcompris-arm64.apk'
+    apk_path = os.environ.get("GCOMPRIS_BASE_APK", os.path.join(repo_root, "base-apk", "gcompris-arm64.apk"))
     datasets_dir = os.path.join(repo_root, 'build', 'datasets')
     modified_rcc_dir = os.path.join(repo_root, 'build', 'modified_rcc')
     rcc_staging_dir = os.path.join(repo_root, 'build', 'rcc')

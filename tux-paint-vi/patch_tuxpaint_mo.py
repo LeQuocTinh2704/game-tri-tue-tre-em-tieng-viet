@@ -6,6 +6,7 @@ fix NFD, dropped %s, copy-paste/typo errors, and polish strings for a
 little-endian GNU .mo with verified hashpjw table.
 """
 
+import os
 from __future__ import annotations
 
 import argparse
@@ -20,9 +21,7 @@ from pathlib import Path
 from typing import Dict, List, Tuple
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_SRC_APK = Path(
-    r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\apks\preview\TuxPaint_v0.9.35.apk"
-)
+DEFAULT_SRC_APK = Path(os.environ["TUXPAINT_BASE_APK"]) if os.environ.get("TUXPAINT_BASE_APK") else None
 DEFAULT_OUT_MO = Path(__file__).resolve().parent / "build" / "tuxpaint.mo"
 DEFAULT_AUDIT_JSON = Path(__file__).resolve().parent / "build" / "tuxpaint_mo_diff.json"
 MO_ZIP_ENTRY = "assets/locale/vi/LC_MESSAGES/tuxpaint.mo"

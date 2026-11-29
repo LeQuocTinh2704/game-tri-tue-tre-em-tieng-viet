@@ -3,7 +3,7 @@
   "environment": {
     "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
     "apk": "C:\\Users\\ADMIN\\.gemini\\antigravity\\scratch\\GCompris-qt-vi\\tests\\fixtures\\apk\\GCompris-TiengViet-FullVoice.apk",
-    "device": "d233b37a",
+    "device": "configured-device",
     "package_name": "net.gcompris.full",
     "strict_mode": false
   },
@@ -67,7 +67,7 @@
       "feature": "user_journey",
       "status": "STAGING_PASS",
       "duration": 2.1084,
-      "message": "[STAGING_PASS] Package ready for delivery; device d233b37a offline (Device d233b37a not listed in ADB devices)",
+      "message": "[STAGING_PASS] Package ready for delivery; device configured-device offline (Device configured-device not listed in ADB devices)",
       "error": null,
       "details": {}
     }

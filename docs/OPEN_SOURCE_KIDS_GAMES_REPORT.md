@@ -1,3 +1,5 @@
+> **Ghi chú:** Báo cáo khảo sát này là ảnh chụp nghiên cứu ban đầu. Quyết định phát hành và giọng đọc hiện tại được cập nhật trong README và các báo cáo kiểm tra âm thanh.
+
 # Curated Open-Source Android Educational Games for 4-Year-Olds (with GCompris Baseline)
 
 > **Purpose**: Verified catalog and technical selection report for choosing the next **1–2 open-source Android-buildable educational games** to localize into Southern Vietnamese (`vi-VN-HoaiMyNeural`) for a ~4-year-old child, building directly on our `GCompris-qt-vi` engineering pipeline (`docs/LOCALIZATION_PLAYBOOK.md`).

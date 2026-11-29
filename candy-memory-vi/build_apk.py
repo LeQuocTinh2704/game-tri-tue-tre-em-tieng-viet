@@ -6,18 +6,18 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SDK_MINI = Path(r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini")
-JAVA_EXE = SDK_MINI / "jdk-17.0.21.0.2+1" / "bin" / "java.exe"
-JAVAC_EXE = SDK_MINI / "jdk-17.0.21.0.2+1" / "bin" / "javac.exe"
-ANDROID_JAR = SDK_MINI / "android-13" / "android.jar"
-AAPT2_EXE = SDK_MINI / "android-14" / "aapt2.exe"
-ZIPALIGN_EXE = SDK_MINI / "android-14" / "zipalign.exe"
-D8_JAR = SDK_MINI / "android-14" / "lib" / "d8.jar"
-APKSIGNER_JAR = SDK_MINI / "android-14" / "lib" / "apksigner.jar"
+SDK_MINI = Path(os.environ.get("ANDROID_SDK_MINI", str(ROOT / "toolchain")))
+JAVA_EXE = Path(os.environ.get("JAVA_EXE", str(SDK_MINI / "jdk-17.0.21.0.2+1" / "bin" / "java.exe")))
+JAVAC_EXE = Path(os.environ.get("JAVAC_EXE", str(SDK_MINI / "jdk-17.0.21.0.2+1" / "bin" / "javac.exe")))
+ANDROID_JAR = Path(os.environ.get("ANDROID_PLATFORM_JAR", str(SDK_MINI / "android-13" / "android.jar")))
+AAPT2_EXE = Path(os.environ.get("AAPT2_EXE", str(SDK_MINI / "android-14" / "aapt2.exe")))
+ZIPALIGN_EXE = Path(os.environ.get("ZIPALIGN_EXE", str(SDK_MINI / "android-14" / "zipalign.exe")))
+D8_JAR = Path(os.environ.get("D8_JAR", str(SDK_MINI / "android-14" / "lib" / "d8.jar")))
+APKSIGNER_JAR = Path(os.environ.get("APKSIGNER_JAR", str(SDK_MINI / "android-14" / "lib" / "apksigner.jar")))
 
-KEYSTORE = Path(r"C:\Users\ADMIN\.gemini\antigravity\scratch\GCompris-qt-vi\dist\gcompris-vi.keystore")
-KEY_ALIAS = "gcompris_vi"
-KEY_PASS = "gcompris123"
+KEYSTORE = Path(os.environ.get("ANDROID_KEYSTORE", str(ROOT.parent / "dist" / "kids-games-release.keystore")))
+KEY_ALIAS = os.environ.get("ANDROID_KEY_ALIAS", "gcompris_vi")
+KEY_PASS = os.environ.get("ANDROID_KEYSTORE_PASS", "")
 
 OUT_APK = ROOT.parent / "CandyMemory_v1.7.0_vi.apk"
 
@@ -39,6 +39,10 @@ def run(cmd, **kwargs):
 
 
 def main():
+    if not KEY_PASS:
+        raise SystemExit("Set ANDROID_KEYSTORE_PASS in the environment before signing.")
+    if not KEYSTORE.is_file():
+        raise SystemExit("Set ANDROID_KEYSTORE to a signing keystore outside the repository.")
     build_dir = ROOT / "build"
     if build_dir.exists():
         shutil.rmtree(build_dir)
@@ -127,7 +131,8 @@ def main():
                 existing.add(name)
                 del payload
 
-        for so_path in sorted(LIBS_DIR.rglob("*.so")):
+        arm64_dir = LIBS_DIR / "arm64-v8a"
+        for so_path in sorted(arm64_dir.glob("*.so")):
             rel = so_path.relative_to(LIBS_DIR).as_posix()
             arcname = f"lib/{rel}"
             out_zf.write(so_path, arcname, compress_type=zipfile.ZIP_STORED)
@@ -159,10 +164,14 @@ def main():
     for p in (unaligned_apk, aligned_apk, res_zip):
         if p.exists():
             p.unlink()
-    for idsig in ROOT.parent.rglob("*.idsig"):
-        idsig.unlink()
+    for idsig_dir in (ROOT.parent, ROOT, build_dir):
+        for idsig in idsig_dir.glob("*.idsig"):
+            idsig.unlink()
 
+    local_apk = ROOT / OUT_APK.name
+    shutil.copy2(OUT_APK, local_apk)
     print(f"Built signed APK: {OUT_APK} ({OUT_APK.stat().st_size} bytes)")
+    print(f"Synced local APK: {local_apk} ({local_apk.stat().st_size} bytes)")
 
 
 if __name__ == "__main__":

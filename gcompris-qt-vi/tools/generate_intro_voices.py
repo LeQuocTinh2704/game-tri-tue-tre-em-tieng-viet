@@ -1,21 +1,20 @@
 #!/usr/bin/env python3
 """
 tools/generate_intro_voices.py
-Synthesizes warm Southern Vietnamese spoken introductory instructions (intro/<activity>.ogg)
-for 60 preschool & early-logic GCompris activities using Edge-TTS (vi-VN-HoaiMyNeural,
-rate="-6%", pitch="+2Hz") at 44.1 kHz mono Ogg Vorbis, then packs ALL audio prompts
+Synthesizes Vietnamese spoken introductory instructions (intro/<activity>.ogg)
+for 60 preschool & early-logic GCompris activities using VieNeu-TTS (Trúc Ly,
+v3turbo ONNX fp32) at 44.1 kHz mono Ogg Vorbis, then packs ALL audio prompts
 in build/audio/vi/ into voices-vi.rcc under virtual prefix gcompris/data/voices-ogg/vi/
 with uncompressed raw Vorbis payloads (flags=0x0000).
 """
 
 import argparse
-import asyncio
+import gc
 import logging
 import os
-import random
-import shutil
 import sys
 import tempfile
+import unicodedata
 from pathlib import Path
 from typing import Any, Dict, List
 
@@ -25,7 +24,18 @@ import mutagen.oggvorbis
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
-from tools.tts_generator import DEFAULT_VOICE, synthesize_prompt, transcode_to_ogg
+from tools.tts_generator import (
+    APPLY_WATERMARK,
+    BACKEND,
+    DEFAULT_VOICE,
+    MIN_DURATION_INTRO_S,
+    MODEL_MODE,
+    PRECISION,
+    THREADS,
+    transcode_to_ogg,
+    validate_ogg,
+    write_pcm16_wav,
+)
 from tools.rcc_packer import RCCBuilder, RCCValidator
 from tests.binary_parsers import RccV2Parser, OggVorbisParser
 
@@ -121,41 +131,51 @@ def validate_intro_ogg(ogg_path: Path) -> Dict[str, Any]:
     }
 
 
-async def generate_intro_files(audio_vi_dir: Path, concurrency: int = 1) -> None:
+def generate_intro_files(audio_vi_dir: Path, concurrency: int = 1, force: bool = False) -> None:
     intro_dir = audio_vi_dir / "intro"
     intro_dir.mkdir(parents=True, exist_ok=True)
     ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
-    # Sequential default (concurrency=1) so memory stays tiny (< 80 MB)
-    sem = asyncio.Semaphore(max(1, concurrency))
+    if concurrency != 1:
+        logger.warning(f"Overriding concurrency={concurrency} -> 1 for hardware safety.")
 
-    async def worker(item: Dict[str, str]):
+    pending: List[Dict[str, str]] = []
+    for item in INTRO_PROMPTS:
         out_ogg = intro_dir / f"{item['name']}.ogg"
-        if out_ogg.exists() and out_ogg.stat().st_size >= 1024:
+        if not force and out_ogg.exists() and out_ogg.stat().st_size >= 1024:
             try:
                 info = validate_intro_ogg(out_ogg)
                 logger.info(f"Existing valid: intro/{item['name']}.ogg ({info['length']}s, {info['size']}B)")
-                return
+                continue
             except Exception:
                 pass
+        pending.append(item)
 
-        async with sem:
-            await asyncio.sleep(random.uniform(0.15, 0.35))
-            with tempfile.TemporaryDirectory() as tmpdir:
-                tmp_mp3 = Path(tmpdir) / "in.mp3"
-                tmp_ogg = Path(tmpdir) / "out.ogg"
-                await synthesize_prompt(
-                    text=item["prompt"],
-                    out_mp3=tmp_mp3,
-                    voice=DEFAULT_VOICE,
-                    rate="-6%",
-                    pitch="+2Hz",
-                )
-                transcode_to_ogg(tmp_mp3, tmp_ogg, ffmpeg_exe)
+    if pending:
+        from vieneu import Vieneu
+
+        tts = Vieneu(mode=MODEL_MODE, backend=BACKEND, precision=PRECISION, threads=THREADS)
+        voice_preset = tts.get_preset_voice(DEFAULT_VOICE)
+        with tempfile.TemporaryDirectory(prefix="gc_intro_vieneu_") as tmpdir:
+            tmp_dir = Path(tmpdir)
+            for idx, item in enumerate(pending, 1):
+                out_ogg = intro_dir / f"{item['name']}.ogg"
+                tmp_wav = tmp_dir / "in.wav"
+                tmp_ogg = tmp_dir / "out.ogg"
+                prompt_nfc = unicodedata.normalize("NFC", item["prompt"])
+                audio = tts.infer(prompt_nfc, voice=voice_preset, apply_watermark=APPLY_WATERMARK)
+                write_pcm16_wav(tmp_wav, audio, tts.sample_rate, MIN_DURATION_INTRO_S)
+                del audio
+                transcode_to_ogg(tmp_wav, tmp_ogg, ffmpeg_exe)
                 info = validate_intro_ogg(tmp_ogg)
+                validate_ogg(tmp_ogg, ffmpeg_exe=ffmpeg_exe, min_duration_s=0.5)
                 tmp_ogg.replace(out_ogg)
-                logger.info(f"GENERATED: intro/{item['name']}.ogg ({info['length']}s, {info['size']}B)")
-
-    await asyncio.gather(*(worker(it) for it in INTRO_PROMPTS))
+                if tmp_wav.exists():
+                    tmp_wav.unlink()
+                logger.info(f"GENERATED [{idx}/{len(pending)}]: intro/{item['name']}.ogg ({info['length']}s, {info['size']}B)")
+                if idx % 25 == 0:
+                    gc.collect()
+        del tts
+        gc.collect()
 
 
 def pack_voices_vi_rcc(audio_vi_dir: Path) -> None:
@@ -209,10 +229,15 @@ def main() -> None:
         action="store_true",
         help="Only generate missing intro/*.ogg files without packing voices-vi.rcc",
     )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Force regeneration of all intro/*.ogg files",
+    )
     args = parser.parse_args()
 
     audio_vi_dir = REPO_ROOT / "build/audio/vi"
-    asyncio.run(generate_intro_files(audio_vi_dir, concurrency=args.concurrency))
+    generate_intro_files(audio_vi_dir, concurrency=args.concurrency, force=args.force)
     if not args.no_pack:
         pack_voices_vi_rcc(audio_vi_dir)
 

@@ -133,7 +133,7 @@
    - `test_t2_f8_keystore_validity_dates`: Verify keystore certificate validity extends at least 25 years into future.
    - `test_t2_f8_rsa_key_length`: Verify RSA key size is >= 2048 bits (or EC >= 256 bits).
    - `test_t2_f8_apksigner_warnings_zero`: Verify zero fatal errors or signature block warnings during verification.
-   - `test_t2_f8_adb_device_online_check`: Verify device `d233b37a` is authorized and not in `unauthorized` or `offline` state.
+   - `test_t2_f8_adb_device_online_check`: Verify device `<device serial>` is authorized and not in `unauthorized` or `offline` state.
    - `test_t2_f8_destination_sdcard_space`: Verify target device `/sdcard/` has at least 500 MB free space.
 
 ---

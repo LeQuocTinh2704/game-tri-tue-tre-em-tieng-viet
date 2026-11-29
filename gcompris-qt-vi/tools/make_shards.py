@@ -1,6 +1,6 @@
 import json, os
 
-base = r"C:\Users\ADMIN\.gemini\antigravity\scratch\GCompris-qt-vi\build\translations"
+base = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "build", "translations")
 with open(os.path.join(base, "reference_catalog_3753.json"), "r", encoding="utf-8") as f:
     ref = json.load(f)
 

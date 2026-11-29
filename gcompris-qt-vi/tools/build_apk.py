@@ -23,20 +23,19 @@ from pathlib import Path
 from typing import Dict
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-BRAIN_SCRATCH = Path(r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch")
+SDK_MINI = Path(os.environ.get("ANDROID_SDK_MINI", str(REPO_ROOT / "toolchain")))
+BASE_APK = Path(os.environ.get("GCOMPRIS_BASE_APK", str(REPO_ROOT / "base-apk" / "gcompris-arm64.apk")))
+JDK_HOME = Path(os.environ.get("JAVA_HOME", str(SDK_MINI / "jdk-17.0.21.0.2+1")))
+JAVA_EXE = Path(os.environ.get("JAVA_EXE", str(JDK_HOME / "bin" / "java.exe")))
+KEYTOOL_EXE = Path(os.environ.get("KEYTOOL_EXE", str(JDK_HOME / "bin" / "keytool.exe")))
+ANDROID_TOOLS = Path(os.environ.get("ANDROID_BUILD_TOOLS", str(SDK_MINI / "android-14")))
+ZIPALIGN_EXE = Path(os.environ.get("ZIPALIGN_EXE", str(ANDROID_TOOLS / "zipalign.exe")))
+AAPT2_EXE = Path(os.environ.get("AAPT2_EXE", str(ANDROID_TOOLS / "aapt2.exe")))
+APKSIGNER_JAR = Path(os.environ.get("APKSIGNER_JAR", str(ANDROID_TOOLS / "lib" / "apksigner.jar")))
 
-BASE_APK = BRAIN_SCRATCH / "apks/gcompris-arm64.apk"
-JDK_HOME = BRAIN_SCRATCH / "android-sdk-mini/jdk-17.0.21.0.2+1"
-JAVA_EXE = JDK_HOME / "bin/java.exe"
-KEYTOOL_EXE = JDK_HOME / "bin/keytool.exe"
-ANDROID_TOOLS = BRAIN_SCRATCH / "android-sdk-mini/android-14"
-ZIPALIGN_EXE = ANDROID_TOOLS / "zipalign.exe"
-AAPT2_EXE = ANDROID_TOOLS / "aapt2.exe"
-APKSIGNER_JAR = ANDROID_TOOLS / "lib/apksigner.jar"
-
-KEYSTORE_PATH = REPO_ROOT / "dist/gcompris-vi.keystore"
-KEYSTORE_PASS = "gcompris123"
-KEY_ALIAS = "gcompris_vi"
+KEYSTORE_PATH = Path(os.environ.get("ANDROID_KEYSTORE", str(REPO_ROOT / "dist" / "kids-games-release.keystore")))
+KEYSTORE_PASS = os.environ.get("ANDROID_KEYSTORE_PASS", "")
+KEY_ALIAS = os.environ.get("ANDROID_KEY_ALIAS", "gcompris_vi")
 
 UNALIGNED_APK = REPO_ROOT / "build/unaligned_gcompris_vi.apk"
 ALIGNED_UNSIGNED_APK = REPO_ROOT / "build/aligned_unsigned_gcompris_vi.apk"
@@ -44,6 +43,8 @@ FINAL_APK = REPO_ROOT / "dist/GCompris-TiengViet-FullVoice.apk"
 
 
 def ensure_keystore() -> None:
+    if not KEYSTORE_PASS:
+        raise RuntimeError("Set ANDROID_KEYSTORE_PASS in the environment before signing.")
     KEYSTORE_PATH.parent.mkdir(parents=True, exist_ok=True)
     if KEYSTORE_PATH.is_file():
         print(f"[KEYSTORE] Using existing keystore: {KEYSTORE_PATH}")

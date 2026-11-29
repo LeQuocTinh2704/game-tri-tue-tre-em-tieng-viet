@@ -8,13 +8,16 @@ import array
 import gc
 import hashlib
 import io
+import json
 import os
 import re
+import shutil
 import struct
 import subprocess
 import sys
 import unicodedata
 import zipfile
+import zlib
 from dataclasses import dataclass, field
 from typing import Any, Dict, Iterator, List, Optional, Tuple
 
@@ -25,14 +28,21 @@ from fontTools.ttLib import TTFont
 
 from e2e_tests import (
     APK_FILENAMES,
+    BASELINE_SNAPSHOT_UTC,
     DEFAULT_ANDROID_JAR,
+    DEFAULT_BASELINE_SNAPSHOT,
+    DEFAULT_GCOMPRIS_DIR,
     DEFAULT_JDK_BIN,
     DEFAULT_KEYSTORE,
     DEFAULT_PLATFORM_TOOLS,
     DEFAULT_SDK_TOOLS,
     EXPECTED_CERT_SHA256,
+    FORBIDDEN_AD_SDK_MARKERS,
+    FORBIDDEN_OFFLINE_PERMISSIONS,
+    GCOMPRIS_ALLOWED_BASELINE_PERMISSIONS,
     R5_APKSIGNER_VERIFY_JVM_ARGS,
     VI_CHARSET_146,
+    VIENEU_VOICE_ID,
 )
 
 
@@ -101,10 +111,47 @@ def discover_tools(overrides: Optional[Dict[str, str]] = None) -> ToolPaths:
 
 def resolve_apk_keys(apk_filter: str) -> List[str]:
     if apk_filter == "all":
-        return ["ftm", "tux", "candy"]
+        return ["ftm", "tux", "candy", "gcompris"]
     if apk_filter in APK_FILENAMES:
         return [apk_filter]
     raise ValueError(f"Unknown apk filter: {apk_filter!r}")
+
+
+def resolve_apk_path(
+    kids_dir: str,
+    apk_key: str,
+    gcompris_apk: Optional[str] = None,
+) -> str:
+    if apk_key == "gcompris":
+        if gcompris_apk:
+            return gcompris_apk
+        local_candidate = os.path.join(kids_dir, "GCompris-TiengViet-FullVoice.apk")
+        if os.path.isfile(local_candidate):
+            return local_candidate
+        rel_candidate = os.path.normpath(os.path.join(kids_dir, APK_FILENAMES["gcompris"]))
+        if os.path.isfile(rel_candidate):
+            return rel_candidate
+        return rel_candidate
+    if apk_key not in APK_FILENAMES:
+        raise ValueError(f"Unknown apk key: {apk_key!r}")
+    return os.path.join(kids_dir, APK_FILENAMES[apk_key])
+
+
+def resolve_gcompris_dir(
+    kids_dir: str,
+    gcompris_apk: Optional[str] = None,
+) -> str:
+    sibling = os.path.normpath(os.path.join(kids_dir, "..", "GCompris-qt-vi"))
+    if os.path.isdir(sibling):
+        return sibling
+    local_gc = os.path.join(kids_dir, "GCompris-qt-vi")
+    if os.path.isdir(local_gc):
+        return local_gc
+    if gcompris_apk:
+        parent = os.path.dirname(os.path.dirname(os.path.abspath(gcompris_apk)))
+        if os.path.isdir(parent):
+            return parent
+    return DEFAULT_GCOMPRIS_DIR
 
 
 def run_cmd(
@@ -220,16 +267,88 @@ class OggVorbisParser:
         if self.sample_rate <= 0:
             raise ValueError(f"Invalid Vorbis sample rate: {self.sample_rate}")
 
-        last_pos = self.raw_data.rfind(b"OggS")
-        if last_pos == -1 or last_pos + 14 > len(self.raw_data):
-            raise ValueError("Could not find terminating Ogg page")
+        search_end = len(self.raw_data)
+        total_samples: Optional[int] = None
+        while search_end >= 14:
+            pos = self.raw_data.rfind(b"OggS", 0, search_end)
+            if pos == -1:
+                break
+            if pos + 14 <= len(self.raw_data):
+                granule = struct.unpack("<Q", self.raw_data[pos + 6 : pos + 14])[0]
+                if granule != 0xFFFFFFFFFFFFFFFF:
+                    total_samples = granule
+                    break
+            search_end = pos
 
-        self.total_samples = struct.unpack("<Q", self.raw_data[last_pos + 6 : last_pos + 14])[0]
+        if total_samples is None:
+            raise ValueError("Could not find terminating Ogg page with valid granule position")
+
+        self.total_samples = total_samples
         self.duration_seconds = self.total_samples / float(self.sample_rate)
 
-    def is_likely_silent(self) -> bool:
+    _SILENCE_PCM_CACHE: Dict[str, bool] = {}
+
+    @staticmethod
+    def _find_ffmpeg_exe() -> Optional[str]:
+        exe = shutil.which("ffmpeg")
+        if exe:
+            return exe
+        try:
+            import imageio_ffmpeg
+            return imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception:
+            return None
+
+    def is_likely_silent(self, ffmpeg_exe: Optional[str] = None, min_pcm_peak: int = 32) -> bool:
         if self.total_samples == 0 or len(self.raw_data) < 256:
             return True
+
+        exe = ffmpeg_exe or self._find_ffmpeg_exe()
+        if exe:
+            digest = hashlib.sha256(self.raw_data).hexdigest()
+            cached = self._SILENCE_PCM_CACHE.get(digest)
+            if cached is not None:
+                return cached
+            try:
+                proc = subprocess.run(
+                    [
+                        exe,
+                        "-v",
+                        "error",
+                        "-f",
+                        "ogg",
+                        "-i",
+                        "pipe:0",
+                        "-f",
+                        "s16le",
+                        "-ac",
+                        "1",
+                        "-ar",
+                        str(self.sample_rate),
+                        "pipe:1",
+                    ],
+                    input=self.raw_data,
+                    capture_output=True,
+                    timeout=30,
+                )
+                if proc.returncode == 0 and proc.stdout:
+                    even_len = len(proc.stdout) - (len(proc.stdout) % 2)
+                    if even_len == 0:
+                        is_sil = True
+                    else:
+                        samples = array.array("h")
+                        samples.frombytes(proc.stdout[:even_len])
+                        if sys.byteorder != "little":
+                            samples.byteswap()
+                        peak = max(abs(min(samples)), abs(max(samples)))
+                        is_sil = peak < min_pcm_peak
+                    if len(self._SILENCE_PCM_CACHE) > 512:
+                        self._SILENCE_PCM_CACHE.clear()
+                    self._SILENCE_PCM_CACHE[digest] = is_sil
+                    return is_sil
+            except Exception:
+                pass
+
         sample = self.raw_data[100 : min(len(self.raw_data), 2000)]
         return len(set(sample)) < 10
 
@@ -716,3 +835,584 @@ def iter_apk_dex_entries(apk_path: str) -> Iterator[Tuple[str, bytes]]:
             yield name, data
             del data
             gc.collect()
+
+
+def _normalize_activity_name(raw_name: str, package_name: Optional[str]) -> str:
+    if not raw_name:
+        return ""
+    if package_name and raw_name.startswith("."):
+        return package_name + raw_name
+    if package_name and "." not in raw_name:
+        return f"{package_name}.{raw_name}"
+    return raw_name
+
+
+def parse_aapt2_launcher_activities(
+    xmltree_text: str,
+    package_name: Optional[str] = None,
+) -> Dict[str, Any]:
+    """
+    Parse `aapt2 dump xmltree --file AndroidManifest.xml` to inspect every <activity>,
+    its android:exported attribute, and its <intent-filter> action/category pairs.
+    """
+    activities: Dict[str, Dict[str, Any]] = {}
+    main_launchers: List[str] = []
+    exported_acts: List[str] = []
+
+    in_activity = False
+    activity_indent = 0
+    cur_name = ""
+    cur_exported: Optional[bool] = None
+    cur_filters: List[Dict[str, List[str]]] = []
+
+    in_filter = False
+    filter_indent = 0
+    cur_actions: List[str] = []
+    cur_categories: List[str] = []
+    cur_tag = ""
+
+    def _flush_filter() -> None:
+        nonlocal in_filter, cur_actions, cur_categories, cur_tag
+        if in_filter:
+            cur_filters.append({"actions": cur_actions, "categories": cur_categories})
+        in_filter = False
+        cur_actions = []
+        cur_categories = []
+        cur_tag = ""
+
+    def _flush_activity() -> None:
+        nonlocal in_activity, cur_name, cur_exported, cur_filters
+        _flush_filter()
+        if in_activity and cur_name:
+            norm = _normalize_activity_name(cur_name, package_name)
+            activities[norm] = {
+                "raw_name": cur_name,
+                "exported": cur_exported,
+                "intent_filters": cur_filters,
+            }
+            if cur_exported is True and norm not in exported_acts:
+                exported_acts.append(norm)
+            for flt in cur_filters:
+                if (
+                    "android.intent.action.MAIN" in flt["actions"]
+                    and "android.intent.category.LAUNCHER" in flt["categories"]
+                ):
+                    if norm not in main_launchers:
+                        main_launchers.append(norm)
+        in_activity = False
+        cur_name = ""
+        cur_exported = None
+        cur_filters = []
+
+    for line in xmltree_text.splitlines():
+        stripped = line.lstrip(" ")
+        indent = len(line) - len(stripped)
+
+        if in_filter and stripped.startswith("E:") and indent <= filter_indent:
+            _flush_filter()
+        if in_activity and stripped.startswith("E:") and indent <= activity_indent:
+            _flush_activity()
+
+        if (
+            stripped.startswith("E: activity ")
+            or stripped == "E: activity"
+            or stripped.startswith("E: activity-alias ")
+            or stripped == "E: activity-alias"
+        ):
+            _flush_activity()
+            in_activity = True
+            activity_indent = indent
+            continue
+
+        if not in_activity:
+            continue
+
+        if stripped.startswith("E: intent-filter"):
+            _flush_filter()
+            in_filter = True
+            filter_indent = indent
+            cur_tag = ""
+            continue
+
+        if in_filter and stripped.startswith("E: ") and indent > filter_indent:
+            tag_name = stripped[3:].split(" ", 1)[0].strip()
+            cur_tag = tag_name
+            continue
+
+        if stripped.startswith("A:"):
+            if indent == activity_indent + 2:
+                if ":name(" in stripped or "android:name" in stripped:
+                    m = re.search(r'="([^"]+)"', stripped)
+                    if m:
+                        cur_name = m.group(1)
+                elif ":exported(" in stripped or "android:exported" in stripped:
+                    if re.search(r"(?:=true\b|\)0xffffffff\b|=-1\b)", stripped):
+                        cur_exported = True
+                    elif re.search(r"(?:=false\b|\)0x0\b)", stripped):
+                        cur_exported = False
+            elif in_filter and cur_tag in ("action", "category"):
+                if ":name(" in stripped or "android:name" in stripped:
+                    m = re.search(r'="([^"]+)"', stripped)
+                    if m:
+                        if cur_tag == "action":
+                            cur_actions.append(m.group(1))
+                        else:
+                            cur_categories.append(m.group(1))
+
+    _flush_activity()
+    return {
+        "activities": activities,
+        "main_launcher_activities": main_launchers,
+        "exported_activities": exported_acts,
+    }
+
+
+def parse_aapt2_permissions(apk_path: str, tools: ToolPaths) -> List[str]:
+    """Run `aapt2 dump permissions` and return declared uses-permission names."""
+    rc, stdout, stderr = run_cmd([tools.aapt2_exe, "dump", "permissions", apk_path], timeout=30)
+    if rc != 0:
+        raise RuntimeError(f"aapt2 dump permissions failed (rc={rc}): {stderr.strip()}")
+    perms: List[str] = []
+    for m in re.finditer(r"uses-permission(?:-sdk-23)?:\s*name='([^']+)'", stdout):
+        if m.group(1) not in perms:
+            perms.append(m.group(1))
+    return perms
+
+
+def check_offline_and_adfree(
+    apk_path: str,
+    apk_key: str,
+    tools: ToolPaths,
+) -> Tuple[bool, str]:
+    """
+    Verify offline & ad-free compliance via `aapt2 dump permissions` and streaming
+    `classes*.dex` ad/analytics SDK marker scan.
+    """
+    probs: List[str] = []
+    try:
+        perms = parse_aapt2_permissions(apk_path, tools)
+    except Exception as exc:
+        return False, f"aapt2 permissions error: {exc}"
+
+    if apk_key == "gcompris":
+        unexpected = [p for p in perms if p not in GCOMPRIS_ALLOWED_BASELINE_PERMISSIONS]
+        if unexpected:
+            probs.append(f"unexpected GCompris permissions: {unexpected}")
+    else:
+        bad_perms = [p for p in perms if p in FORBIDDEN_OFFLINE_PERMISSIONS]
+        if bad_perms:
+            probs.append(f"forbidden network/ad/location permissions: {bad_perms}")
+
+    dex_hits: List[str] = []
+    try:
+        for dex_name, dex_bytes in iter_apk_dex_entries(apk_path):
+            for marker in FORBIDDEN_AD_SDK_MARKERS:
+                if marker in dex_bytes:
+                    dex_hits.append(f"{dex_name}:{marker.decode('ascii', errors='replace')}")
+    except Exception as exc:
+        probs.append(f"dex scan error: {exc}")
+
+    if dex_hits:
+        probs.append(f"ad/tracker SDK markers in dex: {dex_hits[:5]}")
+
+    if probs:
+        return False, "; ".join(probs)
+    return True, f"0 forbidden permissions ({len(perms)} declared) and 0 ad-SDK markers in classes*.dex"
+
+
+def parse_aapt2_string_resources(
+    apk_path: str,
+    tools: ToolPaths,
+) -> Dict[str, Dict[str, str]]:
+    """
+    Run `aapt2 dump resources` and parse `type string` entries into
+    { "string/<key>": { "<config>": "<value>" } }.
+    """
+    rc, stdout, stderr = run_cmd([tools.aapt2_exe, "dump", "resources", apk_path], timeout=45)
+    if rc != 0:
+        raise RuntimeError(f"aapt2 dump resources failed (rc={rc}): {stderr.strip()}")
+
+    strings: Dict[str, Dict[str, str]] = {}
+    in_str_type = False
+    cur_res: Optional[str] = None
+    for line in stdout.splitlines():
+        s = line.strip()
+        if s.startswith("type string "):
+            in_str_type = True
+            cur_res = None
+            continue
+        if in_str_type and s.startswith("type ") and not s.startswith("type string "):
+            in_str_type = False
+            cur_res = None
+            continue
+        if not in_str_type:
+            continue
+        m_res = re.match(r"^resource\s+0x[0-9a-fA-F]+\s+(string/[^\s]+)", s)
+        if m_res:
+            cur_res = m_res.group(1)
+            strings.setdefault(cur_res, {})
+            continue
+        m_cfg = re.match(r'^\(([^)]*)\)\s+"(.*)"$', s)
+        if m_cfg and cur_res is not None:
+            strings[cur_res][m_cfg.group(1)] = m_cfg.group(2)
+    return strings
+
+
+def extract_elf64_so_info(so_bytes: bytes) -> Dict[str, Any]:
+    """
+    Pure-Python ELF64 little-endian inspector parsing section headers, .dynsym/.dynstr,
+    .rela.dyn (R_AARCH64_RELATIVE=1027), .data.rel.ro/.data string-pointer tables,
+    and .rodata strings without external dependencies.
+    """
+    if len(so_bytes) < 64 or so_bytes[:4] != b"\x7fELF":
+        raise ValueError("Not a valid ELF binary")
+    if so_bytes[4] != 2 or so_bytes[5] != 1:
+        raise ValueError(f"Unsupported ELF class/endian: class={so_bytes[4]} data={so_bytes[5]}")
+
+    e_shoff = struct.unpack_from("<Q", so_bytes, 40)[0]
+    e_shentsize, e_shnum, e_shstrndx = struct.unpack_from("<HHH", so_bytes, 58)
+    if e_shoff == 0 or e_shnum == 0 or e_shoff + e_shnum * e_shentsize > len(so_bytes):
+        raise ValueError("Truncated or missing ELF64 section headers")
+
+    secs: List[Tuple[int, int, int, int, int, int, int, int, int, int]] = []
+    for i in range(e_shnum):
+        off = e_shoff + i * e_shentsize
+        secs.append(struct.unpack_from("<IIQQQQIIQQ", so_bytes, off))
+
+    if e_shstrndx >= len(secs):
+        raise ValueError("Invalid ELF64 shstrndx")
+    shstr_sec = secs[e_shstrndx]
+    shstr = so_bytes[shstr_sec[4] : shstr_sec[4] + shstr_sec[5]]
+
+    sec_map: Dict[str, Tuple[int, int, int, int, int, int, int, int, int, int]] = {}
+    for s in secs:
+        end = shstr.find(b"\x00", s[0])
+        name = shstr[s[0] : end if end != -1 else len(shstr)].decode("ascii", errors="replace")
+        sec_map[name] = s
+
+    def _vaddr_to_off(va: int) -> Optional[int]:
+        for s in secs:
+            sh_type, sh_addr, sh_off, sh_sz = s[1], s[3], s[4], s[5]
+            if sh_type != 8 and sh_addr <= va < sh_addr + sh_sz:
+                return va - sh_addr + sh_off
+        return None
+
+    dynsyms: set = set()
+    dynstr_sec = sec_map.get(".dynstr")
+    dynsym_sec = sec_map.get(".dynsym")
+    dynstr_bytes = b""
+    if dynstr_sec:
+        dynstr_bytes = so_bytes[dynstr_sec[4] : dynstr_sec[4] + dynstr_sec[5]]
+    if dynsym_sec and dynstr_bytes:
+        for pos in range(dynsym_sec[4], dynsym_sec[4] + dynsym_sec[5], 24):
+            if pos + 24 > len(so_bytes):
+                break
+            st_name = struct.unpack_from("<I", so_bytes, pos)[0]
+            if st_name < len(dynstr_bytes):
+                end = dynstr_bytes.find(b"\x00", st_name)
+                sym = dynstr_bytes[st_name : end if end != -1 else len(dynstr_bytes)].decode(
+                    "ascii", errors="replace"
+                )
+                if sym:
+                    dynsyms.add(sym)
+
+    ro_sec = sec_map.get(".rodata")
+    rodata_bytes = so_bytes[ro_sec[4] : ro_sec[4] + ro_sec[5]] if ro_sec else b""
+
+    def _read_rodata_cstr(va: int) -> Optional[str]:
+        if not ro_sec:
+            return None
+        if not (ro_sec[3] <= va < ro_sec[3] + ro_sec[5]):
+            return None
+        off = _vaddr_to_off(va)
+        if off is None:
+            return None
+        ro_end = ro_sec[4] + ro_sec[5]
+        end = so_bytes.find(b"\x00", off, ro_end)
+        if end == -1:
+            return None
+        try:
+            return so_bytes[off:end].decode("utf-8")
+        except UnicodeDecodeError:
+            return None
+
+    reloc_map: Dict[int, int] = {}
+    rela_sec = sec_map.get(".rela.dyn")
+    if rela_sec:
+        for pos in range(rela_sec[4], rela_sec[4] + rela_sec[5], 24):
+            if pos + 24 > len(so_bytes):
+                break
+            r_offset, r_info, r_addend = struct.unpack_from("<QQq", so_bytes, pos)
+            if (r_info & 0xFFFFFFFF) == 1027:  # R_AARCH64_RELATIVE
+                reloc_map[r_offset] = r_addend
+
+    reloc_strings: List[str] = []
+    seen_reloc = set()
+    for _r_off, target_va in sorted(reloc_map.items()):
+        s = _read_rodata_cstr(target_va)
+        if s is not None and s not in seen_reloc:
+            seen_reloc.add(s)
+            reloc_strings.append(s)
+
+    tables: List[List[str]] = []
+    for sname in (".data.rel.ro", ".data"):
+        sec = sec_map.get(sname)
+        if not sec:
+            continue
+        cur: List[str] = []
+        for va in range(sec[3], sec[3] + sec[5], 8):
+            target = reloc_map.get(va)
+            s = _read_rodata_cstr(target) if target is not None else None
+            if s is not None:
+                cur.append(s)
+            else:
+                if len(cur) >= 2:
+                    tables.append(cur)
+                cur = []
+        if len(cur) >= 2:
+            tables.append(cur)
+
+    rodata_strings: List[str] = []
+    for raw in rodata_bytes.split(b"\x00"):
+        if raw:
+            try:
+                rodata_strings.append(raw.decode("utf-8"))
+            except UnicodeDecodeError:
+                pass
+
+    return {
+        "dynsyms": dynsyms,
+        "dynstr_bytes": dynstr_bytes,
+        "reloc_strings": reloc_strings,
+        "rodata_strings": rodata_strings,
+        "rodata_bytes": rodata_bytes,
+        "tables": tables,
+    }
+
+
+def extract_elf64_rodata_tables(so_bytes: bytes) -> Tuple[List[List[str]], List[str]]:
+    """Return (contiguous_rodata_pointer_tables, rodata_strings) from an ELF64 binary."""
+    info = extract_elf64_so_info(so_bytes)
+    return info["tables"], info["rodata_strings"]
+
+
+class RccV2Reader:
+    """Lightweight pure-Python Qt RCC Version 2 binary archive reader."""
+
+    NODE_SIZE = 22
+
+    def __init__(self, data: bytes):
+        self.total_size = len(data)
+        if self.total_size < 20:
+            raise ValueError(f"RCC data too short: {self.total_size} bytes")
+        magic, self.version, self.tree_off, self.data_off, self.names_off = struct.unpack(
+            ">4sIIII", data[:20]
+        )
+        if magic != b"qres":
+            raise ValueError(f"Invalid RCC magic: {magic!r}")
+        if self.version != 2:
+            raise ValueError(f"Unsupported RCC version: {self.version} (expected 2)")
+        self.entries: Dict[str, bytes] = {}
+        self.is_compressed_map: Dict[str, bool] = {}
+        self.max_node_offset: int = 0
+        self._parse(data)
+
+    def _get_name(self, data: bytes, off: int) -> str:
+        pos = self.names_off + off
+        if pos + 6 > self.total_size:
+            return ""
+        nlen, _nhash = struct.unpack(">HI", data[pos : pos + 6])
+        end_pos = pos + 6 + nlen * 2
+        if end_pos > self.total_size:
+            return ""
+        return data[pos + 6 : end_pos].decode("utf-16be", errors="replace")
+
+    def _parse(self, data: bytes) -> None:
+        stack: List[Tuple[int, str, int]] = [(0, "", 0)]
+        max_depth = 256
+        while stack:
+            node_idx, parent_path, depth = stack.pop()
+            if depth > max_depth:
+                raise RecursionError(f"RCC directory depth exceeded {max_depth}")
+            node_pos = self.tree_off + node_idx * self.NODE_SIZE
+            if node_pos + self.NODE_SIZE > self.total_size:
+                continue
+            if node_pos + self.NODE_SIZE > self.max_node_offset:
+                self.max_node_offset = node_pos + self.NODE_SIZE
+            node_bytes = data[node_pos : node_pos + self.NODE_SIZE]
+            name_off, flags = struct.unpack(">IH", node_bytes[:6])
+            name = (
+                self._get_name(data, name_off)
+                if (node_idx > 0 and name_off != 0xFFFFFFFF)
+                else ""
+            )
+            cur_path = f"{parent_path}/{name}" if parent_path else name
+            if flags & 2:
+                child_count, child_idx, _ = struct.unpack(">IIQ", node_bytes[6:22])
+                for c in range(child_count - 1, -1, -1):
+                    stack.append((child_idx + c, cur_path, depth + 1))
+            else:
+                _country, _lang, f_data_off, _ts = struct.unpack(">HHIQ", node_bytes[6:22])
+                dpos = self.data_off + f_data_off
+                if dpos + 4 > self.total_size:
+                    continue
+                dlen = struct.unpack(">I", data[dpos : dpos + 4])[0]
+                raw_payload = data[dpos + 4 : dpos + 4 + dlen]
+                is_comp = bool(flags & 1)
+                self.is_compressed_map[cur_path] = is_comp
+                if is_comp and len(raw_payload) >= 4:
+                    try:
+                        self.entries[cur_path] = zlib.decompress(raw_payload[4:])
+                    except Exception:
+                        self.entries[cur_path] = raw_payload
+                else:
+                    self.entries[cur_path] = raw_payload
+
+    def validate_offsets(self) -> Tuple[bool, str]:
+        if self.tree_off >= self.total_size:
+            return False, f"tree_offset {self.tree_off} >= {self.total_size}"
+        if self.data_off >= self.total_size:
+            return False, f"data_offset {self.data_off} >= {self.total_size}"
+        if self.names_off >= self.total_size:
+            return False, f"names_offset {self.names_off} >= {self.total_size}"
+        if self.max_node_offset > self.total_size:
+            return False, f"max_node_offset {self.max_node_offset} > {self.total_size}"
+        return True, "Offsets valid"
+
+    def has_file(self, path: str) -> bool:
+        return path.lstrip("/") in self.entries
+
+    def read_bytes(self, path: str) -> bytes:
+        clean = path.lstrip("/")
+        if clean not in self.entries:
+            raise KeyError(f"File not found in RCC: {path}")
+        return self.entries[clean]
+
+    def list_paths(self, prefix: str = "") -> List[str]:
+        clean = prefix.lstrip("/")
+        return [p for p in self.entries if p.startswith(clean)]
+
+
+def load_baseline_snapshot(snapshot_path: Optional[str] = None) -> Dict[str, Any]:
+    """Load the pre-M3 Edge-TTS & FTM SHA-256 baseline snapshot JSON."""
+    path = snapshot_path or DEFAULT_BASELINE_SNAPSHOT
+    if not os.path.isfile(path):
+        raise FileNotFoundError(f"Baseline SHA-256 snapshot not found: {path}")
+    with open(path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    required_keys = (
+        "gcompris_ogg",
+        "candy_spoken_ogg",
+        "candy_sfx_ogg",
+        "tux_desc_vi_ogg",
+        "tux_digit_vi_ogg",
+        "tux_sfx_ogg",
+        "ftm_vi_mp3",
+        "apk_sha256",
+    )
+    missing = [k for k in required_keys if k not in data]
+    if missing:
+        raise ValueError(f"Baseline snapshot missing keys: {missing}")
+    return data
+
+
+def verify_vieneu_provenance_doc(doc_path: str) -> Tuple[bool, str]:
+    """Verify documented VieNeu-TTS female voice selection & ISA safety record."""
+    if not os.path.isfile(doc_path):
+        return False, f"Missing VieNeu-TTS selection record: {doc_path}"
+    with open(doc_path, "r", encoding="utf-8", errors="replace") as f:
+        txt = f.read()
+    if len(txt.strip()) < 500:
+        return False, f"{os.path.basename(doc_path)} too short ({len(txt)} chars < 500)"
+
+    tl = txt.lower()
+    missing: List[str] = []
+    if VIENEU_VOICE_ID.lower() not in tl:
+        missing.append(f"voice '{VIENEU_VOICE_ID}'")
+    if "vieneu" not in tl:
+        missing.append("'vieneu'")
+    if "v3turbo" not in tl:
+        missing.append("'v3turbo'")
+    if "fp32" not in tl:
+        missing.append("'fp32'")
+    if "avx2" not in tl:
+        missing.append("'AVX2'")
+    if "vnni" not in tl and "avx512" not in tl and "avx-512" not in tl:
+        missing.append("no-VNNI/AVX-512 warning")
+    if "concurrency_limit" not in tl:
+        missing.append("'CONCURRENCY_LIMIT'")
+
+    if missing:
+        return False, f"{os.path.basename(doc_path)} missing required provenance items: {missing}"
+    return True, f"{os.path.basename(doc_path)} ({len(txt)} chars) documents {VIENEU_VOICE_ID} / v3turbo / fp32 / AVX2 / CONCURRENCY_LIMIT=1"
+
+
+def verify_provenance_manifest(
+    manifest_path: str,
+    expected_voice: str = VIENEU_VOICE_ID,
+    min_timestamp_utc: str = BASELINE_SNAPSHOT_UTC,
+) -> Tuple[bool, str, Dict[str, str]]:
+    """
+    Validate a synthesis provenance JSON manifest:
+    - engine records vieneu-tts
+    - voice == expected_voice ('Trúc Ly')
+    - precision == 'fp32'
+    - generated_at_utc / timestamp > min_timestamp_utc
+    - extracts {path_key: sha256} map from items/entries/files
+    """
+    if not os.path.isfile(manifest_path):
+        return False, f"Missing manifest: {manifest_path}", {}
+    try:
+        with open(manifest_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception as exc:
+        return False, f"Invalid JSON in {manifest_path}: {exc}", {}
+
+    engine = str(data.get("engine") or data.get("tts_engine") or "").strip()
+    voice = str(data.get("voice") or data.get("voice_id") or "").strip()
+    precision = str(data.get("precision") or "").strip().lower()
+    ts = str(
+        data.get("generated_at_utc") or data.get("timestamp") or data.get("created_at_utc") or ""
+    ).strip()
+
+    probs: List[str] = []
+    if "vieneu" not in engine.lower():
+        probs.append(f"engine={engine!r} (expected vieneu-tts)")
+    if unicodedata.normalize("NFC", voice) != unicodedata.normalize("NFC", expected_voice):
+        probs.append(f"voice={voice!r} != {expected_voice!r}")
+    if precision != "fp32":
+        probs.append(f"precision={precision!r} != 'fp32'")
+    if not ts or ts <= min_timestamp_utc:
+        probs.append(f"timestamp={ts!r} not > baseline {min_timestamp_utc!r}")
+
+    sha_map: Dict[str, str] = {}
+    records = data.get("items") or data.get("entries") or data.get("clips")
+    if isinstance(records, list):
+        for rec in records:
+            if not isinstance(rec, dict):
+                continue
+            key = str(
+                rec.get("apk_entry")
+                or rec.get("ogg_entry")
+                or rec.get("path")
+                or rec.get("file")
+                or rec.get("filename")
+                or ""
+            ).strip()
+            digest = str(rec.get("sha256") or "").strip().lower()
+            if key and re.fullmatch(r"[0-9a-f]{64}", digest):
+                sha_map[key] = digest
+    elif isinstance(data.get("files"), dict):
+        for k, v in data["files"].items():
+            digest = (
+                str(v.get("sha256") if isinstance(v, dict) else v).strip().lower()
+            )
+            if re.fullmatch(r"[0-9a-f]{64}", digest):
+                sha_map[str(k)] = digest
+
+    if not sha_map:
+        probs.append("manifest contains 0 valid SHA-256 clip records")
+
+    if probs:
+        return False, "; ".join(probs), sha_map
+    return True, f"engine={engine}, voice={voice}, fp32, ts={ts}, {len(sha_map)} SHA-256s", sha_map

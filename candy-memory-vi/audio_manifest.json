@@ -1,0 +1,215 @@
+{
+  "engine": "vieneu-tts",
+  "model": "v3turbo",
+  "backend": "onnx",
+  "voice": "Trúc Ly",
+  "precision": "fp32",
+  "apply_watermark": false,
+  "concurrency_limit": 1,
+  "generated_at_utc": "2026-11-29T10:16:49Z",
+  "spoken_count": 13,
+  "items": [
+    {
+      "filename": "talk_on.ogg",
+      "path": "assets/sound/talk_on.ogg",
+      "tts_text": "Bật âm thanh",
+      "sha256": "151f2e00a26b2d70faf9b86861de1b36a3aa53713d3d93c39eee0d35bb07a339",
+      "prev_sha256": "878b303ea0fe4c2046476fbf10b0008bec07cc9665a528adf310c2dd67e446f6",
+      "size_bytes": 12465,
+      "duration_s": 0.96,
+      "rms": 0.098752
+    },
+    {
+      "filename": "talk_off.ogg",
+      "path": "assets/sound/talk_off.ogg",
+      "tts_text": "Tắt âm thanh",
+      "sha256": "63ef762b58afec0f65f04b4d0d2da6980086365eb2b23a48342816ff95d31e34",
+      "prev_sha256": "4d874fe3cc60366930a3a6d510df723d559a034e3eb841529be579b51ba28b6e",
+      "size_bytes": 11866,
+      "duration_s": 0.88,
+      "rms": 0.108678
+    },
+    {
+      "filename": "talk_hardness0.ogg",
+      "path": "assets/sound/talk_hardness0.ogg",
+      "tts_text": "Mức dễ",
+      "sha256": "4744e59043022c0e5642b3ef6ad448631cdf03a46c3bb68b9c0b977f5cb3cf9d",
+      "prev_sha256": "e5fbbe8f9e28b9da29cca486b03698eae9ec899d966f1ee831c7678ea23211e3",
+      "size_bytes": 9902,
+      "duration_s": 0.72,
+      "rms": 0.088918
+    },
+    {
+      "filename": "talk_hardness1.ogg",
+      "path": "assets/sound/talk_hardness1.ogg",
+      "tts_text": "Mức vừa",
+      "sha256": "f828f6c2239b5db6c2274017a8e65a09b09bb44d00d9ac5722fca2776bdf1fe3",
+      "prev_sha256": "8f0ca27208078ca80efc132e9a20d0ae91bb1329ce2bc66b0f51e404573b9b3e",
+      "size_bytes": 9450,
+      "duration_s": 0.64,
+      "rms": 0.107067
+    },
+    {
+      "filename": "talk_hardness2.ogg",
+      "path": "assets/sound/talk_hardness2.ogg",
+      "tts_text": "Mức khó",
+      "sha256": "8735fff14c44dea05890a9a8fc8563fbfe9938427174439824c558360a016b3b",
+      "prev_sha256": "ede10dd3201e34751a0e373a3cc892b964a203c5c9033738948cb42fcf51e02f",
+      "size_bytes": 9410,
+      "duration_s": 0.64,
+      "rms": 0.131078
+    },
+    {
+      "filename": "guide_intro.ogg",
+      "path": "assets/sound/guide_intro.ogg",
+      "tts_text": "Con hãy chọn hai ô có viên kẹo giống nhau nhé!",
+      "sha256": "160a8feaefe7888ad65703c0f44310b36498633e38580f18f812fd67de21b02b",
+      "prev_sha256": "944c7277887f017265d16d2c3aae55866ffedd2a0eeafed0c1b14f6a83434f2b",
+      "size_bytes": 24715,
+      "duration_s": 2.48,
+      "rms": 0.10816
+    },
+    {
+      "filename": "guide_mismatch0.ogg",
+      "path": "assets/sound/guide_mismatch0.ogg",
+      "tts_text": "Hai hộp này có viên kẹo khác nhau rồi, con thử tìm lại nhé!",
+      "sha256": "a7ac2d03c711c3d84406d80a76d695afc3b18cc131c55821d906c815f548d5b5",
+      "prev_sha256": "639acd82136f2f01a209bd7a31ea6703aba830e2397644087137011a5646d306",
+      "size_bytes": 29959,
+      "duration_s": 2.96,
+      "rms": 0.113076
+    },
+    {
+      "filename": "guide_mismatch1.ogg",
+      "path": "assets/sound/guide_mismatch1.ogg",
+      "tts_text": "Chưa giống nhau rồi, con nhớ vị trí viên kẹo vừa mở nhé!",
+      "sha256": "a7b6df73763989fec408ec39b9c452fa0468ea5e95c40af5459c0234f9cd4b57",
+      "prev_sha256": "9b6a8571e169e7b9782f81af9c2ace4a3510cc87e3662bdac215671bace369b7",
+      "size_bytes": 29437,
+      "duration_s": 2.88,
+      "rms": 0.099061
+    },
+    {
+      "filename": "guide_almost.ogg",
+      "path": "assets/sound/guide_almost.ogg",
+      "tts_text": "Chỉ còn một cặp kẹo nữa thôi, cố lên con nhé!",
+      "sha256": "52fbb4dc04265b5fcd21acece9b1c767dcb30015975f4215556859a996d27d02",
+      "prev_sha256": "9e5cdf6d19617126b25f09511349c44529524a5e8637e5180c42c52d8bc3f0f3",
+      "size_bytes": 25460,
+      "duration_s": 2.24,
+      "rms": 0.102913
+    },
+    {
+      "filename": "guide_win0.ogg",
+      "path": "assets/sound/guide_win0.ogg",
+      "tts_text": "Giỏi quá! Con tìm được hết kẹo rồi!",
+      "sha256": "ab43b89e979b483fe6c269c04316b1495c8ac03cd06a234de77c058c945495bb",
+      "prev_sha256": "a8aa68efffaf16f145bc5bba19778f2b232ba568483d5ba77caf3e0f90ac0064",
+      "size_bytes": 22312,
+      "duration_s": 2.0,
+      "rms": 0.10911
+    },
+    {
+      "filename": "guide_win1.ogg",
+      "path": "assets/sound/guide_win1.ogg",
+      "tts_text": "Hoan hô! Con giỏi lắm, mình chơi tiếp nha!",
+      "sha256": "106c75740dd40a6885460833b4f021e2de509121df3a553e0966a5e24ea811f9",
+      "prev_sha256": "21c8f952001b39f1f74e5b49349b7b173f3a5b6e8e4cf9b1f23ffdf321139e99",
+      "size_bytes": 24019,
+      "duration_s": 2.24,
+      "rms": 0.104858
+    },
+    {
+      "filename": "guide_tier_normal.ogg",
+      "path": "assets/sound/guide_tier_normal.ogg",
+      "tts_text": "Tuyệt vời! Thắng ba ván rồi, mình lên mức vừa nhé!",
+      "sha256": "e64389a50b43c6ae41aac63a344bf50174770b444cdaf39b5e6c9c50c5b6c4c6",
+      "prev_sha256": "85d5385ce197ff4361dbf3cf6236cb85d9299a5a8259cab36c4724b796bfd2f0",
+      "size_bytes": 25773,
+      "duration_s": 2.48,
+      "rms": 0.113962
+    },
+    {
+      "filename": "guide_tier_hard.ogg",
+      "path": "assets/sound/guide_tier_hard.ogg",
+      "tts_text": "Siêu quá! Thắng ba ván liên tiếp rồi, thử mức khó nhé!",
+      "sha256": "584993280dd69f2eb8685e15ca6e565e685d3a69d5cfd42ac1f24dd7f09cbb6a",
+      "prev_sha256": "2fc663a39b7c607dd0362cfab71b834a640f865a6daae055a72d4252cb0e7842",
+      "size_bytes": 29002,
+      "duration_s": 2.88,
+      "rms": 0.112343
+    }
+  ],
+  "sfx_untouched": [
+    {
+      "filename": "end.ogg",
+      "path": "assets/sound/end.ogg",
+      "sha256": "639c9a3c9849644cdf0be5c0da50a13e337e7a8aaa0a10da7bb0d9dea36393bd",
+      "size_bytes": 22033,
+      "duration_s": 1.763
+    },
+    {
+      "filename": "hit0.ogg",
+      "path": "assets/sound/hit0.ogg",
+      "sha256": "8746fa0d09f2a837055635885b8e920544ee32d35610ff4337566ef145c3def3",
+      "size_bytes": 6781,
+      "duration_s": 0.708
+    },
+    {
+      "filename": "hit1.ogg",
+      "path": "assets/sound/hit1.ogg",
+      "sha256": "25cb1539f4b5a4eb19c96a53187b256701f350179f128677817b483ecfda0bb6",
+      "size_bytes": 5926,
+      "duration_s": 0.48
+    },
+    {
+      "filename": "no0.ogg",
+      "path": "assets/sound/no0.ogg",
+      "sha256": "5f1c5019e3a58fb0a0a8ae11b9bf974dff9c4463ab073fb8c1c8b7012f3e8aab",
+      "size_bytes": 10323,
+      "duration_s": 1.146
+    },
+    {
+      "filename": "no1.ogg",
+      "path": "assets/sound/no1.ogg",
+      "sha256": "204b53ee263d7ee0ed140c81d6f11df022f6dfadd6357f17870323dd8d1f8a7d",
+      "size_bytes": 12541,
+      "duration_s": 1.525
+    },
+    {
+      "filename": "no2.ogg",
+      "path": "assets/sound/no2.ogg",
+      "sha256": "9146c860769c1d28e8673ddaad4924173cacf5a6c9790aef3df4e13938cd4f56",
+      "size_bytes": 11252,
+      "duration_s": 1.279
+    },
+    {
+      "filename": "start.ogg",
+      "path": "assets/sound/start.ogg",
+      "sha256": "1eac50fd31cb8d1d655d290680fa9d424a13cd787cce845596f448da5cfc7c64",
+      "size_bytes": 21125,
+      "duration_s": 1.751
+    },
+    {
+      "filename": "yes0.ogg",
+      "path": "assets/sound/yes0.ogg",
+      "sha256": "f11f0fee281bc0b4d30094d0a16eebf5e87516fb24d67e44e85a35936c17cb90",
+      "size_bytes": 14262,
+      "duration_s": 1.387
+    },
+    {
+      "filename": "yes1.ogg",
+      "path": "assets/sound/yes1.ogg",
+      "sha256": "fff0651c16fe592b7827142418ad7c601abc9bc7eeb2bca71f0cd88cc0e39656",
+      "size_bytes": 14182,
+      "duration_s": 1.411
+    },
+    {
+      "filename": "yes2.ogg",
+      "path": "assets/sound/yes2.ogg",
+      "sha256": "ea409883a20cdd0a49c71ca9d1be60ae9b052842dfe6033d9d79085b9ca260af",
+      "size_bytes": 13075,
+      "duration_s": 1.303
+    }
+  ]
+}

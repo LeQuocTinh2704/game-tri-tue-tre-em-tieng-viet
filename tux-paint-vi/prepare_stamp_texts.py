@@ -6,6 +6,7 @@ notes, and 1-word entries, write patched .txt files to tux_paint/build/stamps_tx
 and emit tux_paint/stamps_vi_manifest.json (951 .png+.txt synthesis targets).
 """
 
+import os
 from __future__ import annotations
 
 import argparse
@@ -17,9 +18,7 @@ import zipfile
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
-DEFAULT_SRC_APK = Path(
-    r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\apks\preview\TuxPaint_v0.9.35.apk"
-)
+DEFAULT_SRC_APK = Path(os.environ["TUXPAINT_BASE_APK"]) if os.environ.get("TUXPAINT_BASE_APK") else None
 BASE_DIR = Path(__file__).resolve().parent
 DEFAULT_TXT_OUT_DIR = BASE_DIR / "build" / "stamps_txt"
 DEFAULT_MANIFEST_OUT = BASE_DIR / "stamps_vi_manifest.json"

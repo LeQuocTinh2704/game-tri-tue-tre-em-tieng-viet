@@ -1,19 +1,24 @@
 """
-Tier 3 E2E Checks: Behavioral & offline verification for FTM (HTML/JS/dex scan,
-web root resolution, default VN launch, font mapping) and Candy Memory (sequential
-JVM logic test runner for CM-BEH-01..04 + classes.dex FONT_CHARSET verification),
-plus cross-APK signing/package consistency.
+Tier 3 E2E Checks: Behavioral & pairwise verification for FTM (HTML/JS/dex scan,
+web root resolution, default VN launch, font mapping), Tux Paint (ELF64 .data.rel.ro
+9-tool audit, active .so + 73 magic plugin strings -> .mo coverage, C voice hooks x
+tuxpaint.cfg x sounds/vi parity), Candy Memory (sequential JVM logic test runner +
+classes.dex FONT_CHARSET), GCompris (93-check --strict-apk suite + manifest-to-RCC
+parity), and 4-APK cross-package signing/offline consistency.
 """
 
 from __future__ import annotations
 
 import gc
+import gettext
+import io
 import json
 import os
 import re
+import sys
 import tempfile
 import zipfile
-from typing import Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 from e2e_tests import (
     APK_FILENAMES,
@@ -21,23 +26,61 @@ from e2e_tests import (
     EXPECTED_CERT_SHA256,
     FTM_FORBIDDEN_DOMAINS,
     FTM_REQUIRED_OTHER_AUDIOS,
+    GCOMPRIS_EXPECTED_OGG_COUNT,
     R5_GRADLE_ARGS,
     R5_JAVA_TEST_JVM_ARGS,
+    TUX_ACTIVE_TOOLS_9,
+    TUX_ALLOWLIST_MO_MSGIDS,
+    TUX_COLOR_LABELS_17,
+    TUX_EXPECTED_UI_COLORS,
+    TUX_EXPECTED_UI_INSTRUCTIONS,
+    TUX_EXPECTED_UI_OPTIONS,
+    TUX_EXPECTED_UI_VOICES,
+    TUX_REMOVED_TOOLS_7,
 )
 from e2e_tests.common import (
     CheckResult,
+    RccV2Reader,
     ToolPaths,
+    check_offline_and_adfree,
     discover_ftm_web_root,
+    extract_elf64_rodata_tables,
+    extract_elf64_so_info,
     is_nfc,
     iter_apk_dex_entries,
     iter_json_strings,
     parse_aapt2_badging,
     resolve_apk_keys,
+    resolve_apk_path,
+    resolve_gcompris_dir,
     run_cmd,
     verify_apksigner,
     verify_font_vn_coverage,
     verify_mp3_bytes,
 )
+
+_ALL_TOOL_ICONS = frozenset(t[1] for t in TUX_ACTIVE_TOOLS_9) | frozenset(t[1] for t in TUX_REMOVED_TOOLS_7)
+_ALL_TOOL_NAMES = frozenset(t[2] for t in TUX_ACTIVE_TOOLS_9) | frozenset(t[2] for t in TUX_REMOVED_TOOLS_7)
+_KEPT_TOOL_ICONS = [t[1] for t in TUX_ACTIVE_TOOLS_9]
+_KEPT_TOOL_NAMES = [t[2] for t in TUX_ACTIVE_TOOLS_9]
+_REMOVED_TOOL_ICONS = frozenset(t[1] for t in TUX_REMOVED_TOOLS_7)
+_REMOVED_TOOL_NAMES = frozenset(t[2] for t in TUX_REMOVED_TOOLS_7)
+
+_TUX_FILL_LABELS = (
+    "Solid",
+    "Brush",
+    "Linear",
+    "Radial",
+    "Shaped",
+    "Eraser",
+    "Click to fill an area with a solid color.",
+    "Click and drag to fill an area by hand, using a brush.",
+    "Click and drag to fill an area with a linear gradient (from the chosen color to transparent).",
+    "Click to fill an area with a radial gradient (from the chosen color to transparent).",
+    "Click to fill an area with a shaped gradient (from the chosen color to transparent).",
+    "Click to erase an area, filling it with the background color or image.",
+)
+_TUX_CORE_TITLES = ("Tools", "Colors", "Brushes", "Erasers", "Stamps", "Shapes", "Magic", "Fills")
 
 
 def _check_ftm_tier3(apk_path: str, tools: ToolPaths) -> List[CheckResult]:
@@ -250,7 +293,6 @@ def _check_ftm_tier3(apk_path: str, tools: ToolPaths) -> List[CheckResult]:
         if not re.search(r'["\']vietnamese["\']', combined_js, re.I):
             probs5.append("missing 'vietnamese' literal in JS bundle")
 
-        # Reject English default launch even when 'vietnamese' appears in a language list
         english_default_patterns = (
             r'cr_lang[^;\n]{0,120}(?:\?\?|\|\|)\s*["\']english["\']',
             r'void\s+0\s*!==\s*\w+\s*\?\s*\w+\s*:\s*["\']english["\']',
@@ -266,11 +308,9 @@ def _check_ftm_tier3(apk_path: str, tools: ToolPaths) -> List[CheckResult]:
             if not re.search(r'(?:\?\?|\|\||[:=])\s*["\']vietnamese["\']', combined_js, re.I):
                 probs5.append("cr_lang/defaultLang present without Vietnamese default assignment/fallback")
 
-        # Reject Atma-SemiBold mapped to Vietnamese in JS (quoted, unquoted, or dot-assigned keys)
         if re.search(r'["\']?Vietnamese["\']?\s*[:=]\s*["\']Atma-SemiBold["\']', combined_js, re.I):
             probs5.append("stale Vietnamese->Atma-SemiBold mapping in JS bundle")
 
-        # Reject Atma-SemiBold mapped to Vietnamese in ftm_vietnamese.json
         custom_fonts = data.get("CustomFonts") or data.get("customFonts")
         json_atma_hit = False
         if isinstance(custom_fonts, dict):
@@ -312,6 +352,320 @@ def _check_ftm_tier3(apk_path: str, tools: ToolPaths) -> List[CheckResult]:
     return results
 
 
+def _find_contiguous_runs(items: List[str], predicate, min_len: int) -> List[List[str]]:
+    runs: List[List[str]] = []
+    cur: List[str] = []
+    for item in items:
+        if predicate(item):
+            cur.append(item)
+        else:
+            if len(cur) >= min_len:
+                runs.append(cur)
+            cur = []
+    if len(cur) >= min_len:
+        runs.append(cur)
+    return runs
+
+
+def _check_tux_tier3(kids_dir: str, apk_path: str, tools: ToolPaths) -> List[CheckResult]:
+    results: List[CheckResult] = []
+    try:
+        with zipfile.ZipFile(apk_path, "r") as zf:
+            info_map = {i.filename: i for i in zf.infolist()}
+            names = set(info_map.keys())
+
+            so_entry = "lib/arm64-v8a/libtuxpaint.so"
+            if so_entry not in names:
+                results.append(CheckResult("TUX-T3-01", "tux", 3, "FAIL", f"Missing {so_entry}"))
+                results.append(CheckResult("TUX-T3-02", "tux", 3, "FAIL", f"Missing {so_entry}"))
+                results.append(CheckResult("TUX-T3-03", "tux", 3, "FAIL", f"Missing {so_entry}"))
+                return results
+
+            so_bytes = zf.read(so_entry)
+            try:
+                so_info = extract_elf64_so_info(so_bytes)
+                tables, _ro_strs = extract_elf64_rodata_tables(so_bytes)
+            except Exception as exc:
+                results.append(CheckResult("TUX-T3-01", "tux", 3, "FAIL", f"ELF64 parse error: {exc}"))
+                results.append(CheckResult("TUX-T3-02", "tux", 3, "FAIL", f"ELF64 parse error: {exc}"))
+                results.append(CheckResult("TUX-T3-03", "tux", 3, "FAIL", f"ELF64 parse error: {exc}"))
+                return results
+
+            # TUX-T3-01: ELF64 .data.rel.ro tool-table audit (9 kept tools only, 0 of 7 removed)
+            icon_runs: List[List[str]] = []
+            name_runs: List[List[str]] = []
+            for tab in tables:
+                for r in _find_contiguous_runs(
+                    tab,
+                    lambda s: bool(re.fullmatch(r"data/images/tools/[a-z0-9_]+\.png", s)),
+                    min_len=5,
+                ):
+                    icon_runs.append([os.path.basename(x) for x in r])
+                for r in _find_contiguous_runs(tab, lambda s: s in _ALL_TOOL_NAMES, min_len=5):
+                    name_runs.append(r)
+
+            probs1: List[str] = []
+            if not icon_runs:
+                probs1.append("could not locate tool_img_fnames table in .data.rel.ro")
+            else:
+                removed_i = [x for r in icon_runs for x in r if x in _REMOVED_TOOL_ICONS]
+                valid_icon_runs = [
+                    r
+                    for r in icon_runs
+                    if len(r) == len(_KEPT_TOOL_ICONS) and set(r) == set(_KEPT_TOOL_ICONS)
+                ]
+                if removed_i or not valid_icon_runs:
+                    sample_i = icon_runs[-1]
+                    probs1.append(
+                        f"tool_img_fnames runs={[len(r) for r in icon_runs]} ({sample_i[:5]}...); removed_present={sorted(set(removed_i))}"
+                    )
+            if not name_runs:
+                probs1.append("could not locate tool_names table in .data.rel.ro")
+            else:
+                removed_n = [x for r in name_runs for x in r if x in _REMOVED_TOOL_NAMES]
+                valid_name_runs = [
+                    r
+                    for r in name_runs
+                    if len(r) == len(_KEPT_TOOL_NAMES) and set(r) == set(_KEPT_TOOL_NAMES)
+                ]
+                if removed_n or not valid_name_runs:
+                    sample_n = name_runs[-1]
+                    probs1.append(
+                        f"tool_names runs={[len(r) for r in name_runs]} ({sample_n[:5]}...); removed_present={sorted(set(removed_n))}"
+                    )
+
+            if probs1:
+                results.append(CheckResult("TUX-T3-01", "tux", 3, "FAIL", "; ".join(probs1)))
+            else:
+                results.append(
+                    CheckResult(
+                        "TUX-T3-01",
+                        "tux",
+                        3,
+                        "PASS",
+                        f"libtuxpaint.so tool tables exact 9 kept tools ({_KEPT_TOOL_NAMES}); 0 of 7 removed tools present",
+                    )
+                )
+
+            # TUX-T3-02: 100% active libtuxpaint.so + magic .so UI strings in tuxpaint.mo
+            mo_entry = "assets/locale/vi/LC_MESSAGES/tuxpaint.mo"
+            if mo_entry not in names:
+                results.append(CheckResult("TUX-T3-02", "tux", 3, "FAIL", f"Missing {mo_entry}"))
+            else:
+                cat = gettext.GNUTranslations(io.BytesIO(zf.read(mo_entry)))._catalog
+                reloc_set = set(so_info["reloc_strings"])
+                rodata_set = set(so_info["rodata_strings"])
+                core_candidates: List[str] = []
+                for s in (
+                    list(_KEPT_TOOL_NAMES)
+                    + list(TUX_COLOR_LABELS_17)
+                    + list(_TUX_FILL_LABELS)
+                    + list(_TUX_CORE_TITLES)
+                ):
+                    if s in reloc_set or s in rodata_set:
+                        core_candidates.append(s)
+
+                missing_mo: List[str] = []
+                for s in core_candidates:
+                    tr = cat.get(s)
+                    if not tr or (tr == s and s not in TUX_ALLOWLIST_MO_MSGIDS):
+                        missing_mo.append(f"libtuxpaint.so:{s!r}")
+
+                magic_count = 0
+                for n in sorted(names):
+                    if not (
+                        n.startswith("lib/arm64-v8a/")
+                        and n.endswith(".so")
+                        and n != so_entry
+                    ):
+                        continue
+                    m_bytes = zf.read(n)
+                    try:
+                        m_info = extract_elf64_so_info(m_bytes)
+                    except Exception:
+                        continue
+                    finally:
+                        del m_bytes
+                    dyns = m_info["dynsyms"]
+                    if not (
+                        any(sym.endswith("_api_version") for sym in dyns)
+                        and any(sym.endswith("_get_description") for sym in dyns)
+                    ):
+                        continue
+                    magic_count += 1
+                    fn = os.path.basename(n)
+                    checked_magic: Set[str] = set()
+                    for s in m_info["reloc_strings"]:
+                        if (
+                            s in ("novice", "beginner", "advanced")
+                            or s.endswith((".png", ".ogg", ".wav", ".jpg", ".dat", ".txt"))
+                            or re.fullmatch(r"[a-z0-9_]+", s)
+                        ):
+                            continue
+                        checked_magic.add(s)
+                        tr = cat.get(s)
+                        if not tr or (tr == s and s not in TUX_ALLOWLIST_MO_MSGIDS):
+                            missing_mo.append(f"{fn}:{s!r}")
+
+                    for m in re.finditer(rb"[ -~]{4,}\x00", m_info["rodata_bytes"]):
+                        s = m.group(0)[:-1].decode("ascii", errors="ignore")
+                        if not (re.search(r"[A-Z][a-z]{2,}", s) and (" " in s or s.isalpha())):
+                            continue
+                        if (
+                            s in ("novice", "beginner", "advanced")
+                            or s.endswith((".png", ".ogg", ".wav", ".c", ".h", "\n"))
+                            or "/" in s
+                            or s.startswith(("Error", "Cannot", "Unknown", "WARNING", "DEBUG", "SDL_", "IMG_", "Tux"))
+                        ):
+                            continue
+                        if any(s[i:] in cat for i in range(len(s))):
+                            continue
+                        if s not in checked_magic:
+                            missing_mo.append(f"{fn}:{s!r}")
+
+                if missing_mo:
+                    results.append(
+                        CheckResult(
+                            "TUX-T3-02",
+                            "tux",
+                            3,
+                            "FAIL",
+                            f"{len(missing_mo)} untranslated/missing active .so UI strings in tuxpaint.mo: {missing_mo[:5]}",
+                        )
+                    )
+                else:
+                    results.append(
+                        CheckResult(
+                            "TUX-T3-02",
+                            "tux",
+                            3,
+                            "PASS",
+                            f"100% active libtuxpaint.so ({len(core_candidates)} core) + {magic_count} magic .so UI strings translated in tuxpaint.mo",
+                        )
+                    )
+
+            # TUX-T3-03: libtuxpaint.so voice hooks x tuxpaint.cfg x assets/data/sounds/vi parity
+            probs3: List[str] = []
+            if b"sounds/vi" not in so_bytes:
+                probs3.append("libtuxpaint.so missing 'sounds/vi' path literal")
+            dyns_all = so_info["dynsyms"]
+            dynstr_b = so_info["dynstr_bytes"]
+            has_loadwav = any(s.startswith("Mix_LoadWAV") for s in dyns_all) or (b"Mix_LoadWAV" in dynstr_b)
+            has_play = any(s.startswith("Mix_PlayChannel") for s in dyns_all) or (b"Mix_PlayChannel" in dynstr_b)
+            if not has_loadwav:
+                probs3.append("libtuxpaint.so missing Mix_LoadWAV import")
+            if not has_play:
+                probs3.append("libtuxpaint.so missing Mix_PlayChannel import")
+
+            cfg_entry = "assets/etc/tuxpaint.cfg"
+            if cfg_entry not in names:
+                probs3.append("missing assets/etc/tuxpaint.cfg")
+            else:
+                cfg_lines = [
+                    ln.strip()
+                    for ln in zf.read(cfg_entry).decode("utf-8", errors="replace").splitlines()
+                    if ln.strip() and not ln.strip().startswith("#")
+                ]
+                if "sound=yes" not in cfg_lines:
+                    probs3.append("tuxpaint.cfg missing sound=yes")
+                if "stamps=yes" not in cfg_lines:
+                    probs3.append("tuxpaint.cfg missing stamps=yes")
+
+            vi_sound_files = [
+                n for n in names if n.startswith("assets/data/sounds/vi/") and n.endswith(".ogg")
+            ]
+            for vf in vi_sound_files:
+                if info_map[vf].compress_type != zipfile.ZIP_STORED or info_map[vf].file_size < 1024:
+                    probs3.append(f"invalid sound asset storage/size: {vf}")
+                    break
+
+            tool_oggs = {
+                os.path.basename(n)
+                for n in vi_sound_files
+                if n.startswith("assets/data/sounds/vi/tools/")
+            }
+            missing_t = [f"{tid}.ogg" for tid, _ic, _lb in TUX_ACTIVE_TOOLS_9 if f"{tid}.ogg" not in tool_oggs]
+            if missing_t:
+                probs3.append(f"missing tool voice files: {missing_t}")
+
+            color_oggs = [n for n in vi_sound_files if n.startswith("assets/data/sounds/vi/colors/")]
+            if len(color_oggs) < TUX_EXPECTED_UI_COLORS:
+                probs3.append(f"color voice count {len(color_oggs)} < {TUX_EXPECTED_UI_COLORS}")
+
+            option_oggs = [n for n in vi_sound_files if n.startswith("assets/data/sounds/vi/options/")]
+            if len(option_oggs) < TUX_EXPECTED_UI_OPTIONS:
+                probs3.append(f"options voice count {len(option_oggs)} < {TUX_EXPECTED_UI_OPTIONS}")
+
+            instr_oggs = [n for n in vi_sound_files if n.startswith("assets/data/sounds/vi/instructions/")]
+            if len(instr_oggs) < TUX_EXPECTED_UI_INSTRUCTIONS:
+                probs3.append(f"instructions voice count {len(instr_oggs)} < {TUX_EXPECTED_UI_INSTRUCTIONS}")
+
+            if len(vi_sound_files) < TUX_EXPECTED_UI_VOICES:
+                probs3.append(f"total UI voice count {len(vi_sound_files)} < {TUX_EXPECTED_UI_VOICES}")
+
+            voice_manifest = os.path.join(kids_dir, "tux_paint", "voice_manifest.json")
+            if os.path.isfile(voice_manifest):
+                try:
+                    with open(voice_manifest, "r", encoding="utf-8") as vm_f:
+                        vm_data = json.load(vm_f)
+                    vm_entries = (
+                        vm_data.get("items")
+                        or vm_data.get("entries")
+                        or vm_data.get("clips")
+                        or []
+                    )
+                    missing_vm = []
+                    checked_vm = 0
+                    if isinstance(vm_entries, list) and vm_entries:
+                        for rec in vm_entries:
+                            if not isinstance(rec, dict):
+                                continue
+                            checked_vm += 1
+                            p = str(
+                                rec.get("apk_entry")
+                                or rec.get("path")
+                                or rec.get("ogg_entry")
+                                or rec.get("file")
+                                or rec.get("filename")
+                                or ""
+                            ).strip().lstrip("/")
+                            if p and not p.startswith("assets/"):
+                                p = "assets/data/sounds/vi/" + p
+                            if not p or p not in names:
+                                missing_vm.append(p or "<empty>")
+                    elif isinstance(vm_data.get("files"), dict) and vm_data["files"]:
+                        for fk in vm_data["files"]:
+                            checked_vm += 1
+                            p = str(fk).strip().lstrip("/")
+                            if p and not p.startswith("assets/"):
+                                p = "assets/data/sounds/vi/" + p
+                            if not p or p not in names:
+                                missing_vm.append(p or "<empty>")
+                    if checked_vm == 0:
+                        probs3.append("voice_manifest contains 0 clip entries")
+                    if missing_vm:
+                        probs3.append(f"voice_manifest missing in APK: {missing_vm[:3]}")
+                except Exception as exc:
+                    probs3.append(f"voice_manifest parse error: {exc}")
+
+            if probs3:
+                results.append(CheckResult("TUX-T3-03", "tux", 3, "FAIL", "; ".join(probs3)))
+            else:
+                results.append(
+                    CheckResult(
+                        "TUX-T3-03",
+                        "tux",
+                        3,
+                        "PASS",
+                        f"libtuxpaint.so sounds/vi + Mix_LoadWAV/Mix_PlayChannel, sound=yes, stamps=yes, and {len(vi_sound_files)} sounds/vi/*.ogg verified",
+                    )
+                )
+    except Exception as exc:
+        results.append(CheckResult("TUX-T3-ERR", "tux", 3, "FAIL", f"Tux Tier 3 error: {exc}"))
+    gc.collect()
+    return results
+
+
 def _find_java_main_classes(java_files: List[str]) -> List[Tuple[str, str]]:
     """Return list of (package_dot_class, file_path) containing public static void main."""
     mains: List[Tuple[str, str]] = []
@@ -336,8 +690,6 @@ def _run_candy_jvm_tests(candy_dir: str, tools: ToolPaths) -> Tuple[bool, str, s
     """
     py_runner = os.path.join(candy_dir, "tests", "run_logic_tests.py")
     if os.path.isfile(py_runner):
-        import sys
-
         rc, out, err = run_cmd([sys.executable, py_runner], timeout=180, cwd=candy_dir)
         return rc == 0, "run_logic_tests.py", (out + "\n" + err).strip()
 
@@ -353,7 +705,6 @@ def _run_candy_jvm_tests(candy_dir: str, tools: ToolPaths) -> Tuple[bool, str, s
     pure_mains = _find_java_main_classes(java_candidates)
     if pure_mains:
         with tempfile.TemporaryDirectory() as tmpdir:
-            # Compile test Java files (+ pure non-libGDX helper sources if no external jar needed)
             compile_cmd = [
                 tools.javac_exe,
                 "-encoding",
@@ -363,7 +714,6 @@ def _run_candy_jvm_tests(candy_dir: str, tools: ToolPaths) -> Tuple[bool, str, s
             ] + java_candidates
             rc_c, out_c, err_c = run_cmd(compile_cmd, timeout=90, cwd=candy_dir)
             if rc_c != 0:
-                # Retry with core/src on sourcepath if tests reference pure core classes
                 core_src = os.path.join(candy_dir, "core", "src")
                 if os.path.isdir(core_src):
                     compile_cmd2 = [
@@ -413,14 +763,6 @@ def _strip_comment_only_lines(text: str) -> str:
 
 
 def _verify_r3_behaviors_evidence(candy_dir: str, runner_output: str) -> Tuple[bool, str]:
-    """
-    Verify evidence from runner_output and tests/ (NEVER production core/src/) that
-    all 4 R3 behavioral contracts are genuinely tested and executed:
-    1) CM-BEH-01: Easy default (size=0) & reset on relaunch
-    2) CM-BEH-02: Continuous play on win (no MenuScene exit)
-    3) CM-BEH-03: 3-win streak difficulty progression
-    4) CM-BEH-04: Mistake/frequency-gated Vietnamese voice guidance
-    """
     ro_stripped = (runner_output or "").strip()
     if not ro_stripped:
         return False, "Test runner produced empty output (no execution evidence)"
@@ -593,24 +935,144 @@ def _check_candy_tier3(kids_dir: str, apk_path: str, tools: ToolPaths) -> List[C
     return results
 
 
-def _check_cross_apk_consistency(kids_dir: str, tools: ToolPaths) -> CheckResult:
+def _check_gcompris_tier3(
+    kids_dir: str,
+    apk_path: str,
+    gcompris_apk: Optional[str] = None,
+    gcompris_runner: Optional[str] = None,
+) -> List[CheckResult]:
+    results: List[CheckResult] = []
+    gc_dir = resolve_gcompris_dir(kids_dir, gcompris_apk=gcompris_apk or apk_path)
+    runner_path = gcompris_runner or os.path.join(gc_dir, "tests", "run_e2e_tests.py")
+
+    if not os.path.isfile(runner_path):
+        results.append(
+            CheckResult("GC-T3-01", "gcompris", 3, "FAIL", f"Missing GCompris E2E runner: {runner_path}")
+        )
+        return results
+
+    gc.collect()
+    probs: List[str] = []
+    summary_info = ""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        json_file = os.path.join(tmpdir, "gc_report.json")
+        cmd = [
+            sys.executable,
+            runner_path,
+            "--no-color",
+            "--strict-apk",
+            "--apk",
+            apk_path,
+            "--json",
+            "--json-file",
+            json_file,
+        ]
+        rc, out, err = run_cmd(cmd, timeout=180, cwd=gc_dir)
+        data: Optional[Dict[str, Any]] = None
+        if os.path.isfile(json_file):
+            try:
+                with open(json_file, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+            except Exception as exc:
+                probs.append(f"invalid --json-file output: {exc}")
+        elif out.strip():
+            # Fallback: extract trailing JSON block from --json stdout
+            idx = out.rfind("\n{")
+            if idx == -1 and out.lstrip().startswith("{"):
+                idx = 0
+            if idx != -1:
+                try:
+                    data = json.loads(out[idx:].strip())
+                except Exception:
+                    data = None
+        if rc != 0:
+            probs.append(f"GCompris runner rc={rc}: {(err or out).strip()[:200]}")
+        if data is None:
+            probs.append("GCompris runner did not produce JSON summary")
+        else:
+            s = data.get("summary", {})
+            tot = int(s.get("total", 0))
+            passed = int(s.get("passed", 0))
+            failed = int(s.get("failed", 0))
+            if tot < 93:
+                probs.append(f"GCompris total checks {tot} < 93")
+            if failed != 0:
+                probs.append(f"GCompris failed={failed}")
+            summary_info = f"{passed}/{tot} PASS"
+
+    # Also verify manifest-to-RCC parity if manifest exists
+    manifest_path = os.path.join(gc_dir, "build", "audio", "manifest.json")
+    manifest_note = ""
+    if os.path.isfile(manifest_path) and os.path.isfile(apk_path):
+        try:
+            with open(manifest_path, "r", encoding="utf-8") as f:
+                m_data = json.load(f)
+            expected_paths = {
+                f"gcompris/data/voices-ogg/vi/{it['path']}"
+                for it in m_data.get("items", [])
+                if isinstance(it, dict) and it.get("path")
+            }
+            if expected_paths:
+                with zipfile.ZipFile(apk_path, "r") as zf:
+                    for rp in ("assets/share/GCompris/rcc/voices-vi.rcc", "assets/share/GCompris/rcc/core.rcc"):
+                        if rp in zf.namelist():
+                            rcc = RccV2Reader(zf.read(rp))
+                            miss = sorted(p for p in expected_paths if not rcc.has_file(p))
+                            del rcc
+                            if miss:
+                                probs.append(f"{os.path.basename(rp)} missing manifest keys: {miss[:3]}")
+                manifest_note = f" + {len(expected_paths)} manifest-to-RCC parity"
+        except Exception as exc:
+            probs.append(f"manifest parity error: {exc}")
+    gc.collect()
+
+    if probs:
+        results.append(CheckResult("GC-T3-01", "gcompris", 3, "FAIL", "; ".join(probs)))
+    else:
+        results.append(
+            CheckResult(
+                "GC-T3-01",
+                "gcompris",
+                3,
+                "PASS",
+                f"GCompris E2E suite {summary_info}{manifest_note}",
+            )
+        )
+    return results
+
+
+def _check_cross_apk_consistency(
+    kids_dir: str,
+    tools: ToolPaths,
+    gcompris_apk: Optional[str] = None,
+) -> CheckResult:
     pkgs: Dict[str, str] = {}
     certs: Dict[str, str] = {}
     problems: List[str] = []
 
-    for apk_key, fname in APK_FILENAMES.items():
-        apk_path = os.path.join(kids_dir, fname)
+    for apk_key in resolve_apk_keys("all"):
+        apk_path = resolve_apk_path(kids_dir, apk_key, gcompris_apk=gcompris_apk)
         if not os.path.isfile(apk_path):
-            problems.append(f"missing {fname}")
+            problems.append(f"missing {os.path.basename(apk_path)}")
             continue
         try:
             badg = parse_aapt2_badging(apk_path, tools)
             pkg = badg.get("package", "")
+            tsdk = badg.get("target_sdk_version")
+            ncs = badg.get("native_codes", [])
             pkgs[apk_key] = pkg
             if pkg.lower() in EXCLUDED_PACKAGE_IDS:
                 problems.append(f"{apk_key} uses excluded package {pkg}")
+            if tsdk is None or tsdk < 33:
+                problems.append(f"{apk_key} targetSdk={tsdk} < 33")
+            if apk_key in ("tux", "candy", "gcompris") and "arm64-v8a" not in ncs:
+                problems.append(f"{apk_key} missing arm64-v8a ({ncs})")
         except Exception as exc:
             problems.append(f"{apk_key} badging failed: {exc}")
+
+        ok_off, msg_off = check_offline_and_adfree(apk_path, apk_key, tools)
+        if not ok_off:
+            problems.append(f"{apk_key} offline/ad-free failed: {msg_off}")
 
         ok_s, info_s, msg_s = verify_apksigner(apk_path, tools, EXPECTED_CERT_SHA256)
         if not ok_s:
@@ -625,22 +1087,28 @@ def _check_cross_apk_consistency(kids_dir: str, tools: ToolPaths) -> CheckResult
 
     if problems:
         return CheckResult(
-            "T3.XAPK.01", "shared", 3, "FAIL", "; ".join(problems[:4])
+            "T3.XAPK.01", "shared", 3, "FAIL", "; ".join(problems[:5])
         )
     return CheckResult(
         "T3.XAPK.01",
         "shared",
         3,
         "PASS",
-        f"3 distinct packages {list(pkgs.values())} share gcompris_vi cert {EXPECTED_CERT_SHA256[:12]}...",
+        f"4 distinct packages {list(pkgs.values())} (offline/ad-free, targetSdk>=33, arm64-v8a) share gcompris_vi cert {EXPECTED_CERT_SHA256[:12]}...",
     )
 
 
-def run_tier3(kids_dir: str, apk_filter: str, tools: ToolPaths) -> List[CheckResult]:
-    """Execute Tier 3 behavioral & offline verification strictly sequentially."""
+def run_tier3(
+    kids_dir: str,
+    apk_filter: str,
+    tools: ToolPaths,
+    gcompris_apk: Optional[str] = None,
+    gcompris_runner: Optional[str] = None,
+) -> List[CheckResult]:
+    """Execute Tier 3 behavioral & pairwise verification strictly sequentially."""
     results: List[CheckResult] = []
     for apk_key in resolve_apk_keys(apk_filter):
-        apk_path = os.path.join(kids_dir, APK_FILENAMES[apk_key])
+        apk_path = resolve_apk_path(kids_dir, apk_key, gcompris_apk=gcompris_apk)
         if apk_key == "ftm":
             if not os.path.isfile(apk_path):
                 results.append(
@@ -656,20 +1124,28 @@ def run_tier3(kids_dir: str, apk_filter: str, tools: ToolPaths) -> List[CheckRes
             else:
                 results.extend(_check_candy_tier3(kids_dir, apk_path, tools))
         elif apk_key == "tux":
-            # Tux Paint behavioral checks are covered in Tier 1/2 (cfg + mo + _desc_vi.ogg) and Tier 4 (ADB launch)
-            results.append(
-                CheckResult(
-                    "TUX-T3-01",
-                    "tux",
-                    3,
-                    "PASS" if os.path.isfile(apk_path) else "FAIL",
-                    "Tux Paint APK ready for Tier 4 launch smoke"
-                    if os.path.isfile(apk_path)
-                    else f"Missing APK: {apk_path}",
+            if not os.path.isfile(apk_path):
+                results.append(
+                    CheckResult("TUX-T3-EXISTS", "tux", 3, "FAIL", f"Missing APK: {apk_path}")
                 )
-            )
+            else:
+                results.extend(_check_tux_tier3(kids_dir, apk_path, tools))
+        elif apk_key == "gcompris":
+            if not os.path.isfile(apk_path):
+                results.append(
+                    CheckResult("GC-T3-EXISTS", "gcompris", 3, "FAIL", f"Missing APK: {apk_path}")
+                )
+            else:
+                results.extend(
+                    _check_gcompris_tier3(
+                        kids_dir,
+                        apk_path,
+                        gcompris_apk=gcompris_apk,
+                        gcompris_runner=gcompris_runner,
+                    )
+                )
         gc.collect()
 
     if apk_filter == "all":
-        results.append(_check_cross_apk_consistency(kids_dir, tools))
+        results.append(_check_cross_apk_consistency(kids_dir, tools, gcompris_apk=gcompris_apk))
     return results

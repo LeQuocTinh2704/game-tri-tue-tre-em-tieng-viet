@@ -1,29 +1,35 @@
 #!/usr/bin/env python3
 """
 tools/tts_generator.py
-Synthesizes Southern Vietnamese preschool voice prompts using Edge-TTS (vi-VN-HoaiMyNeural)
+Synthesizes Vietnamese preschool voice prompts using VieNeu-TTS (Trúc Ly, v3turbo ONNX fp32)
 and transcodes to GCompris-compliant 44.1 kHz mono Ogg Vorbis audio.
 
-Target: GCompris Qt 6 Android (Milestone M2)
+Target: GCompris Qt 6 Android (Milestone M3)
 Total Prompts: 211 educational prompts in PROMPTS_MANIFEST (+ 60 intro prompts = 271 total).
 """
 
 import argparse
-import asyncio
+import array
+import gc
+import hashlib
 import json
 import logging
+import math
 import os
-import random
+import shutil
 import subprocess
 import sys
 import tempfile
 import unicodedata
+import wave
+from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
-import edge_tts
 import imageio_ffmpeg
 import mutagen.oggvorbis
+import numpy as np
+import psutil
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
@@ -36,14 +42,21 @@ from tools.build_datasets import EXTRAS_145
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
-    handlers=[logging.StreamHandler(sys.stdout)]
+    handlers=[logging.StreamHandler(sys.stdout)],
 )
 logger = logging.getLogger("TTS_Generator")
 
-DEFAULT_VOICE = "vi-VN-HoaiMyNeural"
+ENGINE = "vieneu-tts"
+MODEL_MODE = "v3turbo"
+BACKEND = "onnx"
+PRECISION = "fp32"
+THREADS = 2
+DEFAULT_VOICE = "Trúc Ly"
+APPLY_WATERMARK = False
 CONCURRENCY_LIMIT = 1
-MAX_RETRIES = 7
-INITIAL_BACKOFF = 1.5
+MIN_PCM_PEAK = 32
+MIN_DURATION_DEFAULT_S = 0.28
+MIN_DURATION_INTRO_S = 0.55
 
 # ---------------------------------------------------------------------------
 # Authoritative Manifest of 211 Preschool Voice Prompts (+ 60 Intro = 271)
@@ -57,8 +70,8 @@ PROMPTS_MANIFEST: List[Dict[str, Any]] = [
     {"category": "alphabet", "path": "alphabet/U00E2.ogg", "char": "â", "prompt": "chữ ớ", "rate": "-8%", "pitch": "+2Hz"},
     {"category": "alphabet", "path": "alphabet/U0062.ogg", "char": "b", "prompt": "bờ", "rate": "-8%", "pitch": "+2Hz"},
     {"category": "alphabet", "path": "alphabet/U0063.ogg", "char": "c", "prompt": "cờ", "rate": "-8%", "pitch": "+2Hz"},
-    {"category": "alphabet", "path": "alphabet/U0064.ogg", "char": "d", "prompt": "dờ", "rate": "-8%", "pitch": "+2Hz"},
-    {"category": "alphabet", "path": "alphabet/U0111.ogg", "char": "đ", "prompt": "đờ", "rate": "-8%", "pitch": "+2Hz"},
+    {"category": "alphabet", "path": "alphabet/U0064.ogg", "char": "d", "prompt": "chữ dờ", "rate": "-8%", "pitch": "+2Hz"},
+    {"category": "alphabet", "path": "alphabet/U0111.ogg", "char": "đ", "prompt": "chữ đờ", "rate": "-8%", "pitch": "+2Hz"},
     {"category": "alphabet", "path": "alphabet/U0065.ogg", "char": "e", "prompt": "e", "rate": "-8%", "pitch": "+2Hz"},
     {"category": "alphabet", "path": "alphabet/U00EA.ogg", "char": "ê", "prompt": "chữ ê", "rate": "-8%", "pitch": "+2Hz"},
     {"category": "alphabet", "path": "alphabet/U0067.ogg", "char": "g", "prompt": "gờ", "rate": "-8%", "pitch": "+2Hz"},
@@ -267,181 +280,370 @@ def get_all_manifest_items() -> List[Dict[str, Any]]:
     return list(PROMPTS_MANIFEST) + intro_items
 
 
-async def synthesize_prompt(
-    text: str,
-    out_mp3: Path,
-    voice: str = DEFAULT_VOICE,
-    rate: str = "-5%",
-    pitch: str = "+2Hz",
-    volume: str = "+0%",
-    retries: int = MAX_RETRIES,
-) -> None:
-    """Synthesizes text to MP3 using edge-tts with exponential backoff and jitter."""
-    last_exception: Optional[Exception] = None
-    for attempt in range(1, retries + 1):
-        try:
-            communicate = edge_tts.Communicate(
-                text=text,
-                voice=voice,
-                rate=rate,
-                pitch=pitch,
-                volume=volume,
-                connect_timeout=20,
-                receive_timeout=40,
-            )
-            await communicate.save(str(out_mp3))
-            if out_mp3.exists() and out_mp3.stat().st_size > 500:
-                return
-            raise IOError(f"Generated MP3 is too small or missing: {out_mp3}")
-        except Exception as e:
-            last_exception = e
-            if attempt == retries:
-                logger.error(f"FATAL: Synthesis failed after {retries} attempts for '{text}': {e}")
-                raise
-            delay = INITIAL_BACKOFF * (1.8 ** (attempt - 1)) + random.uniform(0.3, 0.8)
-            logger.warning(
-                f"Retry {attempt}/{retries} for '{text}' after {delay:.2f}s due to: "
-                f"{type(e).__name__} ({e})"
-            )
-            await asyncio.sleep(delay)
-    if last_exception:
-        raise last_exception
+def sha256_file(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def transcode_to_ogg(in_mp3: Path, out_ogg: Path, ffmpeg_exe: str) -> None:
+def atomic_write_json(path: Path, data: Any) -> None:
+    tmp = path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def clean_vocoder_tail(audio: np.ndarray, sample_rate: int, min_duration_s: float) -> np.ndarray:
+    """Strip post-silence vocoder tail transients, apply 20ms cosine fade-out, and append >=180ms silence."""
+    arr = np.asarray(audio, dtype=np.float32).reshape(-1)
+    if len(arr) == 0:
+        return np.zeros(int(math.ceil(max(min_duration_s, 0.180) * sample_rate)), dtype=np.float32)
+
+    win = max(1, int(round(0.010 * sample_rate)))
+    n_frames = (len(arr) + win - 1) // win
+    frame_peaks = [
+        float(np.max(np.abs(arr[i * win : min(len(arr), (i + 1) * win)])))
+        for i in range(n_frames)
+    ]
+    if n_frames >= 20:
+        idx = n_frames - 1
+        while idx >= 0 and frame_peaks[idx] < 0.0025:
+            idx -= 1
+        burst_end = idx
+        burst_start = burst_end
+        while burst_start >= 0 and frame_peaks[burst_start] >= 0.0025:
+            burst_start -= 1
+        burst_len = burst_end - burst_start
+        if 0 < burst_len <= 15 and (n_frames - 1 - burst_start) <= 18:
+            gap_end = burst_start
+            gap_start = gap_end
+            while gap_start >= 0 and frame_peaks[gap_start] < 0.0025:
+                gap_start -= 1
+            gap_len = gap_end - gap_start
+            if gap_len >= 7 and gap_start >= 5:
+                arr = arr[: (gap_start + 1) * win]
+
+    nz = np.where(np.abs(arr) > 0.0015)[0]
+    if len(nz) > 0:
+        keep_end = min(len(arr), int(nz[-1]) + int(round(0.010 * sample_rate)))
+        arr = arr[:keep_end].copy()
+
+    fade_len = min(len(arr), int(round(0.020 * sample_rate)))
+    if fade_len > 1:
+        fade = 0.5 * (1.0 + np.cos(np.linspace(0.0, math.pi, fade_len, dtype=np.float32)))
+        arr[-fade_len:] = arr[-fade_len:] * fade
+
+    trail_zeros = max(int(round(0.180 * sample_rate)), int(math.ceil(min_duration_s * sample_rate)) - len(arr))
+    if trail_zeros > 0:
+        arr = np.concatenate([arr, np.zeros(trail_zeros, dtype=np.float32)])
+    return arr
+
+
+def write_pcm16_wav(wav_path: Path, audio: np.ndarray, sample_rate: int, min_duration_s: float) -> None:
+    arr = clean_vocoder_tail(audio, sample_rate, min_duration_s)
+    clipped = np.clip(arr, -1.0, 1.0)
+    pcm16 = (clipped * 32767.0).astype("<i2")
+    with wave.open(str(wav_path), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sample_rate)
+        wf.writeframes(pcm16.tobytes())
+
+
+def transcode_to_ogg(in_wav: Path, out_ogg: Path, ffmpeg_exe: str) -> None:
     """
-    Transcodes MP3 to GCompris-compliant 44.1kHz Mono Ogg Vorbis.
-    Strictly applies -vn and -map_metadata -1 to prevent embedded artwork / foreign tags.
+    Transcodes WAV to GCompris-compliant 44.1kHz Mono Ogg Vorbis.
+    Strictly applies -threads 1, -vn and -map_metadata -1.
     """
     cmd = [
         ffmpeg_exe,
         "-y",
-        "-i", str(in_mp3),
+        "-v",
+        "error",
+        "-threads",
+        "1",
+        "-i",
+        str(in_wav),
         "-vn",
-        "-acodec", "libvorbis",
-        "-ar", "44100",
-        "-ac", "1",
-        "-b:a", "96k",
-        "-map_metadata", "-1",
+        "-acodec",
+        "libvorbis",
+        "-ar",
+        "44100",
+        "-ac",
+        "1",
+        "-b:a",
+        "96k",
+        "-map_metadata",
+        "-1",
         str(out_ogg),
     ]
-    res = subprocess.run(cmd, capture_output=True, text=True)
+    res = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
     if res.returncode != 0:
         raise RuntimeError(f"FFmpeg transcode error: {res.stderr}")
 
 
-def validate_ogg(ogg_path: Path) -> Dict[str, Any]:
+def validate_ogg(
+    ogg_path: Path,
+    ffmpeg_exe: Optional[str] = None,
+    min_duration_s: float = 0.25,
+) -> Dict[str, Any]:
     """
-    Validates target OGG audio with mutagen.oggvorbis against all GCompris specifications.
-    Asserts:
-      - Size >= 1024 bytes
-      - Sample rate == 44,100 Hz
-      - Channels == 1 (mono)
-      - Duration between 0.1s and 15.0s
+    Validates target OGG audio with mutagen.oggvorbis + optional ffmpeg PCM check:
+      - Exists, OggS header, Size >= 1024 bytes
+      - Sample rate == 44,100 Hz, Channels == 1 (mono)
+      - Duration between min_duration_s and 15.0s
+      - Non-silent PCM (peak >= MIN_PCM_PEAK) when ffmpeg_exe is provided
     """
     if not ogg_path.exists():
         raise ValueError(f"File missing: {ogg_path}")
-    size = ogg_path.stat().st_size
-    if size < 1024:
-        raise ValueError(f"File below minimum 1024 bytes ({size} bytes): {ogg_path}")
+    data = ogg_path.read_bytes()
+    size = len(data)
+    if size < 1024 or not data.startswith(b"OggS"):
+        raise ValueError(f"Invalid size/header ({size} bytes): {ogg_path}")
 
     audio = mutagen.oggvorbis.OggVorbis(str(ogg_path))
     if audio.info.sample_rate != 44100:
         raise ValueError(f"Sample rate mismatch: {audio.info.sample_rate} != 44100")
     if audio.info.channels != 1:
         raise ValueError(f"Channel mismatch: {audio.info.channels} != 1 (mono)")
-    if not (0.1 <= audio.info.length <= 15.0):
-        raise ValueError(f"Abnormal duration: {audio.info.length:.2f}s")
+    if not (min_duration_s <= audio.info.length <= 15.0):
+        raise ValueError(f"Abnormal duration: {audio.info.length:.3f}s (min={min_duration_s}s)")
 
-    return {
+    rms_val: Optional[float] = None
+    peak_val: Optional[int] = None
+    if ffmpeg_exe is not None:
+        dec = subprocess.run(
+            [
+                ffmpeg_exe,
+                "-v",
+                "error",
+                "-i",
+                str(ogg_path),
+                "-f",
+                "s16le",
+                "-ac",
+                "1",
+                "-ar",
+                "44100",
+                "pipe:1",
+            ],
+            capture_output=True,
+            timeout=30,
+        )
+        err = dec.stderr.decode("utf-8", errors="replace").strip()
+        if dec.returncode != 0 or err:
+            raise ValueError(f"FFmpeg decode error for {ogg_path.name}: {err}")
+        pcm = dec.stdout
+        even_len = len(pcm) - (len(pcm) % 2)
+        if even_len == 0:
+            raise ValueError(f"Empty PCM stream for {ogg_path.name}")
+        samples = array.array("h")
+        samples.frombytes(pcm[:even_len])
+        if sys.byteorder != "little":
+            samples.byteswap()
+        peak_val = max(abs(min(samples)), abs(max(samples)))
+        if peak_val < MIN_PCM_PEAK:
+            raise ValueError(f"Silent audio peak={peak_val} < {MIN_PCM_PEAK}: {ogg_path}")
+        rms_val = round(math.sqrt(sum(s * s for s in samples) / len(samples)) / 32768.0, 6)
+
+    out: Dict[str, Any] = {
         "path": str(ogg_path),
+        "sha256": hashlib.sha256(data).hexdigest(),
         "size_bytes": size,
         "sample_rate": audio.info.sample_rate,
         "channels": audio.info.channels,
         "length_seconds": round(audio.info.length, 3),
+        "duration_s": round(audio.info.length, 3),
         "bitrate": getattr(audio.info, "bitrate", 96000),
     }
+    if rms_val is not None:
+        out["rms"] = rms_val
+    if peak_val is not None:
+        out["peak"] = peak_val
+    return out
 
 
-async def process_prompt_item(
-    item: Dict[str, Any],
-    output_root: Path,
-    sem: asyncio.Semaphore,
-    ffmpeg_exe: str,
-    voice: str,
-    force: bool = False,
-) -> Dict[str, Any]:
-    """Processes a single prompt: synthesize -> transcode -> validate -> atomic move."""
-    rel_path = item["path"]
-    prompt_text = item["prompt"]
-    rate = item.get("rate", "-5%")
-    pitch = item.get("pitch", "+2Hz")
-    volume = item.get("volume", "+0%")
+def _prompt_cache_key(prompt_nfc: str, voice: str, min_dur_s: float) -> str:
+    payload = f"{ENGINE}|{MODEL_MODE}|{PRECISION}|{voice}|{min_dur_s:.2f}|{prompt_nfc}"
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:24]
 
-    target_ogg = output_root / rel_path
 
-    # Check existing valid file
-    if not force and target_ogg.exists() and target_ogg.stat().st_size >= 1024:
+def _load_checkpoint(ckpt_path: Path, voice: str) -> Dict[str, Dict[str, Any]]:
+    records: Dict[str, Dict[str, Any]] = {}
+    if not ckpt_path.is_file():
+        return records
+    voice_nfc = unicodedata.normalize("NFC", voice)
+    for line in ckpt_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
         try:
-            info = validate_ogg(target_ogg)
-            logger.info(f"Skipping valid existing: {rel_path} ({info['length_seconds']}s, {info['size_bytes']}B)")
-            return info
+            rec = json.loads(line)
         except Exception:
-            logger.warning(f"Re-generating invalid existing file: {rel_path}")
-
-    target_ogg.parent.mkdir(parents=True, exist_ok=True)
-
-    async with sem:
-        # Pacing jitter to prevent bursting
-        await asyncio.sleep(random.uniform(0.15, 0.35))
-
-        with tempfile.TemporaryDirectory() as tmpdir:
-            temp_mp3 = Path(tmpdir) / "temp_input.mp3"
-            temp_ogg = Path(tmpdir) / "temp_output.ogg"
-
-            await synthesize_prompt(
-                text=prompt_text,
-                out_mp3=temp_mp3,
-                voice=voice,
-                rate=rate,
-                pitch=pitch,
-                volume=volume,
-            )
-
-            transcode_to_ogg(temp_mp3, temp_ogg, ffmpeg_exe)
-
-            # Atomic move / replace before recording final path
-            temp_ogg.replace(target_ogg)
-            info = validate_ogg(target_ogg)
-            logger.info(
-                f"GENERATED: {rel_path} -> '{prompt_text}' | "
-                f"{info['length_seconds']}s, {info['size_bytes']}B, {info['sample_rate']}Hz, ch={info['channels']}"
-            )
-            return info
+            continue
+        if (
+            rec.get("engine") == ENGINE
+            and rec.get("precision") == PRECISION
+            and unicodedata.normalize("NFC", str(rec.get("voice", ""))) == voice_nfc
+            and rec.get("path")
+            and rec.get("sha256")
+        ):
+            records[rec["path"]] = rec
+    return records
 
 
-async def generate_all_voices(
+def _append_checkpoint(ckpt_path: Path, rec: Dict[str, Any]) -> None:
+    ckpt_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(ckpt_path, "a", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+
+
+def generate_all_voices(
     output_dir: Path,
     voice: str = DEFAULT_VOICE,
     concurrency: int = CONCURRENCY_LIMIT,
     force: bool = False,
-) -> List[Dict[str, Any]]:
-    """Synthesizes, transcodes, and validates all 211 non-intro voice prompts."""
+) -> Tuple[List[Dict[str, Any]], Dict[str, Optional[str]]]:
+    """
+    Sequentially synthesizes, transcodes, pads short clips, and validates all 271 prompts
+    (211 PROMPTS_MANIFEST + 60 INTRO_PROMPTS) via VieNeu-TTS with NFC prompt deduplication
+    and resumable checkpointing.
+    """
+    if concurrency != 1:
+        logger.warning(f"Overriding concurrency={concurrency} -> 1 for hardware safety.")
     output_dir.mkdir(parents=True, exist_ok=True)
     ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
-    sem = asyncio.Semaphore(concurrency)
+    all_items = get_all_manifest_items()
 
-    logger.info(f"Starting voice generation: {len(PROMPTS_MANIFEST)} prompts to {output_dir}")
-    logger.info(f"Voice: {voice}, Concurrency: {concurrency}, Force: {force}")
+    cache_dir = output_dir.parent / "vieneu_cache" / "by_hash"
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    ckpt_path = output_dir.parent / "vieneu_progress.jsonl"
+    if force and ckpt_path.exists():
+        ckpt_path.unlink()
 
-    tasks = [
-        process_prompt_item(item, output_dir, sem, ffmpeg_exe, voice, force)
-        for item in PROMPTS_MANIFEST
-    ]
+    ckpt = {} if force else _load_checkpoint(ckpt_path, voice)
+    prev_sha_map: Dict[str, Optional[str]] = {}
+    pending_items: List[Dict[str, Any]] = []
+    results_by_path: Dict[str, Dict[str, Any]] = {}
 
-    results = await asyncio.gather(*tasks)
-    logger.info(f"Successfully processed and verified {len(results)}/{len(PROMPTS_MANIFEST)} audio files.")
-    return results
+    for item in all_items:
+        rel_path = item["path"]
+        target_ogg = output_dir / rel_path
+        min_dur = MIN_DURATION_INTRO_S if item.get("category") == "intro" else MIN_DURATION_DEFAULT_S
+        prompt_nfc = unicodedata.normalize("NFC", item["prompt"])
+        existing_rec = ckpt.get(rel_path)
+
+        if (
+            not force
+            and existing_rec is not None
+            and unicodedata.normalize("NFC", str(existing_rec.get("prompt", ""))) == prompt_nfc
+            and target_ogg.is_file()
+        ):
+            try:
+                info = validate_ogg(target_ogg, ffmpeg_exe=ffmpeg_exe, min_duration_s=min_dur)
+                if info["sha256"] == existing_rec.get("sha256"):
+                    results_by_path[rel_path] = info
+                    prev_sha_map[rel_path] = existing_rec.get("prev_sha256")
+                    continue
+            except Exception:
+                pass
+
+        prev_sha_map[rel_path] = (
+            existing_rec.get("prev_sha256")
+            if existing_rec and existing_rec.get("prev_sha256")
+            else (sha256_file(target_ogg) if target_ogg.is_file() else None)
+        )
+        pending_items.append(item)
+
+    logger.info(
+        f"GCompris VieNeu-TTS plan: {len(all_items)} total items, "
+        f"{len(results_by_path)} valid checkpoint hits, {len(pending_items)} to process."
+    )
+
+    if pending_items:
+        from vieneu import Vieneu
+
+        proc = psutil.Process(os.getpid())
+        logger.info(
+            f"Loading Vieneu(mode={MODEL_MODE!r}, backend={BACKEND!r}, "
+            f"precision={PRECISION!r}, threads={THREADS})..."
+        )
+        tts = Vieneu(mode=MODEL_MODE, backend=BACKEND, precision=PRECISION, threads=THREADS)
+        voice_preset = tts.get_preset_voice(voice)
+        logger.info(f"Loaded voice '{voice}' | RSS={proc.memory_info().rss / 1048576:.1f} MB")
+
+        synth_count = 0
+        with tempfile.TemporaryDirectory(prefix="gc_vieneu_") as tmpdir:
+            tmp_dir = Path(tmpdir)
+            for idx, item in enumerate(pending_items, 1):
+                rel_path = item["path"]
+                prompt_nfc = unicodedata.normalize("NFC", item["prompt"])
+                min_dur = MIN_DURATION_INTRO_S if item.get("category") == "intro" else MIN_DURATION_DEFAULT_S
+                ckey = _prompt_cache_key(prompt_nfc, voice, min_dur)
+                cached_ogg = cache_dir / f"{ckey}.ogg"
+                target_ogg = output_dir / rel_path
+                target_ogg.parent.mkdir(parents=True, exist_ok=True)
+
+                used_cache = False
+                if not force and cached_ogg.is_file():
+                    try:
+                        validate_ogg(cached_ogg, ffmpeg_exe=ffmpeg_exe, min_duration_s=min_dur)
+                        used_cache = True
+                    except Exception:
+                        used_cache = False
+
+                if not used_cache:
+                    tmp_wav = tmp_dir / "clip.wav"
+                    tmp_ogg = tmp_dir / "clip.ogg"
+                    audio = tts.infer(prompt_nfc, voice=voice_preset, apply_watermark=APPLY_WATERMARK)
+                    write_pcm16_wav(tmp_wav, audio, tts.sample_rate, min_dur)
+                    del audio
+                    transcode_to_ogg(tmp_wav, tmp_ogg, ffmpeg_exe)
+                    validate_ogg(tmp_ogg, ffmpeg_exe=ffmpeg_exe, min_duration_s=min_dur)
+                    stage_cache = cached_ogg.with_suffix(".ogg.tmp")
+                    shutil.copyfile(tmp_ogg, stage_cache)
+                    os.replace(stage_cache, cached_ogg)
+                    if tmp_wav.exists():
+                        tmp_wav.unlink()
+                    if tmp_ogg.exists():
+                        tmp_ogg.unlink()
+                    synth_count += 1
+
+                stage_out = target_ogg.with_suffix(".ogg.tmp")
+                shutil.copyfile(cached_ogg, stage_out)
+                os.replace(stage_out, target_ogg)
+                info = validate_ogg(target_ogg, ffmpeg_exe=ffmpeg_exe, min_duration_s=min_dur)
+                results_by_path[rel_path] = info
+
+                _append_checkpoint(
+                    ckpt_path,
+                    {
+                        "engine": ENGINE,
+                        "voice": voice,
+                        "precision": PRECISION,
+                        "path": rel_path,
+                        "prompt": prompt_nfc,
+                        "sha256": info["sha256"],
+                        "prev_sha256": prev_sha_map[rel_path],
+                        "size_bytes": info["size_bytes"],
+                        "duration_s": info["duration_s"],
+                        "rms": info.get("rms"),
+                        "ts_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    },
+                )
+
+                if idx % 10 == 0 or idx == len(pending_items):
+                    logger.info(
+                        f"[{idx}/{len(pending_items)}] {rel_path} ({info['duration_s']}s, "
+                        f"{info['size_bytes']}B, rms={info.get('rms')}, synth={synth_count})"
+                    )
+                if synth_count > 0 and synth_count % 25 == 0 and not used_cache:
+                    gc.collect()
+                    logger.info(f"  [GC] synth={synth_count} | RSS={proc.memory_info().rss / 1048576:.1f} MB")
+
+        del tts
+        gc.collect()
+
+    ordered_results = [results_by_path[item["path"]] for item in all_items]
+    logger.info(f"Successfully processed and verified {len(ordered_results)}/{len(all_items)} audio files.")
+    return ordered_results, prev_sha_map
 
 
 def validate_all_audio_and_consistency(output_dir: Path) -> List[Dict[str, Any]]:
@@ -451,13 +653,15 @@ def validate_all_audio_and_consistency(output_dir: Path) -> List[Dict[str, Any]]
     against build/datasets/lang/content-vi.json (when present).
     """
     all_items = get_all_manifest_items()
+    ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
     errors = 0
     results: List[Dict[str, Any]] = []
 
     for item in all_items:
         p = output_dir / item["path"]
+        min_dur = 0.5 if item.get("category") == "intro" else 0.25
         try:
-            info = validate_ogg(p)
+            info = validate_ogg(p, ffmpeg_exe=ffmpeg_exe, min_duration_s=min_dur)
             results.append(info)
         except Exception as e:
             logger.error(f"FAIL: {item['path']}: {e}")
@@ -506,27 +710,65 @@ def write_manifests(
     output_dir: Path,
     all_items: List[Dict[str, Any]],
     results: List[Dict[str, Any]],
+    prev_sha_map: Optional[Dict[str, Optional[str]]] = None,
+    voice: str = DEFAULT_VOICE,
 ) -> None:
     manifest_out = output_dir.parent / "manifest.json"
     manifest_out.parent.mkdir(parents=True, exist_ok=True)
-    with open(manifest_out, "w", encoding="utf-8") as f:
-        json.dump(
-            {"total_prompts": len(all_items), "items": all_items, "results": results},
-            f,
-            ensure_ascii=False,
-            indent=2,
-        )
-    logger.info(f"Saved manifest ({len(all_items)} items, {len(results)} results) to {manifest_out}")
+
+    ckpt_path = output_dir.parent / "vieneu_progress.jsonl"
+    ckpt = _load_checkpoint(ckpt_path, voice)
+    res_by_rel: Dict[str, Dict[str, Any]] = {}
+    for item, res in zip(all_items, results):
+        res_by_rel[item["path"]] = res
+
+    enriched_items: List[Dict[str, Any]] = []
+    unique_prompts = set()
+    for item in all_items:
+        rel = item["path"]
+        res = res_by_rel[rel]
+        prompt_nfc = unicodedata.normalize("NFC", item["prompt"])
+        unique_prompts.add(prompt_nfc)
+        prev_sha = None
+        if prev_sha_map and rel in prev_sha_map:
+            prev_sha = prev_sha_map[rel]
+        elif rel in ckpt:
+            prev_sha = ckpt[rel].get("prev_sha256")
+        entry = dict(item)
+        entry["prompt"] = prompt_nfc
+        entry["sha256"] = res.get("sha256") or sha256_file(output_dir / rel)
+        entry["prev_sha256"] = prev_sha
+        entry["size_bytes"] = res.get("size_bytes")
+        entry["duration_s"] = res.get("duration_s", res.get("length_seconds"))
+        if "rms" in res:
+            entry["rms"] = res["rms"]
+        enriched_items.append(entry)
+
+    payload = {
+        "engine": ENGINE,
+        "model": MODEL_MODE,
+        "backend": BACKEND,
+        "voice": voice,
+        "precision": PRECISION,
+        "apply_watermark": APPLY_WATERMARK,
+        "concurrency_limit": CONCURRENCY_LIMIT,
+        "generated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "total_prompts": len(enriched_items),
+        "unique_prompts": len(unique_prompts),
+        "items": enriched_items,
+        "results": results,
+    }
+    atomic_write_json(manifest_out, payload)
+    logger.info(f"Saved manifest ({len(enriched_items)} items, {len(results)} results) to {manifest_out}")
 
     prompts_out = output_dir.parent.parent / "manifest_prompts.json"
     prompts_out.parent.mkdir(parents=True, exist_ok=True)
-    with open(prompts_out, "w", encoding="utf-8") as f:
-        json.dump(all_items, f, ensure_ascii=False, indent=2)
-    logger.info(f"Saved prompt list ({len(all_items)} items) to {prompts_out}")
+    atomic_write_json(prompts_out, enriched_items)
+    logger.info(f"Saved prompt list ({len(enriched_items)} items) to {prompts_out}")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="GCompris Southern Vietnamese Voice Generator")
+    parser = argparse.ArgumentParser(description="GCompris Vietnamese Voice Generator (VieNeu-TTS)")
     parser.add_argument(
         "--output-dir",
         type=Path,
@@ -537,18 +779,18 @@ def main() -> None:
         "--voice",
         type=str,
         default=DEFAULT_VOICE,
-        help=f"Edge-TTS voice name (default: {DEFAULT_VOICE})",
+        help=f"VieNeu-TTS voice preset name (default: {DEFAULT_VOICE})",
     )
     parser.add_argument(
         "--concurrency",
         type=int,
         default=CONCURRENCY_LIMIT,
-        help=f"Concurrent synthesis workers (default: {CONCURRENCY_LIMIT})",
+        help=f"Concurrent synthesis workers (forced to 1, default: {CONCURRENCY_LIMIT})",
     )
     parser.add_argument(
         "--force",
         action="store_true",
-        help="Force re-generation of all files even if already valid",
+        help="Force re-generation of all 271 files even if valid in checkpoint",
     )
     parser.add_argument(
         "--dump-manifest",
@@ -572,8 +814,7 @@ def main() -> None:
 
     if args.dump_manifest:
         args.dump_manifest.parent.mkdir(parents=True, exist_ok=True)
-        with open(args.dump_manifest, "w", encoding="utf-8") as f:
-            json.dump(all_items, f, ensure_ascii=False, indent=2)
+        atomic_write_json(args.dump_manifest, all_items)
         logger.info(f"Wrote manifest ({len(all_items)} items) to {args.dump_manifest}")
         return
 
@@ -593,20 +834,17 @@ def main() -> None:
         except Exception as e:
             logger.error(str(e))
             sys.exit(1)
-        write_manifests(args.output_dir, all_items, results)
+        write_manifests(args.output_dir, all_items, results, voice=args.voice)
         return
 
-    # Execute batch generation for PROMPTS_MANIFEST, then validate & record all 271 items
-    asyncio.run(
-        generate_all_voices(
-            output_dir=args.output_dir,
-            voice=args.voice,
-            concurrency=args.concurrency,
-            force=args.force,
-        )
+    _, prev_sha_map = generate_all_voices(
+        output_dir=args.output_dir,
+        voice=args.voice,
+        concurrency=args.concurrency,
+        force=args.force,
     )
     results = validate_all_audio_and_consistency(args.output_dir)
-    write_manifests(args.output_dir, all_items, results)
+    write_manifests(args.output_dir, all_items, results, prev_sha_map=prev_sha_map, voice=args.voice)
 
 
 if __name__ == "__main__":

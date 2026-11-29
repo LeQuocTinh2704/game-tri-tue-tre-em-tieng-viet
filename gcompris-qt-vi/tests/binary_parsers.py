@@ -9,10 +9,31 @@ requiring external C/C++ dependencies or Java:
 - ApkZipInspector: Zip alignment checking (mod 4 / mod 4096) and APK Signing Block parser (v2 0x7109871a, v3 0xf05368c0)
 """
 
+import array
 import json
+import shutil
 import struct
+import subprocess
+import sys
 import zlib
 from typing import Any, Dict, List, Optional, Tuple
+
+_FFMPEG_EXE_CACHE: Optional[str] = None
+
+
+def _get_ffmpeg_exe() -> Optional[str]:
+    global _FFMPEG_EXE_CACHE
+    if _FFMPEG_EXE_CACHE is not None:
+        return _FFMPEG_EXE_CACHE or None
+    exe = shutil.which("ffmpeg")
+    if not exe:
+        try:
+            import imageio_ffmpeg
+            exe = imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception:
+            exe = ""
+    _FFMPEG_EXE_CACHE = exe or ""
+    return _FFMPEG_EXE_CACHE or None
 
 
 # ============================================================================
@@ -384,24 +405,65 @@ class OggVorbisParser:
         if self.sample_rate <= 0:
             raise ValueError(f"Invalid Vorbis sample rate: {self.sample_rate}")
 
-        # Locate last OggS page to read final granule position
-        last_pos = self.raw_data.rfind(b'OggS')
-        if last_pos == -1 or last_pos + 14 > len(self.raw_data):
-            raise ValueError("Could not find terminating Ogg page")
+        # Locate last valid OggS page with non-(-1) granule position
+        search_end = len(self.raw_data)
+        total_samples: Optional[int] = None
+        while search_end >= 14:
+            pos = self.raw_data.rfind(b'OggS', 0, search_end)
+            if pos == -1:
+                break
+            if pos + 14 <= len(self.raw_data):
+                granule = struct.unpack('<Q', self.raw_data[pos+6 : pos+14])[0]
+                if granule != 0xFFFFFFFFFFFFFFFF:
+                    total_samples = granule
+                    break
+            search_end = pos
 
-        self.total_samples = struct.unpack('<Q', self.raw_data[last_pos+6 : last_pos+14])[0]
+        if total_samples is None:
+            raise ValueError("Could not find terminating Ogg page with valid granule position")
+
+        self.total_samples = total_samples
         self.duration_seconds = self.total_samples / float(self.sample_rate)
 
-    def is_likely_silent(self) -> bool:
+    def is_likely_silent(self, ffmpeg_exe: Optional[str] = None, min_pcm_peak: int = 32) -> bool:
         """
-        Heuristic silence detector:
-        In Vorbis, audio packets with active speech/sound contain varying payload bytes.
-        Pure digital silence generates minimal uniform frames with very low entropy.
+        Detect silent Ogg Vorbis audio via decoded PCM peak when ffmpeg is available,
+        falling back to payload byte entropy check if ffmpeg is absent.
         """
-        # If payload length is tiny or samples == 0
         if self.total_samples == 0 or len(self.raw_data) < 256:
             return True
-        # Check standard byte diversity in audio payload
+
+        exe = ffmpeg_exe or _get_ffmpeg_exe()
+        if exe:
+            try:
+                proc = subprocess.run(
+                    [
+                        exe,
+                        "-v", "error",
+                        "-f", "ogg",
+                        "-i", "pipe:0",
+                        "-f", "s16le",
+                        "-ac", "1",
+                        "-ar", str(self.sample_rate),
+                        "pipe:1",
+                    ],
+                    input=self.raw_data,
+                    capture_output=True,
+                    timeout=30,
+                )
+                if proc.returncode == 0 and proc.stdout:
+                    even_len = len(proc.stdout) - (len(proc.stdout) % 2)
+                    if even_len == 0:
+                        return True
+                    samples = array.array("h")
+                    samples.frombytes(proc.stdout[:even_len])
+                    if sys.byteorder != "little":
+                        samples.byteswap()
+                    peak = max(abs(min(samples)), abs(max(samples)))
+                    return peak < min_pcm_peak
+            except Exception:
+                pass
+
         data_sample = self.raw_data[100:min(len(self.raw_data), 2000)]
         unique_bytes = len(set(data_sample))
         return unique_bytes < 10

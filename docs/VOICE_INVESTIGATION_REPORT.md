@@ -1,3 +1,5 @@
+> **Cập nhật v1.1.0:** Đây là báo cáo điều tra ban đầu và giữ lại các kết luận dùng Edge-TTS ở thời điểm đó. Giọng mới hiện tại của Tux Paint, GCompris và Candy Memory là VieNeu-TTS Trúc Ly; xem [`VIENEU_VOICE_SELECTION.md`](VIENEU_VOICE_SELECTION.md) và [`AUDIO_QUALITY_JUDGE_REPORT.md`](AUDIO_QUALITY_JUDGE_REPORT.md). Feed The Monster vẫn dùng bản thu người thật.
+
 # Voice Investigation & Recommendation Report (`R4`)
 
 > **Project**: `kids_games_vi` — Vietnamese Preschool Educational Android Games (Target Audience: 4-Year-Old Vietnamese Child, 100% Offline)  
@@ -109,7 +111,7 @@ Because the bundled `android/assets/fonts/Roboto-Regular.ttf` (`883` glyphs) alr
 
 ## 4. Verification & Reproducibility Summary
 
-All findings in this report are backed by reproducible scripts and automated E2E checks inside `C:\Users\ADMIN\.gemini\antigravity\scratch\kids_games_vi`:
+All findings in this report are backed by reproducible scripts and automated E2E checks inside `<local-workspace>\scratch\kids_games_vi`:
 
 - **Report Compliance (`T1.DOC.02`)**: Verified via `e2e_tests/tier1_deliverables.py` (`>= 500` characters, explicitly documenting `Feed The Monster` / `FTM`, `vi-VN-HoaiMyNeural`, and `Candy Memory`).
 - **Audio & Packaging Verification**:

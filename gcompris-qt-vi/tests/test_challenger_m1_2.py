@@ -328,7 +328,7 @@ def test_1_9_independent_qt_hash_cross_validation():
 # ============================================================================
 
 REPO_PATH = Path(REPO_ROOT)
-BASE_APK_PATH = Path(r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\apks\gcompris-arm64.apk")
+BASE_APK_PATH = Path(os.environ.get("GCOMPRIS_BASE_APK", str(REPO_PATH / "base-apk" / "gcompris-arm64.apk")))
 MOD_RCC_DIR = REPO_PATH / "build" / "modified_rcc"
 DATASETS_DIR = REPO_PATH / "build" / "datasets"
 

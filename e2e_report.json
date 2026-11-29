@@ -1,26 +1,31 @@
 {
-  "total": 42,
-  "passed": 39,
+  "total": 73,
+  "passed": 64,
   "failed": 0,
-  "skipped": 3,
+  "skipped": 9,
   "per_apk": {
     "shared": {
-      "PASS": 3,
-      "FAIL": 0,
-      "SKIP": 0
-    },
-    "tux": {
-      "PASS": 12,
+      "PASS": 5,
       "FAIL": 0,
       "SKIP": 1
     },
+    "tux": {
+      "PASS": 21,
+      "FAIL": 0,
+      "SKIP": 5
+    },
     "ftm": {
-      "PASS": 14,
+      "PASS": 17,
       "FAIL": 0,
       "SKIP": 1
     },
     "candy": {
-      "PASS": 10,
+      "PASS": 12,
+      "FAIL": 0,
+      "SKIP": 1
+    },
+    "gcompris": {
+      "PASS": 9,
       "FAIL": 0,
       "SKIP": 1
     }
@@ -46,6 +51,13 @@
       "tier": 1,
       "status": "PASS",
       "message": "VOICE_INVESTIGATION_REPORT.md present (19758 chars)"
+    },
+    {
+      "check_id": "T1.DOC.03",
+      "apk_key": "shared",
+      "tier": 1,
+      "status": "PASS",
+      "message": "VIENEU_VOICE_SELECTION.md (17052 chars) documents Trúc Ly / v3turbo / fp32 / AVX2 / CONCURRENCY_LIMIT=1"
     },
     {
       "check_id": "T1.FTM.EXISTS",
@@ -92,18 +104,32 @@
       "message": "web_root='assets/www/', json=assets/www/lang/vietnamese/ftm_vietnamese.json, 1 JS file(s), lang=['vietnamese']"
     },
     {
+      "check_id": "T1.FTM.OFFLINE",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "0 forbidden permissions (0 declared) and 0 ad-SDK markers in classes*.dex"
+    },
+    {
+      "check_id": "T1.FTM.IMMUTABLE",
+      "apk_key": "ftm",
+      "tier": 1,
+      "status": "PASS",
+      "message": "FTM APK (f85c9f1b1660...) & 103/103 studio MP3s 100% immutable"
+    },
+    {
       "check_id": "T1.TUX.EXISTS",
       "apk_key": "tux",
       "tier": 1,
       "status": "PASS",
-      "message": "TuxPaint_v0.9.35_vi.apk (88,143,596 B)"
+      "message": "TuxPaint_v0.9.35_vi.apk (86,524,562 B)"
     },
     {
       "check_id": "T1.TUX.PKG.01",
       "apk_key": "tux",
       "tier": 1,
       "status": "PASS",
-      "message": "zipalign OK (5086 entries, 2994 stored)"
+      "message": "zipalign OK (5276 entries, 3345 stored)"
     },
     {
       "check_id": "T1.TUX.PKG.02",
@@ -122,11 +148,25 @@
       }
     },
     {
+      "check_id": "T1.TUX.OFFLINE",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "0 forbidden permissions (6 declared) and 0 ad-SDK markers in classes*.dex"
+    },
+    {
       "check_id": "T1.TUX.01",
       "apk_key": "tux",
       "tier": 1,
       "status": "PASS",
-      "message": "org.tuxpaint, targetSdk=34, arm64-v8a, lang=vietnamese"
+      "message": "org.tuxpaint, targetSdk=34, arm64-v8a, sole launcher=org.tuxpaint.tuxpaintActivity, lang=vietnamese"
+    },
+    {
+      "check_id": "T1.TUX.02",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "xmltree sole launcher=org.tuxpaint.tuxpaintActivity (exported=true), ConfigActivity non-launcher"
     },
     {
       "check_id": "T1.TUX.CORE",
@@ -136,11 +176,25 @@
       "message": "tuxpaint.mo, vi.ttf, and 951 *_desc_vi.ogg present"
     },
     {
+      "check_id": "T1.TUX.03",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "sounds/vi/: 9 tools, 20 colors, 293 options, 29 instructions; 10 digit voices"
+    },
+    {
+      "check_id": "T1.TUX.04",
+      "apk_key": "tux",
+      "tier": 1,
+      "status": "PASS",
+      "message": "21 brushes/*.txt have vi.utf8= and resources.arsc has (vi) config"
+    },
+    {
       "check_id": "T1.CANDY.EXISTS",
       "apk_key": "candy",
       "tier": 1,
       "status": "PASS",
-      "message": "CandyMemory_v1.7.0_vi.apk (7,005,076 B)"
+      "message": "CandyMemory_v1.7.0_vi.apk (2,793,818 B)"
     },
     {
       "check_id": "CM-T1-01",
@@ -161,7 +215,7 @@
       "apk_key": "candy",
       "tier": 1,
       "status": "PASS",
-      "message": "zipalign OK (67 entries, 47 stored); v1+v2+v3 verified, 1 signer (5d008cf7aec5...)",
+      "message": "zipalign OK (59 entries, 39 stored); v1+v2+v3 verified, 1 signer (5d008cf7aec5...)",
       "details": {
         "rc": 0,
         "verifies": true,
@@ -178,6 +232,71 @@
       "tier": 1,
       "status": "PASS",
       "message": "Roboto-Regular.ttf + 15 baseline + 8 guidance .ogg(s)"
+    },
+    {
+      "check_id": "T1.CM.OFFLINE",
+      "apk_key": "candy",
+      "tier": 1,
+      "status": "PASS",
+      "message": "0 forbidden permissions (1 declared) and 0 ad-SDK markers in classes*.dex"
+    },
+    {
+      "check_id": "T1.GC.EXISTS",
+      "apk_key": "gcompris",
+      "tier": 1,
+      "status": "PASS",
+      "message": "GCompris-TiengViet-FullVoice.apk (108,784,582 B)"
+    },
+    {
+      "check_id": "T1.GC.PKG.01",
+      "apk_key": "gcompris",
+      "tier": 1,
+      "status": "PASS",
+      "message": "zipalign OK (433 entries, 14 stored)"
+    },
+    {
+      "check_id": "T1.GC.PKG.02",
+      "apk_key": "gcompris",
+      "tier": 1,
+      "status": "PASS",
+      "message": "v1+v2+v3 verified, 1 signer (5d008cf7aec5...)",
+      "details": {
+        "rc": 0,
+        "verifies": true,
+        "v1": true,
+        "v2": true,
+        "v3": true,
+        "num_signers": 1,
+        "cert_sha256": "5d008cf7aec583d7d477023b7ac4ddb41b4719fd05b4d6feb9313c031a145ec9"
+      }
+    },
+    {
+      "check_id": "T1.GC.PKG.03",
+      "apk_key": "gcompris",
+      "tier": 1,
+      "status": "PASS",
+      "message": "net.gcompris.full, targetSdk=36, arm64-v8a, net.gcompris.GComprisActivity exported=true"
+    },
+    {
+      "check_id": "T1.GC.OFFLINE",
+      "apk_key": "gcompris",
+      "tier": 1,
+      "status": "PASS",
+      "message": "0 forbidden permissions (7 declared) and 0 ad-SDK markers in classes*.dex"
+    },
+    {
+      "check_id": "T1.GC.01",
+      "apk_key": "gcompris",
+      "tier": 1,
+      "status": "PASS",
+      "message": "All 3 RCC bundles verified with 271 vi .oggs + Contents MD5 match"
+    },
+    {
+      "check_id": "T2.PROV.01",
+      "apk_key": "shared",
+      "tier": 2,
+      "status": "PASS",
+      "message": "VieNeu-TTS (Trúc Ly, fp32) provenance + SHA-256 parity verified for tux(961), candy(13), gcompris(271)"
     },
     {
       "check_id": "T2.FTM.01",
@@ -208,18 +327,25 @@
       "message": "NotoSans-Regular.ttf covers all 146 VN chars"
     },
     {
+      "check_id": "T2.FTM.05",
+      "apk_key": "ftm",
+      "tier": 2,
+      "status": "PASS",
+      "message": "103/103 APK MP3s + 103 on-disk MP3s match baseline SHA-256 100%"
+    },
+    {
       "check_id": "T2.TUX.01",
       "apk_key": "tux",
       "tier": 2,
       "status": "PASS",
-      "message": "tuxpaint.cfg has single active lang=vietnamese and nolockfile=yes"
+      "message": "tuxpaint.cfg has single active lang=vietnamese, nolockfile=yes, sound enabled, buttonsize not <=48"
     },
     {
       "check_id": "T2.TUX.02",
       "apk_key": "tux",
       "tier": 2,
       "status": "PASS",
-      "message": "tuxpaint.mo (496 entries) valid Language:vi, UTF-8, NFC, child-friendly, safe printf"
+      "message": "tuxpaint.mo (539 entries) valid Language:vi, UTF-8, NFC, strict printf, 0 untranslated k==v"
     },
     {
       "check_id": "T2.TUX.03",
@@ -233,14 +359,35 @@
       "apk_key": "tux",
       "tier": 2,
       "status": "PASS",
-      "message": "0 foreign _desc_*.ogg, 951 *_desc_vi.ogg paired, 953 .txt NFC clean"
+      "message": "0 foreign _desc_*.ogg, 951 *_desc_vi.ogg + 10 digit voices = 961 paired, 953 .txt NFC clean"
     },
     {
       "check_id": "T2.TUX.05",
       "apk_key": "tux",
       "tier": 2,
       "status": "PASS",
-      "message": "All 951 *_desc_vi.ogg are ZIP_STORED, 44100Hz mono, ffmpeg-verified"
+      "message": "All 961 stamp/digit .ogg are ZIP_STORED, 44100Hz mono, ffmpeg-verified"
+    },
+    {
+      "check_id": "T2.TUX.06",
+      "apk_key": "tux",
+      "tier": 2,
+      "status": "PASS",
+      "message": "21 brushes/*.txt NFC clean + all non-ABC resources.arsc strings have (vi)"
+    },
+    {
+      "check_id": "T2.TUX.07",
+      "apk_key": "tux",
+      "tier": 2,
+      "status": "PASS",
+      "message": "All 351 assets/data/sounds/vi/*.ogg are ZIP_STORED, 44100Hz mono, ffmpeg-verified"
+    },
+    {
+      "check_id": "T2.TUX.08",
+      "apk_key": "tux",
+      "tier": 2,
+      "status": "PASS",
+      "message": "961/961 Tux stamp/digit OGGs differ 100% from Edge-TTS; 136/136 stamp SFX immutable"
     },
     {
       "check_id": "CM-T2-01",
@@ -254,7 +401,28 @@
       "apk_key": "candy",
       "tier": 2,
       "status": "PASS",
-      "message": "All 23 .ogg files (15 baseline + 8 guidance: ['guide_almost.ogg', 'guide_intro.ogg', 'guide_mismatch0.ogg', 'guide_mismatch1.ogg', 'guide_tier_hard.ogg', 'guide_tier_normal.ogg', 'guide_win0.ogg', 'guide_win1.ogg']) valid 44100Hz mono"
+      "message": "All 23 .ogg files (15 baseline + 8 guidance) valid 44100Hz mono"
+    },
+    {
+      "check_id": "CM-T2-03",
+      "apk_key": "candy",
+      "tier": 2,
+      "status": "PASS",
+      "message": "13/13 spoken OGGs distinct & regenerated from Edge-TTS; 10/10 SFX immutable"
+    },
+    {
+      "check_id": "T2.GC.01",
+      "apk_key": "gcompris",
+      "tier": 2,
+      "status": "PASS",
+      "message": "All 271 GCompris .oggs (voices-vi.rcc x2 + core.rcc) valid 44100Hz mono Vorbis & ffmpeg non-silent"
+    },
+    {
+      "check_id": "T2.GC.02",
+      "apk_key": "gcompris",
+      "tier": 2,
+      "status": "PASS",
+      "message": "271/271 GCompris .oggs differ 100% from Edge-TTS baseline"
     },
     {
       "check_id": "FTM-T3-01",
@@ -296,7 +464,21 @@
       "apk_key": "tux",
       "tier": 3,
       "status": "PASS",
-      "message": "Tux Paint APK ready for Tier 4 launch smoke"
+      "message": "libtuxpaint.so tool tables exact 9 kept tools (['Paint', 'Stamp', 'Lines', 'Shapes', 'Fill', 'Magic', 'Undo', 'Redo', 'Eraser']); 0 of 7 removed tools present"
+    },
+    {
+      "check_id": "TUX-T3-02",
+      "apk_key": "tux",
+      "tier": 3,
+      "status": "PASS",
+      "message": "100% active libtuxpaint.so (46 core) + 73 magic .so UI strings translated in tuxpaint.mo"
+    },
+    {
+      "check_id": "TUX-T3-03",
+      "apk_key": "tux",
+      "tier": 3,
+      "status": "PASS",
+      "message": "libtuxpaint.so sounds/vi + Mix_LoadWAV/Mix_PlayChannel, sound=yes, stamps=yes, and 351 sounds/vi/*.ogg verified"
     },
     {
       "check_id": "CM-T3-01",
@@ -320,11 +502,18 @@
       "message": "classes.dex includes expanded Vietnamese NFC FONT_CHARSET (21/21 markers)"
     },
     {
+      "check_id": "GC-T3-01",
+      "apk_key": "gcompris",
+      "tier": 3,
+      "status": "PASS",
+      "message": "GCompris E2E suite 93/93 PASS + 271 manifest-to-RCC parity"
+    },
+    {
       "check_id": "T3.XAPK.01",
       "apk_key": "shared",
       "tier": 3,
       "status": "PASS",
-      "message": "3 distinct packages ['vn.kids.feedthemonster', 'org.tuxpaint', 'se.tube42.kidsmem.android'] share gcompris_vi cert 5d008cf7aec5..."
+      "message": "4 distinct packages ['vn.kids.feedthemonster', 'org.tuxpaint', 'se.tube42.kidsmem.android', 'net.gcompris.full'] (offline/ad-free, targetSdk>=33, arm64-v8a) share gcompris_vi cert 5d008cf7aec5..."
     },
     {
       "check_id": "T4.FTM.SMOKE",
@@ -334,7 +523,35 @@
       "message": "Skipped: --no-device"
     },
     {
-      "check_id": "T4.TUX.SMOKE",
+      "check_id": "T4.TUX.LAUNCHER",
+      "apk_key": "tux",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    },
+    {
+      "check_id": "T4.TUX.COLDSTART",
+      "apk_key": "tux",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    },
+    {
+      "check_id": "T4.TUX.PANELS",
+      "apk_key": "tux",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    },
+    {
+      "check_id": "T4.TUX.VOICE.TOOLS",
+      "apk_key": "tux",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    },
+    {
+      "check_id": "T4.TUX.VOICE.STAMPS",
       "apk_key": "tux",
       "tier": 4,
       "status": "SKIP",
@@ -343,6 +560,20 @@
     {
       "check_id": "T4.CANDY.SMOKE",
       "apk_key": "candy",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    },
+    {
+      "check_id": "T4.GC.SMOKE",
+      "apk_key": "gcompris",
+      "tier": 4,
+      "status": "SKIP",
+      "message": "Skipped: --no-device"
+    },
+    {
+      "check_id": "T4.SHARED.OFFLINE_LAUNCH",
+      "apk_key": "shared",
       "tier": 4,
       "status": "SKIP",
       "message": "Skipped: --no-device"

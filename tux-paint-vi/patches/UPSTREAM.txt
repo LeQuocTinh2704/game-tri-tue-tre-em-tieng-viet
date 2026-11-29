@@ -1,0 +1,4 @@
+Upstream: https://github.com/tux4kids/Tuxpaint-Android.git
+Base commit: 34fe3f156ad67f3354bce196e505a2266ecd5158
+
+Apply the tracked-source patch and copy the overlay files with apply_source_patch.ps1.

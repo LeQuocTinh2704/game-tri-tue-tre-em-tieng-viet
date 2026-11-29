@@ -13,7 +13,7 @@ import unicodedata
 from typing import Dict, Any, List, Set
 
 def run_audit():
-    repo_root = r"C:\Users\ADMIN\.gemini\antigravity\scratch\GCompris-qt-vi"
+    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     datasets_dir = os.path.join(repo_root, "build", "datasets")
     modified_rcc_dir = os.path.join(repo_root, "build", "modified_rcc")
     

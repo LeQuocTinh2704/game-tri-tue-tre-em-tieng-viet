@@ -5,7 +5,12 @@
     "char": "a",
     "prompt": "a",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "064eb9b1a44eecbaa43e1b39f06f9106b2da6ed9d575dd80f48df9c5ed50a43b",
+    "prev_sha256": "31189aecb39b1ab8cff18505cabc9c03ac6e7cdd8c15fac5783244d35d0caf64",
+    "size_bytes": 7031,
+    "duration_s": 0.56,
+    "rms": 0.097971
   },
   {
     "category": "alphabet",
@@ -13,7 +18,12 @@
     "char": "ă",
     "prompt": "á",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7e03cf7f78a55512473d117d4e549223738b7d66bd38fc0ad693b43ce23b0fd2",
+    "prev_sha256": "139205d0448958d954dea1354585e6f4f629f1e0d936966d40c34c08e5065baa",
+    "size_bytes": 7269,
+    "duration_s": 0.48,
+    "rms": 0.090033
   },
   {
     "category": "alphabet",
@@ -21,7 +31,12 @@
     "char": "â",
     "prompt": "chữ ớ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a8e3eb2514ca1305c0970d71c63a57522b3d92751d58b00ecdf7acf57fc391ec",
+    "prev_sha256": "1a4a7a8e23fb3c27cfb9025126969c62c54945e22dc1cc0ac7fb2200b7b3ca61",
+    "size_bytes": 10359,
+    "duration_s": 0.72,
+    "rms": 0.141656
   },
   {
     "category": "alphabet",
@@ -29,7 +44,12 @@
     "char": "b",
     "prompt": "bờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "4fdf1283ab6724deff5e496b5f20961f7bc5797968d2ea69d48ccd7c17ca9368",
+    "prev_sha256": "77db46db1ded2aa195ce15aa1e480b566c6dca111cb2a61554b3eea4d283955a",
+    "size_bytes": 7498,
+    "duration_s": 0.48,
+    "rms": 0.096617
   },
   {
     "category": "alphabet",
@@ -37,23 +57,38 @@
     "char": "c",
     "prompt": "cờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "95f94f10e676c43e201607773fd44f110d1afa3a38265e4808bf10a7229ad7cd",
+    "prev_sha256": "d6976e6f8aa49f4e05f0914666cb84199807be1611ac8f681f5946e5e7fc77f9",
+    "size_bytes": 7530,
+    "duration_s": 0.48,
+    "rms": 0.113628
   },
   {
     "category": "alphabet",
     "path": "alphabet/U0064.ogg",
     "char": "d",
-    "prompt": "dờ",
+    "prompt": "chữ dờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "ec40759d8203be6afb181879d0f8dea8305e74dd96fcb912a1b5628e3c8c6157",
+    "prev_sha256": "4efd6f55335014e00f57029bdec7f6287663be86a2481b8bcd25a6172861ed99",
+    "size_bytes": 9718,
+    "duration_s": 0.869,
+    "rms": 0.137374
   },
   {
     "category": "alphabet",
     "path": "alphabet/U0111.ogg",
     "char": "đ",
-    "prompt": "đờ",
+    "prompt": "chữ đờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f10115add0911f717a27b971d26b747280014bebd963f541e5c4944fa84b8472",
+    "prev_sha256": "c5afa016787ea2fe61defdbec620e07dd81f6f3194785fd4736f00c954bc0855",
+    "size_bytes": 9461,
+    "duration_s": 0.812,
+    "rms": 0.147291
   },
   {
     "category": "alphabet",
@@ -61,7 +96,12 @@
     "char": "e",
     "prompt": "e",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b1c7aaac05b02984e282d7aa4bdbea2779c24fc41ed3c982dbd0805095ff738f",
+    "prev_sha256": "7db9a5c5be153c94a29c261aca319416b4e531d54982f8dc39dcbe6471437730",
+    "size_bytes": 7453,
+    "duration_s": 0.48,
+    "rms": 0.086462
   },
   {
     "category": "alphabet",
@@ -69,7 +109,12 @@
     "char": "ê",
     "prompt": "chữ ê",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b27a71df408bf978e9983d10b97cdbaf9d12efb5af55ef0ba5bbadf359e62945",
+    "prev_sha256": "90de37e738b09be752b6256f128b9423f4837fd995544ce57cd73113915ceb21",
+    "size_bytes": 9924,
+    "duration_s": 0.64,
+    "rms": 0.111686
   },
   {
     "category": "alphabet",
@@ -77,7 +122,12 @@
     "char": "g",
     "prompt": "gờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "195f5aeeaa94aa030e109c517535767a24e4f9b32a9cb424e4d745da3d25495b",
+    "prev_sha256": "080d2008d39ecb014385d5d24c23ced5f5be691b129ae534e0da832e5b661c69",
+    "size_bytes": 7778,
+    "duration_s": 0.48,
+    "rms": 0.119002
   },
   {
     "category": "alphabet",
@@ -85,7 +135,12 @@
     "char": "h",
     "prompt": "hát",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c64af5eb9814d2b43a17fcc1afa2f6ca9fa8c0d35f59f784d782e2756a45e39b",
+    "prev_sha256": "c17ba69c4aa20e89f50ca0be46bce90dc872ba1376ae8c4b2dcf568ea3a62f05",
+    "size_bytes": 6955,
+    "duration_s": 0.4,
+    "rms": 0.094129
   },
   {
     "category": "alphabet",
@@ -93,7 +148,12 @@
     "char": "i",
     "prompt": "i",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "31f3bd7aee0e29bf74ef618211cd58b5778551796f7ddea631f10ea50fdf7fd7",
+    "prev_sha256": "6a8b39d3c4ced68d536b1188c1d544ba8ad8871570a5309d2a9e4059d084372f",
+    "size_bytes": 8955,
+    "duration_s": 0.72,
+    "rms": 0.068929
   },
   {
     "category": "alphabet",
@@ -101,7 +161,12 @@
     "char": "k",
     "prompt": "ca",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "298265e93f4d424a0880dd59c0804e214842451560d968e44147b7660ec4257d",
+    "prev_sha256": "b731b0667b324a9d1331ebabd508fe4c98508bb46586e440b815b090d8eceff7",
+    "size_bytes": 8043,
+    "duration_s": 0.48,
+    "rms": 0.091041
   },
   {
     "category": "alphabet",
@@ -109,7 +174,12 @@
     "char": "l",
     "prompt": "lờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "4980579c938fa1e6fca7c69723f05bee41e7ee74ffa6f32fffbba8b8c140cdf5",
+    "prev_sha256": "d6519613514fa015517d1e1986a1777cfdaf68e98ba2a6395ed851e286a55653",
+    "size_bytes": 7419,
+    "duration_s": 0.4,
+    "rms": 0.111917
   },
   {
     "category": "alphabet",
@@ -117,7 +187,12 @@
     "char": "m",
     "prompt": "mờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "945dd2e949b849b74c08f1517a7de7dadce744bce48b4db2bb758daebf6298d3",
+    "prev_sha256": "3a3cd26e4c63a9e893529df1d59f9a81a056414cbd3b8eee9fa2057571d90327",
+    "size_bytes": 8213,
+    "duration_s": 0.48,
+    "rms": 0.152016
   },
   {
     "category": "alphabet",
@@ -125,7 +200,12 @@
     "char": "n",
     "prompt": "nờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a579e8def0c13264f20cdcd5643635f080ea1ee2d551a4fcd1cfe058eed60181",
+    "prev_sha256": "1be6be438cdd8a2517b8bb4f445a6fdd6c45f4f0dc2ef6ab648128662b364292",
+    "size_bytes": 7577,
+    "duration_s": 0.56,
+    "rms": 0.113682
   },
   {
     "category": "alphabet",
@@ -133,7 +213,12 @@
     "char": "o",
     "prompt": "chữ o",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "68e3f366d75bed9d100fa1379dc9de70f80779496baa92a88554baf8d6245fd1",
+    "prev_sha256": "ea674d3ad24692e1b59c84bb4cf9e14fe2980bd4962919ebefc1ee5a41110a11",
+    "size_bytes": 9517,
+    "duration_s": 0.64,
+    "rms": 0.144729
   },
   {
     "category": "alphabet",
@@ -141,7 +226,12 @@
     "char": "ô",
     "prompt": "ô",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "8d88548985e35cabb72178cff19dc26b3619271c70c88ecbfab09f0dceec7869",
+    "prev_sha256": "fd8000fc19c11b67b8a651eb84fa04142b3dafc4f610f7f33482a67bf733e45f",
+    "size_bytes": 8078,
+    "duration_s": 0.64,
+    "rms": 0.135038
   },
   {
     "category": "alphabet",
@@ -149,7 +239,12 @@
     "char": "ơ",
     "prompt": "ơ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f0d849ab6d8285fbb127a065866b709c610fdced328ad55372df9bc5cf21eae2",
+    "prev_sha256": "16cb5a98d29fb4499ee5d8eb6ec2908daf6e5009118e70273cd61c32ef6799f5",
+    "size_bytes": 7135,
+    "duration_s": 0.56,
+    "rms": 0.085306
   },
   {
     "category": "alphabet",
@@ -157,7 +252,12 @@
     "char": "p",
     "prompt": "pê",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2cf84461ad430c40871d4a68895560c99e0637a9fbe7e4fcd3eb4369f985dd34",
+    "prev_sha256": "d1f61a9bd2b53d2b86b9b4c8b512b330b0512722453260abe3e691ad8d05ebe6",
+    "size_bytes": 8049,
+    "duration_s": 0.64,
+    "rms": 0.117577
   },
   {
     "category": "alphabet",
@@ -165,7 +265,12 @@
     "char": "q",
     "prompt": "cu",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2b183a1eecbe85180d3865d53192b86d2e96a242f9dc6514239f46176050470d",
+    "prev_sha256": "c649a3ca15e7d50000ecba4b4adeed504f0c83393ae42960f45b2419a8319d64",
+    "size_bytes": 6734,
+    "duration_s": 0.48,
+    "rms": 0.085579
   },
   {
     "category": "alphabet",
@@ -173,7 +278,12 @@
     "char": "r",
     "prompt": "rờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "962e15d74fa7aeb6857d0fd3d27fa35bfae9812395d69f77b4c9b2254d71b0ea",
+    "prev_sha256": "2a0180180565bd8ded7956508a5f26ad91b6daf5c487abccfdb66c002fe49dfb",
+    "size_bytes": 8144,
+    "duration_s": 0.56,
+    "rms": 0.123665
   },
   {
     "category": "alphabet",
@@ -181,7 +291,12 @@
     "char": "s",
     "prompt": "ét sì",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a79bb7edf50f64eaa854e801ae0650d537955bec49cda842f492c906101370d8",
+    "prev_sha256": "3b82e9ddf75246d706c9ebbf611973a61f254ada9187b50a84f79285d619f352",
+    "size_bytes": 10253,
+    "duration_s": 0.72,
+    "rms": 0.096831
   },
   {
     "category": "alphabet",
@@ -189,7 +304,12 @@
     "char": "t",
     "prompt": "tờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "41617a78fbe21eb9feced6041767dcbcdb2dedd2b804d85c79cbfcc58bc923ce",
+    "prev_sha256": "11033eed3e0654c6fca20662ab8584a8ddf64a433c38b9a54f0826451ced55aa",
+    "size_bytes": 8164,
+    "duration_s": 0.48,
+    "rms": 0.111855
   },
   {
     "category": "alphabet",
@@ -197,7 +317,12 @@
     "char": "u",
     "prompt": "u",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b353533b67359f04fb3997fde68811f3d46e113d85d8752597bc310e06d0b0a9",
+    "prev_sha256": "0489e4f6d8fba438d7214a67769d313a24047758a5ef561d1e7e18b5f880153d",
+    "size_bytes": 7557,
+    "duration_s": 0.48,
+    "rms": 0.079171
   },
   {
     "category": "alphabet",
@@ -205,7 +330,12 @@
     "char": "ư",
     "prompt": "ư",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2852b13aabca58bb122320587b509abb915f481023f14ab0210e450ac49233ce",
+    "prev_sha256": "d84f6027089e2a59197fb57b94671672f1617a0a033ecebb4df0648a118e43e4",
+    "size_bytes": 7282,
+    "duration_s": 0.56,
+    "rms": 0.083391
   },
   {
     "category": "alphabet",
@@ -213,7 +343,12 @@
     "char": "v",
     "prompt": "vờ",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "209a6b51d190c4cf0475d07d1ec65ac2c4894bd76f95f8f925ba43a96dcf4784",
+    "prev_sha256": "755ff64a13e19b34b33f54bdb0453ee476528bd48b72590a815eee43f6a5a274",
+    "size_bytes": 8315,
+    "duration_s": 0.56,
+    "rms": 0.157542
   },
   {
     "category": "alphabet",
@@ -221,7 +356,12 @@
     "char": "x",
     "prompt": "ích xì",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f0317c2b23ba26ad9a85033fde3958b7699ce36907cd91a1a8b18ddbf6fca054",
+    "prev_sha256": "92cabdbc094d2090c0b2320eb799b974e21b0885087cdea18f92d746e48bf3f4",
+    "size_bytes": 9796,
+    "duration_s": 0.72,
+    "rms": 0.058782
   },
   {
     "category": "alphabet",
@@ -229,7 +369,12 @@
     "char": "y",
     "prompt": "i dài",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c34fffe59692b454056e6ea64206794696f3008289f66235396905d37c3619f9",
+    "prev_sha256": "b743e69b085ea7bd67a00d12a9f4a93c7e944a3ccc0eb7750a65a6b384e2015c",
+    "size_bytes": 9554,
+    "duration_s": 0.64,
+    "rms": 0.102176
   },
   {
     "category": "alphabet",
@@ -237,7 +382,12 @@
     "char": "f",
     "prompt": "ép",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "e40222d2058ac0dc8ca3299edc01490cdc43d69c921a2dd3d19fd1113636f81b",
+    "prev_sha256": "8ef37a03bebe0b604740a1e844d81b0b4958b8dd2a43bac71e49923c821c324e",
+    "size_bytes": 7241,
+    "duration_s": 0.4,
+    "rms": 0.102552
   },
   {
     "category": "alphabet",
@@ -245,7 +395,12 @@
     "char": "j",
     "prompt": "ji",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "299df89ec0dd7ccaa0eba0569aeac47d060ac723251dd5a83141aaf490130de8",
+    "prev_sha256": "6a0c5929d9028cd5b31b38248a664b09251f88ee589dad26d7d7793bf19109fa",
+    "size_bytes": 10086,
+    "duration_s": 0.72,
+    "rms": 0.10792
   },
   {
     "category": "alphabet",
@@ -253,7 +408,12 @@
     "char": "w",
     "prompt": "vê kép",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9e15273852ba62eaf375533c4c17f992f8972addf7e4c9e96bbeb97a31f73f12",
+    "prev_sha256": "1e50402611a9710a01982b7094319e3e15ace868b5a4268caa54289db59fca34",
+    "size_bytes": 10553,
+    "duration_s": 0.72,
+    "rms": 0.102383
   },
   {
     "category": "alphabet",
@@ -261,7 +421,12 @@
     "char": "z",
     "prompt": "dét",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "5142994224de86a3a7910beb19970b5d8607ca0fff3666faa640f8ccaf2020b5",
+    "prev_sha256": "5f5de066acff29f73330a8d2d7cad024d5a9ddc868c5c8b4a440a86db2bbfb66",
+    "size_bytes": 7456,
+    "duration_s": 0.48,
+    "rms": 0.071667
   },
   {
     "category": "alphabet",
@@ -269,7 +434,12 @@
     "char": "0",
     "prompt": "không",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a47c00327d4cf1b5bd29389f1f3ddf21ab78f3ae5551c1244de97de05be17248",
+    "prev_sha256": "560bbf70d178c96a26099e589208a39b1cb7fbce1ab4cae848bca69586ae6373",
+    "size_bytes": 7571,
+    "duration_s": 0.4,
+    "rms": 0.12268
   },
   {
     "category": "alphabet",
@@ -277,7 +447,12 @@
     "char": "1",
     "prompt": "một",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "470e8acc215666db66b99879c9a591142805a61e7d1e1d0c29693a71aeeb8221",
+    "prev_sha256": "16540cc39f04607d757da2750221b27ed8095df1dc4ab41eaf515f278a1aa625",
+    "size_bytes": 7373,
+    "duration_s": 0.48,
+    "rms": 0.11794
   },
   {
     "category": "alphabet",
@@ -285,7 +460,12 @@
     "char": "2",
     "prompt": "hai",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b4c59b1a457a3638328bc4822a393c9d0f37c26f8be2014af040e4d0532727c4",
+    "prev_sha256": "f0160a992a0593b4cad7ee4262a5fb1cb6d9547d98caf198ac74feb5d1c5fbc3",
+    "size_bytes": 7494,
+    "duration_s": 0.48,
+    "rms": 0.079083
   },
   {
     "category": "alphabet",
@@ -293,7 +473,12 @@
     "char": "3",
     "prompt": "ba",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2f1d6171aa44b2441ab4608a01b19757fe1d0d81291b43426e9c94f2501be53a",
+    "prev_sha256": "b6de7f8a041119a35f647549d40e1e0c2de2d03b21ca9a9eb01a7fd95e40d1cb",
+    "size_bytes": 8900,
+    "duration_s": 0.56,
+    "rms": 0.119899
   },
   {
     "category": "alphabet",
@@ -301,7 +486,12 @@
     "char": "4",
     "prompt": "bốn",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "0586a33b782e22e6501bf8e143f06f94287082aa6a24ec5967650786bef619b1",
+    "prev_sha256": "c1bd732b38943d3e2c17586688c68648336234d69a5842157ad1a9103bea14a1",
+    "size_bytes": 8536,
+    "duration_s": 0.56,
+    "rms": 0.097186
   },
   {
     "category": "alphabet",
@@ -309,7 +499,12 @@
     "char": "5",
     "prompt": "năm",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "700d457145e477dc2be7fbf9169483f36191dcfda6d8a86e09181a62f475d959",
+    "prev_sha256": "77519d39083adba32f7a1e0e89f9fd7fd8a7e6d86ebc079e8dd41cfbf4d8b42c",
+    "size_bytes": 7643,
+    "duration_s": 0.48,
+    "rms": 0.09991
   },
   {
     "category": "alphabet",
@@ -317,7 +512,12 @@
     "char": "6",
     "prompt": "sáu",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "72da03c788609f840b303c6d5691cf633eefd3da943728234375a2f6b2a4b819",
+    "prev_sha256": "bb80287f5103a9b9e1c78d19c1864567bbbf314b307c5dfc9c879e08b1bb5e82",
+    "size_bytes": 8580,
+    "duration_s": 0.56,
+    "rms": 0.107453
   },
   {
     "category": "alphabet",
@@ -325,7 +525,12 @@
     "char": "7",
     "prompt": "bảy",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9015ec4fd8c778606826742ece7ad597c9a565139297f2218170fe805aa49a0d",
+    "prev_sha256": "7e31337ee319f62a4d7f1ecdd5b2977457bfe36c2e1a0f955c29a6e996182baf",
+    "size_bytes": 8538,
+    "duration_s": 0.56,
+    "rms": 0.123654
   },
   {
     "category": "alphabet",
@@ -333,7 +538,12 @@
     "char": "8",
     "prompt": "tám",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "5b2b188787461906a77e6b3c4243532879f3489ea630d77ff4634f7b57c26240",
+    "prev_sha256": "22659be6df607aa8c7a62129ccad30392c1ca5112a512ee8d64ca3d23fde92e9",
+    "size_bytes": 7722,
+    "duration_s": 0.48,
+    "rms": 0.10085
   },
   {
     "category": "alphabet",
@@ -341,7 +551,12 @@
     "char": "9",
     "prompt": "chín",
     "rate": "-8%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "3827cacfb4cc400eebd67b49b4621dcfbdabb35964a7c3caf721c4cc1c58db87",
+    "prev_sha256": "70777331facdcbca9573930a80f9e3211f29b9007898af2a5b9b8734a2c8c79a",
+    "size_bytes": 8480,
+    "duration_s": 0.56,
+    "rms": 0.074372
   },
   {
     "category": "alphabet",
@@ -349,7 +564,12 @@
     "number": 10,
     "prompt": "mười",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "cce8c9623fa7bcc9b5250168a01f33cf9b8b907ea0c5ca41371755e05f839e27",
+    "prev_sha256": "c40385ded5b06561872ddfbb04cc937278b2391b7a0f85c94954cf905827f883",
+    "size_bytes": 7358,
+    "duration_s": 0.48,
+    "rms": 0.098498
   },
   {
     "category": "alphabet",
@@ -357,7 +577,12 @@
     "number": 11,
     "prompt": "mười một",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "4819dda4e779a83ab9908c5f7f0ce356ab6f0d113fc3f9674ba45f01b8bc4cd6",
+    "prev_sha256": "b312038934cc1bc4e9e13525624d659088d03298c180411be5920e6c05bcecef",
+    "size_bytes": 8766,
+    "duration_s": 0.64,
+    "rms": 0.103469
   },
   {
     "category": "alphabet",
@@ -365,7 +590,12 @@
     "number": 12,
     "prompt": "mười hai",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7f912b892c63d8367f6ea5f342c69744ba22f01d1c8c713925aeff5f4fb524b4",
+    "prev_sha256": "67c5f503a49a7d1234006014708de47afa0637ceece9c0a4a5e612a1f8ddb081",
+    "size_bytes": 9109,
+    "duration_s": 0.64,
+    "rms": 0.092459
   },
   {
     "category": "alphabet",
@@ -373,7 +603,12 @@
     "number": 13,
     "prompt": "mười ba",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9f478ac075448e4b397f4eb2f09ada7550dfa814eb0b478a51d4dd7452f5197a",
+    "prev_sha256": "869a27f4718e99c28bd4c33148003b4eb98d0c8e104819d43c5d30e077ac089e",
+    "size_bytes": 8906,
+    "duration_s": 0.72,
+    "rms": 0.114922
   },
   {
     "category": "alphabet",
@@ -381,7 +616,12 @@
     "number": 14,
     "prompt": "mười bốn",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "6ff519a6e823dccb6c9e30ecd592b0bb3636b078de627f988ca7817dd7e0cea6",
+    "prev_sha256": "1fc5c7e01d90c821d8fddc74cbe4682358785aacd9d0ec25aa8df486f6bd08f8",
+    "size_bytes": 9614,
+    "duration_s": 0.64,
+    "rms": 0.119592
   },
   {
     "category": "alphabet",
@@ -389,7 +629,12 @@
     "number": 15,
     "prompt": "mười lăm",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7f07cc06a4c014e6de3529dbf920bb68f3d782474246be5769587d246df7feda",
+    "prev_sha256": "7d77303294f78c9c5ed0062108624d20dd64437ec8895c7a0c8b4647696ef137",
+    "size_bytes": 8761,
+    "duration_s": 0.64,
+    "rms": 0.103492
   },
   {
     "category": "alphabet",
@@ -397,7 +642,12 @@
     "number": 16,
     "prompt": "mười sáu",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "0cba59d06482839e75554ec893ef3fbd1626b9bf2464833af7b6bd0e9f7a8e1d",
+    "prev_sha256": "47efd3c2859f83e9445f28f86359f225796114fe0369f879e587a91e83244cb5",
+    "size_bytes": 9194,
+    "duration_s": 0.64,
+    "rms": 0.130398
   },
   {
     "category": "alphabet",
@@ -405,7 +655,12 @@
     "number": 17,
     "prompt": "mười bảy",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "561e1d7cb0cc78c6918ed88ad28932f332335a4f90e7d0714300fbd8f35b3f74",
+    "prev_sha256": "70d36ad6b7810393f3fcaedd19a1af047ef3a8fe3be2245c8956f245c8afc609",
+    "size_bytes": 9773,
+    "duration_s": 0.72,
+    "rms": 0.114239
   },
   {
     "category": "alphabet",
@@ -413,7 +668,12 @@
     "number": 18,
     "prompt": "mười tám",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "de5ecff257c04f6c6f152f44d0f1c7caa4c8dd9e6b1c49713fd358e1d09871a1",
+    "prev_sha256": "bd964b3aa6a363bfdd1afd3cc2cf710644fcb150ce065fba7f89b71625dff771",
+    "size_bytes": 9632,
+    "duration_s": 0.72,
+    "rms": 0.127486
   },
   {
     "category": "alphabet",
@@ -421,7 +681,12 @@
     "number": 19,
     "prompt": "mười chín",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9424dd9aed06876f27b165a84d40b29fdaa5af692bc7eed142d5889828f55469",
+    "prev_sha256": "4bf527b7c8dbf14275e18f2ab73c69dd2a728bba97229c17479129020ea103ed",
+    "size_bytes": 9784,
+    "duration_s": 0.8,
+    "rms": 0.092068
   },
   {
     "category": "alphabet",
@@ -429,7 +694,12 @@
     "number": 20,
     "prompt": "hai mươi",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "99334e532bf4c3039a62b6f38bb3af4145dd3a3b0f19f3b50c7dca323271dd9b",
+    "prev_sha256": "e924c09674074a39c9853ea1f7a4872704a302a198f14ac5c016a57a74f41d91",
+    "size_bytes": 9769,
+    "duration_s": 0.8,
+    "rms": 0.085931
   },
   {
     "category": "colors",
@@ -437,7 +707,12 @@
     "key": "black",
     "prompt": "màu đen",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "5834cbd4d63402cd4c8b2bf3a926f9b0ec2c9676106649ad0fc7dd0b8cc89442",
+    "prev_sha256": "f63d265749935770379a06d25f33b6e6d93745373c3fb021ea57bdd7b9406fd3",
+    "size_bytes": 9587,
+    "duration_s": 0.64,
+    "rms": 0.129297
   },
   {
     "category": "colors",
@@ -445,7 +720,12 @@
     "key": "blue",
     "prompt": "màu xanh dương",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "ad4ab4d2b4ce32da0517320435d388f61a36fd4d356f2470377954c8f362416b",
+    "prev_sha256": "db33b4415a95fe5d472da9e51dc51756a89ce74dc3778c1019b6153f2547b4ed",
+    "size_bytes": 12296,
+    "duration_s": 0.96,
+    "rms": 0.100361
   },
   {
     "category": "colors",
@@ -453,7 +733,12 @@
     "key": "brown",
     "prompt": "màu nâu",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "4271e6c360d6f20c227b2d42824d5a968fbe33251f7a7f7dfca59019b95cd96a",
+    "prev_sha256": "29193495fa35b47204da4f689a7e663d434f5a1867536dd3371643eee5e1fc3d",
+    "size_bytes": 10009,
+    "duration_s": 0.72,
+    "rms": 0.130512
   },
   {
     "category": "colors",
@@ -461,7 +746,12 @@
     "key": "green",
     "prompt": "màu xanh lá",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "da845dfb1c9d1dd01cfb809a1122fe4e21a7f690d9154d0fb2a03fed922f89c4",
+    "prev_sha256": "d6ee15988667393669ac876edc8d90ef7d965d43002c1bd734672fc10b24568d",
+    "size_bytes": 11350,
+    "duration_s": 0.8,
+    "rms": 0.14022
   },
   {
     "category": "colors",
@@ -469,7 +759,12 @@
     "key": "grey",
     "prompt": "màu xám",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "235c0e531f20760511f6dc08d42b2eee4f98fef869ba0fb858dd167dae461618",
+    "prev_sha256": "90f146495c72c8a774aebbeef95082b088abc0ccdf171656155e1af0aa0d774d",
+    "size_bytes": 10304,
+    "duration_s": 0.72,
+    "rms": 0.115797
   },
   {
     "category": "colors",
@@ -477,7 +772,12 @@
     "key": "orange",
     "prompt": "màu cam",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "799996f3830c5c0d5cca79572946cc5dd7d502fa5148b63b6b03f20acfda4cb2",
+    "prev_sha256": "7ee28df1f0310f56f73d48cc25e9ef57a36efc2d657aa2a89bd5789997632cf2",
+    "size_bytes": 9277,
+    "duration_s": 0.64,
+    "rms": 0.14187
   },
   {
     "category": "colors",
@@ -485,7 +785,12 @@
     "key": "pink",
     "prompt": "màu hồng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7c2ade83c4dc8c3a308c257f457226876f8eeb6cb9e80b46f12c96d84aaa6275",
+    "prev_sha256": "9e1274f5f809bc8a4c25ebdec37f77f04034241b5e04beb2764b182af5174912",
+    "size_bytes": 9081,
+    "duration_s": 0.64,
+    "rms": 0.13248
   },
   {
     "category": "colors",
@@ -493,7 +798,12 @@
     "key": "purple",
     "prompt": "màu tím",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7aff35f71ffba51bc9f650e5a486c3de102d804613499b5b1a4326ca50d1a684",
+    "prev_sha256": "95b832fd3ca3a732db3ee5e748fbd5174d2ec331a15eb5635efaa0b8bf73fb32",
+    "size_bytes": 9879,
+    "duration_s": 0.72,
+    "rms": 0.113434
   },
   {
     "category": "colors",
@@ -501,7 +811,12 @@
     "key": "red",
     "prompt": "màu đỏ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "16f8e66d1a97e40d2c368768d63f26454b0e948b665a8e55b7a4979bc4935428",
+    "prev_sha256": "78ce999f43e1cbee4fca12289acf44774b19e9c6add5fda360d307b58abb4d63",
+    "size_bytes": 9916,
+    "duration_s": 0.8,
+    "rms": 0.129989
   },
   {
     "category": "colors",
@@ -509,7 +824,12 @@
     "key": "white",
     "prompt": "màu trắng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "fb98f9f1c45ae572d1249e060d5ef0ebe9a3773c8368fe69d30fc57521c58309",
+    "prev_sha256": "2780987f49cc3d36b34ffef3bddb8620698fa6adf3312b578102d0602879486c",
+    "size_bytes": 10348,
+    "duration_s": 0.72,
+    "rms": 0.117821
   },
   {
     "category": "colors",
@@ -517,7 +837,12 @@
     "key": "yellow",
     "prompt": "màu vàng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2f7ee38642af52d85a50b0812341c3ec6b4e48bc9e4fe0293e342ab9ba205963",
+    "prev_sha256": "907493e53b8a67f9df09c29250c947e879a5a3083f80d9961a0783e16c89a48c",
+    "size_bytes": 9252,
+    "duration_s": 0.64,
+    "rms": 0.142106
   },
   {
     "category": "misc",
@@ -525,7 +850,12 @@
     "key": "welcome",
     "prompt": "Chào mừng bé đến với Gờ-Com-Pờ-Ri!",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b4d0ecfecd06be9eb4a3b7a9e1c61e3725d14cf49178cf7c6dbebf1abca53ab9",
+    "prev_sha256": "668c1a527dd0abeccd0e2d3e1ccf98d091dbfd228b9be0fe58677ad13d55ba20",
+    "size_bytes": 21551,
+    "duration_s": 1.92,
+    "rms": 0.11993
   },
   {
     "category": "misc",
@@ -533,7 +863,12 @@
     "key": "click_on_letter",
     "prompt": "Chạm vào chữ cái",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c031d5854d757f27783c85d4f60686afd750b4a400fbc821d24d9b74456132dc",
+    "prev_sha256": "5eaddff0ae5e80f4cdb40858d7dfef98e0ba6a9fc5e1aa4e7dc6ac64d71fdbb0",
+    "size_bytes": 14173,
+    "duration_s": 1.12,
+    "rms": 0.086132
   },
   {
     "category": "misc",
@@ -541,7 +876,12 @@
     "key": "check_answer",
     "prompt": "Kiểm tra câu trả lời",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c5746b93c67bff23c1c5304f33a47141ea4364125464f33dc47406eddc26e950",
+    "prev_sha256": "fca1f0d30e670204aaa86bdde528e61e689b9ce29020bfa8bedd381bac42e39d",
+    "size_bytes": 15312,
+    "duration_s": 1.2,
+    "rms": 0.11454
   },
   {
     "category": "misc",
@@ -549,7 +889,12 @@
     "key": "try_again",
     "prompt": "Bé hãy thử lại nhé!",
     "rate": "-5%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "d7cdfdece956e225efebf691d2e86d8b49e8a089362394fd6a501d63920f349f",
+    "prev_sha256": "5202798d5b9957569b4298bb25e898809597685473e000319057d99fb7d26708",
+    "size_bytes": 13749,
+    "duration_s": 1.12,
+    "rms": 0.114509
   },
   {
     "category": "misc",
@@ -557,7 +902,12 @@
     "key": "good",
     "prompt": "Tốt lắm!",
     "rate": "+0%",
-    "pitch": "+3Hz"
+    "pitch": "+3Hz",
+    "sha256": "6ff640eea9329b41780413b84cd6538a98672b5f1cf1be6afce79ae5f63d24bd",
+    "prev_sha256": "f4dea4d29a0de1b06ea5fdd99f19ae05b2152d73300f67f6e3c830d74718d513",
+    "size_bytes": 9573,
+    "duration_s": 0.72,
+    "rms": 0.108058
   },
   {
     "category": "misc",
@@ -565,7 +915,12 @@
     "key": "great",
     "prompt": "Rất tốt!",
     "rate": "+0%",
-    "pitch": "+3Hz"
+    "pitch": "+3Hz",
+    "sha256": "0aa66c5173e2e8481b934e8fcb09e1405bde81bf3cdf079aef03b5f188285515",
+    "prev_sha256": "1dab1980b74785284cb8d6385539fae6c23659b666f9295848289928c37a6217",
+    "size_bytes": 9371,
+    "duration_s": 0.64,
+    "rms": 0.106097
   },
   {
     "category": "misc",
@@ -573,7 +928,12 @@
     "key": "awesome",
     "prompt": "Tuyệt vời!",
     "rate": "+0%",
-    "pitch": "+3Hz"
+    "pitch": "+3Hz",
+    "sha256": "1d66057d9b79fb85833353512abd46fd0b65a1ade3ba4c3188e6087f35055459",
+    "prev_sha256": "9ca79048d2f02f06370db785dcb60fef795d3fdcc5296efe48f4e7f58fc1cbac",
+    "size_bytes": 9509,
+    "duration_s": 0.64,
+    "rms": 0.13146
   },
   {
     "category": "misc",
@@ -581,7 +941,12 @@
     "key": "super",
     "prompt": "Siêu quá!",
     "rate": "+0%",
-    "pitch": "+3Hz"
+    "pitch": "+3Hz",
+    "sha256": "ed8a9c376dcdf62b438df5523b0c9e8f6eded29b8ec129ed5dbb50a09c80b80a",
+    "prev_sha256": "d3dbe47831219841dfa197516200d210b94710e9e8c506f37e9797daae54ecb3",
+    "size_bytes": 10551,
+    "duration_s": 0.72,
+    "rms": 0.144406
   },
   {
     "category": "misc",
@@ -589,7 +954,12 @@
     "key": "perfect",
     "prompt": "Hoàn hảo!",
     "rate": "+0%",
-    "pitch": "+3Hz"
+    "pitch": "+3Hz",
+    "sha256": "5039166f8999cc09c7bc818ecdf489299592e40e97d0f928b1cf5398b070ed47",
+    "prev_sha256": "afb82b5b0f46d57a77e76bd912a1a1708147dc81d3c8b73562e942e22a19c23c",
+    "size_bytes": 9701,
+    "duration_s": 0.72,
+    "rms": 0.131834
   },
   {
     "category": "misc",
@@ -597,7 +967,12 @@
     "key": "fantastic",
     "prompt": "Thật xuất sắc!",
     "rate": "+0%",
-    "pitch": "+3Hz"
+    "pitch": "+3Hz",
+    "sha256": "54730ab6a760797e1f5867e0d62718e43f61f91fef2b4c410e98f1e3a80d97a6",
+    "prev_sha256": "0fa7ef6d8bf80d0d055f53b3c967c9cd0f55b67aed05de7cb9e0ffed8c17fe78",
+    "size_bytes": 10172,
+    "duration_s": 0.8,
+    "rms": 0.121568
   },
   {
     "category": "misc",
@@ -605,7 +980,12 @@
     "key": "congratulation",
     "prompt": "Chúc mừng bé đã hoàn thành!",
     "rate": "-3%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c7c8ea327d58a67d31a6799335a4e3ba53c50ad3eb8dcda477aad813bd393411",
+    "prev_sha256": "5697818787e876d7043eb008086c9b8934fc23d4b3be458928468e5966d5b1c1",
+    "size_bytes": 15425,
+    "duration_s": 1.36,
+    "rms": 0.100623
   },
   {
     "category": "misc",
@@ -613,7 +993,12 @@
     "key": "waytogo",
     "prompt": "Bé giỏi lắm!",
     "rate": "+0%",
-    "pitch": "+3Hz"
+    "pitch": "+3Hz",
+    "sha256": "4b4768ae16c2f73cb54dd4a95d29173462b9cd3acaa58fa2d00b091e7bef7635",
+    "prev_sha256": "8c6d8faa725d9d04191c2adde883f5edd9701742cba7ff4dadd916fa4f9b28ca",
+    "size_bytes": 11217,
+    "duration_s": 0.88,
+    "rms": 0.125851
   },
   {
     "category": "words",
@@ -621,7 +1006,12 @@
     "key": "circle",
     "prompt": "hình tròn",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "ac23b78d76d04abc6e6daf8d1bec257b908e3570589ff55e55999ca16a9baa02",
+    "prev_sha256": "e69b7da33653c25de71696f6f426908090ed2768926b57c1ae59b36d0961c0c7",
+    "size_bytes": 10419,
+    "duration_s": 0.72,
+    "rms": 0.115985
   },
   {
     "category": "words",
@@ -629,7 +1019,12 @@
     "key": "square",
     "prompt": "hình vuông",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "40f66bc9395e55fad9040307d089c8349fe21ded69abd6161c31f0bb4d1b5ba6",
+    "prev_sha256": "ca1e33e493d41e55418bab8ecccf869e382a0efd149f74959fd3cad40f11678d",
+    "size_bytes": 10148,
+    "duration_s": 0.72,
+    "rms": 0.113838
   },
   {
     "category": "words",
@@ -637,7 +1032,12 @@
     "key": "triangle",
     "prompt": "hình tam giác",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "173d84dc38e97d954d5ecdee1af89cee31f3e62ef118b03ca7d48133b05b6a0f",
+    "prev_sha256": "08b1a39175d71a84a3183e6014094778e5c2f3f19b950d58c55af326d32c60a8",
+    "size_bytes": 11106,
+    "duration_s": 0.8,
+    "rms": 0.116753
   },
   {
     "category": "words",
@@ -645,7 +1045,12 @@
     "key": "rectangle",
     "prompt": "hình chữ nhật",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "1217e5d34d6f654138f0384fcceeb403cbf168df33b7b26d0950545e5ba936af",
+    "prev_sha256": "f191b91992e2178236e78052471bef582bea41e1344b33a38bde21c7ff0ed922",
+    "size_bytes": 11192,
+    "duration_s": 0.96,
+    "rms": 0.094089
   },
   {
     "category": "words",
@@ -653,7 +1058,12 @@
     "key": "star",
     "prompt": "ngôi sao",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "79d7dbb716a736bea0a6f6dbdb6c119365a633b1d68bf77b6f2b836dc9e2918a",
+    "prev_sha256": "10db04de2adb39c80c705c8d1f097d794261db7495bf19e47214380bf178dcd1",
+    "size_bytes": 9214,
+    "duration_s": 0.8,
+    "rms": 0.114623
   },
   {
     "category": "words",
@@ -661,7 +1071,12 @@
     "key": "diamond",
     "prompt": "kim cương",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "87969a5292305fd015544b214719e23a6c11e59d3a51b924eadaa9e5c2626558",
+    "prev_sha256": "28151740ae016fb644a14025b72a850c289b88b4aead850f1ba445f52cf95ca4",
+    "size_bytes": 9673,
+    "duration_s": 0.64,
+    "rms": 0.103439
   },
   {
     "category": "words",
@@ -669,7 +1084,12 @@
     "key": "oval",
     "prompt": "hình bầu dục",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9b58cea9403cc3c6f633c898d8ada7ad042018fc3195fd5b079dd835c37fe3d5",
+    "prev_sha256": "1725ff57b4d7ae3aec4e302c38dc922555ae42a6aac8dc2a3df4366e80b8a022",
+    "size_bytes": 10323,
+    "duration_s": 0.8,
+    "rms": 0.10764
   },
   {
     "category": "words",
@@ -677,7 +1097,12 @@
     "key": "round",
     "prompt": "tròn xoe",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "93666241e806b5f5b1be0fedc84b209b60c2a61589d448057da39b62a64e087b",
+    "prev_sha256": "20ba877e545b0ebe2ca9e4683d895fc4bdaaa89b52c038c2382a5acbcfd51aca",
+    "size_bytes": 10081,
+    "duration_s": 0.72,
+    "rms": 0.114157
   },
   {
     "category": "words",
@@ -685,7 +1110,12 @@
     "key": "sun",
     "prompt": "mặt trời",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "944523ee9ed98f9e0d5b28790ef6ec095838737046686b1a694a6b552bfb3e41",
+    "prev_sha256": "521b583d2a61ded2efb43c0f418aef3bde3af49d772b752c2203358cec7a7ea4",
+    "size_bytes": 9909,
+    "duration_s": 0.72,
+    "rms": 0.099887
   },
   {
     "category": "words",
@@ -693,7 +1123,12 @@
     "key": "moon",
     "prompt": "mặt trăng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b20ff431ae794c7689b7e6405814f3b03d1adc9c9a81f2ce43c4f1b68f8d458d",
+    "prev_sha256": "859852b11dde52d2e459133a316f28b468164dcd260cb5e9fa862b046dd58e54",
+    "size_bytes": 9884,
+    "duration_s": 0.64,
+    "rms": 0.130451
   },
   {
     "category": "words",
@@ -701,7 +1136,12 @@
     "key": "duck",
     "prompt": "con vịt",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "3ee62b405a3176d3344b207d204e746f7da29a2c4654eb227f11658da0224156",
+    "prev_sha256": "249c82855c1623bf50228e843c6a38319eb162cdd5596d68e40a9fe677d1c31d",
+    "size_bytes": 8522,
+    "duration_s": 0.72,
+    "rms": 0.087162
   },
   {
     "category": "words",
@@ -709,7 +1149,12 @@
     "key": "cat",
     "prompt": "con mèo",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9d8f973054102013ac62200bbcaf58122f52c0e7cb3bc687fb6277ea683b8d21",
+    "prev_sha256": "3afc623f24a89c07e79f6aa768a6a9d56245c53dec7af9f323f410962d2dc643",
+    "size_bytes": 9937,
+    "duration_s": 0.72,
+    "rms": 0.132931
   },
   {
     "category": "words",
@@ -717,7 +1162,12 @@
     "key": "dog",
     "prompt": "con chó",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "cfadb50e74df89b3c2879f5443e59a40cbdd5c6494442525687c4e05097535b7",
+    "prev_sha256": "91bb219c44decd4ec6a478e7b1e24a2791e922c7a991fd973588008abd95544c",
+    "size_bytes": 10301,
+    "duration_s": 0.72,
+    "rms": 0.148339
   },
   {
     "category": "words",
@@ -725,7 +1175,12 @@
     "key": "fish",
     "prompt": "con cá",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "af87910d5f6c7b1752520adbb748aa43c5d52d28b05aef38c241a2159d599de8",
+    "prev_sha256": "487587d20f6e06f478eb4caaf4c4ada073e6ae11d3cb6e7b504356968ff1ea76",
+    "size_bytes": 9796,
+    "duration_s": 0.8,
+    "rms": 0.135664
   },
   {
     "category": "words",
@@ -733,7 +1188,12 @@
     "key": "apple",
     "prompt": "trái táo",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2cea1d84774e96041d7f47f3b6a7a8e2f547c5507621f1cdae05ce36648c82e2",
+    "prev_sha256": "48f90de1140d59965cd0d5633baf27c2f65453118e66e30007a4ecf7d0dd885f",
+    "size_bytes": 10143,
+    "duration_s": 0.72,
+    "rms": 0.13067
   },
   {
     "category": "words",
@@ -741,7 +1201,12 @@
     "key": "ball",
     "prompt": "trái banh",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "27ba4f1204fcc6fa1659786d592951dc00133e0a0dc580ccebf090a0a3b98b72",
+    "prev_sha256": "5fa04b89133501ef1f099983bef257c875911d6086f16581ebe7ce34d3598b6f",
+    "size_bytes": 9429,
+    "duration_s": 0.64,
+    "rms": 0.095814
   },
   {
     "category": "words",
@@ -749,7 +1214,12 @@
     "key": "car",
     "prompt": "xe hơi",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c2f18d8debf42c270e2d1545ff1c1d34dbaa263a6b396ef45830e073c323914c",
+    "prev_sha256": "4d2a26f6cb07708c6266ecc92db37196c4c5a48a26deafeae964b88daff54c5c",
+    "size_bytes": 10034,
+    "duration_s": 0.88,
+    "rms": 0.102847
   },
   {
     "category": "words",
@@ -757,7 +1227,12 @@
     "key": "flower",
     "prompt": "bông hoa",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "1aac2c23b747962b2bd02fd1e7b1fcf606dbeee442d2d41047f59608890c2d64",
+    "prev_sha256": "c02dbac81010201955135204c73ac6280f283f1362aecb90118b4f2210833d8f",
+    "size_bytes": 10360,
+    "duration_s": 0.72,
+    "rms": 0.116899
   },
   {
     "category": "words",
@@ -765,7 +1240,12 @@
     "key": "bird",
     "prompt": "con chim",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "12c183483c017c94e61298d8b1e98f50d1d7a0cd9f184721ba2a1557a5f9d5eb",
+    "prev_sha256": "b156f2743ca52c766034b53ca0a7c0bdea7ee610caed831180e834af4d4e7fed",
+    "size_bytes": 9783,
+    "duration_s": 0.72,
+    "rms": 0.11062
   },
   {
     "category": "words",
@@ -773,7 +1253,12 @@
     "key": "cow",
     "prompt": "con bò",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "fdd4d359a7c4fc972837816007abd36a58c4f0b4c3bd66576645b9a8968ed5df",
+    "prev_sha256": "e206da0edb2f87b7afd82fac0ba448b6c00ce2afa235f24c372b10e2a46bdf66",
+    "size_bytes": 8972,
+    "duration_s": 0.64,
+    "rms": 0.151677
   },
   {
     "category": "words",
@@ -781,7 +1266,12 @@
     "key": "chicken",
     "prompt": "con gà",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "34970e3e362190f2dfd89e92b634692eb2893d250466763f420559d06e4c7989",
+    "prev_sha256": "9e0ff3bd3dea161b1deb99a00f679c11df04ea9f60804afc2799c6cb0acc16af",
+    "size_bytes": 9696,
+    "duration_s": 0.8,
+    "rms": 0.128724
   },
   {
     "category": "words",
@@ -789,7 +1279,12 @@
     "key": "pig",
     "prompt": "con heo",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7df1dbef7c735da7ac4d2895f5fee92aecfe4280bdc53fa0539b124f76ada9ef",
+    "prev_sha256": "cf1a244a1dcf74b0e1103175d520bf696a81d55942b480426ab5c45dc18a8532",
+    "size_bytes": 10151,
+    "duration_s": 0.72,
+    "rms": 0.133626
   },
   {
     "category": "words",
@@ -797,7 +1292,12 @@
     "key": "horse",
     "prompt": "con ngựa",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "8bbaea6997069799405a208c4f689e324a6c06fcdf3cc1d6bd856362e241c257",
+    "prev_sha256": "0c8ce089bd0f651961b55941bae6d2a00dcaeafc7b42305f8ba196e64d0047f7",
+    "size_bytes": 8363,
+    "duration_s": 0.72,
+    "rms": 0.093859
   },
   {
     "category": "words",
@@ -805,7 +1305,12 @@
     "key": "bear",
     "prompt": "con gấu",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "784a77881b17e89a458c52126ed3b191eea5df49f06999be27fa0d03b84198f4",
+    "prev_sha256": "30e248e2876b51f317ed0d77c22a6faccf2f8f02c454dda9fc80125098446f8d",
+    "size_bytes": 10011,
+    "duration_s": 0.72,
+    "rms": 0.130154
   },
   {
     "category": "words",
@@ -813,7 +1318,12 @@
     "key": "rabbit",
     "prompt": "con thỏ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "96ef5e7a99588b4250f029fa13b46e4da8ec966dc52422ae66dc07c7387d7097",
+    "prev_sha256": "7f7f97a2cb9fe7645346bf0308acc213db5a5f672ec4409a6425034445634ea8",
+    "size_bytes": 9332,
+    "duration_s": 0.64,
+    "rms": 0.157615
   },
   {
     "category": "words",
@@ -821,7 +1331,12 @@
     "key": "frog",
     "prompt": "con ếch",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "51dc8f9437becbd91e50e579e2be4d7396184c9c0e6824235b11ab3fb0b2cdc6",
+    "prev_sha256": "12cdd0345f69d1cd10fd7b34985ba1eda77a2b73b3643fb14be25a9c4fd7b52f",
+    "size_bytes": 8218,
+    "duration_s": 0.64,
+    "rms": 0.122746
   },
   {
     "category": "words",
@@ -829,7 +1344,12 @@
     "key": "turtle",
     "prompt": "con rùa",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "e5950e81647ea85f2fdec965ce7cc949e754c9af4bffce024f5d9028c0532c61",
+    "prev_sha256": "b45b0292cb6bbdace09d93f317cdcfcf6a7549b59e9a95848e02c6ddde86fbe5",
+    "size_bytes": 9697,
+    "duration_s": 0.72,
+    "rms": 0.151678
   },
   {
     "category": "words",
@@ -837,7 +1357,12 @@
     "key": "bee",
     "prompt": "con ong",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a3a48ba5f471d720220976ae4ce799140932e87e78a66624210ca7ef5450d7c5",
+    "prev_sha256": "4053cfece702b9d8e975347fc49214d439df0e18c916a7cafb228d30ac509439",
+    "size_bytes": 9523,
+    "duration_s": 0.8,
+    "rms": 0.132609
   },
   {
     "category": "words",
@@ -845,7 +1370,12 @@
     "key": "butterfly",
     "prompt": "con bướm",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "5c54054a56dfbc3f091dc2d6ecb484e3723a39b4b9a7ebedce7c34aedef38830",
+    "prev_sha256": "7c9c7d6a02c324121a14296a721e87960714ae27d1422decf429676967750e66",
+    "size_bytes": 10308,
+    "duration_s": 0.72,
+    "rms": 0.118774
   },
   {
     "category": "words",
@@ -853,7 +1383,12 @@
     "key": "goat",
     "prompt": "con dê",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "62c635ac3784a7e3606c0f367fe5316a1f7e0c36ba968c3ea0eb6e4c811e0fa0",
+    "prev_sha256": "dcbf550869eea12b5230cf1f4f57e63dbfa71abc31a1e907d30dfa4ecff63bf2",
+    "size_bytes": 9877,
+    "duration_s": 0.72,
+    "rms": 0.126513
   },
   {
     "category": "words",
@@ -861,7 +1396,12 @@
     "key": "tree",
     "prompt": "cây xanh",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "eaad6e799b2ec0f84b9a2e9f9003a03077431e48874773e873229fb49f143b8c",
+    "prev_sha256": "05297393fec6e25524d3ce8554521c3b506bda8e62efa13338c18b84ab2ba748",
+    "size_bytes": 9354,
+    "duration_s": 0.8,
+    "rms": 0.128144
   },
   {
     "category": "words",
@@ -869,7 +1409,12 @@
     "key": "house",
     "prompt": "ngôi nhà",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "98c4ab935caff69288dc5dd7af9a4cbc3b82a5879cca944b350c606336616ea1",
+    "prev_sha256": "878a339d8e683657d26d93385522ad36b79432cfa224dfdc600bd1a477535f3a",
+    "size_bytes": 9347,
+    "duration_s": 0.64,
+    "rms": 0.11392
   },
   {
     "category": "words",
@@ -877,7 +1422,12 @@
     "key": "book",
     "prompt": "quyển sách",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "36ba8b13a7899f5989b03e01b15593b7efbe8921fcee3970629425081a2f6b2f",
+    "prev_sha256": "fefee90b6d398de01a4dce51a1ed143684c54d6542ecdcffc6417bef50961751",
+    "size_bytes": 9417,
+    "duration_s": 0.64,
+    "rms": 0.110078
   },
   {
     "category": "words",
@@ -885,7 +1435,12 @@
     "key": "pen",
     "prompt": "cây bút mực",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "1fba2755a5eef4c18a0d287f6424873929a234c026f2fb45451b03fcca4aae5e",
+    "prev_sha256": "724437ece98e19996dcfa194c78523fc38f27609b30201bfaf70712d7b251e1b",
+    "size_bytes": 10615,
+    "duration_s": 0.8,
+    "rms": 0.113369
   },
   {
     "category": "words",
@@ -893,7 +1448,12 @@
     "key": "table",
     "prompt": "cái bàn",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "de875b761615d6ba0c89792fe53f2bd948f724ae5caa6025b7f2744d320611d8",
+    "prev_sha256": "763ff6082cc261ec6eecb00baea2686673d75bdab22667262123f7e9b9592eb7",
+    "size_bytes": 9435,
+    "duration_s": 0.64,
+    "rms": 0.114006
   },
   {
     "category": "words",
@@ -901,7 +1461,12 @@
     "key": "chair",
     "prompt": "cái ghế",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c0c26fb97203941258237dda42310508e47ca72610ec91947ba6db559fa87805",
+    "prev_sha256": "b9244badb5212875bf931651a9b750dbcbd74e701b1285dfcd13998456d6018b",
+    "size_bytes": 9799,
+    "duration_s": 0.64,
+    "rms": 0.08671
   },
   {
     "category": "words",
@@ -909,7 +1474,12 @@
     "key": "bed",
     "prompt": "cái giường",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "30533c9d6d60bca73bdd9727ff3315d2f76c5096cbbe5af3ffd70dfdfcb76ec2",
+    "prev_sha256": "4aabbc97d74730ea88e7ed64fde19d33aa77275c173e17d46ee43969dbbbf6d2",
+    "size_bytes": 9422,
+    "duration_s": 0.64,
+    "rms": 0.12509
   },
   {
     "category": "words",
@@ -917,7 +1487,12 @@
     "key": "door",
     "prompt": "cửa ra vào",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a3fbbf6f6763ed745bc635827e2e7b20e4b18785b9a01dd06decb518b4068292",
+    "prev_sha256": "3a864484fa01df533f6dc7a53e15aa2e3f27200a0f65e070c2f5975b1b3d901e",
+    "size_bytes": 10394,
+    "duration_s": 0.8,
+    "rms": 0.139309
   },
   {
     "category": "words",
@@ -925,7 +1500,12 @@
     "key": "window",
     "prompt": "cửa sổ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "8272fb81fd8874f7533362e18257464b92a6f25533ac14aa4048a8c0d6053186",
+    "prev_sha256": "fb29dece366b99c5b45665cd25938a87097292dfec0aa6d53bdeadd03dafbf49",
+    "size_bytes": 9447,
+    "duration_s": 0.64,
+    "rms": 0.120594
   },
   {
     "category": "words",
@@ -933,7 +1513,12 @@
     "key": "clock",
     "prompt": "đồng hồ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9d3c4a6cf188682d5f6d7ec517c3e335e24656d3b7e060396e64674a57d55d08",
+    "prev_sha256": "11446198984670033e3836cb6df1bf579ee68738a9587db7118f31a4a5fcab03",
+    "size_bytes": 9332,
+    "duration_s": 0.64,
+    "rms": 0.132188
   },
   {
     "category": "words",
@@ -941,7 +1526,12 @@
     "key": "boat",
     "prompt": "con thuyền",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "1ed7fa54c87e2b7156b71a56efd70c25712a8aed0860f0e22383b892af3a8af8",
+    "prev_sha256": "63fa6869292cba061045e2c3d961570458ab0c47d6a7d13aaa022eac71102242",
+    "size_bytes": 10362,
+    "duration_s": 0.72,
+    "rms": 0.125277
   },
   {
     "category": "words",
@@ -949,7 +1539,12 @@
     "key": "train",
     "prompt": "tàu hỏa",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2ff705854636325b112a2b98d8db969a97386175d6596bf19a7e6c93c8a8277b",
+    "prev_sha256": "867f610f73bf5f2de81b1a7b8a2c42a50faf3640a36c79d7b8fbda56720553b1",
+    "size_bytes": 9181,
+    "duration_s": 0.64,
+    "rms": 0.124089
   },
   {
     "category": "words",
@@ -957,7 +1552,12 @@
     "key": "plane",
     "prompt": "máy bay",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "d09d447bd68570ae0c936a02a52fa2b28212d553755194843898b77c82619700",
+    "prev_sha256": "65af08cbf269665d494cbe923000cdb46429fdf3c860803e7e5d3a6f9ddf5626",
+    "size_bytes": 10320,
+    "duration_s": 0.72,
+    "rms": 0.116712
   },
   {
     "category": "words",
@@ -965,7 +1565,12 @@
     "key": "bike",
     "prompt": "xe đạp",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "bc3b736f73c789492ebb76535b470e91d2383efe717769c3160502c715804ebb",
+    "prev_sha256": "34a40faad826c49e48d5e2fbfae9f206cdb87e6f2784133fece32feed8d01901",
+    "size_bytes": 9170,
+    "duration_s": 0.64,
+    "rms": 0.123766
   },
   {
     "category": "words",
@@ -973,7 +1578,12 @@
     "key": "bus",
     "prompt": "xe buýt",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "36f088dadcdac8ffbe13630a803b2a9b5dc55b7969a7bd3f6f0436d2b8fd17c3",
+    "prev_sha256": "0387dd7868103b975d91f018aa76985d5c851268058364c6ad501f178b32de07",
+    "size_bytes": 9185,
+    "duration_s": 0.64,
+    "rms": 0.09361
   },
   {
     "category": "words",
@@ -981,7 +1591,12 @@
     "key": "milk",
     "prompt": "sữa tươi",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "709ba3aec9879e2de0579ef1e7a98fa56e606756786637faed15e380bd01e12b",
+    "prev_sha256": "cf7c72868d63f16b910e13fc19ab4376ad8d1ff01e158be2674dc22729f522ff",
+    "size_bytes": 9880,
+    "duration_s": 0.8,
+    "rms": 0.107607
   },
   {
     "category": "words",
@@ -989,7 +1604,12 @@
     "key": "water",
     "prompt": "nước uống",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "d1103c7679b45a4d982300a778e160834a01d43957c145c6668af9f323b90752",
+    "prev_sha256": "47557a8875899ada933922f57d8370510bad51150bb204ac399122684bd3aeec",
+    "size_bytes": 9563,
+    "duration_s": 0.64,
+    "rms": 0.108987
   },
   {
     "category": "words",
@@ -997,7 +1617,12 @@
     "key": "bread",
     "prompt": "bánh mì",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "56ff6e329eda96f238da43af2850c277a944da24c85e3786790c3a8fd86865b1",
+    "prev_sha256": "2afe4b53f3b450ffcaf68ffb66e886b6a1789561b65982d83dd85ed8c5a5c3a4",
+    "size_bytes": 10133,
+    "duration_s": 0.72,
+    "rms": 0.09352
   },
   {
     "category": "words",
@@ -1005,7 +1630,12 @@
     "key": "animal",
     "prompt": "con vật",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a63b2ad83d9a45371b8ef7a6cf6973b48ac89eb70247356037bb804bdbe3c704",
+    "prev_sha256": "75189c835e76995c2bbee73ca6a3891dc6a6c577e560183b2d673c120f8adac0",
+    "size_bytes": 9698,
+    "duration_s": 0.64,
+    "rms": 0.122245
   },
   {
     "category": "words",
@@ -1013,7 +1643,12 @@
     "key": "apricot",
     "prompt": "trái mơ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "6a49a56682cc4168db9890b0a1e342ae33d8245e895616f4e18f0ed84ced83c5",
+    "prev_sha256": "279c0ec437dd3084deb71a01a3365ccbefdad64200878fde3819258a7e916936",
+    "size_bytes": 10545,
+    "duration_s": 0.72,
+    "rms": 0.132553
   },
   {
     "category": "words",
@@ -1021,7 +1656,12 @@
     "key": "arm",
     "prompt": "cánh tay",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "086d57a07e6aa415939003700a6c4a056c5f3a9221a1d90c1c6e94300363d38d",
+    "prev_sha256": "8764fae79191c0afd264adb590b33e75b985ec9ad3d9589a308a4da1c69ee234",
+    "size_bytes": 9511,
+    "duration_s": 0.64,
+    "rms": 0.142252
   },
   {
     "category": "words",
@@ -1029,7 +1669,12 @@
     "key": "back",
     "prompt": "cái lưng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "1f6d28f87f1222e70e3b3be1529d0ba7789ff942e7714b078f6183e86fb35db4",
+    "prev_sha256": "4c6c16388d142d1093ba76a130a8f6341f82e8e9b9df12223f7bb1244af15ac7",
+    "size_bytes": 9571,
+    "duration_s": 0.64,
+    "rms": 0.110413
   },
   {
     "category": "words",
@@ -1037,7 +1682,12 @@
     "key": "beetle",
     "prompt": "bọ cánh cứng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c41d51a10c964d63f2ecbb360d0c68465b104d369b4b6f8ac272fb0abe0519f2",
+    "prev_sha256": "42171c1c9d12e0895b51cc004a447bbe17958a866d6cf9b783635d0d4f2fae0a",
+    "size_bytes": 12622,
+    "duration_s": 0.96,
+    "rms": 0.112156
   },
   {
     "category": "words",
@@ -1045,7 +1695,12 @@
     "key": "black",
     "prompt": "màu đen",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "5834cbd4d63402cd4c8b2bf3a926f9b0ec2c9676106649ad0fc7dd0b8cc89442",
+    "prev_sha256": "5c6b64422bf6c885d09546bd8ce2a7a13f4ea76d7aa361094029efba61c3076c",
+    "size_bytes": 9587,
+    "duration_s": 0.64,
+    "rms": 0.129297
   },
   {
     "category": "words",
@@ -1053,7 +1708,12 @@
     "key": "blue",
     "prompt": "màu xanh dương",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "ad4ab4d2b4ce32da0517320435d388f61a36fd4d356f2470377954c8f362416b",
+    "prev_sha256": "511ce9ef47a0eac2f8da25d82568f40a7487d2c86b7b9d85cdb3340040cca18b",
+    "size_bytes": 12296,
+    "duration_s": 0.96,
+    "rms": 0.100361
   },
   {
     "category": "words",
@@ -1061,7 +1721,12 @@
     "key": "boy",
     "prompt": "bé trai",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "4af5f97edc2ed9e09ee3cf9bb9e30de74bb68a1517dac0f88839adf73d10253d",
+    "prev_sha256": "6e1386f6aee446d4a4ddd54134a19488d5f28da728619da72f76c63cd23296be",
+    "size_bytes": 10388,
+    "duration_s": 0.72,
+    "rms": 0.133934
   },
   {
     "category": "words",
@@ -1069,7 +1734,12 @@
     "key": "brain",
     "prompt": "bộ não",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a8d2467f00e4aaca68c13e97fbad247c16e1ccd75f688bbb8c6cd40d86a3ec70",
+    "prev_sha256": "4270d2c97c5339b98fefc61cc2c5f4241e765dcbb9d8694668990933866dc220",
+    "size_bytes": 9898,
+    "duration_s": 0.64,
+    "rms": 0.099489
   },
   {
     "category": "words",
@@ -1077,7 +1747,12 @@
     "key": "brother",
     "prompt": "anh trai",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "465de955762be4670f9507d8067e91f57d9fe31e42eb64c4718bdf8ca8044d2c",
+    "prev_sha256": "e77869d17e01f445b49cf20bbde44585b8a4e37d8959a9bd9960fdbe877a52e4",
+    "size_bytes": 9830,
+    "duration_s": 0.8,
+    "rms": 0.134474
   },
   {
     "category": "words",
@@ -1085,7 +1760,12 @@
     "key": "brown",
     "prompt": "màu nâu",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "4271e6c360d6f20c227b2d42824d5a968fbe33251f7a7f7dfca59019b95cd96a",
+    "prev_sha256": "f73d3371cf8e152be3ae631bcd1a4c654d5078e03d92d5b796a41a2406ea4a81",
+    "size_bytes": 10009,
+    "duration_s": 0.72,
+    "rms": 0.130512
   },
   {
     "category": "words",
@@ -1093,7 +1773,12 @@
     "key": "bug",
     "prompt": "con bọ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "46dd08b4520455185a6ed0ad5cc34369b7fec5b36e1f0ba7c59f6e3d9e25b6bc",
+    "prev_sha256": "d738f0a33391a9d2754836b74abea6470dfad2446908bda54a8cac3a0c25eec4",
+    "size_bytes": 9378,
+    "duration_s": 0.64,
+    "rms": 0.134656
   },
   {
     "category": "words",
@@ -1101,7 +1786,12 @@
     "key": "bull",
     "prompt": "bò tót",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "eaa72fa562f3ca4831afb5f8ab02465cc7823da16cfece79cd08645cb2054b4e",
+    "prev_sha256": "ba5765d1be975afd7bda56d6c704be74bd7e147ea277212edb27359bc4179c7b",
+    "size_bytes": 8983,
+    "duration_s": 0.64,
+    "rms": 0.121143
   },
   {
     "category": "words",
@@ -1109,7 +1799,12 @@
     "key": "camel",
     "prompt": "con lạc đà",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "953d3dedd0068e322980e2b4a80002bdd3ccad04346602f97da1f8bec7db5a82",
+    "prev_sha256": "2b862fffca2f5b19cc97d65abd0299ba48ca3faa8592c12a9d4ab57a66c8ed4a",
+    "size_bytes": 11767,
+    "duration_s": 0.88,
+    "rms": 0.132844
   },
   {
     "category": "words",
@@ -1117,7 +1812,12 @@
     "key": "child",
     "prompt": "em bé",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "8dcf47918162846a2c74f351735559d0792f94bd20ec18944006f7aa792e593d",
+    "prev_sha256": "a17862a6709440740d88536008144485749b50c6e3043f6b3e54f274e74ebf62",
+    "size_bytes": 9758,
+    "duration_s": 0.72,
+    "rms": 0.108904
   },
   {
     "category": "words",
@@ -1125,7 +1825,12 @@
     "key": "coconut",
     "prompt": "trái dừa",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "dacea878348737722fc214c9bb245c5bb32e3fe44db9e8c9dd609cc8ab962fcd",
+    "prev_sha256": "acdb2210d17a9bee6f4422969337bde896febf110984a7d965e5a345a4c496ef",
+    "size_bytes": 10785,
+    "duration_s": 0.8,
+    "rms": 0.118205
   },
   {
     "category": "words",
@@ -1133,7 +1838,12 @@
     "key": "color",
     "prompt": "màu sắc",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "99dc531ffa724670b5d394f18f467955536a081b22b8310c114eaf6d2acdf0e6",
+    "prev_sha256": "a2b2ff321aaf77ae5cc4b0437b497c4d0e822a89f4f9f01db022549d0c88a29e",
+    "size_bytes": 10073,
+    "duration_s": 0.72,
+    "rms": 0.116186
   },
   {
     "category": "words",
@@ -1141,7 +1851,12 @@
     "key": "dad",
     "prompt": "ba",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2f1d6171aa44b2441ab4608a01b19757fe1d0d81291b43426e9c94f2501be53a",
+    "prev_sha256": "4123d299fe0af0552d86011ab6983c1b117c263f6d0a7e70bba22779cef39736",
+    "size_bytes": 8900,
+    "duration_s": 0.56,
+    "rms": 0.119899
   },
   {
     "category": "words",
@@ -1149,7 +1864,12 @@
     "key": "dolphin",
     "prompt": "cá heo",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "e7e8ee36d8f91bbf352001dc88e5f846e2be0f3c6c0f30374dcb57846aaa9a62",
+    "prev_sha256": "fe7d292f55eb5c7de67a3bab1a9c5f642f1b96a9f1fcaa8d7f76ed240a600d8d",
+    "size_bytes": 9373,
+    "duration_s": 0.64,
+    "rms": 0.113873
   },
   {
     "category": "words",
@@ -1157,7 +1877,12 @@
     "key": "dragon",
     "prompt": "con rồng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "01365fe6c8c2c356d9fa18456a1838e85d4035dcf1c57de72635d9d7485656a8",
+    "prev_sha256": "bbba3bf1c18590b3a9bdf1ab5afe615a602c69b63c570a84d2e45a5ee5c3a6f2",
+    "size_bytes": 9509,
+    "duration_s": 0.72,
+    "rms": 0.145835
   },
   {
     "category": "words",
@@ -1165,7 +1890,12 @@
     "key": "ear",
     "prompt": "cái tai",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "74fd2a6a726a0388db65f87ae990adfc4840042166b12c18ceae3620f2ea4b3e",
+    "prev_sha256": "fee773245659697cee4fe61eeb3b3c86467b7b855d84c4a868310ae7d99dcd36",
+    "size_bytes": 9481,
+    "duration_s": 0.8,
+    "rms": 0.111968
   },
   {
     "category": "words",
@@ -1173,7 +1903,12 @@
     "key": "eyes",
     "prompt": "đôi mắt",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c18d5d7890d748458548e3fc7197c0ba000d736498995c39d03d81e88aa3b834",
+    "prev_sha256": "e1ec00bdeb2e6a1cf404b09b731e2a358ef8fc6d7fe7c19c750d29d5f3880f4b",
+    "size_bytes": 8984,
+    "duration_s": 0.72,
+    "rms": 0.116785
   },
   {
     "category": "words",
@@ -1181,7 +1916,12 @@
     "key": "face",
     "prompt": "khuôn mặt",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "aa2520217a0fb328e5140d32b58cf01f4cca8f46a68424336e62c457ced4b184",
+    "prev_sha256": "6c375661e6a439156bf53556a08722b996779829d2ee2bc387d38cd11dc19700",
+    "size_bytes": 9539,
+    "duration_s": 0.64,
+    "rms": 0.112303
   },
   {
     "category": "words",
@@ -1189,7 +1929,12 @@
     "key": "family",
     "prompt": "gia đình",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a84bba75ab3ec6aae8ddd73075aaf2ceeb05f944862ae91206c8050542db2ab2",
+    "prev_sha256": "1631579692d974010c4447d18adeee90b43a97ea430d4c4d97d218d28f0f018c",
+    "size_bytes": 9641,
+    "duration_s": 0.64,
+    "rms": 0.090771
   },
   {
     "category": "words",
@@ -1197,7 +1942,12 @@
     "key": "finger",
     "prompt": "ngón tay",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2acf203f57b933b19b4be4ec82ce71456922e8028d07124ce165627dbfa55b97",
+    "prev_sha256": "ef7a9fcfba0648f1d4e9678fad76cdea20786d56aa4b787c2f17b8c2a20493dc",
+    "size_bytes": 9295,
+    "duration_s": 0.72,
+    "rms": 0.129823
   },
   {
     "category": "words",
@@ -1205,7 +1955,12 @@
     "key": "flies",
     "prompt": "đàn ruồi",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "3572deb308420cfaac0c9b5bfea2b911fe7b781c40d1fd9c95425b8bc942c7a4",
+    "prev_sha256": "989fce22fdc82eda8c9e4cca13fdb413dbe755d069f941df7ed4f2f286806020",
+    "size_bytes": 10326,
+    "duration_s": 0.8,
+    "rms": 0.117396
   },
   {
     "category": "words",
@@ -1213,7 +1968,12 @@
     "key": "foot",
     "prompt": "bàn chân",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "94ab61def846a4758bb1567f8213cefc0c02123d7d1ecce577ce0db6daaebde1",
+    "prev_sha256": "03dbb3069e5b6372a91cb12e34114c9124b86d6b69e4df1d3ae4c6d587a33aaa",
+    "size_bytes": 9694,
+    "duration_s": 0.72,
+    "rms": 0.125676
   },
   {
     "category": "words",
@@ -1221,7 +1981,12 @@
     "key": "fox",
     "prompt": "con cáo",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2adb3c66572cb2660e4848cc8bc0663935550243540d5ce0a2d934ddcf116744",
+    "prev_sha256": "8a272a5613142721d06a5629ad3c7f4aadf55d3e7ca8cc4ff8f81c5fa097cc37",
+    "size_bytes": 9917,
+    "duration_s": 0.72,
+    "rms": 0.138953
   },
   {
     "category": "words",
@@ -1229,7 +1994,12 @@
     "key": "friend",
     "prompt": "bạn bè",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "826b751b49f6212433ba301193b825426113204f35fc24f5f724b8d8134f8861",
+    "prev_sha256": "d9a5686f50912fef60a0c1eba9e8a925d3390e5e647fa82f471b17bdab431933",
+    "size_bytes": 10450,
+    "duration_s": 0.72,
+    "rms": 0.120839
   },
   {
     "category": "words",
@@ -1237,7 +2007,12 @@
     "key": "fruit",
     "prompt": "trái cây",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "268ab450ea3328a27f95d2fc24983217875700429560874ece46ab91124495f6",
+    "prev_sha256": "0af1c9e8b530990c47607708415149875b84b35cf75d4e4b03a291b604f57159",
+    "size_bytes": 10237,
+    "duration_s": 0.72,
+    "rms": 0.10169
   },
   {
     "category": "words",
@@ -1245,7 +2020,12 @@
     "key": "giraffe",
     "prompt": "hươu cao cổ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "627b716f582ad243ae9be32d9c48e67000cc4084cbe28eff9026b58da52f2506",
+    "prev_sha256": "f2e2ca988ca8a1b15cf88f2f04c187afe39b6282a9fdf1a91d9691273990c48a",
+    "size_bytes": 11354,
+    "duration_s": 0.88,
+    "rms": 0.138285
   },
   {
     "category": "words",
@@ -1253,7 +2033,12 @@
     "key": "girl",
     "prompt": "bé gái",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "1bbf73b4c6c32e870dbf0f30be2ddfff89552bc931550e5c3a50890ae1a1ee83",
+    "prev_sha256": "ef01721bd57f43c449e9a20f734ce8198d1be78b917d3f8c2577485156de66d5",
+    "size_bytes": 9277,
+    "duration_s": 0.72,
+    "rms": 0.102928
   },
   {
     "category": "words",
@@ -1261,7 +2046,12 @@
     "key": "gorilla",
     "prompt": "khỉ đột",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "673a190546bf5703fbfa92c1c289ea05bbf0925f41386fd6233e54011a8f0555",
+    "prev_sha256": "732f6a132283724db8fc7e402d9dd9afe758f7c8ab406c4fe23def0ef88d72d5",
+    "size_bytes": 8700,
+    "duration_s": 0.72,
+    "rms": 0.12199
   },
   {
     "category": "words",
@@ -1269,7 +2059,12 @@
     "key": "grandmother",
     "prompt": "bà ngoại",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "e2cd7057087905d9810d66125a2b3ae2a9b9ce78ac5a7158541fedf9546204cf",
+    "prev_sha256": "fa3288156dbf117f8c2be589f2e804b3510dd804b3e7e5ba26d650f62549b6f8",
+    "size_bytes": 9262,
+    "duration_s": 0.64,
+    "rms": 0.11323
   },
   {
     "category": "words",
@@ -1277,7 +2072,12 @@
     "key": "gray",
     "prompt": "màu xám",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "235c0e531f20760511f6dc08d42b2eee4f98fef869ba0fb858dd167dae461618",
+    "prev_sha256": "2e286d3c88bc698741214283ed8afbdd5feb83bee97e4eaf412380a22430dde9",
+    "size_bytes": 10304,
+    "duration_s": 0.72,
+    "rms": 0.115797
   },
   {
     "category": "words",
@@ -1285,7 +2085,12 @@
     "key": "green",
     "prompt": "màu xanh lá",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "da845dfb1c9d1dd01cfb809a1122fe4e21a7f690d9154d0fb2a03fed922f89c4",
+    "prev_sha256": "191bab01fc2292b2c3b7cd06edfac68b53ca8118569a37f49db7f82895335436",
+    "size_bytes": 11350,
+    "duration_s": 0.8,
+    "rms": 0.14022
   },
   {
     "category": "words",
@@ -1293,7 +2098,12 @@
     "key": "hair",
     "prompt": "mái tóc",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "87fbdaaa05b07677242651016b60bd4ed22852f4a7e18217575176a73d40a8c7",
+    "prev_sha256": "53931ff2fefd9d25b246faa9bf60b2b0d55dc19c9552317eb7e3ac7c07275c79",
+    "size_bytes": 9662,
+    "duration_s": 0.64,
+    "rms": 0.11335
   },
   {
     "category": "words",
@@ -1301,7 +2111,12 @@
     "key": "hand",
     "prompt": "bàn tay",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "5c6a30e86a7df7bc54ca52a2b82a5b07bcd3f12d0738f24113baaa31aea95a7c",
+    "prev_sha256": "b415e44010e500e7e8582dcfeb2578fd892706051976cc14832329bdec405ce0",
+    "size_bytes": 10663,
+    "duration_s": 0.8,
+    "rms": 0.107302
   },
   {
     "category": "words",
@@ -1309,7 +2124,12 @@
     "key": "head",
     "prompt": "cái đầu",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "86f2f1fdef0c4eebe2f69b62a0fff5af353db37876ba1d6cb2347d149c34c86d",
+    "prev_sha256": "0656dd16d9f187fe59a8526233b11442a3bf9bc18ae46ed78c2e50e6b4eaa041",
+    "size_bytes": 10208,
+    "duration_s": 0.72,
+    "rms": 0.108164
   },
   {
     "category": "words",
@@ -1317,7 +2137,12 @@
     "key": "hedgehog",
     "prompt": "con nhím",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "05ed59984e6094120c5f6a1c1a88d3a811049f3860eb5a6569ae975331fc15d6",
+    "prev_sha256": "ac01d7bc6f12ecd9776400256b65f0f7071ad063c0134858a2fc4fe40e0de274",
+    "size_bytes": 8745,
+    "duration_s": 0.64,
+    "rms": 0.128745
   },
   {
     "category": "words",
@@ -1325,7 +2150,12 @@
     "key": "hippopotamus",
     "prompt": "hà mã",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "1e9ab7d354279f6f426d1ddecb5fc7aea3771540716dfa952728e49a517b469a",
+    "prev_sha256": "82ea2e69bc76ab7c6fcfbd5b55ef270035b56629ad39c1004d1b595b77f59c06",
+    "size_bytes": 8915,
+    "duration_s": 0.64,
+    "rms": 0.116377
   },
   {
     "category": "words",
@@ -1333,7 +2163,12 @@
     "key": "kangaroo",
     "prompt": "chuột túi",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "af19ec32818d01d5fc5a3cfe5a9364afbad8b65db3de2bb38fbc33cdb4a56606",
+    "prev_sha256": "39b2a64fcc8f9c7d586d1363633895fb40aec3d1ad8dc49c37d536d20fba296a",
+    "size_bytes": 10080,
+    "duration_s": 0.72,
+    "rms": 0.123057
   },
   {
     "category": "words",
@@ -1341,7 +2176,12 @@
     "key": "kiwi",
     "prompt": "trái ki-uy",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "570e915866650ca044aeb9325731774d6b04e3d2d0748871fb6044ba52730004",
+    "prev_sha256": "2937da50d89681dbf408c855580fe666009e7d50c9845f91627e47241f81c5c6",
+    "size_bytes": 11755,
+    "duration_s": 0.88,
+    "rms": 0.086536
   },
   {
     "category": "words",
@@ -1349,7 +2189,12 @@
     "key": "knee",
     "prompt": "đầu gối",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2431218ff7ced72f0bda3dbabacab95318f9f2c7b53f57011c91fbcdffc4174d",
+    "prev_sha256": "03aa138aea71700211985895fee0c1f3b5003c68a8d8998d5bc08f8534f743bf",
+    "size_bytes": 9647,
+    "duration_s": 0.72,
+    "rms": 0.121609
   },
   {
     "category": "words",
@@ -1357,7 +2202,12 @@
     "key": "leg",
     "prompt": "cái chân",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "516aeb20936a2a2d49a552f2fc272c83f9ac19ffc6bb3f3a7e017f904677cd62",
+    "prev_sha256": "f39235c3c91171a3d2308f8aa831c27f498c4868f4910d8bd318ee23a0228c13",
+    "size_bytes": 9304,
+    "duration_s": 0.64,
+    "rms": 0.098159
   },
   {
     "category": "words",
@@ -1365,7 +2215,12 @@
     "key": "lemon",
     "prompt": "trái chanh vàng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "d6ce8292cb75958437dc5a8ba8c839fbaa37e7bb3b5bf0f49276fe395c7d370c",
+    "prev_sha256": "fa07a9be6aa8806f37741404a89edc4509b81d9769de122ed6f94752f83a3cb1",
+    "size_bytes": 12607,
+    "duration_s": 0.96,
+    "rms": 0.117319
   },
   {
     "category": "words",
@@ -1373,7 +2228,12 @@
     "key": "lizard",
     "prompt": "con thằn lằn",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "44ab0e563bdbbe47aecd8fdc3bb91104df0eff2a49f4335f824cd68e471ffb36",
+    "prev_sha256": "82d78ea9106c7c2e5f8b869eb2c9285b166baaf50bdda469c03ada54ead3dc81",
+    "size_bytes": 11169,
+    "duration_s": 0.8,
+    "rms": 0.129356
   },
   {
     "category": "words",
@@ -1381,7 +2241,12 @@
     "key": "man",
     "prompt": "người đàn ông",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "00ab7bd471ebb3e3714798cc8bf389b17bc4f66d69b107a6126c48b04ea9d454",
+    "prev_sha256": "e346c5654d9cbead04faba2d5583a3c16b82c9cb79ef640c5c41e1883dfe657b",
+    "size_bytes": 11523,
+    "duration_s": 0.88,
+    "rms": 0.107103
   },
   {
     "category": "words",
@@ -1389,7 +2254,12 @@
     "key": "mauve",
     "prompt": "màu tím nhạt",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f36d3e6d7534809f35a8fc065cea10283f01b721d0ff1bb464cbe3f45e8fd7d2",
+    "prev_sha256": "40c8081d614fba2d388c718243cc12451830e11609ee3759f99e8ee6cf5056a5",
+    "size_bytes": 11137,
+    "duration_s": 0.8,
+    "rms": 0.109904
   },
   {
     "category": "words",
@@ -1397,7 +2267,12 @@
     "key": "melon",
     "prompt": "dưa lưới",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "732967d1498bb4fff212c0c4184593ea65faa8774ce2ccd275d76e76d307d607",
+    "prev_sha256": "c115a33a45eea5c0af954bc12ccde93c72583b486bb578913632a628f6c8bbf7",
+    "size_bytes": 10727,
+    "duration_s": 0.8,
+    "rms": 0.131266
   },
   {
     "category": "words",
@@ -1405,7 +2280,12 @@
     "key": "mosquito",
     "prompt": "con muỗi",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "83a62f8faf555bda88d9906b9b930e1065eea33667253df4219fc1c06df60f85",
+    "prev_sha256": "480beb53392d92474c2cbc2b94b9dad91890a4934b3a489bcdcf3868be1402a9",
+    "size_bytes": 9403,
+    "duration_s": 0.8,
+    "rms": 0.109311
   },
   {
     "category": "words",
@@ -1413,7 +2293,12 @@
     "key": "mother",
     "prompt": "mẹ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "677abcb1fcd39f5e605666fee194cee6fb0372a7c73c7713c9d2e53f34481d74",
+    "prev_sha256": "500007b4c0a4193b39b38446fbe6f106b8cc50341d7be2b9f5dd4e6d89b0c1d7",
+    "size_bytes": 7965,
+    "duration_s": 0.56,
+    "rms": 0.069242
   },
   {
     "category": "words",
@@ -1421,7 +2306,12 @@
     "key": "mouse",
     "prompt": "con chuột",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7158b4c8432a6e16c062f29c75b64f6e847a465ec892ee128143d814f69e76a0",
+    "prev_sha256": "62812feff49353a4605b536ecbf06523a1d44e41dc2101ce53b01c2ce0dbd6b2",
+    "size_bytes": 9681,
+    "duration_s": 0.8,
+    "rms": 0.124969
   },
   {
     "category": "words",
@@ -1429,7 +2319,12 @@
     "key": "mouth",
     "prompt": "cái miệng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "fd1cbab4d73b7636e52955ab739bb159d9c19f0cfaacc95613b19be3030d727e",
+    "prev_sha256": "dc51b73cf95f93cceadbd46ee84d9b571816a320d42c583b3f9b28ac4c9c25a9",
+    "size_bytes": 8424,
+    "duration_s": 0.72,
+    "rms": 0.092957
   },
   {
     "category": "words",
@@ -1437,7 +2332,12 @@
     "key": "neck",
     "prompt": "cái cổ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f1f8f544025fb5cdf020b09a5d3af795ba68a9eb3580e119355811b3890e6b06",
+    "prev_sha256": "73247d6887c2b069829845fde1a7c5c2079e9e66ef3f8f1f8c69f9ee8cb8cec4",
+    "size_bytes": 9636,
+    "duration_s": 0.64,
+    "rms": 0.134781
   },
   {
     "category": "words",
@@ -1445,7 +2345,12 @@
     "key": "nose",
     "prompt": "chiếc mũi",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "aac9fff62a2c523ce852045de3ad079c1e95ef3a3c130c0e6f6d2a6ba411295c",
+    "prev_sha256": "8a7afd1a4dbf9fc018d4c84aa4a0337205ab0f84abaf0b85791904058ba45022",
+    "size_bytes": 9532,
+    "duration_s": 0.72,
+    "rms": 0.095919
   },
   {
     "category": "words",
@@ -1453,7 +2358,12 @@
     "key": "orange-color",
     "prompt": "màu cam",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "799996f3830c5c0d5cca79572946cc5dd7d502fa5148b63b6b03f20acfda4cb2",
+    "prev_sha256": "4668f45d9171f2d6e47169da2efa79100d2f5c72a577207e8ca05f87d849a38e",
+    "size_bytes": 9277,
+    "duration_s": 0.64,
+    "rms": 0.14187
   },
   {
     "category": "words",
@@ -1461,7 +2371,12 @@
     "key": "orange",
     "prompt": "trái cam",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "d525ef0a6cb1b8e6eeceba0296c286f541f3a07ceb098abce71ca9144cee1e8d",
+    "prev_sha256": "5c53ad0a3df14e66fc79ae9353200997f03567831137a6d6dfa1ec761e59ae22",
+    "size_bytes": 10993,
+    "duration_s": 0.8,
+    "rms": 0.115117
   },
   {
     "category": "words",
@@ -1469,7 +2384,12 @@
     "key": "owl",
     "prompt": "con cú",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "5e64fb15ff3174a3c51e54099d6d82d6446ca7033fbd2b8c0c8c6c89099c0823",
+    "prev_sha256": "03866f93203a85e3c6ad1ee5938d5c9ec8b0941d01137b3ae038815d9a2a6093",
+    "size_bytes": 9742,
+    "duration_s": 0.64,
+    "rms": 0.128817
   },
   {
     "category": "words",
@@ -1477,7 +2397,12 @@
     "key": "panda",
     "prompt": "gấu trúc",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9eeaa378bebc61a4dc4110dbd67a7fa89be2f5fc280e67a2ed8d2491a52002db",
+    "prev_sha256": "c47548bbe70930f8d1b9034eaf825e1c908b4b2d489a00ae6ff36f876eae358f",
+    "size_bytes": 9146,
+    "duration_s": 0.64,
+    "rms": 0.086611
   },
   {
     "category": "words",
@@ -1485,7 +2410,12 @@
     "key": "peach",
     "prompt": "trái đào",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "3f3e75cbe294992781b8783726848cb6be76698216b864f6df63af61ec61dfa4",
+    "prev_sha256": "788ec4b67c8e1b67a06f052b10701edf2ca8879bd666c09ba6f8b94c8cd7e4b8",
+    "size_bytes": 9824,
+    "duration_s": 0.72,
+    "rms": 0.112086
   },
   {
     "category": "words",
@@ -1493,7 +2423,12 @@
     "key": "pear",
     "prompt": "trái lê",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2161dff7af850b558736a52ac927da6bbfb2c6dcb3fcc44d5b4f084bbe29df5b",
+    "prev_sha256": "43de8b089825001b374a5b748a02008a387aebae3a5317d8c402e059e3da140e",
+    "size_bytes": 10448,
+    "duration_s": 0.72,
+    "rms": 0.118552
   },
   {
     "category": "words",
@@ -1501,7 +2436,12 @@
     "key": "pink",
     "prompt": "màu hồng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7c2ade83c4dc8c3a308c257f457226876f8eeb6cb9e80b46f12c96d84aaa6275",
+    "prev_sha256": "283ad64c55bd21deeceb32abb0e3c82edd8cb246fb01a86f2b004e7b83a6ffe2",
+    "size_bytes": 9081,
+    "duration_s": 0.64,
+    "rms": 0.13248
   },
   {
     "category": "words",
@@ -1509,7 +2449,12 @@
     "key": "plum",
     "prompt": "trái mận",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "185643f7adaa632daf4392b44d62adc165b3f55bb3f2ccda5ecf7ea1fa6f0b52",
+    "prev_sha256": "0904f34545379292c9d505f89ec5066d85e9fa91c45343d1501cc13c5b5a5fde",
+    "size_bytes": 8848,
+    "duration_s": 0.64,
+    "rms": 0.101873
   },
   {
     "category": "words",
@@ -1517,7 +2462,12 @@
     "key": "raspberry",
     "prompt": "trái mâm xôi",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "50436b86216d8fc88390a829ae111f773c2db79b818903054e9cd7238dd1a8fa",
+    "prev_sha256": "2cdbcf2d7cfd7a8a1c5eb1f1e8514e50c02682e6f94b823df33cf887bb0c8a40",
+    "size_bytes": 12540,
+    "duration_s": 0.96,
+    "rms": 0.105395
   },
   {
     "category": "words",
@@ -1525,7 +2475,12 @@
     "key": "red",
     "prompt": "màu đỏ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "16f8e66d1a97e40d2c368768d63f26454b0e948b665a8e55b7a4979bc4935428",
+    "prev_sha256": "60902542516fca4c77e52cca5146c102830a82f1319b7445044ca87e8ca146a1",
+    "size_bytes": 9916,
+    "duration_s": 0.8,
+    "rms": 0.129989
   },
   {
     "category": "words",
@@ -1533,7 +2488,12 @@
     "key": "reptile",
     "prompt": "loài bò sát",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a8ab0826b04903b21bee030174783e1ced13e38b3832b35cc7acfb4278659474",
+    "prev_sha256": "9e1945f87f6a0968af0420c1cc2deea2c73b951e5fb11e6445fd009d01ea8a7b",
+    "size_bytes": 11689,
+    "duration_s": 0.88,
+    "rms": 0.124743
   },
   {
     "category": "words",
@@ -1541,7 +2501,12 @@
     "key": "rhinoceros",
     "prompt": "tê giác",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f18f97577392a39b585c29356ded50f908b33b5a177442c99c9625e31237d0a6",
+    "prev_sha256": "b51d67a083281e48a25fc3d9b88e0fe1a90dc1ae48fdb9c511a6e6be7783710c",
+    "size_bytes": 8970,
+    "duration_s": 0.64,
+    "rms": 0.140555
   },
   {
     "category": "words",
@@ -1549,7 +2514,12 @@
     "key": "shark",
     "prompt": "cá mập",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7659bd6083d4799b4a293aec31368b6ace0a63a1f1c1a06fe97536d914d5ed23",
+    "prev_sha256": "ef90f2b8b0f25abd4de2915070794a2696ae3f41e70a87c219b2ed7c54f14e4c",
+    "size_bytes": 8410,
+    "duration_s": 0.56,
+    "rms": 0.087054
   },
   {
     "category": "words",
@@ -1557,7 +2527,12 @@
     "key": "sheep",
     "prompt": "con cừu",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "5ff2e8188101253beb042abf0f0a029af73edb278261baa7f0cdeb5d123f32a4",
+    "prev_sha256": "11a093d6b78b529855dbc7b87c7898046bca697c005d75a5a82e59628f233af9",
+    "size_bytes": 10277,
+    "duration_s": 0.8,
+    "rms": 0.107022
   },
   {
     "category": "words",
@@ -1565,7 +2540,12 @@
     "key": "sister",
     "prompt": "chị gái",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "278af7e39a1f5e4f70c88515ddb274918104c595559ff4da8a4a82d634d81077",
+    "prev_sha256": "18bf18039cbc0a5aa8d5b563097caf867dcff0f4934d213d3947fb06cc8ae40f",
+    "size_bytes": 9714,
+    "duration_s": 0.72,
+    "rms": 0.123741
   },
   {
     "category": "words",
@@ -1573,7 +2553,12 @@
     "key": "skin",
     "prompt": "làn da",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "74ce7df46310ff6edc57775958d210ad534f7f8909ad8a330260c97de47c946a",
+    "prev_sha256": "9e9d5dd5d470cfe28f2d67c8307ecacc1c3f0bcf4c3fab9e46ef27332e1cef2d",
+    "size_bytes": 9775,
+    "duration_s": 0.64,
+    "rms": 0.145456
   },
   {
     "category": "words",
@@ -1581,7 +2566,12 @@
     "key": "snail",
     "prompt": "con ốc sên",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "50e36eca7ac346bf4ab0c36c6ce417965a61d5809be8c1b057e91e86bd3d6f97",
+    "prev_sha256": "6897a4d52af5c1e2d97d31cb2bd0879d8442a8fa9effeb385913e550cc8615f3",
+    "size_bytes": 11913,
+    "duration_s": 0.88,
+    "rms": 0.106602
   },
   {
     "category": "words",
@@ -1589,7 +2579,12 @@
     "key": "snake",
     "prompt": "con rắn",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9a3f519f17dba54a8db137b57741fc89f08faf80c4bb9940210bef8916a6834a",
+    "prev_sha256": "6f3be423527d694dc9c38bb599a1ad42cbffbcfad506e297c7f6bb75fa3cf8a6",
+    "size_bytes": 9495,
+    "duration_s": 0.72,
+    "rms": 0.109038
   },
   {
     "category": "words",
@@ -1597,7 +2592,12 @@
     "key": "son",
     "prompt": "con trai",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b2b42e418141fbadad5954f900db341e5267dc838af3cdfba49510574ce36ed7",
+    "prev_sha256": "243d808fc07cf46b1e0845f71fe377e9a5b5c34755a591cfaf64dd78062706d7",
+    "size_bytes": 9724,
+    "duration_s": 0.8,
+    "rms": 0.105906
   },
   {
     "category": "words",
@@ -1605,7 +2605,12 @@
     "key": "spider",
     "prompt": "con nhện",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2c8bbccd1f650659f61bd14b8340e291bf05eeda1671c37b7add1a5a1069ab1f",
+    "prev_sha256": "074183c04d8c32cfc8908d4f57c82633d4275df469bf29cc3d59d6e07d3024d2",
+    "size_bytes": 9472,
+    "duration_s": 0.64,
+    "rms": 0.098214
   },
   {
     "category": "words",
@@ -1613,7 +2618,12 @@
     "key": "strawberry",
     "prompt": "trái dâu tây",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "c83fe9a669bb5b44e266c7ca8d2991724be2af8831069bdc72418f592a96ff2e",
+    "prev_sha256": "b700f556f1f0a81cd50eaa214f8aca52b639a20f27fcfbd615b8660afbeb1ff7",
+    "size_bytes": 11964,
+    "duration_s": 1.04,
+    "rms": 0.10199
   },
   {
     "category": "words",
@@ -1621,7 +2631,12 @@
     "key": "teeth",
     "prompt": "hàm răng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "559f636d1d4d291811899bd9ce3e06674adbf8ab3055a131fe9b3c15ed9fded0",
+    "prev_sha256": "59db70e7f3d9d94f66851bbaea77ec1da990a58411257830163312e7e95a9bc4",
+    "size_bytes": 9165,
+    "duration_s": 0.64,
+    "rms": 0.105847
   },
   {
     "category": "words",
@@ -1629,7 +2644,12 @@
     "key": "thumb",
     "prompt": "ngón tay cái",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a4aaa84c5926bc61d4dba9ae45d52a4c92ba20ae1474ff3c6c740c4530e3af85",
+    "prev_sha256": "7851eff538aa91169c5bd5bd200a66469b244c67d2112a8bc6782c0abad0e148",
+    "size_bytes": 11493,
+    "duration_s": 0.88,
+    "rms": 0.113504
   },
   {
     "category": "words",
@@ -1637,7 +2657,12 @@
     "key": "tongue",
     "prompt": "cái lưỡi",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "56441a2aeedfe42ffc42d49b3828b53850b05fe9feeb7ff6e1d058ab9c8f48cb",
+    "prev_sha256": "64ed9092c12812611a997074541b05c30e695038d14c70d5d9d2573e5452a929",
+    "size_bytes": 9168,
+    "duration_s": 0.64,
+    "rms": 0.116654
   },
   {
     "category": "words",
@@ -1645,7 +2670,12 @@
     "key": "turkey",
     "prompt": "gà tây",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a600231d41f7fada7ccd678386831866edcdd7996b3936608d2836aad6d5af6a",
+    "prev_sha256": "d5a9a754e9c629ad8770ac198e081faa5eb79178a2aa1367859847e9ee80aff2",
+    "size_bytes": 10001,
+    "duration_s": 0.72,
+    "rms": 0.116772
   },
   {
     "category": "words",
@@ -1653,7 +2683,12 @@
     "key": "whale",
     "prompt": "cá voi",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9ee27086fbd66930259000a4a053b18961b7d0cf2499c21b994bef1296342777",
+    "prev_sha256": "d3a9c5c7785486caa73938a00e7c9b0fdf7e5c8a1d28d288eeb64e098e15388d",
+    "size_bytes": 10707,
+    "duration_s": 0.72,
+    "rms": 0.130028
   },
   {
     "category": "words",
@@ -1661,7 +2696,12 @@
     "key": "white",
     "prompt": "màu trắng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "fb98f9f1c45ae572d1249e060d5ef0ebe9a3773c8368fe69d30fc57521c58309",
+    "prev_sha256": "0eec5973405b6cd67991cfeca6e6f9aee6274bda5b14da04e24e868d38aadeb7",
+    "size_bytes": 10348,
+    "duration_s": 0.72,
+    "rms": 0.117821
   },
   {
     "category": "words",
@@ -1669,7 +2709,12 @@
     "key": "wolf",
     "prompt": "chó sói",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "e31a697700bc358a3fc3c3ee838b89b73b6b033a4d83f5e06c10bb25f2f4b799",
+    "prev_sha256": "9f64d1989a5a908ab49138bb9d4f9123efb17d7fdad2355fbf76f94976c9ad77",
+    "size_bytes": 10502,
+    "duration_s": 0.8,
+    "rms": 0.102709
   },
   {
     "category": "words",
@@ -1677,7 +2722,12 @@
     "key": "woman",
     "prompt": "người phụ nữ",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b5a8874c6e5b7587ba6c61789c2c848609335bc415986c7465c702e3c55b7876",
+    "prev_sha256": "5f930f69c6c52aaf6cd7d8f834ff2314648ce7f62f6f38a36d5c348f0c816fb9",
+    "size_bytes": 11143,
+    "duration_s": 0.8,
+    "rms": 0.089991
   },
   {
     "category": "words",
@@ -1685,7 +2735,12 @@
     "key": "yellow",
     "prompt": "màu vàng",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2f7ee38642af52d85a50b0812341c3ec6b4e48bc9e4fe0293e342ab9ba205963",
+    "prev_sha256": "7e76cc54b80bd7e97cf2cfcafa679c2ff12c4b2d11c96bb5b8718b74c303f4a3",
+    "size_bytes": 9252,
+    "duration_s": 0.64,
+    "rms": 0.142106
   },
   {
     "category": "intro",
@@ -1693,7 +2748,12 @@
     "key": "colors",
     "prompt": "Bé hãy lắng nghe tên màu sắc rồi chạm vào chú vịt có màu đúng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "016dd65644534219c8eb5a275e00fe7b8529aee163f0f51ddb01e031921790ee",
+    "prev_sha256": "5ef70a5671d0f2b305bce116dfdb726df4a3fe266629a2794011b15823d9e648",
+    "size_bytes": 30868,
+    "duration_s": 2.96,
+    "rms": 0.105385
   },
   {
     "category": "intro",
@@ -1701,7 +2761,12 @@
     "key": "advanced_colors",
     "prompt": "Bé hãy lắng nghe rồi chạm vào chú bướm có màu sắc đúng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "00ffa15f73a928d567dbdb2749ae66700a79f13b493d3a4c595c77c287c8ae03",
+    "prev_sha256": "4677e45cf7f44182bf684c3a7bb7fd3cc83e6e595a33742b8afcce72d8b28f40",
+    "size_bytes": 27207,
+    "duration_s": 2.56,
+    "rms": 0.098189
   },
   {
     "category": "intro",
@@ -1709,7 +2774,12 @@
     "key": "color_mix",
     "prompt": "Bé hãy pha các màu sơn với nhau để tạo ra màu sắc giống hình mẫu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "bc7cc37aca360ac7d13575592b0a1ddd1fcda50531eb4bda510cf101e60697f7",
+    "prev_sha256": "41ab7ff99594dbb12ff853abe77844dd9b8d7c91dff407ae64a261145633e87d",
+    "size_bytes": 34950,
+    "duration_s": 3.36,
+    "rms": 0.108965
   },
   {
     "category": "intro",
@@ -1717,7 +2787,12 @@
     "key": "color_mix_light",
     "prompt": "Bé hãy điều chỉnh ánh sáng màu để tạo ra màu sắc giống hình mẫu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "fea03a0ed5a1401045ab0ab9536ce6735ff9a528b3407be06f5d44a0259a3d71",
+    "prev_sha256": "c3fecb000aa04ea4b4ceb7d774a2bd6cda4742fd99a5872216f72c5d8d6319b2",
+    "size_bytes": 32033,
+    "duration_s": 3.12,
+    "rms": 0.109297
   },
   {
     "category": "intro",
@@ -1725,7 +2800,12 @@
     "key": "babyshapes",
     "prompt": "Bé hãy kéo từng mảnh ghép đặt vào đúng bóng của nó nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "95ab8ed4d41d3b13e5b5da6b3b02ac20fdd684d03b08236f087ca7fd2a9c899a",
+    "prev_sha256": "87f848efc77a7c5f09640d097c8ee971d906a14ba101e389d5a7ca2d30b79891",
+    "size_bytes": 27646,
+    "duration_s": 2.56,
+    "rms": 0.106978
   },
   {
     "category": "intro",
@@ -1733,7 +2813,12 @@
     "key": "babymatch",
     "prompt": "Bé hãy kéo các hình ảnh đặt vào đúng vị trí tương ứng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "49f9194ae358368a92e1bac16b80a04f6f7cfd715e1a3d4f525331edb7a1e70e",
+    "prev_sha256": "3685abd6dfc0f372f49e83304224a1e2db3d1bf8747bec0680362ff4092ec5fd",
+    "size_bytes": 28255,
+    "duration_s": 2.64,
+    "rms": 0.10528
   },
   {
     "category": "intro",
@@ -1741,7 +2826,12 @@
     "key": "baby_tangram",
     "prompt": "Bé hãy xoay và ghép các mảnh hình để tạo thành bức tranh hoàn chỉnh nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "8d36fd47890fd6520f4ac6aa6b6602a41dd5da1a71011c07ddffdbf94abe38bf",
+    "prev_sha256": "2969d9c7da97dabbc9f57c1b543e93f0fff3ba22aef0c35a617a098c7d64a127",
+    "size_bytes": 33239,
+    "duration_s": 3.12,
+    "rms": 0.105563
   },
   {
     "category": "intro",
@@ -1749,7 +2839,12 @@
     "key": "tangram",
     "prompt": "Bé hãy sắp xếp bảy mảnh ghép hình học để tạo thành hình mẫu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "0ae213cec780b775e5043486ceb113942d49e3a07ff347f809341ec4a4f948ed",
+    "prev_sha256": "c11c66ac9d3ad7d0c1d417cf9b2ddf7ea7c196ad4410402afacd45271727b1d1",
+    "size_bytes": 30983,
+    "duration_s": 2.96,
+    "rms": 0.106089
   },
   {
     "category": "intro",
@@ -1757,7 +2852,12 @@
     "key": "baby_mouse",
     "prompt": "Bé hãy chạm vào màn hình hoặc di chuyển để khám phá các điều thú vị nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7ac9a272f558e7e35fb9cd7cc03da6e542d71d6e82d5320f3c0f92dac6d90c13",
+    "prev_sha256": "e762cd0a5fe06b480702d8075b4401f579026969da4ce4cf3440e72d408f8781",
+    "size_bytes": 32752,
+    "duration_s": 3.2,
+    "rms": 0.092438
   },
   {
     "category": "intro",
@@ -1765,7 +2865,12 @@
     "key": "baby_keyboard",
     "prompt": "Bé hãy bấm một phím bất kỳ để nghe đọc chữ cái và xem hình vui nhộn nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "cb401ef93894cf2d5612200212dfec48cdc97222ed8eaa56ad53abaf99977cab",
+    "prev_sha256": "17377282769bed54b52dfc918fd613160559375707714aa6cf286e8c3354105b",
+    "size_bytes": 33222,
+    "duration_s": 3.28,
+    "rms": 0.104373
   },
   {
     "category": "intro",
@@ -1773,7 +2878,12 @@
     "key": "erase",
     "prompt": "Bé hãy vuốt nhẹ lên màn hình để lau sạch các đám mây và xem bức tranh bên dưới nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "63e26f72ea56f44b46bf997d827898a30625f4cf3d2122e636e75e891a92bcb1",
+    "prev_sha256": "3842f2d5f8f7a570211247c490141df2b830af684aaf48bf4789aa6fa08aa3ab",
+    "size_bytes": 39788,
+    "duration_s": 3.92,
+    "rms": 0.104484
   },
   {
     "category": "intro",
@@ -1781,7 +2891,12 @@
     "key": "erase_clic",
     "prompt": "Bé hãy chạm vào từng ô để mở bức tranh bí mật bên dưới nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "69896e72871880a4c13e818a3c4ce3975ad6aaaf6275db4e24a1ef7aa2c20d11",
+    "prev_sha256": "ffcc2167914069a0c894df7b2aff084b6fa157ec6477c6bdcbad3e7b3791d03e",
+    "size_bytes": 28923,
+    "duration_s": 2.8,
+    "rms": 0.107181
   },
   {
     "category": "intro",
@@ -1789,7 +2904,12 @@
     "key": "erase_2clic",
     "prompt": "Bé hãy chạm hai lần liên tiếp vào từng ô để khám phá bức tranh bên dưới nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "6ce87d23fcf797d4b5ad6eb45bab493b958fe7c092b54c287fd725a523b0f597",
+    "prev_sha256": "70daee6db78e605cfbed9c2066d7d934ac235afa65dcc5a5cd06626af8f501f0",
+    "size_bytes": 34711,
+    "duration_s": 3.36,
+    "rms": 0.112492
   },
   {
     "category": "intro",
@@ -1797,7 +2917,12 @@
     "key": "clickgame",
     "prompt": "Bé hãy chạm nhanh vào những chú cá đang bơi trước khi chúng bơi đi mất nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "2264a77d6e415741e33100724ecbf5c9416709eec0c269ca1b2020ac2c8aaedf",
+    "prev_sha256": "747fefa097e29789eb574666de5aba15505535a4878ce1f862812993bd5f6664",
+    "size_bytes": 32014,
+    "duration_s": 3.04,
+    "rms": 0.112475
   },
   {
     "category": "intro",
@@ -1805,7 +2930,12 @@
     "key": "click_on_letter",
     "prompt": "Bé hãy lắng nghe tên chữ cái rồi chạm vào toa tàu có chữ cái thường đúng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "1b72d537a4bb518264f79a04e49d2eeb9ede6760aeb5bf5b7b4bef71b0e8d3ab",
+    "prev_sha256": "e4ba76145c42cad7fd62f358e78e9d28894ff3fac222cd63c877e8a249be0d5e",
+    "size_bytes": 36447,
+    "duration_s": 3.44,
+    "rms": 0.110222
   },
   {
     "category": "intro",
@@ -1813,7 +2943,12 @@
     "key": "click_on_letter_up",
     "prompt": "Bé hãy lắng nghe tên chữ cái rồi chạm vào toa tàu có chữ cái in hoa đúng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "4bf265833695ea3baed986a4be94faa57764769a2056d8045b243940f0ddd7f6",
+    "prev_sha256": "8da3a5850b70075813d6b582e894cef4d5887489644e51806ac7ec7f458acc90",
+    "size_bytes": 36317,
+    "duration_s": 3.44,
+    "rms": 0.116206
   },
   {
     "category": "intro",
@@ -1821,7 +2956,12 @@
     "key": "gletters",
     "prompt": "Bé hãy gõ các chữ cái đang rơi xuống trước khi chúng chạm đất nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "595781ca6a8beac148f0683a7e991994a800eec316964ab387deed4d287d6fe6",
+    "prev_sha256": "e6895eb0c76717ef74a1b607dc53c2a7c9b2cfe0387a736294c3c921b3665752",
+    "size_bytes": 33363,
+    "duration_s": 3.2,
+    "rms": 0.109875
   },
   {
     "category": "intro",
@@ -1829,7 +2969,12 @@
     "key": "wordsgame",
     "prompt": "Bé hãy gõ đầy đủ các từ đang rơi xuống trước khi chúng chạm đất nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "5d563300b5b399b19aa1294fa8278c14241bb6f98c03ff11a8ab404f5966fe3c",
+    "prev_sha256": "a5056ec7bb8c92152fd0fbf96b044b3e2dbe7623dbd4e7dd3dcfb6219ec38f85",
+    "size_bytes": 32117,
+    "duration_s": 3.12,
+    "rms": 0.10584
   },
   {
     "category": "intro",
@@ -1837,7 +2982,12 @@
     "key": "alphabet-sequence",
     "prompt": "Bé hãy chạm vào các chữ cái theo đúng thứ tự bảng chữ cái nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "4cbf8cc5f6be4cfe90db70715df96f8ff6df26aea67357968b05786bac25c31f",
+    "prev_sha256": "00c3334d00d1281f7b1c6ca5449d5ac20a15cdaf8c31f116158cded3b58ce66a",
+    "size_bytes": 30410,
+    "duration_s": 2.88,
+    "rms": 0.098641
   },
   {
     "category": "intro",
@@ -1845,7 +2995,12 @@
     "key": "missing-letter",
     "prompt": "Bé hãy nhìn hình rồi chọn chữ cái còn thiếu để hoàn thành từ nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "9a649cc5818f40d248e35c80bf0810f74ca908c5cba788bee204fbfe684cba7a",
+    "prev_sha256": "a4a46bd840f156f1008b4a48dfaf0458082dbcf6c213cf1361a1ae31b8c1d270",
+    "size_bytes": 31689,
+    "duration_s": 3.04,
+    "rms": 0.101505
   },
   {
     "category": "intro",
@@ -1853,7 +3008,12 @@
     "key": "smallnumbers",
     "prompt": "Bé hãy đếm số chấm trên xúc xắc rồi chạm vào số tương ứng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "dbcc64a9dfd28253ff7fc51c5d1c4f0c19f389cf29288d4e6574b5d1df319ff0",
+    "prev_sha256": "c901d816e598ab392466bda2e446d823fb30cb801ce66b4e56a5922311487816",
+    "size_bytes": 32446,
+    "duration_s": 3.12,
+    "rms": 0.091689
   },
   {
     "category": "intro",
@@ -1861,7 +3021,12 @@
     "key": "smallnumbers2",
     "prompt": "Bé hãy đếm tổng số chấm trên các quân đô mi nô rồi chọn con số đúng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f4d1f605885e192fc04a1f8a0efbb1a7d8dac81239cb90b84ecbb7c88d1440d3",
+    "prev_sha256": "c2e22df13fa60b8bd34c92c19a6223ff8af2d414d2508179c81bd47f48f3dc28",
+    "size_bytes": 36136,
+    "duration_s": 3.44,
+    "rms": 0.107835
   },
   {
     "category": "intro",
@@ -1869,7 +3034,12 @@
     "key": "enumerate",
     "prompt": "Bé hãy đếm xem mỗi loại trái cây có bao nhiêu trái rồi chọn số đúng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "7d8126b16c1d652464882c7c17dc51c69c086cf9df91e3b655f73e9d7a4629d2",
+    "prev_sha256": "a66f49a2b3db222cca35bbf84f12e65dd2d7e274352807e52f33520529d89dbf",
+    "size_bytes": 35451,
+    "duration_s": 3.36,
+    "rms": 0.106225
   },
   {
     "category": "intro",
@@ -1877,7 +3047,12 @@
     "key": "numbers-odd-even",
     "prompt": "Bé hãy điều khiển máy bay chạm vào các đám mây mang số chẵn hoặc số lẻ đúng yêu cầu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b268634242cca635d419331d2761cfac44f4c91bce703dd0d5f88dc0713a2d16",
+    "prev_sha256": "39238d018c92690a28a1c8515656de25b6bc5e6984a67cf060c38ec1b3e9a031",
+    "size_bytes": 42227,
+    "duration_s": 4.16,
+    "rms": 0.105992
   },
   {
     "category": "intro",
@@ -1885,7 +3060,12 @@
     "key": "reversecount",
     "prompt": "Bé hãy đếm số ô băng để giúp chú chim cánh cụt nhảy tới chỗ chú cá nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "d084fca859acd3807c8e710c9b701e753e74de1539871ad76b238252180a5536",
+    "prev_sha256": "a37204d36e693fc9c173145658cb61c2f112ccd1aa7f431e9b5b93ea4a5f36f6",
+    "size_bytes": 37619,
+    "duration_s": 3.52,
+    "rms": 0.092045
   },
   {
     "category": "intro",
@@ -1893,7 +3073,12 @@
     "key": "learn_digits",
     "prompt": "Bé hãy lắng nghe con số rồi chạm vào đúng số chấm tròn tương ứng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f3d182b4602c5b4fd17154c3270ce6a31bb24c5a70e796d9d66529c811e86073",
+    "prev_sha256": "fb730636404062af16353cd9c075bc54fa4e725298813a973a8c56ff53944706",
+    "size_bytes": 33213,
+    "duration_s": 3.2,
+    "rms": 0.089779
   },
   {
     "category": "intro",
@@ -1901,7 +3086,12 @@
     "key": "learn_quantities",
     "prompt": "Bé hãy chọn đúng số lượng trái cam theo con số được yêu cầu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a96c8a87399c6cff9fb7d0e821d9d241f043327664304da08b0d1eff3aea670d",
+    "prev_sha256": "9110eeca9e4dfc83372a36a6abd61a968161aeda68f2c9539bb5fada42e663e0",
+    "size_bytes": 32380,
+    "duration_s": 3.12,
+    "rms": 0.097112
   },
   {
     "category": "intro",
@@ -1909,7 +3099,12 @@
     "key": "learn_additions",
     "prompt": "Bé hãy tính nhẩm phép cộng rồi chạm vào số chấm tròn đúng kết quả nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "275ce2ca1bb6aceba640f83d24f392d5910675bb2ddf7a2ecfe835512c90f567",
+    "prev_sha256": "fd4187f619bcad8025835c3c61cbf234692e371d314731b95fafff7cc771ca35",
+    "size_bytes": 33686,
+    "duration_s": 3.2,
+    "rms": 0.108526
   },
   {
     "category": "intro",
@@ -1917,7 +3112,12 @@
     "key": "learn_subtractions",
     "prompt": "Bé hãy tính nhẩm phép trừ rồi chọn kết quả đúng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "edd7f79918cc4304642e41c3abd803bb9432e00e403fd29611817e7fc751a890",
+    "prev_sha256": "6a4d9cef0d42b614c621f77fb0b9f205c2b97251e3be81f4aaa78484ea29eb96",
+    "size_bytes": 25167,
+    "duration_s": 2.4,
+    "rms": 0.097543
   },
   {
     "category": "intro",
@@ -1925,7 +3125,12 @@
     "key": "magic-hat-plus",
     "prompt": "Bé hãy quan sát xem có bao nhiêu ngôi sao bay vào dưới chiếc nón phép thuật nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "43b5f38430c1f121f13a688f226c37ce81ef1fb56dbcd9de137f771fc8bdf0aa",
+    "prev_sha256": "eb129cc1e6238eb87d9a18b64f531ba1aa3b4cfd993abb3f258ea31f2482012c",
+    "size_bytes": 34988,
+    "duration_s": 3.44,
+    "rms": 0.113891
   },
   {
     "category": "intro",
@@ -1933,7 +3138,12 @@
     "key": "magic-hat-minus",
     "prompt": "Bé hãy đếm xem còn lại bao nhiêu ngôi sao dưới chiếc nón phép thuật nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a29e0107d35cf5e55ee12e804efa5fb0116b8f07e17e922143fc6aa76f8cd16c",
+    "prev_sha256": "77c5d2ad8cbdf78d563f7541433a7b24a652de325f99a4b86e02358d97d323fd",
+    "size_bytes": 31970,
+    "duration_s": 3.04,
+    "rms": 0.108283
   },
   {
     "category": "intro",
@@ -1941,7 +3151,12 @@
     "key": "memory",
     "prompt": "Bé hãy lật các tấm thẻ để tìm hai hình giống hệt nhau nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "cf97c35317165ec3a15307d876f99c326ed30e0054365ce0d143c6f81dee9069",
+    "prev_sha256": "ce58a49a987cd3cdd3c9c3b6bf6e914a580d94107a0741b4deb4d9fdce66e6fa",
+    "size_bytes": 28918,
+    "duration_s": 2.72,
+    "rms": 0.103606
   },
   {
     "category": "intro",
@@ -1949,7 +3164,12 @@
     "key": "memory-enumerate",
     "prompt": "Bé hãy lật thẻ để ghép con số với tấm thẻ có đúng số con bướm nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f3c179780956fdb73777eccda54d82d3a74d8239810ee64d7860a8847673680d",
+    "prev_sha256": "a644881c7cd5cb3b2aa1422bc80ce076847e63b4fce271e144e4bcb12a913ed5",
+    "size_bytes": 34083,
+    "duration_s": 3.36,
+    "rms": 0.111148
   },
   {
     "category": "intro",
@@ -1957,7 +3177,12 @@
     "key": "memory-sound",
     "prompt": "Bé hãy lắng nghe và ghép đôi hai chú chim cánh cụt phát ra âm thanh giống nhau nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "a079012e7602c9627b730ba0308019b717eb31a81d98bd2aed32ea7f5738a979",
+    "prev_sha256": "a5d2db3079fe7bc1400af70725688a760a7c90f30512fcbfa3f16d4e86d5c05c",
+    "size_bytes": 37165,
+    "duration_s": 3.6,
+    "rms": 0.103752
   },
   {
     "category": "intro",
@@ -1965,7 +3190,12 @@
     "key": "maze",
     "prompt": "Bé hãy dẫn đường cho chú chim cánh cụt đi qua mê cung để về tới cửa nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "fc001d5b898038f8e916f2506391c27efe7c9d417d33f7377fb7619dbab6918d",
+    "prev_sha256": "c700d446726e1745349897a7ded923f52f8d4cda24622671248bb035df8b7c93",
+    "size_bytes": 38206,
+    "duration_s": 3.76,
+    "rms": 0.10759
   },
   {
     "category": "intro",
@@ -1973,7 +3203,12 @@
     "key": "mazeinvisible",
     "prompt": "Bé hãy ghi nhớ bản đồ và dẫn đường cho chú chim cánh cụt vượt qua mê cung tàng hình nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "ac1f0e28ea092258102d3a5df66c3a9d7de9864e7cc55539a060723266b7a8db",
+    "prev_sha256": "27a5188f800fbccc16d1f3d4edbf0ed416273617e7823a41c435ff0fc91fcdc0",
+    "size_bytes": 40643,
+    "duration_s": 4.0,
+    "rms": 0.102393
   },
   {
     "category": "intro",
@@ -1981,7 +3216,12 @@
     "key": "mazerelative",
     "prompt": "Bé hãy chỉ đường rẽ trái, rẽ phải cho chú chim cánh cụt thoát khỏi mê cung nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "84140631d8069926642a4381b0a90c32c2719b5c0fc8bca4612bc77ddd64d85c",
+    "prev_sha256": "1ecb292be9a9127f41877e0a55d88a4e16c1875f53493239a4bce4fa6a4a4969",
+    "size_bytes": 40787,
+    "duration_s": 4.0,
+    "rms": 0.104724
   },
   {
     "category": "intro",
@@ -1989,7 +3229,12 @@
     "key": "programmingMaze",
     "prompt": "Bé hãy xếp các lệnh di chuyển để lập trình giúp chú chim cánh cụt đi ăn cá nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "ca0beda0ca9f425670800598be30e4cb11463cf0c331eea92a6c5c343443daee",
+    "prev_sha256": "332acc461a67c0918dc527ee4a6f1d6fbbd74b82faa72cf6cc659015e1e41e9e",
+    "size_bytes": 36933,
+    "duration_s": 3.44,
+    "rms": 0.098847
   },
   {
     "category": "intro",
@@ -1997,7 +3242,12 @@
     "key": "algorithm",
     "prompt": "Bé hãy quan sát quy luật của dãy hình bên trên rồi chọn hình tiếp theo còn thiếu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "dbf01d8d32ecd39a7554c97cfe196b806ece8979c215275fd0e4c1890054a7fa",
+    "prev_sha256": "9206d07e406eaa6b3442c5efa09ace63fa968902b2c19675fe4739522f526182",
+    "size_bytes": 39458,
+    "duration_s": 3.84,
+    "rms": 0.101384
   },
   {
     "category": "intro",
@@ -2005,7 +3255,12 @@
     "key": "frieze",
     "prompt": "Bé hãy quan sát quy luật màu sắc và hình khối để xếp lại dãy hình cho đúng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "bb9ed216f9c427d1e729a49a590865c03182b6a590eef40763358e8414386a8e",
+    "prev_sha256": "29015de9f4547b7d6e907589386c6038f4b6646bb5d234af9a3070b3a3fdfc9f",
+    "size_bytes": 37720,
+    "duration_s": 3.68,
+    "rms": 0.111902
   },
   {
     "category": "intro",
@@ -2013,7 +3268,12 @@
     "key": "mosaic",
     "prompt": "Bé hãy chọn các viên đá màu sắc để xếp lại bức tranh giống hệt khung mẫu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "ae53b36e15232c08a0a317ba3db81a194eadf6f6c0ecc9e4154cf8be8764566d",
+    "prev_sha256": "302278c2becf5f210845d5cb862299f67a0d12fc5b58d1f5f97a589ccec705d9",
+    "size_bytes": 34260,
+    "duration_s": 3.36,
+    "rms": 0.097661
   },
   {
     "category": "intro",
@@ -2021,7 +3281,12 @@
     "key": "redraw",
     "prompt": "Bé hãy vẽ lại bức tranh vào lưới bên cạnh sao cho giống hệt hình mẫu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "26c8ff22472e1350f7ccae448691af8d297eb7571e6e086340576c41f387d4cc",
+    "prev_sha256": "9f3ff4619b1c8175910c89a2b6f4619b7f0ce0a31c77de6301267e45ecabac10",
+    "size_bytes": 32322,
+    "duration_s": 3.12,
+    "rms": 0.112397
   },
   {
     "category": "intro",
@@ -2029,7 +3294,12 @@
     "key": "redraw_symmetrical",
     "prompt": "Bé hãy tô các ô bên phải đối xứng qua trục giữa với hình mẫu bên trái nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "00023926417607872ba21f13d729e2525daa95b53c27e06f991235ad0b0802d4",
+    "prev_sha256": "9624a29f1f02d2241a7f3b87af794078032975f589810b990303cffa0af88703",
+    "size_bytes": 36691,
+    "duration_s": 3.52,
+    "rms": 0.104265
   },
   {
     "category": "intro",
@@ -2037,7 +3307,12 @@
     "key": "sudoku",
     "prompt": "Bé hãy đặt các hình vào ô trống sao cho mỗi hàng và mỗi cột không có hai hình trùng nhau nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "4f80b9c685e1681d78197ded4d7e388a9037802bc87f350f2e1328ad43403b8e",
+    "prev_sha256": "7e8d7a47af46c1b7d4a75d587b188d182b6c27d4b86f39e2b17a8ecae5c757e2",
+    "size_bytes": 43121,
+    "duration_s": 4.4,
+    "rms": 0.111909
   },
   {
     "category": "intro",
@@ -2045,7 +3320,12 @@
     "key": "superbrain",
     "prompt": "Bé hãy suy luận dựa trên gợi ý để tìm ra dãy màu bí mật nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "da741b0643a640c34ef47e4de9a3111e0591d382e78650ffa174784e085702b6",
+    "prev_sha256": "d9dc46e3458c95a6c352ded231b6d89175c02a66b8908144eb202e564a3a9e65",
+    "size_bytes": 31945,
+    "duration_s": 3.12,
+    "rms": 0.104152
   },
   {
     "category": "intro",
@@ -2053,7 +3333,12 @@
     "key": "scalesboard",
     "prompt": "Bé hãy đặt các quả cân lên đĩa cân để hai bên thăng bằng nhau nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "cf039ac87c135e3e19172fc7fa76b82e5c83f81d6f33ae92ae893e8cca4a8782",
+    "prev_sha256": "1ebb639a1889994a13b7a6a2edaa7b3480040cf509ce62635980f1a71e4cc0b6",
+    "size_bytes": 33609,
+    "duration_s": 3.12,
+    "rms": 0.112593
   },
   {
     "category": "intro",
@@ -2061,7 +3346,12 @@
     "key": "positions",
     "prompt": "Bé hãy quan sát vị trí của cậu bé so với chiếc hộp rồi chọn đáp án đúng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "561fa7ed9865c18af04509d42fb27de2486987b5b0d064f3db9d3535978d530c",
+    "prev_sha256": "a6533aca3b33f073e5ca2ce294c87d34ca9a29cb9901e8458d7c874119d315b6",
+    "size_bytes": 36637,
+    "duration_s": 3.6,
+    "rms": 0.098044
   },
   {
     "category": "intro",
@@ -2069,7 +3359,12 @@
     "key": "photo_hunter",
     "prompt": "Bé hãy tinh mắt tìm và chạm vào các điểm khác biệt giữa hai bức tranh nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "f48fe4643d6d05ff4815f686c9338beb4ed5ade38d9e703a0f2988c7f38dc85a",
+    "prev_sha256": "2667570055d98b3842975fb2b0e13a9138415106e81fb67eb0d8baf760b235ec",
+    "size_bytes": 32503,
+    "duration_s": 3.04,
+    "rms": 0.100868
   },
   {
     "category": "intro",
@@ -2077,7 +3372,12 @@
     "key": "details",
     "prompt": "Bé hãy quan sát kỹ rồi ghép các chi tiết nhỏ vào đúng vị trí trên bức tranh lớn nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "e0b5325b34b336f5c59127e508b32b10107d2256889264e4d2f053bd87220b23",
+    "prev_sha256": "3b6ab0fefe475b1002e5f4fcf5b5b9fa9cd29351da35dc34da17d0d7c86d4c4f",
+    "size_bytes": 39043,
+    "duration_s": 3.92,
+    "rms": 0.094389
   },
   {
     "category": "intro",
@@ -2085,7 +3385,12 @@
     "key": "categorization",
     "prompt": "Bé hãy xếp các hình ảnh vào nhóm đúng hoặc nhóm còn lại nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "b3fa7ba7be7f9fdb10995cb6347ef2d158f28d8a4294d9437d93321e180ac49a",
+    "prev_sha256": "4588e96e5b6c58a0e648d45744d120b3b8bb26663e4114d1ecde98484b655dcd",
+    "size_bytes": 28570,
+    "duration_s": 2.8,
+    "rms": 0.109955
   },
   {
     "category": "intro",
@@ -2093,7 +3398,12 @@
     "key": "chronos",
     "prompt": "Bé hãy sắp xếp các bức tranh theo đúng trình tự thời gian câu chuyện nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "8e10224b7a1cfe8d68a95f26064c84257390133bdcbadc760f8ac9e7fb708a15",
+    "prev_sha256": "ba62543cb26f26d596fabbfd85259d5b4c5dfa3947e2ccdf45de815b0c119f89",
+    "size_bytes": 32252,
+    "duration_s": 3.04,
+    "rms": 0.112068
   },
   {
     "category": "intro",
@@ -2101,7 +3411,12 @@
     "key": "hanoi_real",
     "prompt": "Bé hãy di chuyển toàn bộ tháp đĩa sang cọc bên phải, nhớ không đặt đĩa lớn lên trên đĩa nhỏ nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "0ffb8a0611e77eaebb3dc2ca5dfc3c9bbf7751fe6dd63e0fd42dfcad086a75e4",
+    "prev_sha256": "9ce91b057155d0876038b43e941105748cf4cf568e2ec311436ab9c0eada1605",
+    "size_bytes": 44541,
+    "duration_s": 4.56,
+    "rms": 0.110118
   },
   {
     "category": "intro",
@@ -2109,7 +3424,12 @@
     "key": "tic_tac_toe",
     "prompt": "Bé hãy đánh dấu sao cho tạo thành một hàng ba ô liên tiếp trước nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "76b91d1c0048ab377fb135accdfbf48f826ae2db6da3b3a87c48259f48c37b16",
+    "prev_sha256": "9d1a41721711493a113ccf81284a2abc47da755338a0a69e343fa54139b2c0d2",
+    "size_bytes": 31515,
+    "duration_s": 2.96,
+    "rms": 0.110345
   },
   {
     "category": "intro",
@@ -2117,7 +3437,12 @@
     "key": "align4",
     "prompt": "Bé hãy thả các quân cờ để xếp được bốn quân cùng màu thẳng hàng nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "8dd1e51c8f22730380a5179398749971aeeb4ed56612596dece477b35ec3ae81",
+    "prev_sha256": "60899141cf3720fbff1401d62244a01d215e1f3726752ae6dc993d0ad2024633",
+    "size_bytes": 32613,
+    "duration_s": 3.12,
+    "rms": 0.111394
   },
   {
     "category": "intro",
@@ -2125,7 +3450,12 @@
     "key": "graph-coloring",
     "prompt": "Bé hãy tô màu các vùng sao cho hai vùng cạnh nhau không trùng màu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "03b939af5b430a209ec7bfbb025893a96b88d457078dd87f24dd061b8b81cc1c",
+    "prev_sha256": "d877670f8d9d6ea4cf54b132634ef7ba99c485d153ae897a5ef2f9ac639d7604",
+    "size_bytes": 31229,
+    "duration_s": 3.04,
+    "rms": 0.112692
   },
   {
     "category": "intro",
@@ -2133,7 +3463,12 @@
     "key": "lightsoff",
     "prompt": "Bé hãy chạm vào các ô cửa sổ để tắt hết toàn bộ ánh đèn trong ngôi nhà nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "96c77a24be4c152be7131ee4519f3f8b24b25f41b431b21f7302efee18141af4",
+    "prev_sha256": "e2ac91f688a1a329dbcabd4ef8ce3965653f2281a1e741b8fd091d3e9377f609",
+    "size_bytes": 37004,
+    "duration_s": 3.6,
+    "rms": 0.110007
   },
   {
     "category": "intro",
@@ -2141,7 +3476,12 @@
     "key": "followline",
     "prompt": "Bé hãy di chuyển ngón tay khéo léo dọc theo ống nước để tưới hoa nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "3e0beac65d31b820c2f1df8c98d520ebc22334a4d8d0e6307e53f9efe49c75ba",
+    "prev_sha256": "e843222cfcaefefa6eb0919665d4786ba9ca542ed6596e50cac04ab77c898cc5",
+    "size_bytes": 32319,
+    "duration_s": 3.12,
+    "rms": 0.105739
   },
   {
     "category": "intro",
@@ -2149,7 +3489,12 @@
     "key": "railroad",
     "prompt": "Bé hãy ghi nhớ thứ tự các toa tàu vừa chạy qua rồi xếp lại đoàn tàu giống hệt nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "916fe0928ed2867e8272588c76ed49ae1bce83ab9ce286c7e696e66dbb024f95",
+    "prev_sha256": "53691c5756a9cf4104a83b7f092609cf840fbd06cf1ffdf0eb955a3ca1cbafb9",
+    "size_bytes": 38645,
+    "duration_s": 3.84,
+    "rms": 0.111883
   },
   {
     "category": "intro",
@@ -2157,7 +3502,12 @@
     "key": "clockgame",
     "prompt": "Bé hãy xoay kim giờ và kim phút trên mặt đồng hồ cho đúng giờ được yêu cầu nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "28895524db12868e3e1f238b2ea10fc7c541675b79d6376ab7186d8966f2ea86",
+    "prev_sha256": "6c48555044392e2450653ee017cbbaf5360834fb7c7b02f8e22e3ac107f12fb0",
+    "size_bytes": 38204,
+    "duration_s": 3.76,
+    "rms": 0.106917
   },
   {
     "category": "intro",
@@ -2165,6 +3515,11 @@
     "key": "lang",
     "prompt": "Bé hãy lắng nghe và cùng học các từ vựng tiếng Việt qua hình ảnh sinh động nhé!",
     "rate": "-6%",
-    "pitch": "+2Hz"
+    "pitch": "+2Hz",
+    "sha256": "baebe2d9f09dd3147d42efe8e396395a4fedd092dc5056c9502e52837e25a274",
+    "prev_sha256": "12d3d455a54b90ee4f6e25122bf51c6f305fd20d838836b7a7e63d5b28165343",
+    "size_bytes": 33951,
+    "duration_s": 3.28,
+    "rms": 0.11464
   }
 ]

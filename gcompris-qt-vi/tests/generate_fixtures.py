@@ -25,8 +25,8 @@ if PROJECT_ROOT not in sys.path:
     sys.path.insert(0, PROJECT_ROOT)
 
 FIXTURES_DIR = os.path.join(BASE_DIR, "fixtures")
-BASE_APK_PATH = r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\apks\gcompris-arm64.apk"
-KEYTOOL_PATH = r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini\jdk-17.0.21.0.2+1\bin\keytool.exe"
+BASE_APK_PATH = os.environ.get("GCOMPRIS_BASE_APK", os.path.join(PROJECT_ROOT, "base-apk", "gcompris-arm64.apk"))
+KEYTOOL_PATH = os.environ.get("KEYTOOL_EXE", os.path.join(os.environ.get("ANDROID_SDK_MINI", ""), "jdk-17.0.21.0.2+1", "bin", "keytool.exe"))
 
 
 def elf_hash(val: str) -> int:
@@ -727,9 +727,9 @@ def generate_test_apk(fixtures_dir: str):
             zinfo.compress_type = zipfile.ZIP_DEFLATED
             zout.writestr(zinfo, data)
 
-    zipalign_bin = r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini\android-14\zipalign.exe"
-    apksigner_bin = r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini\android-14\apksigner.bat"
-    jdk_home = r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini\jdk-17.0.21.0.2+1"
+    zipalign_bin = os.environ.get("ZIPALIGN_EXE", os.path.join(os.environ.get("ANDROID_BUILD_TOOLS", os.path.join(os.environ.get("ANDROID_SDK_MINI", ""), "android-14")), "zipalign.exe"))
+    apksigner_bin = os.environ.get("APKSIGNER_JAR", os.path.join(os.environ.get("ANDROID_BUILD_TOOLS", os.path.join(os.environ.get("ANDROID_SDK_MINI", ""), "android-14")), "lib", "apksigner.jar"))
+    jdk_home = os.environ.get("JAVA_HOME", os.path.join(os.environ.get("ANDROID_SDK_MINI", ""), "jdk-17.0.21.0.2+1"))
     env = dict(os.environ)
     env['JAVA_HOME'] = jdk_home
     env['PATH'] = os.path.join(jdk_home, 'bin') + ';' + env.get('PATH', '')

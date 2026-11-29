@@ -18,7 +18,7 @@ _PARENT_DIR = os.path.dirname(_THIS_DIR)
 if _PARENT_DIR not in sys.path:
     sys.path.insert(0, _PARENT_DIR)
 
-from e2e_tests import DEFAULT_KIDS_DIR
+from e2e_tests import DEFAULT_BASELINE_SNAPSHOT, DEFAULT_KIDS_DIR
 from e2e_tests.common import CheckResult, ToolPaths, discover_tools
 from e2e_tests.tier1_deliverables import run_tier1
 from e2e_tests.tier2_assets import run_tier2
@@ -33,7 +33,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         "--apk",
-        choices=("ftm", "tux", "candy", "all"),
+        choices=("ftm", "tux", "candy", "gcompris", "all"),
         default="all",
         help="Target APK suite to run (default: all)",
     )
@@ -57,12 +57,27 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--adb-serial",
         default=None,
-        help="Explicit ADB device serial (default: prefer d233b37a if online)",
+        help="Explicit ADB device serial (or set ANDROID_SERIAL)",
     )
     parser.add_argument(
         "--kids-dir",
         default=DEFAULT_KIDS_DIR,
         help=f"Deliverables directory (default: {DEFAULT_KIDS_DIR})",
+    )
+    parser.add_argument(
+        "--gcompris-apk",
+        default=None,
+        help="Optional explicit path to GCompris-TiengViet-FullVoice.apk",
+    )
+    parser.add_argument(
+        "--baseline-snapshot",
+        default=DEFAULT_BASELINE_SNAPSHOT,
+        help=f"Path to Edge-TTS/FTM baseline SHA-256 JSON (default: {DEFAULT_BASELINE_SNAPSHOT})",
+    )
+    parser.add_argument(
+        "--provenance-dir",
+        default=None,
+        help="Optional directory containing synthesis provenance manifests",
     )
     parser.add_argument(
         "--json-out",
@@ -97,6 +112,9 @@ def run_suite(
     require_device: bool = False,
     adb_serial: Optional[str] = None,
     tools: Optional[ToolPaths] = None,
+    gcompris_apk: Optional[str] = None,
+    baseline_snapshot: Optional[str] = None,
+    provenance_dir: Optional[str] = None,
 ) -> Dict[str, Any]:
     active_tools = tools or discover_tools()
     tiers = [1, 2, 3, 4] if tier == "all" else [int(tier)]
@@ -104,11 +122,35 @@ def run_suite(
 
     for t in tiers:
         if t == 1:
-            all_results.extend(run_tier1(kids_dir, apk, active_tools))
+            all_results.extend(
+                run_tier1(
+                    kids_dir,
+                    apk,
+                    active_tools,
+                    gcompris_apk=gcompris_apk,
+                    baseline_snapshot=baseline_snapshot,
+                )
+            )
         elif t == 2:
-            all_results.extend(run_tier2(kids_dir, apk, active_tools))
+            all_results.extend(
+                run_tier2(
+                    kids_dir,
+                    apk,
+                    active_tools,
+                    gcompris_apk=gcompris_apk,
+                    baseline_snapshot=baseline_snapshot,
+                    provenance_dir=provenance_dir,
+                )
+            )
         elif t == 3:
-            all_results.extend(run_tier3(kids_dir, apk, active_tools))
+            all_results.extend(
+                run_tier3(
+                    kids_dir,
+                    apk,
+                    active_tools,
+                    gcompris_apk=gcompris_apk,
+                )
+            )
         elif t == 4:
             all_results.extend(
                 run_tier4(
@@ -118,6 +160,7 @@ def run_suite(
                     no_device=no_device,
                     require_device=require_device,
                     adb_serial=adb_serial,
+                    gcompris_apk=gcompris_apk,
                 )
             )
         gc.collect()
@@ -153,6 +196,9 @@ def main(argv: Optional[List[str]] = None) -> int:
         no_device=args.no_device,
         require_device=args.require_device,
         adb_serial=args.adb_serial,
+        gcompris_apk=args.gcompris_apk,
+        baseline_snapshot=args.baseline_snapshot,
+        provenance_dir=args.provenance_dir,
     )
     print_summary(summary)
     if args.json_out:

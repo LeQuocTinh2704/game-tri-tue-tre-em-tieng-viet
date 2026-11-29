@@ -1,0 +1,2759 @@
+{
+  "schema_version": 1,
+  "voice": "Trúc Ly",
+  "voice_engine": "vieneu-tts",
+  "audio_prefix": "assets/data/sounds/vi/",
+  "total_entries": 351,
+  "entries": [
+    {
+      "rel_path": "tools/brush.ogg",
+      "category": "tools",
+      "key": "brush",
+      "vi_text": "Vẽ",
+      "tts_text": "Vẽ."
+    },
+    {
+      "rel_path": "tools/stamp.ogg",
+      "category": "tools",
+      "key": "stamp",
+      "vi_text": "Hình dán",
+      "tts_text": "Hình dán."
+    },
+    {
+      "rel_path": "tools/lines.ogg",
+      "category": "tools",
+      "key": "lines",
+      "vi_text": "Đường thẳng",
+      "tts_text": "Đường thẳng."
+    },
+    {
+      "rel_path": "tools/shapes.ogg",
+      "category": "tools",
+      "key": "shapes",
+      "vi_text": "Hình khối",
+      "tts_text": "Hình khối."
+    },
+    {
+      "rel_path": "tools/fill.ogg",
+      "category": "tools",
+      "key": "fill",
+      "vi_text": "Tô màu",
+      "tts_text": "Tô màu."
+    },
+    {
+      "rel_path": "tools/magic.ogg",
+      "category": "tools",
+      "key": "magic",
+      "vi_text": "Phép màu",
+      "tts_text": "Phép màu."
+    },
+    {
+      "rel_path": "tools/undo.ogg",
+      "category": "tools",
+      "key": "undo",
+      "vi_text": "Hoàn tác",
+      "tts_text": "Hoàn tác."
+    },
+    {
+      "rel_path": "tools/redo.ogg",
+      "category": "tools",
+      "key": "redo",
+      "vi_text": "Làm lại",
+      "tts_text": "Làm lại."
+    },
+    {
+      "rel_path": "tools/eraser.ogg",
+      "category": "tools",
+      "key": "eraser",
+      "vi_text": "Cục gôm",
+      "tts_text": "Cục gôm."
+    },
+    {
+      "rel_path": "options/brush_aa_round_03.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "aa_round_03",
+      "vi_text": "Nét tròn siêu nhỏ",
+      "tts_text": "Nét tròn siêu nhỏ."
+    },
+    {
+      "rel_path": "options/brush_aa_round_06.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "aa_round_06",
+      "vi_text": "Nét tròn nhỏ",
+      "tts_text": "Nét tròn nhỏ."
+    },
+    {
+      "rel_path": "options/brush_aa_round_12.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "aa_round_12",
+      "vi_text": "Nét tròn vừa",
+      "tts_text": "Nét tròn vừa."
+    },
+    {
+      "rel_path": "options/brush_aa_round_24.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "aa_round_24",
+      "vi_text": "Nét tròn to",
+      "tts_text": "Nét tròn to."
+    },
+    {
+      "rel_path": "options/brush_aa_round_36.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "aa_round_36",
+      "vi_text": "Nét tròn rất to",
+      "tts_text": "Nét tròn rất to."
+    },
+    {
+      "rel_path": "options/brush_aa_round_fuzz.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "aa_round_fuzz",
+      "vi_text": "Nét tròn mờ",
+      "tts_text": "Nét tròn mờ."
+    },
+    {
+      "rel_path": "options/brush_aa_round_seethru.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "aa_round_seethru",
+      "vi_text": "Nét tròn trong suốt",
+      "tts_text": "Nét tròn trong suốt."
+    },
+    {
+      "rel_path": "options/brush_aa_round_seethru_05.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "aa_round_seethru_05",
+      "vi_text": "Nét tròn trong suốt nhỏ",
+      "tts_text": "Nét tròn trong suốt nhỏ."
+    },
+    {
+      "rel_path": "options/brush_aa_round_seethru_10.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "aa_round_seethru_10",
+      "vi_text": "Nét tròn trong suốt vừa",
+      "tts_text": "Nét tròn trong suốt vừa."
+    },
+    {
+      "rel_path": "options/brush_acrylic.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "acrylic",
+      "vi_text": "Cọ màu acrylic",
+      "tts_text": "Cọ màu acrylic."
+    },
+    {
+      "rel_path": "options/brush_arrow.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "arrow",
+      "vi_text": "Nét mũi tên",
+      "tts_text": "Nét mũi tên."
+    },
+    {
+      "rel_path": "options/brush_arrow_triangles.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "arrow_triangles",
+      "vi_text": "Nét tam giác chỉ hướng",
+      "tts_text": "Nét tam giác chỉ hướng."
+    },
+    {
+      "rel_path": "options/brush_blob.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "blob",
+      "vi_text": "Nét giọt màu",
+      "tts_text": "Nét giọt màu."
+    },
+    {
+      "rel_path": "options/brush_chisle.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "chisle",
+      "vi_text": "Nét bút vát",
+      "tts_text": "Nét bút vát."
+    },
+    {
+      "rel_path": "options/brush_critter_dog.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "critter_dog",
+      "vi_text": "Cọ chú chó chạy theo",
+      "tts_text": "Cọ chú chó chạy theo."
+    },
+    {
+      "rel_path": "options/brush_critter_kuroneko.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "critter_kuroneko",
+      "vi_text": "Cọ chú mèo chạy theo",
+      "tts_text": "Cọ chú mèo chạy theo."
+    },
+    {
+      "rel_path": "options/brush_critter_squirrel.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "critter_squirrel",
+      "vi_text": "Cọ chú sóc chạy theo",
+      "tts_text": "Cọ chú sóc chạy theo."
+    },
+    {
+      "rel_path": "options/brush_cutout_square_diamond.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "cutout_square_diamond",
+      "vi_text": "Nét ô vuông và hình thoi",
+      "tts_text": "Nét ô vuông và hình thoi."
+    },
+    {
+      "rel_path": "options/brush_cutout_star_circle.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "cutout_star_circle",
+      "vi_text": "Nét ngôi sao và hình tròn",
+      "tts_text": "Nét ngôi sao và hình tròn."
+    },
+    {
+      "rel_path": "options/brush_diamond.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "diamond",
+      "vi_text": "Nét hình thoi",
+      "tts_text": "Nét hình thoi."
+    },
+    {
+      "rel_path": "options/brush_flower_5.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "flower_5",
+      "vi_text": "Nét hoa năm cánh to",
+      "tts_text": "Nét hoa năm cánh to."
+    },
+    {
+      "rel_path": "options/brush_flower_5_small.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "flower_5_small",
+      "vi_text": "Nét hoa năm cánh nhỏ",
+      "tts_text": "Nét hoa năm cánh nhỏ."
+    },
+    {
+      "rel_path": "options/brush_flower_6.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "flower_6",
+      "vi_text": "Nét hoa sáu cánh to",
+      "tts_text": "Nét hoa sáu cánh to."
+    },
+    {
+      "rel_path": "options/brush_flower_6_small.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "flower_6_small",
+      "vi_text": "Nét hoa sáu cánh nhỏ",
+      "tts_text": "Nét hoa sáu cánh nhỏ."
+    },
+    {
+      "rel_path": "options/brush_flower_7.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "flower_7",
+      "vi_text": "Nét hoa bảy cánh",
+      "tts_text": "Nét hoa bảy cánh."
+    },
+    {
+      "rel_path": "options/brush_fluff.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "fluff",
+      "vi_text": "Nét tròn bồng bềnh vẽ mây",
+      "tts_text": "Nét tròn bồng bềnh vẽ mây."
+    },
+    {
+      "rel_path": "options/brush_fluff_gradient.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "fluff_gradient",
+      "vi_text": "Nét tròn bồng bềnh mềm mại",
+      "tts_text": "Nét tròn bồng bềnh mềm mại."
+    },
+    {
+      "rel_path": "options/brush_footprints-human.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "footprints-human",
+      "vi_text": "Nét dấu chân trần",
+      "tts_text": "Nét dấu chân trần."
+    },
+    {
+      "rel_path": "options/brush_footprints-human-shoes.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "footprints-human-shoes",
+      "vi_text": "Nét dấu giày",
+      "tts_text": "Nét dấu giày."
+    },
+    {
+      "rel_path": "options/brush_footprints-paws.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "footprints-paws",
+      "vi_text": "Nét dấu chân thú cưng",
+      "tts_text": "Nét dấu chân thú cưng."
+    },
+    {
+      "rel_path": "options/brush_graphite.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "graphite",
+      "vi_text": "Nét bút chì than",
+      "tts_text": "Nét bút chì than."
+    },
+    {
+      "rel_path": "options/brush_heart.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "heart",
+      "vi_text": "Nét trái tim",
+      "tts_text": "Nét trái tim."
+    },
+    {
+      "rel_path": "options/brush_hexagon.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "hexagon",
+      "vi_text": "Nét hình lục giác",
+      "tts_text": "Nét hình lục giác."
+    },
+    {
+      "rel_path": "options/brush_impasto.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "impasto",
+      "vi_text": "Cọ đắp màu dày",
+      "tts_text": "Cọ đắp màu dày."
+    },
+    {
+      "rel_path": "options/brush_inksplat.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "inksplat",
+      "vi_text": "Nét mực tung tóe",
+      "tts_text": "Nét mực tung tóe."
+    },
+    {
+      "rel_path": "options/brush_lines-angled.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "lines-angled",
+      "vi_text": "Nét gạch vuông góc",
+      "tts_text": "Nét gạch vuông góc."
+    },
+    {
+      "rel_path": "options/brush_lozenge.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "lozenge",
+      "vi_text": "Nét hình thoi dài",
+      "tts_text": "Nét hình thoi dài."
+    },
+    {
+      "rel_path": "options/brush_oval.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "oval",
+      "vi_text": "Nét hình bầu dục",
+      "tts_text": "Nét hình bầu dục."
+    },
+    {
+      "rel_path": "options/brush_paint_splats.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "paint_splats",
+      "vi_text": "Nét nhiều giọt sơn",
+      "tts_text": "Nét nhiều giọt sơn."
+    },
+    {
+      "rel_path": "options/brush_pencil.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "pencil",
+      "vi_text": "Nét bút chì",
+      "tts_text": "Nét bút chì."
+    },
+    {
+      "rel_path": "options/brush_pentagon.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "pentagon",
+      "vi_text": "Nét hình ngũ giác",
+      "tts_text": "Nét hình ngũ giác."
+    },
+    {
+      "rel_path": "options/brush_rotating_dash.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "rotating_dash",
+      "vi_text": "Nét gạch xoay tròn",
+      "tts_text": "Nét gạch xoay tròn."
+    },
+    {
+      "rel_path": "options/brush_slash_10_lt.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "slash_10_lt",
+      "vi_text": "Nét xiên trái nhỏ",
+      "tts_text": "Nét xiên trái nhỏ."
+    },
+    {
+      "rel_path": "options/brush_slash_10_rt.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "slash_10_rt",
+      "vi_text": "Nét xiên phải nhỏ",
+      "tts_text": "Nét xiên phải nhỏ."
+    },
+    {
+      "rel_path": "options/brush_slash_16_lt.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "slash_16_lt",
+      "vi_text": "Nét xiên trái vừa",
+      "tts_text": "Nét xiên trái vừa."
+    },
+    {
+      "rel_path": "options/brush_slash_16_rt.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "slash_16_rt",
+      "vi_text": "Nét xiên phải vừa",
+      "tts_text": "Nét xiên phải vừa."
+    },
+    {
+      "rel_path": "options/brush_slash_20_lt.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "slash_20_lt",
+      "vi_text": "Nét xiên trái to",
+      "tts_text": "Nét xiên trái to."
+    },
+    {
+      "rel_path": "options/brush_slash_20_rt.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "slash_20_rt",
+      "vi_text": "Nét xiên phải to",
+      "tts_text": "Nét xiên phải to."
+    },
+    {
+      "rel_path": "options/brush_smoke.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "smoke",
+      "vi_text": "Nét làn khói",
+      "tts_text": "Nét làn khói."
+    },
+    {
+      "rel_path": "options/brush_sparkles.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "sparkles",
+      "vi_text": "Nét hạt lấp lánh",
+      "tts_text": "Nét hạt lấp lánh."
+    },
+    {
+      "rel_path": "options/brush_sphere.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "sphere",
+      "vi_text": "Nét hình cầu nổi",
+      "tts_text": "Nét hình cầu nổi."
+    },
+    {
+      "rel_path": "options/brush_spines.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "spines",
+      "vi_text": "Nét tia gai nhọn",
+      "tts_text": "Nét tia gai nhọn."
+    },
+    {
+      "rel_path": "options/brush_spiral.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "spiral",
+      "vi_text": "Nét đường xoắn ốc",
+      "tts_text": "Nét đường xoắn ốc."
+    },
+    {
+      "rel_path": "options/brush_splat.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "splat",
+      "vi_text": "Nét vết sơn bắn",
+      "tts_text": "Nét vết sơn bắn."
+    },
+    {
+      "rel_path": "options/brush_spray.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "spray",
+      "vi_text": "Nét bình xịt",
+      "tts_text": "Nét bình xịt."
+    },
+    {
+      "rel_path": "options/brush_square_06.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "square_06",
+      "vi_text": "Nét vuông nhỏ",
+      "tts_text": "Nét vuông nhỏ."
+    },
+    {
+      "rel_path": "options/brush_square_12.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "square_12",
+      "vi_text": "Nét vuông vừa",
+      "tts_text": "Nét vuông vừa."
+    },
+    {
+      "rel_path": "options/brush_square_24.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "square_24",
+      "vi_text": "Nét vuông to",
+      "tts_text": "Nét vuông to."
+    },
+    {
+      "rel_path": "options/brush_square_36.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "square_36",
+      "vi_text": "Nét vuông rất to",
+      "tts_text": "Nét vuông rất to."
+    },
+    {
+      "rel_path": "options/brush_square_fuzz.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "square_fuzz",
+      "vi_text": "Nét vuông mờ",
+      "tts_text": "Nét vuông mờ."
+    },
+    {
+      "rel_path": "options/brush_square_seethru.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "square_seethru",
+      "vi_text": "Nét vuông trong suốt",
+      "tts_text": "Nét vuông trong suốt."
+    },
+    {
+      "rel_path": "options/brush_star.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "star",
+      "vi_text": "Nét ngôi sao",
+      "tts_text": "Nét ngôi sao."
+    },
+    {
+      "rel_path": "options/brush_tiny.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "tiny",
+      "vi_text": "Nét cọ siêu nhỏ",
+      "tts_text": "Nét cọ siêu nhỏ."
+    },
+    {
+      "rel_path": "options/brush_triangle_down.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "triangle_down",
+      "vi_text": "Nét tam giác ngược",
+      "tts_text": "Nét tam giác ngược."
+    },
+    {
+      "rel_path": "options/brush_triangle_up.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "triangle_up",
+      "vi_text": "Nét tam giác xuôi",
+      "tts_text": "Nét tam giác xuôi."
+    },
+    {
+      "rel_path": "options/brush_vine.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "vine",
+      "vi_text": "Nét dây lá cây",
+      "tts_text": "Nét dây lá cây."
+    },
+    {
+      "rel_path": "options/brush_water_still.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "water_still",
+      "vi_text": "Nét gợn nước",
+      "tts_text": "Nét gợn nước."
+    },
+    {
+      "rel_path": "options/brush_watercolor-texture.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "watercolor-texture",
+      "vi_text": "Cọ màu nước loang",
+      "tts_text": "Cọ màu nước loang."
+    },
+    {
+      "rel_path": "options/brush_x.ogg",
+      "category": "options",
+      "subcategory": "brush",
+      "key": "x",
+      "vi_text": "Nét dấu nhân",
+      "tts_text": "Nét dấu nhân."
+    },
+    {
+      "rel_path": "options/eraser_square_0.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "square_0",
+      "vi_text": "Cục gôm vuông cỡ lớn nhất",
+      "tts_text": "Cục gôm vuông cỡ lớn nhất."
+    },
+    {
+      "rel_path": "options/eraser_square_1.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "square_1",
+      "vi_text": "Cục gôm vuông cỡ rất lớn",
+      "tts_text": "Cục gôm vuông cỡ rất lớn."
+    },
+    {
+      "rel_path": "options/eraser_square_2.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "square_2",
+      "vi_text": "Cục gôm vuông cỡ lớn",
+      "tts_text": "Cục gôm vuông cỡ lớn."
+    },
+    {
+      "rel_path": "options/eraser_square_3.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "square_3",
+      "vi_text": "Cục gôm vuông cỡ hơi lớn",
+      "tts_text": "Cục gôm vuông cỡ hơi lớn."
+    },
+    {
+      "rel_path": "options/eraser_square_4.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "square_4",
+      "vi_text": "Cục gôm vuông cỡ vừa",
+      "tts_text": "Cục gôm vuông cỡ vừa."
+    },
+    {
+      "rel_path": "options/eraser_square_5.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "square_5",
+      "vi_text": "Cục gôm vuông cỡ hơi nhỏ",
+      "tts_text": "Cục gôm vuông cỡ hơi nhỏ."
+    },
+    {
+      "rel_path": "options/eraser_square_6.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "square_6",
+      "vi_text": "Cục gôm vuông cỡ nhỏ",
+      "tts_text": "Cục gôm vuông cỡ nhỏ."
+    },
+    {
+      "rel_path": "options/eraser_square_7.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "square_7",
+      "vi_text": "Cục gôm vuông cỡ nhỏ nhất",
+      "tts_text": "Cục gôm vuông cỡ nhỏ nhất."
+    },
+    {
+      "rel_path": "options/eraser_circle_0.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "circle_0",
+      "vi_text": "Cục gôm tròn cỡ lớn nhất",
+      "tts_text": "Cục gôm tròn cỡ lớn nhất."
+    },
+    {
+      "rel_path": "options/eraser_circle_1.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "circle_1",
+      "vi_text": "Cục gôm tròn cỡ rất lớn",
+      "tts_text": "Cục gôm tròn cỡ rất lớn."
+    },
+    {
+      "rel_path": "options/eraser_circle_2.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "circle_2",
+      "vi_text": "Cục gôm tròn cỡ lớn",
+      "tts_text": "Cục gôm tròn cỡ lớn."
+    },
+    {
+      "rel_path": "options/eraser_circle_3.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "circle_3",
+      "vi_text": "Cục gôm tròn cỡ hơi lớn",
+      "tts_text": "Cục gôm tròn cỡ hơi lớn."
+    },
+    {
+      "rel_path": "options/eraser_circle_4.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "circle_4",
+      "vi_text": "Cục gôm tròn cỡ vừa",
+      "tts_text": "Cục gôm tròn cỡ vừa."
+    },
+    {
+      "rel_path": "options/eraser_circle_5.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "circle_5",
+      "vi_text": "Cục gôm tròn cỡ hơi nhỏ",
+      "tts_text": "Cục gôm tròn cỡ hơi nhỏ."
+    },
+    {
+      "rel_path": "options/eraser_circle_6.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "circle_6",
+      "vi_text": "Cục gôm tròn cỡ nhỏ",
+      "tts_text": "Cục gôm tròn cỡ nhỏ."
+    },
+    {
+      "rel_path": "options/eraser_circle_7.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "circle_7",
+      "vi_text": "Cục gôm tròn cỡ nhỏ nhất",
+      "tts_text": "Cục gôm tròn cỡ nhỏ nhất."
+    },
+    {
+      "rel_path": "options/eraser_fuzzy_0.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "fuzzy_0",
+      "vi_text": "Cục gôm tròn mờ cỡ lớn nhất",
+      "tts_text": "Cục gôm tròn mờ cỡ lớn nhất."
+    },
+    {
+      "rel_path": "options/eraser_fuzzy_1.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "fuzzy_1",
+      "vi_text": "Cục gôm tròn mờ cỡ rất lớn",
+      "tts_text": "Cục gôm tròn mờ cỡ rất lớn."
+    },
+    {
+      "rel_path": "options/eraser_fuzzy_2.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "fuzzy_2",
+      "vi_text": "Cục gôm tròn mờ cỡ lớn",
+      "tts_text": "Cục gôm tròn mờ cỡ lớn."
+    },
+    {
+      "rel_path": "options/eraser_fuzzy_3.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "fuzzy_3",
+      "vi_text": "Cục gôm tròn mờ cỡ hơi lớn",
+      "tts_text": "Cục gôm tròn mờ cỡ hơi lớn."
+    },
+    {
+      "rel_path": "options/eraser_fuzzy_4.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "fuzzy_4",
+      "vi_text": "Cục gôm tròn mờ cỡ vừa",
+      "tts_text": "Cục gôm tròn mờ cỡ vừa."
+    },
+    {
+      "rel_path": "options/eraser_fuzzy_5.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "fuzzy_5",
+      "vi_text": "Cục gôm tròn mờ cỡ hơi nhỏ",
+      "tts_text": "Cục gôm tròn mờ cỡ hơi nhỏ."
+    },
+    {
+      "rel_path": "options/eraser_fuzzy_6.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "fuzzy_6",
+      "vi_text": "Cục gôm tròn mờ cỡ nhỏ",
+      "tts_text": "Cục gôm tròn mờ cỡ nhỏ."
+    },
+    {
+      "rel_path": "options/eraser_fuzzy_7.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "fuzzy_7",
+      "vi_text": "Cục gôm tròn mờ cỡ nhỏ nhất",
+      "tts_text": "Cục gôm tròn mờ cỡ nhỏ nhất."
+    },
+    {
+      "rel_path": "options/eraser_trans_0.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "trans_0",
+      "vi_text": "Cục gôm trong suốt cỡ lớn nhất",
+      "tts_text": "Cục gôm trong suốt cỡ lớn nhất."
+    },
+    {
+      "rel_path": "options/eraser_trans_1.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "trans_1",
+      "vi_text": "Cục gôm trong suốt cỡ rất lớn",
+      "tts_text": "Cục gôm trong suốt cỡ rất lớn."
+    },
+    {
+      "rel_path": "options/eraser_trans_2.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "trans_2",
+      "vi_text": "Cục gôm trong suốt cỡ lớn",
+      "tts_text": "Cục gôm trong suốt cỡ lớn."
+    },
+    {
+      "rel_path": "options/eraser_trans_3.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "trans_3",
+      "vi_text": "Cục gôm trong suốt cỡ hơi lớn",
+      "tts_text": "Cục gôm trong suốt cỡ hơi lớn."
+    },
+    {
+      "rel_path": "options/eraser_trans_4.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "trans_4",
+      "vi_text": "Cục gôm trong suốt cỡ vừa",
+      "tts_text": "Cục gôm trong suốt cỡ vừa."
+    },
+    {
+      "rel_path": "options/eraser_trans_5.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "trans_5",
+      "vi_text": "Cục gôm trong suốt cỡ hơi nhỏ",
+      "tts_text": "Cục gôm trong suốt cỡ hơi nhỏ."
+    },
+    {
+      "rel_path": "options/eraser_trans_6.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "trans_6",
+      "vi_text": "Cục gôm trong suốt cỡ nhỏ",
+      "tts_text": "Cục gôm trong suốt cỡ nhỏ."
+    },
+    {
+      "rel_path": "options/eraser_trans_7.ogg",
+      "category": "options",
+      "subcategory": "eraser",
+      "key": "trans_7",
+      "vi_text": "Cục gôm trong suốt cỡ nhỏ nhất",
+      "tts_text": "Cục gôm trong suốt cỡ nhỏ nhất."
+    },
+    {
+      "rel_path": "options/fill_solid.ogg",
+      "category": "options",
+      "subcategory": "fill",
+      "key": "solid",
+      "vi_text": "Tô màu kín",
+      "tts_text": "Tô màu kín."
+    },
+    {
+      "rel_path": "options/fill_brush.ogg",
+      "category": "options",
+      "subcategory": "fill",
+      "key": "brush",
+      "vi_text": "Tô bằng cọ vẽ",
+      "tts_text": "Tô bằng cọ vẽ."
+    },
+    {
+      "rel_path": "options/fill_linear.ogg",
+      "category": "options",
+      "subcategory": "fill",
+      "key": "linear",
+      "vi_text": "Tô chuyển sắc thẳng",
+      "tts_text": "Tô chuyển sắc thẳng."
+    },
+    {
+      "rel_path": "options/fill_radial.ogg",
+      "category": "options",
+      "subcategory": "fill",
+      "key": "radial",
+      "vi_text": "Tô chuyển sắc tỏa tròn",
+      "tts_text": "Tô chuyển sắc tỏa tròn."
+    },
+    {
+      "rel_path": "options/fill_shaped.ogg",
+      "category": "options",
+      "subcategory": "fill",
+      "key": "shaped",
+      "vi_text": "Tô chuyển sắc theo hình",
+      "tts_text": "Tô chuyển sắc theo hình."
+    },
+    {
+      "rel_path": "options/fill_eraser.ogg",
+      "category": "options",
+      "subcategory": "fill",
+      "key": "eraser",
+      "vi_text": "Tô xóa nền",
+      "tts_text": "Tô xóa nền."
+    },
+    {
+      "rel_path": "options/shape_00_square.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "00_square",
+      "vi_text": "Hình vuông viền",
+      "tts_text": "Hình vuông viền."
+    },
+    {
+      "rel_path": "options/shape_01_square_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "01_square_fill",
+      "vi_text": "Hình vuông tô kín",
+      "tts_text": "Hình vuông tô kín."
+    },
+    {
+      "rel_path": "options/shape_02_rectangle.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "02_rectangle",
+      "vi_text": "Hình chữ nhật viền",
+      "tts_text": "Hình chữ nhật viền."
+    },
+    {
+      "rel_path": "options/shape_03_rectangle_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "03_rectangle_fill",
+      "vi_text": "Hình chữ nhật tô kín",
+      "tts_text": "Hình chữ nhật tô kín."
+    },
+    {
+      "rel_path": "options/shape_04_circle.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "04_circle",
+      "vi_text": "Hình tròn viền",
+      "tts_text": "Hình tròn viền."
+    },
+    {
+      "rel_path": "options/shape_05_circle_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "05_circle_fill",
+      "vi_text": "Hình tròn tô kín",
+      "tts_text": "Hình tròn tô kín."
+    },
+    {
+      "rel_path": "options/shape_06_ellipse.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "06_ellipse",
+      "vi_text": "Hình bầu dục viền",
+      "tts_text": "Hình bầu dục viền."
+    },
+    {
+      "rel_path": "options/shape_07_ellipse_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "07_ellipse_fill",
+      "vi_text": "Hình bầu dục tô kín",
+      "tts_text": "Hình bầu dục tô kín."
+    },
+    {
+      "rel_path": "options/shape_08_triangle.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "08_triangle",
+      "vi_text": "Hình tam giác viền",
+      "tts_text": "Hình tam giác viền."
+    },
+    {
+      "rel_path": "options/shape_09_triangle_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "09_triangle_fill",
+      "vi_text": "Hình tam giác tô kín",
+      "tts_text": "Hình tam giác tô kín."
+    },
+    {
+      "rel_path": "options/shape_10_pentagon.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "10_pentagon",
+      "vi_text": "Hình ngũ giác viền",
+      "tts_text": "Hình ngũ giác viền."
+    },
+    {
+      "rel_path": "options/shape_11_pentagon_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "11_pentagon_fill",
+      "vi_text": "Hình ngũ giác tô kín",
+      "tts_text": "Hình ngũ giác tô kín."
+    },
+    {
+      "rel_path": "options/shape_12_hexagon.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "12_hexagon",
+      "vi_text": "Hình lục giác viền",
+      "tts_text": "Hình lục giác viền."
+    },
+    {
+      "rel_path": "options/shape_13_hexagon_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "13_hexagon_fill",
+      "vi_text": "Hình lục giác tô kín",
+      "tts_text": "Hình lục giác tô kín."
+    },
+    {
+      "rel_path": "options/shape_14_heptagon.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "14_heptagon",
+      "vi_text": "Hình thất giác viền",
+      "tts_text": "Hình thất giác viền."
+    },
+    {
+      "rel_path": "options/shape_15_heptagon_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "15_heptagon_fill",
+      "vi_text": "Hình thất giác tô kín",
+      "tts_text": "Hình thất giác tô kín."
+    },
+    {
+      "rel_path": "options/shape_16_octagon.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "16_octagon",
+      "vi_text": "Hình bát giác viền",
+      "tts_text": "Hình bát giác viền."
+    },
+    {
+      "rel_path": "options/shape_17_octagon_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "17_octagon_fill",
+      "vi_text": "Hình bát giác tô kín",
+      "tts_text": "Hình bát giác tô kín."
+    },
+    {
+      "rel_path": "options/shape_18_rhombus.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "18_rhombus",
+      "vi_text": "Hình thoi viền",
+      "tts_text": "Hình thoi viền."
+    },
+    {
+      "rel_path": "options/shape_19_rhombus_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "19_rhombus_fill",
+      "vi_text": "Hình thoi tô kín",
+      "tts_text": "Hình thoi tô kín."
+    },
+    {
+      "rel_path": "options/shape_20_star3p.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "20_star3p",
+      "vi_text": "Ngôi sao ba cánh viền",
+      "tts_text": "Ngôi sao ba cánh viền."
+    },
+    {
+      "rel_path": "options/shape_21_star3p_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "21_star3p_fill",
+      "vi_text": "Ngôi sao ba cánh tô kín",
+      "tts_text": "Ngôi sao ba cánh tô kín."
+    },
+    {
+      "rel_path": "options/shape_22_star4p.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "22_star4p",
+      "vi_text": "Ngôi sao bốn cánh viền",
+      "tts_text": "Ngôi sao bốn cánh viền."
+    },
+    {
+      "rel_path": "options/shape_23_star4p_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "23_star4p_fill",
+      "vi_text": "Ngôi sao bốn cánh tô kín",
+      "tts_text": "Ngôi sao bốn cánh tô kín."
+    },
+    {
+      "rel_path": "options/shape_24_star5p.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "24_star5p",
+      "vi_text": "Ngôi sao năm cánh viền",
+      "tts_text": "Ngôi sao năm cánh viền."
+    },
+    {
+      "rel_path": "options/shape_25_star5p_fill.ogg",
+      "category": "options",
+      "subcategory": "shape",
+      "key": "25_star5p_fill",
+      "vi_text": "Ngôi sao năm cánh tô kín",
+      "tts_text": "Ngôi sao năm cánh tô kín."
+    },
+    {
+      "rel_path": "options/magic_alien_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "alien_0",
+      "vi_text": "Dịch chuyển Màu",
+      "tts_text": "Dịch chuyển Màu."
+    },
+    {
+      "rel_path": "options/magic_ascii_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "ascii_0",
+      "vi_text": "Chữ ASCII kiểu máy đánh chữ",
+      "tts_text": "Chữ ASCII kiểu máy đánh chữ."
+    },
+    {
+      "rel_path": "options/magic_ascii_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "ascii_1",
+      "vi_text": "Chữ ASCII kiểu máy tính",
+      "tts_text": "Chữ ASCII kiểu máy tính."
+    },
+    {
+      "rel_path": "options/magic_ascii_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "ascii_2",
+      "vi_text": "Chữ ASCII máy tính màu",
+      "tts_text": "Chữ ASCII máy tính màu."
+    },
+    {
+      "rel_path": "options/magic_blind_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "blind_0",
+      "vi_text": "Rèm cửa sổ",
+      "tts_text": "Rèm cửa sổ."
+    },
+    {
+      "rel_path": "options/magic_blocks_etc_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "blocks_etc_0",
+      "vi_text": "Khối",
+      "tts_text": "Khối."
+    },
+    {
+      "rel_path": "options/magic_blocks_etc_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "blocks_etc_1",
+      "vi_text": "Phấn",
+      "tts_text": "Phấn."
+    },
+    {
+      "rel_path": "options/magic_blocks_etc_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "blocks_etc_2",
+      "vi_text": "Nhỏ giọt",
+      "tts_text": "Nhỏ giọt."
+    },
+    {
+      "rel_path": "options/magic_bloom_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "bloom_0",
+      "vi_text": "Phát sáng",
+      "tts_text": "Phát sáng."
+    },
+    {
+      "rel_path": "options/magic_blur_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "blur_0",
+      "vi_text": "Mờ",
+      "tts_text": "Mờ."
+    },
+    {
+      "rel_path": "options/magic_bricks_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "bricks_0",
+      "vi_text": "Gạch",
+      "tts_text": "Gạch."
+    },
+    {
+      "rel_path": "options/magic_bricks_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "bricks_1",
+      "vi_text": "Viên gạch nhỏ",
+      "tts_text": "Viên gạch nhỏ."
+    },
+    {
+      "rel_path": "options/magic_calligraphy_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "calligraphy_0",
+      "vi_text": "Chữ viết đẹp",
+      "tts_text": "Chữ viết đẹp."
+    },
+    {
+      "rel_path": "options/magic_cartoon_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "cartoon_0",
+      "vi_text": "Hoạt hình",
+      "tts_text": "Hoạt hình."
+    },
+    {
+      "rel_path": "options/magic_checkerboard_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "checkerboard_0",
+      "vi_text": "Bàn cờ",
+      "tts_text": "Bàn cờ."
+    },
+    {
+      "rel_path": "options/magic_clone_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "clone_0",
+      "vi_text": "Sao chép",
+      "tts_text": "Sao chép."
+    },
+    {
+      "rel_path": "options/magic_colorsep_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "colorsep_0",
+      "vi_text": "Kính 3D",
+      "tts_text": "Kính 3D."
+    },
+    {
+      "rel_path": "options/magic_colorsep_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "colorsep_1",
+      "vi_text": "Tách màu",
+      "tts_text": "Tách màu."
+    },
+    {
+      "rel_path": "options/magic_colorsep_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "colorsep_2",
+      "vi_text": "Tầm nhìn đôi",
+      "tts_text": "Tầm nhìn đôi."
+    },
+    {
+      "rel_path": "options/magic_comicdot_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "comicdot_0",
+      "vi_text": "Chấm truyện tranh to",
+      "tts_text": "Chấm truyện tranh to."
+    },
+    {
+      "rel_path": "options/magic_comicdot_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "comicdot_1",
+      "vi_text": "Chấm truyện tranh nhỏ",
+      "tts_text": "Chấm truyện tranh nhỏ."
+    },
+    {
+      "rel_path": "options/magic_confetti_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "confetti_0",
+      "vi_text": "Hoa giấy",
+      "tts_text": "Hoa giấy."
+    },
+    {
+      "rel_path": "options/magic_crescent_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "crescent_0",
+      "vi_text": "Trăng khuyết",
+      "tts_text": "Trăng khuyết."
+    },
+    {
+      "rel_path": "options/magic_distortion_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "distortion_0",
+      "vi_text": "Méo mó",
+      "tts_text": "Méo mó."
+    },
+    {
+      "rel_path": "options/magic_dither_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "dither_0",
+      "vi_text": "Màu rải hạt",
+      "tts_text": "Màu rải hạt."
+    },
+    {
+      "rel_path": "options/magic_dither_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "dither_1",
+      "vi_text": "Màu rải hạt (Giữ lại màu)",
+      "tts_text": "Màu rải hạt (Giữ lại màu)."
+    },
+    {
+      "rel_path": "options/magic_emboss_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "emboss_0",
+      "vi_text": "Làm nổi",
+      "tts_text": "Làm nổi."
+    },
+    {
+      "rel_path": "options/magic_emitter_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "emitter_0",
+      "vi_text": "Trái tim",
+      "tts_text": "Trái tim."
+    },
+    {
+      "rel_path": "options/magic_emitter_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "emitter_1",
+      "vi_text": "Lấp lánh",
+      "tts_text": "Lấp lánh."
+    },
+    {
+      "rel_path": "options/magic_emitter_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "emitter_2",
+      "vi_text": "Ngôi sao",
+      "tts_text": "Ngôi sao."
+    },
+    {
+      "rel_path": "options/magic_fade_darken_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fade_darken_0",
+      "vi_text": "Làm sáng",
+      "tts_text": "Làm sáng."
+    },
+    {
+      "rel_path": "options/magic_fade_darken_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fade_darken_1",
+      "vi_text": "Làm tối",
+      "tts_text": "Làm tối."
+    },
+    {
+      "rel_path": "options/magic_fade_darken_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fade_darken_2",
+      "vi_text": "Làm nhạt",
+      "tts_text": "Làm nhạt."
+    },
+    {
+      "rel_path": "options/magic_fade_darken_3.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fade_darken_3",
+      "vi_text": "Làm đậm",
+      "tts_text": "Làm đậm."
+    },
+    {
+      "rel_path": "options/magic_fade_darken_4.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fade_darken_4",
+      "vi_text": "Xóa màu",
+      "tts_text": "Xóa màu."
+    },
+    {
+      "rel_path": "options/magic_fade_darken_5.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fade_darken_5",
+      "vi_text": "Giữ màu",
+      "tts_text": "Giữ màu."
+    },
+    {
+      "rel_path": "options/magic_fisheye_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fisheye_0",
+      "vi_text": "Mắt cá",
+      "tts_text": "Mắt cá."
+    },
+    {
+      "rel_path": "options/magic_flower_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "flower_0",
+      "vi_text": "Hoa",
+      "tts_text": "Hoa."
+    },
+    {
+      "rel_path": "options/magic_foam_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "foam_0",
+      "vi_text": "Bọt",
+      "tts_text": "Bọt."
+    },
+    {
+      "rel_path": "options/magic_fold_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fold_0",
+      "vi_text": "Gấp",
+      "tts_text": "Gấp."
+    },
+    {
+      "rel_path": "options/magic_fractal_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fractal_0",
+      "vi_text": "Hoa văn lặp số 1",
+      "tts_text": "Hoa văn lặp số 1."
+    },
+    {
+      "rel_path": "options/magic_fractal_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fractal_1",
+      "vi_text": "Hoa văn lặp số 2",
+      "tts_text": "Hoa văn lặp số 2."
+    },
+    {
+      "rel_path": "options/magic_fractal_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fractal_2",
+      "vi_text": "Hoa văn lặp số 3",
+      "tts_text": "Hoa văn lặp số 3."
+    },
+    {
+      "rel_path": "options/magic_fractal_3.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fractal_3",
+      "vi_text": "Hoa văn lặp số 4",
+      "tts_text": "Hoa văn lặp số 4."
+    },
+    {
+      "rel_path": "options/magic_fretwork_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "fretwork_0",
+      "vi_text": "Làm gỗ",
+      "tts_text": "Làm gỗ."
+    },
+    {
+      "rel_path": "options/magic_glasstile_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "glasstile_0",
+      "vi_text": "Gạch thủy tinh",
+      "tts_text": "Gạch thủy tinh."
+    },
+    {
+      "rel_path": "options/magic_googlyeyes_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "googlyeyes_0",
+      "vi_text": "Mắt ngộ nghĩnh",
+      "tts_text": "Mắt ngộ nghĩnh."
+    },
+    {
+      "rel_path": "options/magic_googlyeyes_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "googlyeyes_1",
+      "vi_text": "Mắt ngộ nghĩnh nhỏ",
+      "tts_text": "Mắt ngộ nghĩnh nhỏ."
+    },
+    {
+      "rel_path": "options/magic_grass_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "grass_0",
+      "vi_text": "Cỏ",
+      "tts_text": "Cỏ."
+    },
+    {
+      "rel_path": "options/magic_halftone_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "halftone_0",
+      "vi_text": "Dải chấm tròn",
+      "tts_text": "Dải chấm tròn."
+    },
+    {
+      "rel_path": "options/magic_kaleidox_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "kaleidox_0",
+      "vi_text": "Kính vạn hoa bốn chiều",
+      "tts_text": "Kính vạn hoa bốn chiều."
+    },
+    {
+      "rel_path": "options/magic_kaleidox_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "kaleidox_1",
+      "vi_text": "Kính vạn hoa sáu chiều",
+      "tts_text": "Kính vạn hoa sáu chiều."
+    },
+    {
+      "rel_path": "options/magic_kaleidox_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "kaleidox_2",
+      "vi_text": "Kính vạn hoa tám chiều",
+      "tts_text": "Kính vạn hoa tám chiều."
+    },
+    {
+      "rel_path": "options/magic_kalidescope_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "kalidescope_0",
+      "vi_text": "Đối xứng Trái/Phải",
+      "tts_text": "Đối xứng Trái/Phải."
+    },
+    {
+      "rel_path": "options/magic_kalidescope_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "kalidescope_1",
+      "vi_text": "Đối xứng Trên/Dưới",
+      "tts_text": "Đối xứng Trên/Dưới."
+    },
+    {
+      "rel_path": "options/magic_kalidescope_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "kalidescope_2",
+      "vi_text": "Kính vạn hoa",
+      "tts_text": "Kính vạn hoa."
+    },
+    {
+      "rel_path": "options/magic_kalidescope_3.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "kalidescope_3",
+      "vi_text": "Hoạ tiết",
+      "tts_text": "Hoạ tiết."
+    },
+    {
+      "rel_path": "options/magic_kalidescope_4.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "kalidescope_4",
+      "vi_text": "Lát",
+      "tts_text": "Lát."
+    },
+    {
+      "rel_path": "options/magic_light_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "light_0",
+      "vi_text": "Ánh sáng",
+      "tts_text": "Ánh sáng."
+    },
+    {
+      "rel_path": "options/magic_lightning_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "lightning_0",
+      "vi_text": "Tia chớp",
+      "tts_text": "Tia chớp."
+    },
+    {
+      "rel_path": "options/magic_maze_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "maze_0",
+      "vi_text": "Mê cung",
+      "tts_text": "Mê cung."
+    },
+    {
+      "rel_path": "options/magic_metalpaint_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "metalpaint_0",
+      "vi_text": "Màu kim loại",
+      "tts_text": "Màu kim loại."
+    },
+    {
+      "rel_path": "options/magic_mirror_f_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "mirror_f_0",
+      "vi_text": "Gương",
+      "tts_text": "Gương."
+    },
+    {
+      "rel_path": "options/magic_mirror_f_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "mirror_f_1",
+      "vi_text": "Lật",
+      "tts_text": "Lật."
+    },
+    {
+      "rel_path": "options/magic_mosaic_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "mosaic_0",
+      "vi_text": "Khảm",
+      "tts_text": "Khảm."
+    },
+    {
+      "rel_path": "options/magic_mosaic_shaped_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "mosaic_shaped_0",
+      "vi_text": "Khảm vuông",
+      "tts_text": "Khảm vuông."
+    },
+    {
+      "rel_path": "options/magic_mosaic_shaped_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "mosaic_shaped_1",
+      "vi_text": "Khảm lục giác",
+      "tts_text": "Khảm lục giác."
+    },
+    {
+      "rel_path": "options/magic_mosaic_shaped_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "mosaic_shaped_2",
+      "vi_text": "Khảm không đều",
+      "tts_text": "Khảm không đều."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_0",
+      "vi_text": "Chọn điểm tụ một điểm",
+      "tts_text": "Chọn điểm tụ một điểm."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_1",
+      "vi_text": "Vẽ phối cảnh một điểm",
+      "tts_text": "Vẽ phối cảnh một điểm."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_2",
+      "vi_text": "Chọn điểm tụ hai điểm",
+      "tts_text": "Chọn điểm tụ hai điểm."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_3.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_3",
+      "vi_text": "Vẽ phối cảnh hai điểm",
+      "tts_text": "Vẽ phối cảnh hai điểm."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_4.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_4",
+      "vi_text": "Chọn điểm tụ ba điểm",
+      "tts_text": "Chọn điểm tụ ba điểm."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_5.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_5",
+      "vi_text": "Vẽ phối cảnh ba điểm",
+      "tts_text": "Vẽ phối cảnh ba điểm."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_6.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_6",
+      "vi_text": "Đường Đẳng Cự",
+      "tts_text": "Đường Đẳng Cự."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_7.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_7",
+      "vi_text": "Chọn Dimetric",
+      "tts_text": "Chọn Dimetric."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_8.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_8",
+      "vi_text": "Vẽ Dimetric",
+      "tts_text": "Vẽ Dimetric."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_9.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_9",
+      "vi_text": "Chọn Trimetric",
+      "tts_text": "Chọn Trimetric."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_10.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_10",
+      "vi_text": "Vẽ Trimetric",
+      "tts_text": "Vẽ Trimetric."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_11.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_11",
+      "vi_text": "Chọn Oblique",
+      "tts_text": "Chọn Oblique."
+    },
+    {
+      "rel_path": "options/magic_n_pt_persp_12.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "n_pt_persp_12",
+      "vi_text": "Vẽ Oblique",
+      "tts_text": "Vẽ Oblique."
+    },
+    {
+      "rel_path": "options/magic_negative_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "negative_0",
+      "vi_text": "Âm",
+      "tts_text": "Âm."
+    },
+    {
+      "rel_path": "options/magic_negative_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "negative_1",
+      "vi_text": "Đối ngược",
+      "tts_text": "Đối ngược."
+    },
+    {
+      "rel_path": "options/magic_noise_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "noise_0",
+      "vi_text": "Nhiễu",
+      "tts_text": "Nhiễu."
+    },
+    {
+      "rel_path": "options/magic_perspective_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "perspective_0",
+      "vi_text": "Phối cảnh",
+      "tts_text": "Phối cảnh."
+    },
+    {
+      "rel_path": "options/magic_perspective_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "perspective_1",
+      "vi_text": "Khung",
+      "tts_text": "Khung."
+    },
+    {
+      "rel_path": "options/magic_perspective_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "perspective_2",
+      "vi_text": "Thu phóng theo kiểu lát",
+      "tts_text": "Thu phóng theo kiểu lát."
+    },
+    {
+      "rel_path": "options/magic_perspective_3.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "perspective_3",
+      "vi_text": "Thu phóng",
+      "tts_text": "Thu phóng."
+    },
+    {
+      "rel_path": "options/magic_perspective_4.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "perspective_4",
+      "vi_text": "Lao tới",
+      "tts_text": "Lao tới."
+    },
+    {
+      "rel_path": "options/magic_pixels_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "pixels_0",
+      "vi_text": "Điểm ảnh",
+      "tts_text": "Điểm ảnh."
+    },
+    {
+      "rel_path": "options/magic_polyfill_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "polyfill_0",
+      "vi_text": "Đa giác chứa màu",
+      "tts_text": "Đa giác chứa màu."
+    },
+    {
+      "rel_path": "options/magic_puzzle_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "puzzle_0",
+      "vi_text": "Hình ghép",
+      "tts_text": "Hình ghép."
+    },
+    {
+      "rel_path": "options/magic_rails_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "rails_0",
+      "vi_text": "Xe lửa",
+      "tts_text": "Xe lửa."
+    },
+    {
+      "rel_path": "options/magic_rain_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "rain_0",
+      "vi_text": "Mưa",
+      "tts_text": "Mưa."
+    },
+    {
+      "rel_path": "options/magic_rainbow_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "rainbow_0",
+      "vi_text": "Cầu vồng",
+      "tts_text": "Cầu vồng."
+    },
+    {
+      "rel_path": "options/magic_rainbow_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "rainbow_1",
+      "vi_text": "Cầu vồng trơn",
+      "tts_text": "Cầu vồng trơn."
+    },
+    {
+      "rel_path": "options/magic_rainbow_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "rainbow_2",
+      "vi_text": "Cầu vồng đổi màu",
+      "tts_text": "Cầu vồng đổi màu."
+    },
+    {
+      "rel_path": "options/magic_realrainbow_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "realrainbow_0",
+      "vi_text": "Cầu vồng thật",
+      "tts_text": "Cầu vồng thật."
+    },
+    {
+      "rel_path": "options/magic_realrainbow_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "realrainbow_1",
+      "vi_text": "Cầu vồng bảy sắc",
+      "tts_text": "Cầu vồng bảy sắc."
+    },
+    {
+      "rel_path": "options/magic_reflection_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "reflection_0",
+      "vi_text": "Ảnh phản xạ",
+      "tts_text": "Ảnh phản xạ."
+    },
+    {
+      "rel_path": "options/magic_ribbon_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "ribbon_0",
+      "vi_text": "Ruy-băng",
+      "tts_text": "Ruy-băng."
+    },
+    {
+      "rel_path": "options/magic_ripples_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "ripples_0",
+      "vi_text": "Gợn",
+      "tts_text": "Gợn."
+    },
+    {
+      "rel_path": "options/magic_rosette_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "rosette_0",
+      "vi_text": "Hoa thị",
+      "tts_text": "Hoa thị."
+    },
+    {
+      "rel_path": "options/magic_rosette_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "rosette_1",
+      "vi_text": "Vẽ kiểu Pi-cát-xô",
+      "tts_text": "Vẽ kiểu Pi-cát-xô."
+    },
+    {
+      "rel_path": "options/magic_rotate_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "rotate_0",
+      "vi_text": "Xoay tranh",
+      "tts_text": "Xoay tranh."
+    },
+    {
+      "rel_path": "options/magic_sharpen_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "sharpen_0",
+      "vi_text": "Cạnh",
+      "tts_text": "Cạnh."
+    },
+    {
+      "rel_path": "options/magic_sharpen_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "sharpen_1",
+      "vi_text": "Làm sắc",
+      "tts_text": "Làm sắc."
+    },
+    {
+      "rel_path": "options/magic_sharpen_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "sharpen_2",
+      "vi_text": "Hình bóng",
+      "tts_text": "Hình bóng."
+    },
+    {
+      "rel_path": "options/magic_shift_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "shift_0",
+      "vi_text": "Dịch",
+      "tts_text": "Dịch."
+    },
+    {
+      "rel_path": "options/magic_smooth_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "smooth_0",
+      "vi_text": "Làm mượt",
+      "tts_text": "Làm mượt."
+    },
+    {
+      "rel_path": "options/magic_smooth_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "smooth_1",
+      "vi_text": "Đường ngoằn ngoèo",
+      "tts_text": "Đường ngoằn ngoèo."
+    },
+    {
+      "rel_path": "options/magic_smooth_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "smooth_2",
+      "vi_text": "Vòng",
+      "tts_text": "Vòng."
+    },
+    {
+      "rel_path": "options/magic_smudge_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "smudge_0",
+      "vi_text": "Nhoè",
+      "tts_text": "Nhoè."
+    },
+    {
+      "rel_path": "options/magic_smudge_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "smudge_1",
+      "vi_text": "Sơn ướt",
+      "tts_text": "Sơn ướt."
+    },
+    {
+      "rel_path": "options/magic_snow_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "snow_0",
+      "vi_text": "Hòn tuyết",
+      "tts_text": "Hòn tuyết."
+    },
+    {
+      "rel_path": "options/magic_snow_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "snow_1",
+      "vi_text": "Bông tuyết",
+      "tts_text": "Bông tuyết."
+    },
+    {
+      "rel_path": "options/magic_spiral_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "spiral_0",
+      "vi_text": "Xoắn ốc",
+      "tts_text": "Xoắn ốc."
+    },
+    {
+      "rel_path": "options/magic_spiral_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "spiral_1",
+      "vi_text": "Xoắn ốc vuông",
+      "tts_text": "Xoắn ốc vuông."
+    },
+    {
+      "rel_path": "options/magic_spiral_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "spiral_2",
+      "vi_text": "Vòng tròn đồng tâm",
+      "tts_text": "Vòng tròn đồng tâm."
+    },
+    {
+      "rel_path": "options/magic_spiral_3.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "spiral_3",
+      "vi_text": "Hình vuông đồng tâm",
+      "tts_text": "Hình vuông đồng tâm."
+    },
+    {
+      "rel_path": "options/magic_spraypaint_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "spraypaint_0",
+      "vi_text": "Bình xịt màu",
+      "tts_text": "Bình xịt màu."
+    },
+    {
+      "rel_path": "options/magic_stretch_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "stretch_0",
+      "vi_text": "Giãn",
+      "tts_text": "Giãn."
+    },
+    {
+      "rel_path": "options/magic_string_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "string_0",
+      "vi_text": "Cạnh dây",
+      "tts_text": "Cạnh dây."
+    },
+    {
+      "rel_path": "options/magic_string_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "string_1",
+      "vi_text": "Góc dây",
+      "tts_text": "Góc dây."
+    },
+    {
+      "rel_path": "options/magic_string_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "string_2",
+      "vi_text": "Đan dây chữ V",
+      "tts_text": "Đan dây chữ V."
+    },
+    {
+      "rel_path": "options/magic_swirls_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "swirls_0",
+      "vi_text": "Hình tròn",
+      "tts_text": "Hình tròn."
+    },
+    {
+      "rel_path": "options/magic_swirls_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "swirls_1",
+      "vi_text": "Tia",
+      "tts_text": "Tia."
+    },
+    {
+      "rel_path": "options/magic_swirls_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "swirls_2",
+      "vi_text": "Lông",
+      "tts_text": "Lông."
+    },
+    {
+      "rel_path": "options/magic_tessell_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "tessell_0",
+      "vi_text": "Lát gạch nhọn",
+      "tts_text": "Lát gạch nhọn."
+    },
+    {
+      "rel_path": "options/magic_tessell_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "tessell_1",
+      "vi_text": "Lát gạch phẳng",
+      "tts_text": "Lát gạch phẳng."
+    },
+    {
+      "rel_path": "options/magic_tint_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "tint_0",
+      "vi_text": "Nhuộm màu",
+      "tts_text": "Nhuộm màu."
+    },
+    {
+      "rel_path": "options/magic_tint_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "tint_1",
+      "vi_text": "Màu sắc và Trắng",
+      "tts_text": "Màu sắc và Trắng."
+    },
+    {
+      "rel_path": "options/magic_toothpaste_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "toothpaste_0",
+      "vi_text": "Kem đánh răng",
+      "tts_text": "Kem đánh răng."
+    },
+    {
+      "rel_path": "options/magic_tornado_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "tornado_0",
+      "vi_text": "Bão",
+      "tts_text": "Bão."
+    },
+    {
+      "rel_path": "options/magic_trochoids_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "trochoids_0",
+      "vi_text": "Hoa văn xoay ngoài",
+      "tts_text": "Hoa văn xoay ngoài."
+    },
+    {
+      "rel_path": "options/magic_trochoids_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "trochoids_1",
+      "vi_text": "Hoa văn xoay trong",
+      "tts_text": "Hoa văn xoay trong."
+    },
+    {
+      "rel_path": "options/magic_trochoids_2.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "trochoids_2",
+      "vi_text": "Epitrochoid Cạnh",
+      "tts_text": "Epitrochoid Cạnh."
+    },
+    {
+      "rel_path": "options/magic_trochoids_3.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "trochoids_3",
+      "vi_text": "Epitrochoid Bên ngoài",
+      "tts_text": "Epitrochoid Bên ngoài."
+    },
+    {
+      "rel_path": "options/magic_trochoids_4.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "trochoids_4",
+      "vi_text": "Hypotrochoid Bên trong",
+      "tts_text": "Hypotrochoid Bên trong."
+    },
+    {
+      "rel_path": "options/magic_trochoids_5.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "trochoids_5",
+      "vi_text": "Hypotrochoid Cạnh",
+      "tts_text": "Hypotrochoid Cạnh."
+    },
+    {
+      "rel_path": "options/magic_tv_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "tv_0",
+      "vi_text": "Màn hình ti vi",
+      "tts_text": "Màn hình ti vi."
+    },
+    {
+      "rel_path": "options/magic_tv_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "tv_1",
+      "vi_text": "Màn hình ti vi sáng",
+      "tts_text": "Màn hình ti vi sáng."
+    },
+    {
+      "rel_path": "options/magic_waves_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "waves_0",
+      "vi_text": "Sóng",
+      "tts_text": "Sóng."
+    },
+    {
+      "rel_path": "options/magic_waves_1.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "waves_1",
+      "vi_text": "Sóng gợn",
+      "tts_text": "Sóng gợn."
+    },
+    {
+      "rel_path": "options/magic_xor_0.ogg",
+      "category": "options",
+      "subcategory": "magic",
+      "key": "xor_0",
+      "vi_text": "Màu XOR",
+      "tts_text": "Màu XOR."
+    },
+    {
+      "rel_path": "options/ctrl_stamp_prev_grp.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_stamp_prev_grp",
+      "vi_text": "Nhóm hình dán trước",
+      "tts_text": "Nhóm hình dán trước."
+    },
+    {
+      "rel_path": "options/ctrl_stamp_next_grp.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_stamp_next_grp",
+      "vi_text": "Nhóm hình dán tiếp theo",
+      "tts_text": "Nhóm hình dán tiếp theo."
+    },
+    {
+      "rel_path": "options/ctrl_stamp_mirror.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_stamp_mirror",
+      "vi_text": "Lật ngang hình dán",
+      "tts_text": "Lật ngang hình dán."
+    },
+    {
+      "rel_path": "options/ctrl_stamp_flip.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_stamp_flip",
+      "vi_text": "Lật dọc hình dán",
+      "tts_text": "Lật dọc hình dán."
+    },
+    {
+      "rel_path": "options/ctrl_stamp_rotate.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_stamp_rotate",
+      "vi_text": "Xoay hình dán",
+      "tts_text": "Xoay hình dán."
+    },
+    {
+      "rel_path": "options/ctrl_stamp_shrink.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_stamp_shrink",
+      "vi_text": "Thu nhỏ hình dán",
+      "tts_text": "Thu nhỏ hình dán."
+    },
+    {
+      "rel_path": "options/ctrl_stamp_grow.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_stamp_grow",
+      "vi_text": "Phóng to hình dán",
+      "tts_text": "Phóng to hình dán."
+    },
+    {
+      "rel_path": "options/ctrl_magic_prev_grp.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_magic_prev_grp",
+      "vi_text": "Nhóm phép màu trước",
+      "tts_text": "Nhóm phép màu trước."
+    },
+    {
+      "rel_path": "options/ctrl_magic_next_grp.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_magic_next_grp",
+      "vi_text": "Nhóm phép màu tiếp theo",
+      "tts_text": "Nhóm phép màu tiếp theo."
+    },
+    {
+      "rel_path": "options/ctrl_magic_mode_paint.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_magic_mode_paint",
+      "vi_text": "Chế độ vẽ phép màu bằng tay",
+      "tts_text": "Chế độ vẽ phép màu bằng tay."
+    },
+    {
+      "rel_path": "options/ctrl_magic_mode_fullscreen.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_magic_mode_fullscreen",
+      "vi_text": "Chế độ phép màu toàn bộ tranh",
+      "tts_text": "Chế độ phép màu toàn bộ tranh."
+    },
+    {
+      "rel_path": "options/ctrl_magic_shrink.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_magic_shrink",
+      "vi_text": "Giảm kích cỡ phép màu",
+      "tts_text": "Giảm kích cỡ phép màu."
+    },
+    {
+      "rel_path": "options/ctrl_magic_grow.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_magic_grow",
+      "vi_text": "Tăng kích cỡ phép màu",
+      "tts_text": "Tăng kích cỡ phép màu."
+    },
+    {
+      "rel_path": "options/ctrl_shape_center.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_shape_center",
+      "vi_text": "Vẽ hình từ tâm.",
+      "tts_text": "Vẽ hình từ tâm."
+    },
+    {
+      "rel_path": "options/ctrl_shape_corner.ogg",
+      "category": "options",
+      "subcategory": "control",
+      "key": "ctrl_shape_corner",
+      "vi_text": "Vẽ hình từ một góc.",
+      "tts_text": "Vẽ hình từ một góc."
+    },
+    {
+      "rel_path": "colors/color_black.ogg",
+      "category": "colors",
+      "key": "black",
+      "vi_text": "Màu đen!",
+      "tts_text": "Màu đen!"
+    },
+    {
+      "rel_path": "colors/color_darkgrey.ogg",
+      "category": "colors",
+      "key": "darkgrey",
+      "vi_text": "Màu xám đậm!",
+      "tts_text": "Màu xám đậm!"
+    },
+    {
+      "rel_path": "colors/color_lightgrey.ogg",
+      "category": "colors",
+      "key": "lightgrey",
+      "vi_text": "Màu xám nhạt!",
+      "tts_text": "Màu xám nhạt!"
+    },
+    {
+      "rel_path": "colors/color_white.ogg",
+      "category": "colors",
+      "key": "white",
+      "vi_text": "Màu trắng!",
+      "tts_text": "Màu trắng!"
+    },
+    {
+      "rel_path": "colors/color_red.ogg",
+      "category": "colors",
+      "key": "red",
+      "vi_text": "Màu đỏ!",
+      "tts_text": "Màu đỏ!"
+    },
+    {
+      "rel_path": "colors/color_orange.ogg",
+      "category": "colors",
+      "key": "orange",
+      "vi_text": "Màu cam!",
+      "tts_text": "Màu cam!"
+    },
+    {
+      "rel_path": "colors/color_yellow.ogg",
+      "category": "colors",
+      "key": "yellow",
+      "vi_text": "Màu vàng!",
+      "tts_text": "Màu vàng!"
+    },
+    {
+      "rel_path": "colors/color_lightgreen.ogg",
+      "category": "colors",
+      "key": "lightgreen",
+      "vi_text": "Màu xanh lá nhạt!",
+      "tts_text": "Màu xanh lá nhạt!"
+    },
+    {
+      "rel_path": "colors/color_darkgreen.ogg",
+      "category": "colors",
+      "key": "darkgreen",
+      "vi_text": "Màu xanh lá đậm!",
+      "tts_text": "Màu xanh lá đậm!"
+    },
+    {
+      "rel_path": "colors/color_skyblue.ogg",
+      "category": "colors",
+      "key": "skyblue",
+      "vi_text": "Màu xanh da trời!",
+      "tts_text": "Màu xanh da trời!"
+    },
+    {
+      "rel_path": "colors/color_blue.ogg",
+      "category": "colors",
+      "key": "blue",
+      "vi_text": "Màu xanh dương!",
+      "tts_text": "Màu xanh dương!"
+    },
+    {
+      "rel_path": "colors/color_lavender.ogg",
+      "category": "colors",
+      "key": "lavender",
+      "vi_text": "Màu tím nhạt!",
+      "tts_text": "Màu tím nhạt!"
+    },
+    {
+      "rel_path": "colors/color_purple.ogg",
+      "category": "colors",
+      "key": "purple",
+      "vi_text": "Màu tím!",
+      "tts_text": "Màu tím!"
+    },
+    {
+      "rel_path": "colors/color_pink.ogg",
+      "category": "colors",
+      "key": "pink",
+      "vi_text": "Màu hồng!",
+      "tts_text": "Màu hồng!"
+    },
+    {
+      "rel_path": "colors/color_brown.ogg",
+      "category": "colors",
+      "key": "brown",
+      "vi_text": "Màu nâu!",
+      "tts_text": "Màu nâu!"
+    },
+    {
+      "rel_path": "colors/color_tan.ogg",
+      "category": "colors",
+      "key": "tan",
+      "vi_text": "Màu da!",
+      "tts_text": "Màu da!"
+    },
+    {
+      "rel_path": "colors/color_beige.ogg",
+      "category": "colors",
+      "key": "beige",
+      "vi_text": "Màu kem!",
+      "tts_text": "Màu kem!"
+    },
+    {
+      "rel_path": "colors/color_selector.ogg",
+      "category": "colors",
+      "key": "selector",
+      "vi_text": "Chọn màu từ tranh của bé.",
+      "tts_text": "Chọn màu từ tranh của bé."
+    },
+    {
+      "rel_path": "colors/color_picker.ogg",
+      "category": "colors",
+      "key": "picker",
+      "vi_text": "Mở bảng chọn màu.",
+      "tts_text": "Mở bảng chọn màu."
+    },
+    {
+      "rel_path": "colors/color_mixer.ogg",
+      "category": "colors",
+      "key": "mixer",
+      "vi_text": "Pha màu mới.",
+      "tts_text": "Pha màu mới."
+    },
+    {
+      "rel_path": "instructions/tool_brush.ogg",
+      "category": "instructions",
+      "key": "tool_brush",
+      "vi_text": "Chọn một màu và một nét cọ để vẽ.",
+      "tts_text": "Chọn một màu và một nét cọ để vẽ."
+    },
+    {
+      "rel_path": "instructions/tool_stamp.ogg",
+      "category": "instructions",
+      "key": "tool_stamp",
+      "vi_text": "Chọn một hình dán để dán lên tranh của bé.",
+      "tts_text": "Chọn một hình dán để dán lên tranh của bé."
+    },
+    {
+      "rel_path": "instructions/tool_lines.ogg",
+      "category": "instructions",
+      "key": "tool_lines",
+      "vi_text": "Chạm và kéo tay để vẽ một đường thẳng. Thả tay để hoàn tất.",
+      "tts_text": "Chạm và kéo tay để vẽ một đường thẳng. Thả tay để hoàn tất."
+    },
+    {
+      "rel_path": "instructions/tool_shapes_simple.ogg",
+      "category": "instructions",
+      "key": "tool_shapes_simple",
+      "vi_text": "Chọn một hình. Chạm, kéo tay rồi thả tay khi hình vừa ý bé.",
+      "tts_text": "Chọn một hình. Chạm, kéo tay rồi thả tay khi hình vừa ý bé."
+    },
+    {
+      "rel_path": "instructions/tool_shapes_complex.ogg",
+      "category": "instructions",
+      "key": "tool_shapes_complex",
+      "vi_text": "Chọn một hình. Chạm, kéo tay rồi thả tay khi hình vừa ý. Kéo xoay quanh để chỉnh góc và chạm lần nữa để vẽ.",
+      "tts_text": "Chọn một hình. Chạm, kéo tay rồi thả tay khi hình vừa ý. Kéo xoay quanh để chỉnh góc và chạm lần nữa để vẽ."
+    },
+    {
+      "rel_path": "instructions/tool_magic.ogg",
+      "category": "instructions",
+      "key": "tool_magic",
+      "vi_text": "Chọn một phép màu vui nhộn để trang trí tranh nhé!",
+      "tts_text": "Chọn một phép màu vui nhộn để trang trí tranh nhé!"
+    },
+    {
+      "rel_path": "instructions/tool_eraser.ogg",
+      "category": "instructions",
+      "key": "tool_eraser",
+      "vi_text": "Cục gôm để xóa nét vẽ.",
+      "tts_text": "Cục gôm để xóa nét vẽ."
+    },
+    {
+      "rel_path": "instructions/fill_solid.ogg",
+      "category": "instructions",
+      "key": "fill_solid",
+      "vi_text": "Chạm vào một vùng để tô màu kín.",
+      "tts_text": "Chạm vào một vùng để tô màu kín."
+    },
+    {
+      "rel_path": "instructions/fill_brush.ogg",
+      "category": "instructions",
+      "key": "fill_brush",
+      "vi_text": "Chạm và kéo tay để tô màu một vùng bằng cọ vẽ.",
+      "tts_text": "Chạm và kéo tay để tô màu một vùng bằng cọ vẽ."
+    },
+    {
+      "rel_path": "instructions/fill_linear.ogg",
+      "category": "instructions",
+      "key": "fill_linear",
+      "vi_text": "Chạm và kéo tay để tô màu chuyển sắc thẳng.",
+      "tts_text": "Chạm và kéo tay để tô màu chuyển sắc thẳng."
+    },
+    {
+      "rel_path": "instructions/fill_radial.ogg",
+      "category": "instructions",
+      "key": "fill_radial",
+      "vi_text": "Chạm vào một vùng để tô màu chuyển sắc tỏa tròn.",
+      "tts_text": "Chạm vào một vùng để tô màu chuyển sắc tỏa tròn."
+    },
+    {
+      "rel_path": "instructions/fill_shaped.ogg",
+      "category": "instructions",
+      "key": "fill_shaped",
+      "vi_text": "Chạm vào một vùng để tô màu chuyển sắc theo hình.",
+      "tts_text": "Chạm vào một vùng để tô màu chuyển sắc theo hình."
+    },
+    {
+      "rel_path": "instructions/fill_eraser.ogg",
+      "category": "instructions",
+      "key": "fill_eraser",
+      "vi_text": "Chạm để xóa một vùng, tô lại bằng màu nền.",
+      "tts_text": "Chạm để xóa một vùng, tô lại bằng màu nền."
+    },
+    {
+      "rel_path": "instructions/line_start.ogg",
+      "category": "instructions",
+      "key": "line_start",
+      "vi_text": "Thả tay để hoàn tất đường thẳng.",
+      "tts_text": "Thả tay để hoàn tất đường thẳng."
+    },
+    {
+      "rel_path": "instructions/shape_start.ogg",
+      "category": "instructions",
+      "key": "shape_start",
+      "vi_text": "Chạm giữ và kéo tay để kéo giãn hình.",
+      "tts_text": "Chạm giữ và kéo tay để kéo giãn hình."
+    },
+    {
+      "rel_path": "instructions/shape_next.ogg",
+      "category": "instructions",
+      "key": "shape_next",
+      "vi_text": "Kéo tay để xoay hình rồi chạm để vẽ.",
+      "tts_text": "Kéo tay để xoay hình rồi chạm để vẽ."
+    },
+    {
+      "rel_path": "instructions/brush_anm.ogg",
+      "category": "instructions",
+      "key": "brush_anm",
+      "vi_text": "Cọ vẽ này có hình ảnh chuyển động khi bé vẽ!",
+      "tts_text": "Cọ vẽ này có hình ảnh chuyển động khi bé vẽ!"
+    },
+    {
+      "rel_path": "instructions/brush_dir.ogg",
+      "category": "instructions",
+      "key": "brush_dir",
+      "vi_text": "Cọ vẽ này đổi hình theo hướng tay bé vẽ.",
+      "tts_text": "Cọ vẽ này đổi hình theo hướng tay bé vẽ."
+    },
+    {
+      "rel_path": "instructions/brush_anm_dir.ogg",
+      "category": "instructions",
+      "key": "brush_anm_dir",
+      "vi_text": "Cọ vẽ này vừa đổi hình theo hướng vẽ vừa chuyển động!",
+      "tts_text": "Cọ vẽ này vừa đổi hình theo hướng vẽ vừa chuyển động!"
+    },
+    {
+      "rel_path": "instructions/spacing_zero.ogg",
+      "category": "instructions",
+      "key": "spacing_zero",
+      "vi_text": "Khoảng cách nét cọ bây giờ là 1 điểm ảnh!",
+      "tts_text": "Khoảng cách nét cọ bây giờ là 1 điểm ảnh!"
+    },
+    {
+      "rel_path": "instructions/spacing_same.ogg",
+      "category": "instructions",
+      "key": "spacing_same",
+      "vi_text": "Khoảng cách nét cọ bây giờ vừa bằng kích thước cọ.",
+      "tts_text": "Khoảng cách nét cọ bây giờ vừa bằng kích thước cọ."
+    },
+    {
+      "rel_path": "instructions/spacing_less.ogg",
+      "category": "instructions",
+      "key": "spacing_less",
+      "vi_text": "Khoảng cách nét cọ bây giờ nhỏ hơn kích thước cọ.",
+      "tts_text": "Khoảng cách nét cọ bây giờ nhỏ hơn kích thước cọ."
+    },
+    {
+      "rel_path": "instructions/spacing_more.ogg",
+      "category": "instructions",
+      "key": "spacing_more",
+      "vi_text": "Khoảng cách nét cọ bây giờ rộng hơn kích thước cọ.",
+      "tts_text": "Khoảng cách nét cọ bây giờ rộng hơn kích thước cọ."
+    },
+    {
+      "rel_path": "instructions/sound_muted.ogg",
+      "category": "instructions",
+      "key": "sound_muted",
+      "vi_text": "Đã tắt âm thanh.",
+      "tts_text": "Đã tắt âm thanh."
+    },
+    {
+      "rel_path": "instructions/sound_unmuted.ogg",
+      "category": "instructions",
+      "key": "sound_unmuted",
+      "vi_text": "Đã bật âm thanh.",
+      "tts_text": "Đã bật âm thanh."
+    },
+    {
+      "rel_path": "instructions/great_0.ogg",
+      "category": "instructions",
+      "key": "great_0",
+      "vi_text": "Hay quá!",
+      "tts_text": "Hay quá!"
+    },
+    {
+      "rel_path": "instructions/great_1.ogg",
+      "category": "instructions",
+      "key": "great_1",
+      "vi_text": "Tuyệt quá!",
+      "tts_text": "Tuyệt quá!"
+    },
+    {
+      "rel_path": "instructions/great_2.ogg",
+      "category": "instructions",
+      "key": "great_2",
+      "vi_text": "Cố lên nhé!",
+      "tts_text": "Cố lên nhé!"
+    },
+    {
+      "rel_path": "instructions/great_3.ogg",
+      "category": "instructions",
+      "key": "great_3",
+      "vi_text": "Giỏi quá!",
+      "tts_text": "Giỏi quá!"
+    }
+  ]
+}

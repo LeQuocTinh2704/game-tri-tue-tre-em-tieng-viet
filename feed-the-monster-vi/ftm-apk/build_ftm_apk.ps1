@@ -1,10 +1,12 @@
 $ErrorActionPreference = "Stop"
 
 $projDir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$ftmBuild = "C:\Users\ADMIN\.gemini\antigravity\scratch\kids_games_vi\feed_the_monster\FeedTheMonsterJS\build"
-$finalApk = "C:\Users\ADMIN\.gemini\antigravity\scratch\kids_games_vi\FeedTheMonster_v1.8.0_vi.apk"
+$ftmProject = Join-Path (Split-Path -Parent $projDir) "FeedTheMonsterJS"
+$ftmBuild = Join-Path $ftmProject "build"
+$finalApk = Join-Path (Split-Path -Parent $projDir) "FeedTheMonster_v1.8.0_vi.apk"
 
-$sdkRoot = "C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini"
+$sdkRoot = $env:ANDROID_SDK_MINI
+if (-not $sdkRoot) { throw "Set ANDROID_SDK_MINI to the local Android build tools directory." }
 $jdkBin = "$sdkRoot\jdk-17.0.21.0.2+1\bin"
 $javacExe = "$jdkBin\javac.exe"
 $javaExe = "$jdkBin\java.exe"
@@ -14,7 +16,10 @@ $aapt2Exe = "$buildTools\aapt2.exe"
 $zipalignExe = "$buildTools\zipalign.exe"
 $d8Jar = "$buildTools\lib\d8.jar"
 $apksignerJar = "$buildTools\lib\apksigner.jar"
-$keystore = "C:\Users\ADMIN\.gemini\antigravity\scratch\GCompris-qt-vi\dist\gcompris-vi.keystore"
+$keystore = $env:ANDROID_KEYSTORE
+$keystorePass = $env:ANDROID_KEYSTORE_PASS
+if (-not $keystore -or -not (Test-Path $keystore)) { throw "Set ANDROID_KEYSTORE to a signing keystore outside the repository." }
+if (-not $keystorePass) { throw "Set ANDROID_KEYSTORE_PASS in the environment before signing." }
 
 $wwwDir = "$projDir\assets\www"
 $resDrawable = "$projDir\res\drawable"
@@ -36,7 +41,7 @@ if ($langDirs.Count -ne 1 -or $langDirs[0] -ne "vietnamese") {
 
 Write-Host "[2/6] Staging launcher icon..."
 New-Item -ItemType Directory -Force -Path $resDrawable | Out-Null
-Copy-Item -Path "C:\Users\ADMIN\.gemini\antigravity\scratch\kids_games_vi\feed_the_monster\FeedTheMonsterJS\public\assets\images\favicon.png" -Destination "$resDrawable\ic_launcher.png" -Force
+Copy-Item -Path (Join-Path $ftmProject "public\assets\images\favicon.png") -Destination "$resDrawable\ic_launcher.png" -Force
 
 if (Test-Path $buildOut) { Remove-Item $buildOut -Recurse -Force }
 New-Item -ItemType Directory -Force -Path "$buildOut\res_compiled", "$buildOut\gen", "$buildOut\obj" | Out-Null
@@ -89,8 +94,8 @@ Write-Host "[6/6] Signing APK (v1+v2+v3, heap capped at 48m)..."
 & $javaExe -Xmx48m -XX:+UseSerialGC -jar $apksignerJar sign `
     --ks $keystore `
     --ks-key-alias gcompris_vi `
-    --ks-pass pass:gcompris123 `
-    --key-pass pass:gcompris123 `
+    --ks-pass "pass:$keystorePass" `
+    --key-pass "pass:$keystorePass" `
     --min-sdk-version 21 `
     --v1-signing-enabled true `
     --v2-signing-enabled true `

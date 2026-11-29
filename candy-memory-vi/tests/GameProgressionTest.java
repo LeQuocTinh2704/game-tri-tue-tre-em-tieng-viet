@@ -1,5 +1,6 @@
 import se.tube42.kidsmem.control.GameProgression;
 import se.tube42.kidsmem.control.GameProgression.GuidanceCue;
+import se.tube42.kidsmem.control.SoundPolicy;
 import se.tube42.kidsmem.data.Constants;
 import se.tube42.kidsmem.data.Settings;
 
@@ -191,6 +192,39 @@ public class GameProgressionTest
         System.out.println("PASS CM-LOC-01: Vietnamese MODE_NAMES and FONT_CHARSET coverage verified");
     }
 
+    private static void testSoundToggleConfirmationAndMuteSuppression()
+    {
+        // CM-BEH-05 (G7): Toggling sound OFF stops active voice, plays talk_off confirmation,
+        // and keeps Settings.sound=false suppressing all subsequent gameplay voices/SFX.
+        Settings.sound = true;
+        check(SoundPolicy.shouldStopActiveVoiceBeforeTrigger(), "active voice must stop before voice trigger");
+        check("talk_on".equals(SoundPolicy.getToggleVoiceKey(true)), "ON voice key is talk_on");
+        check("Bật âm thanh".equals(SoundPolicy.getToggleLabel(true)), "ON label is Bật âm thanh");
+        check(Constants.FONT_CHARSET.contains("ậ") && Constants.FONT_CHARSET.contains("ắ"), "toggle labels covered by FONT_CHARSET");
+
+        // Toggle OFF: Settings.sound transitions to false BEFORE audio trigger
+        Settings.sound = false;
+        boolean confirmOff = SoundPolicy.shouldPlayToggleConfirmation(Settings.sound);
+        check(confirmOff, "toggle-off confirmation must still be allowed when muting");
+        check(SoundPolicy.shouldPlayGameplayAudio(Settings.sound, confirmOff), "talk_off plays as toggle confirmation while Settings.sound==false");
+        check("talk_off".equals(SoundPolicy.getToggleVoiceKey(Settings.sound)), "OFF voice key is talk_off");
+        check("Tắt âm thanh".equals(SoundPolicy.getToggleLabel(Settings.sound)), "OFF label is Tắt âm thanh");
+
+        // Subsequent gameplay audio/guidance must remain suppressed while Settings.sound == false
+        check(!SoundPolicy.shouldPlayGameplayAudio(Settings.sound, false), "subsequent gameplay voice/SFX suppressed when muted");
+        GameProgression prog = new GameProgression();
+        prog.resetToEasy();
+        check(prog.onRoundStart(Settings.sound, 1000L) == GuidanceCue.NONE, "muted gameplay suppresses INTRO");
+        check(prog.onRoundWinCue(Settings.sound, false, 5000L) == GuidanceCue.NONE, "muted gameplay suppresses WIN");
+
+        // Toggle ON restores normal gameplay audio
+        Settings.sound = true;
+        check(SoundPolicy.shouldPlayGameplayAudio(Settings.sound, false), "unmuted gameplay audio restored");
+
+        passed++;
+        System.out.println("PASS CM-BEH-05: Sound toggle talk_off confirmation and mute suppression verified");
+    }
+
     public static void main(String[] args)
     {
         testEasyDefaultAndRelaunchReset();
@@ -198,6 +232,7 @@ public class GameProgressionTest
         testThreeWinStreakTierUp();
         testMistakeAndCooldownGatedVoiceGuidance();
         testVietnameseConstantsAndCharset();
+        testSoundToggleConfirmationAndMuteSuppression();
         System.out.println("ALL TESTS PASSED (" + passed + " suites)");
     }
 }

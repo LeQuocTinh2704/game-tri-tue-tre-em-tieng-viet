@@ -47,10 +47,10 @@ from tests.binary_parsers import (
 )
 
 # Tool paths and environment constants
-DEFAULT_JDK_HOME = r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini\jdk-17.0.21.0.2+1"
-DEFAULT_SDK_TOOLS = r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini\android-14"
-DEFAULT_PLATFORM_TOOLS = r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\platform-tools"
-DEFAULT_BASE_APK = r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\apks\gcompris-arm64.apk"
+DEFAULT_JDK_HOME = os.environ.get("JAVA_HOME", os.path.join(os.environ.get("ANDROID_SDK_MINI", ""), "jdk-17.0.21.0.2+1"))
+DEFAULT_SDK_TOOLS = os.environ.get("ANDROID_BUILD_TOOLS", os.path.join(os.environ.get("ANDROID_SDK_MINI", ""), "android-14"))
+DEFAULT_PLATFORM_TOOLS = os.environ.get("ANDROID_PLATFORM_TOOLS", os.path.join(os.environ.get("ANDROID_SDK_MINI", ""), "platform-tools"))
+DEFAULT_BASE_APK = os.environ.get("GCOMPRIS_BASE_APK", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "base-apk", "gcompris-arm64.apk"))
 DEFAULT_PACKAGE_NAME = "net.gcompris.full"
 DEFAULT_TARGET_DEVICE_PATH = "/sdcard/Download/TuDuyTreEm/"
 
@@ -95,7 +95,7 @@ class ArtifactResolver:
     or auxiliary test fixtures.
     """
 
-    def __init__(self, apk_path: str, build_dir: str, strict: bool = False, device_serial: str = "d233b37a", strict_apk: bool = False):
+    def __init__(self, apk_path: str, build_dir: str, strict: bool = False, device_serial: str = "", strict_apk: bool = False):
         self.apk_path = apk_path
         self.build_dir = build_dir
         self.strict = strict
@@ -441,7 +441,7 @@ class ArtifactResolver:
 
             output = res.stdout
             for line in output.splitlines():
-                if self.device_serial.lower() in line.lower() or "d233b37a" in line.lower():
+                if self.device_serial and self.device_serial.lower() in line.lower():
                     if "device" in line and "unauthorized" not in line and "offline" not in line:
                         self._device_online_cache = (True, f"Device {self.device_serial} online: {line.strip()}")
                         return self._device_online_cache
@@ -1021,7 +1021,7 @@ def test_t1_f8_05_device_push_target_path(t: TestCaseBase):
 def test_t2_f1_01_diacritics_unicode_nfc(t: TestCaseBase):
     """Verify all Vietnamese text uses standard Unicode NFC normalization."""
     qm, src = t.resolver.get_qm_catalog("vi")
-    for entry in qm.entries[:200]:
+    for entry in qm.entries:
         for trans in entry.get("translations", []):
             t.assert_true(unicodedata.is_normalized('NFC', trans), f"String not NFC normalized: {trans[:30]!r}")
 
@@ -1056,10 +1056,6 @@ def test_t2_f1_04_format_specifiers_preserved(t: TestCaseBase):
             for tr in e.get("translations", []):
                 t.assert_in("%1", tr, f"%1 placeholder lost in translation: src={s!r}, trans={tr!r}")
                 checked += 1
-                if checked >= 5:
-                    break
-        if checked >= 5:
-            break
     t.assert_ge(checked, 1, "No %1 format specifier strings verified")
 
 
@@ -1414,14 +1410,14 @@ def test_t2_f8_03_apksigner_warnings_zero(t: TestCaseBase):
 
 @register_test("T2.F8.04", "adb_device_online_check", 2, "signing_deploy")
 def test_t2_f8_04_adb_device_online_check(t: TestCaseBase):
-    """Verify device d233b37a check with dual-mode fallback."""
+    """Verify an explicitly configured device with dual-mode fallback."""
     is_online, info = t.resolver.check_device_online()
     if is_online:
         t.assert_true(True, f"Device online: {info}")
     else:
         if t.resolver.strict:
             raise AssertionError(f"Device offline in strict mode: {info}")
-        t.staging_pass(f"Device d233b37a offline; dual-mode fallback accepted ({info})")
+        t.staging_pass(f"Configured device offline; dual-mode fallback accepted ({info})")
 
 
 @register_test("T2.F8.05", "destination_sdcard_space", 2, "signing_deploy")
@@ -1613,7 +1609,7 @@ def test_t4_05_scen5_full_device_package_readiness(t: TestCaseBase):
     else:
         if t.resolver.strict:
             raise AssertionError("Device offline in strict mode")
-        t.staging_pass(f"Package ready for delivery; device d233b37a offline ({info})")
+        t.staging_pass(f"Package ready for delivery; configured device offline ({info})")
 
 
 # ============================================================================
@@ -1802,7 +1798,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--verbose", "-v", action="store_true", help="Verbose mode: print assertion details and stack traces")
     parser.add_argument("--json", "-j", action="store_true", help="Output JSON results to stdout")
     parser.add_argument("--json-file", default=None, help="Save structured JSON report to specified file path")
-    parser.add_argument("--device", default="d233b37a", help="Target ADB device serial (default: d233b37a)")
+    parser.add_argument("--device", default=os.environ.get("ANDROID_SERIAL", ""), help="Target ADB device serial (or set ANDROID_SERIAL)")
     parser.add_argument("--apk", default=os.path.join(PROJECT_ROOT, "dist", "GCompris-TiengViet-FullVoice.apk"), help="Path to target repackaged APK")
     parser.add_argument("--build-dir", default=os.path.join(PROJECT_ROOT, "build"), help="Staging build directory")
     parser.add_argument("--strict", action="store_true", help="Strict mode: require live production APK and live online ADB device")

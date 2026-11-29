@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import gc
 import json
+import os
 import re
 import subprocess
 import zipfile
@@ -26,15 +27,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BASE_DIR = Path(__file__).resolve().parent
 
-DEFAULT_SRC_APK = Path(
-    r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\apks\preview\TuxPaint_v0.9.35.apk"
-)
+DEFAULT_SRC_APK = Path(os.environ["TUXPAINT_BASE_APK"]) if os.environ.get("TUXPAINT_BASE_APK") else None
 DEFAULT_OUT_APK = ROOT / "TuxPaint_v0.9.35_vi.apk"
-DEFAULT_KEYSTORE = Path(r"C:\Users\ADMIN\.gemini\antigravity\scratch\GCompris-qt-vi\dist\gcompris-vi.keystore")
-SDK_MINI = Path(r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\android-sdk-mini")
-ZIPALIGN_EXE = SDK_MINI / "android-14" / "zipalign.exe"
-APKSIGNER_JAR = SDK_MINI / "android-14" / "lib" / "apksigner.jar"
-JAVA_EXE = SDK_MINI / "jdk-17.0.21.0.2+1" / "bin" / "java.exe"
+DEFAULT_KEYSTORE = Path(os.environ.get("ANDROID_KEYSTORE", str(ROOT / "dist" / "kids-games-release.keystore")))
+SDK_MINI = Path(os.environ.get("ANDROID_SDK_MINI", str(ROOT / "toolchain")))
+ZIPALIGN_EXE = Path(os.environ.get("ZIPALIGN_EXE", str(SDK_MINI / "android-14" / "zipalign.exe")))
+APKSIGNER_JAR = Path(os.environ.get("APKSIGNER_JAR", str(SDK_MINI / "android-14" / "lib" / "apksigner.jar")))
+JAVA_EXE = Path(os.environ.get("JAVA_EXE", str(SDK_MINI / "jdk-17.0.21.0.2+1" / "bin" / "java.exe")))
+KEY_ALIAS = os.environ.get("ANDROID_KEY_ALIAS", "gcompris_vi")
 
 DESC_AUDIO_RE = re.compile(r"_desc(?:_([a-zA-Z0-9_@-]+))?\.(?:ogg|wav)$")
 FOREIGN_NONDESC_RE = re.compile(
@@ -69,6 +69,11 @@ def build_apk(
     manifest_path: Path,
     keystore: Path,
 ) -> dict:
+    key_pass = os.environ.get("ANDROID_KEYSTORE_PASS")
+    if not key_pass:
+        raise RuntimeError("Set ANDROID_KEYSTORE_PASS in the environment before signing.")
+    if not keystore.is_file():
+        raise RuntimeError("Set ANDROID_KEYSTORE to a signing keystore outside the repository.")
     assert mo_path.exists(), f"Missing {mo_path}"
     assert txt_dir.is_dir(), f"Missing {txt_dir}"
     assert manifest_path.exists(), f"Missing {manifest_path}"
@@ -193,11 +198,11 @@ def build_apk(
         "--ks",
         str(keystore),
         "--ks-key-alias",
-        "gcompris_vi",
+        KEY_ALIAS,
         "--ks-pass",
-        "pass:gcompris123",
+        f"pass:{key_pass}",
         "--key-pass",
-        "pass:gcompris123",
+        f"pass:{key_pass}",
         "--min-sdk-version",
         "21",
         "--v1-signing-enabled",
@@ -233,7 +238,7 @@ def build_apk(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build signed Vietnamese Tux Paint APK")
-    parser.add_argument("--src-apk", type=Path, default=DEFAULT_SRC_APK)
+    parser.add_argument("--src-apk", type=Path, default=DEFAULT_SRC_APK, help="Base APK; defaults to TUXPAINT_BASE_APK")
     parser.add_argument("--out-apk", type=Path, default=DEFAULT_OUT_APK)
     parser.add_argument("--mo", type=Path, default=BASE_DIR / "build" / "tuxpaint.mo")
     parser.add_argument("--txt-dir", type=Path, default=BASE_DIR / "build" / "stamps_txt")
@@ -241,6 +246,8 @@ def main() -> None:
     parser.add_argument("--manifest", type=Path, default=BASE_DIR / "stamps_vi_manifest.json")
     parser.add_argument("--keystore", type=Path, default=DEFAULT_KEYSTORE)
     args = parser.parse_args()
+    if args.src_apk is None:
+        parser.error("provide --src-apk or set TUXPAINT_BASE_APK")
 
     res = build_apk(
         src_apk=args.src_apk,

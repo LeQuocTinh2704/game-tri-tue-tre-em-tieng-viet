@@ -1,0 +1,57 @@
+{
+  "name": "content-vi",
+  "locale": "vi",
+  "description": "Từ vựng tiếng Việt mầm non",
+  "items": [
+    {
+      "id": "apple",
+      "text": "Quả táo",
+      "voice": "apple.ogg"
+    },
+    {
+      "id": "banana",
+      "text": "Quả chuối",
+      "voice": "banana.ogg"
+    },
+    {
+      "id": "cat",
+      "text": "Con mèo",
+      "voice": "cat.ogg"
+    },
+    {
+      "id": "dog",
+      "text": "Con chó",
+      "voice": "dog.ogg"
+    },
+    {
+      "id": "bird",
+      "text": "Con chim",
+      "voice": "bird.ogg"
+    },
+    {
+      "id": "fish",
+      "text": "Con cá",
+      "voice": "fish.ogg"
+    },
+    {
+      "id": "car",
+      "text": "Xe ô tô",
+      "voice": "car.ogg"
+    },
+    {
+      "id": "ball",
+      "text": "Quả bóng",
+      "voice": "ball.ogg"
+    },
+    {
+      "id": "sun",
+      "text": "Mặt trời",
+      "voice": "sun.ogg"
+    },
+    {
+      "id": "star",
+      "text": "Ngôi sao",
+      "voice": "star.ogg"
+    }
+  ]
+}

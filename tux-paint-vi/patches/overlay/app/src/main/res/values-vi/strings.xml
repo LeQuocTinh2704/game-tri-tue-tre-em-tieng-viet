@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Data and save directories -->
+    <string name="Data_dir">Thư mục dữ liệu</string>
+    <string name="Save_dir">Thư mục lưu tranh</string>
+    <string name="Export_warn">Tux Paint có thể làm mất tranh của bé nếu gỡ cài đặt, trừ khi đã được sao lưu hoặc xuất ra ngoài.</string>
+    <string name="Export_dir">Thư mục xuất tranh</string>
+
+    <!-- Locale selector -->
+    <string name="Language">Ngôn ngữ</string>
+
+    <!-- Enable sound -->
+    <string name="Enable_sound">Âm thanh</string>
+    <string name="sound_enabled">Bật âm thanh</string>
+    <string name="sound_disabled">Im lặng</string>
+
+    <!-- Enable stereo -->
+    <string name="Enable_stereo">Âm thanh nổi</string>
+    <string name="stereo_enabled">Âm thanh nổi (Stereo)</string>
+    <string name="stereo_disabled">Âm thanh đơn (Mono)</string>
+
+    <!-- Enable autosave -->
+    <string name="Enable_autosave">Tự lưu khi thoát</string>
+    <string name="autosave_enabled">Tự lưu khi thoát</string>
+    <string name="autosave_disabled">Không tự lưu khi thoát</string>
+
+    <!-- Enable startblank -->
+    <string name="Enable_startblank">Bắt đầu với giấy trắng</string>
+    <string name="startblanktoggle_true">Bắt đầu với trang giấy trắng</string>
+    <string name="startblanktoggle_false">Mở lại bức tranh vừa vẽ</string>
+
+    <!-- Enable newcolorsfirst -->
+    <string name="Enable_newcolorsfirst">Hộp thoại \"Mới\"</string>
+    <string name="newcolorsfirsttoggle_true">Hiển thị màu nền lên trên</string>
+    <string name="newcolorsfirsttoggle_false">Hiển thị tranh tô màu và mẫu lên trên</string>
+
+    <!-- Save approach -->
+    <string name="Save_approach">Cách lưu tranh</string>
+    <string name="Ask">Hỏi</string>
+    <string name="Replace">Ghi đè</string>
+    <string name="New">Lưu mới</string>
+
+    <!-- Enable system fonts -->
+    <string name="Allow_sysfonts">Phông chữ hệ thống</string>
+    <string name="sysfonts_enabled">Cho phép dùng phông chữ hệ thống</string>
+    <string name="sysfonts_disabled">Tắt phông chữ hệ thống</string>
+
+    <!-- Printing -->
+    <string name="Allow_printing">In tranh</string>
+    <string name="print_enabled">Cho phép in tranh</string>
+    <string name="print_disabled">Tắt tính năng in</string>
+
+    <string name="Print_delay">Thời gian chờ in (giây)</string>
+
+    <!-- Screensaver -->
+    <string name="Disable_screen_saver">Tắt màn hình chờ</string>
+    <string name="screensaver_disabled">Giữ màn hình luôn sáng</string>
+    <string name="screensaver_enabled">Cho phép Android tự tắt màn hình</string>
+
+    <!-- Orientation -->
+    <string name="Orient">Hướng màn hình</string>
+    <string name="orient_portrait">Màn hình dọc</string>
+    <string name="orient_landscape">Màn hình ngang</string>
+
+    <!-- Button size -->
+    <string name="Button_size">Kích thước nút bấm</string>
+
+    <!-- Colors rows -->
+    <string name="Colors_rows">Số hàng của bảng màu</string>
+
+    <!-- OSK layout -->
+    <string name="Osk_layout">Bố cục bàn phím trên màn hình</string>
+
+    <!-- Stamp rotation -->
+    <string name="Stamp_rotation">Xoay hình dán</string>
+    <string name="Stamp_rotation_enabled">Cho phép xoay hình dán</string>
+    <string name="Stamp_rotation_disabled">Không xoay hình dán</string>
+
+    <!-- Ok and Cancel buttons -->
+    <string name="ok">Lưu và thoát</string>
+    <string name="cancel">Hủy thay đổi</string>
+
+    <!-- Request for permissions -->
+    <string name="Request_motivation">Tux Paint cần quyền truy cập bộ nhớ để lưu các bức tranh của bé.</string>
+    <string name="Request_btmotivation">Tux Paint có thể cần quyền Bluetooth để hoạt động với một số thiết bị ngoài. Nếu đã từ chối, bạn có thể bật lại trong Cài đặt Android.</string>
+    <string name="request_understood">Đã hiểu</string>
+    <string name="document_choose">Chọn tệp zip chứa dữ liệu cho Tux Paint</string>
+    <string name="Button_select">Chọn</string>
+    <string name="textselect">Vui lòng chọn tệp chứa dữ liệu cần nhập.</string>
+    <string name="title_activity_import_data">Nhập dữ liệu</string>
+
+    <!-- Navigation -->
+    <string name="next">Tiếp theo</string>
+    <string name="previous">Trước đó</string>
+
+    <string name="Selected_file">Tệp đã chọn</string>
+    <string name="none">Không có</string>
+    <string name="destination">Thư mục đích</string>
+    <string name="proceed">Tiếp tục</string>
+    <string name="back_from_import">Quay lại</string>
+    <string name="please_select">Vui lòng chọn tệp Zip chứa dữ liệu cần nhập.</string>
+    <string name="Files_installed">Các tệp đã được cài đặt thành công</string>
+    <string name="Files_notinstalled">Đã xảy ra lỗi, các tệp chưa được cài đặt.</string>
+    <string name="BTPerms">Bluetooth</string>
+    <string name="BlueTooth_allowed">Đã cấp quyền truy cập Bluetooth</string>
+    <string name="BlueTooth_denied">Tux Paint chưa có quyền truy cập Bluetooth</string>
+    <string name="requestrevoquebt">Thông tin Bluetooth</string>
+    <string name="Complexity">Mức độ phức tạp</string>
+    <string name="Hide_Cursor">Con trỏ</string>
+    <string name="cursor_hide">Ẩn con trỏ</string>
+    <string name="cursor_show">Hiện con trỏ</string>
+    <string name="Groupmagictools">Hiển thị toàn bộ công cụ Phép màu trong một danh sách lớn.</string>
+    <string name="groupmagictools">Chia công cụ Phép màu thành từng nhóm.</string>
+    <string name="ungroupmagictools">Gộp tất cả công cụ Phép màu vào chung một nhóm.</string>
+</resources>

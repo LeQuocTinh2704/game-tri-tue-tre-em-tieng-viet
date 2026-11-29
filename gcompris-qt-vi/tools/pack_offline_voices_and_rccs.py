@@ -28,7 +28,7 @@ sys.path.insert(0, str(REPO_ROOT))
 from tools.rcc_packer import RCCBuilder, RCCValidator, build_rcc, extract_rcc_files, inject_file_into_rcc, repack_core_with_vietnamese
 from tests.binary_parsers import OggVorbisParser, RccV2Parser
 
-BASE_APK = Path(r"C:\Users\ADMIN\.gemini\antigravity\brain\24ecc44c-f12f-403e-95ea-2278658556b1\scratch\apks\gcompris-arm64.apk")
+BASE_APK = Path(os.environ.get("GCOMPRIS_BASE_APK", str(REPO_ROOT / "base-apk" / "gcompris-arm64.apk")))
 AUDIO_VI_DIR = REPO_ROOT / "build/audio/vi"
 MOD_RCC_DIR = REPO_ROOT / "build/modified_rcc"
 

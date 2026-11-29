@@ -210,8 +210,8 @@ public class MenuScene extends Scene
 		setSettings();
 
 		if(b == button_sound) {
-			ServiceProvider.playVoice(Settings.sound ? talk_on : talk_off);
-			setMessage(Settings.sound ? "Bật âm thanh" : "Tắt âm thanh");
+			ServiceProvider.playSoundToggle(talk_on, talk_off, Settings.sound);
+			setMessage(SoundPolicy.getToggleLabel(Settings.sound));
 		} else if(b == button_mode) {
 			World.progression.setDifficultyManual(Settings.size);
 			final int best = Statistics.best[Settings.size];

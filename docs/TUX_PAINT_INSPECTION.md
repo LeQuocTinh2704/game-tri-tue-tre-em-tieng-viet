@@ -3,7 +3,7 @@
 > **Milestone**: M2 (`kids_games_vi`)  
 > **Source APK**: `TuxPaint_v0.9.35.apk` (`153,343,277` bytes, `package="org.tuxpaint"`, `versionCode=9350`, `versionName="0.9.35"`, `minSdkVersion=21`, `targetSdkVersion=34`, `arm64-v8a`)  
 > **Target Audience**: 4-year-old Vietnamese child (Southern Vietnamese dialect, touch-first UI, 100% offline, zero ads/network).  
-> **Output Deliverable**: `C:\Users\ADMIN\.gemini\antigravity\scratch\kids_games_vi\TuxPaint_v0.9.35_vi.apk`
+> **Output Deliverable**: `<local-workspace>\scratch\kids_games_vi\TuxPaint_v0.9.35_vi.apk`
 
 ---
 
